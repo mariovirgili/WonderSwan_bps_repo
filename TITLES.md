@@ -4,12 +4,12 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| WonderSwan | 219 | 57 (+5 ⚠️ another dump) |
-| WonderSwan Color | 229 | 62 (+1 ⚠️ another dump) |
+| WonderSwan | 219 | 58 (+5 ⚠️ another dump) |
+| WonderSwan Color | 229 | 64 (+1 ⚠️ another dump) |
 
-Last change to the patch catalog: 2026-11-28.
+Last change to the patch catalog: 2026-11-29.
 
-## Titles with translation patches (125)
+## Titles with translation patches (128)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -95,6 +95,7 @@ Last change to the patch catalog: 2026-11-28.
 | ✅ | Meitantei Conan - Nishi no Meitantei Saidai no Kiki! (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/ConanNishi_0.9) |
 | ✅ | Meitantei Conan - Yuugure no Oujo (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9.6](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/v0.9.2) |
 | ✅ | Memories Off - Festa (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MemoriesOffFesta_0.9) |
+| ✅ | Mikeneko Holmes - Ghost Panic (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mikeneko-holmes-ghost-panic-v1.0) |
 | ✅ | MobileWonderGate (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mobile-wondergate-v1.0) |
 | ✅ | Namco Super Wars (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/NamcoSuperWars_0.9.1) |
 | ✅ | Naruto - Konoha Ninpouchou (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/naruto-konoha-ninpouchou-v1.0) |
@@ -116,15 +117,17 @@ Last change to the patch catalog: 2026-11-28.
 | ✅ | SD Gundam G Generation - Gather Beat (Japan) | WonderSwan | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gather-beat-v1.3) |
 | ✅ | SD Gundam G Generation - Gather Beat 2 (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.4](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gather-beat-2-v1.4) |
 | ✅ | SD Gundam G Generation - Mono-Eye Gundams (Japan) (Rev 2) | WonderSwan Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MonoEyeGundams_0.9.1) |
+| ✅ | Senkaiden Ni - TV Animation Senkaiden Houshin Engi Yori (Japan) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-ni-v1.0) |
 | ✅ | Sennou Millennium (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sennou-millennium-v1.0) |
 | ✅ | Side Pocket for WonderSwan (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SidePocket_0.9.1) |
 | ✅ | Sorobang (Japan) (Rev 1) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sorobang-v1.0) |
+| ✅ | Sotsugyou for WonderSwan (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sotsugyou-v1.0) |
 | ✅ | Star Hearts - Hoshi to Daichi no Shisha (Japan) | WonderSwan Color | **English**: [Gand46](https://github.com/Gand46/StarHearts-Wonderswan-English-Translation-AI_GPT/blob/main/patches/F37/StarHearts_EN_phase13BG_F37_CUMULATIVE_FROM_JP.bps) · [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.2) |
-| ✅ | Super Robot Taisen Compact 2 - Dai-1-bu - Chijou Gekidou Hen (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part1-v1.0) |
-| ✅ | Super Robot Taisen Compact 2 - Dai-2-bu - Uchuu Gekishin Hen (Japan) (Rev 4) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part2-v1.0) |
-| ✅ | Super Robot Taisen Compact 2 - Dai-3-bu - Ginga Kessen Hen (Japan) (Rev 2) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part3-v1.0) |
-| ✅ | Super Robot Taisen Compact 3 (Japan) (Rev 6) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.0) |
-| ✅ | Super Robot Taisen Compact for WonderSwan Color (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.0) |
+| ✅ | Super Robot Taisen Compact 2 - Dai-1-bu - Chijou Gekidou Hen (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part1-v1.1) |
+| ✅ | Super Robot Taisen Compact 2 - Dai-2-bu - Uchuu Gekishin Hen (Japan) (Rev 4) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part2-v1.1) |
+| ✅ | Super Robot Taisen Compact 2 - Dai-3-bu - Ginga Kessen Hen (Japan) (Rev 2) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part3-v1.1) |
+| ✅ | Super Robot Taisen Compact 3 (Japan) (Rev 6) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.1) |
+| ✅ | Super Robot Taisen Compact for WonderSwan Color (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.1) |
 | ✅ | Tanjou Debut for WonderSwan (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tanjou-debut-v1.0) |
 | ✅ | Tare Panda no GunPey (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tare-panda-gunpey-v1.0) |
 | ✅ | Tekken Card Challenge (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tekken-card-challenge-v1.0) |
@@ -313,14 +316,14 @@ Last change to the patch catalog: 2026-11-28.
 |  | Slither Link (Japan) | `352A570D` | — |
 |  | Snake for WonderWitch (World) (WonderWitch) | `4B8E9EF6` | — |
 |  | Soccer Yarou! - Challenge the World (Japan) | `1263DA65` | — |
-|  | Sotsugyou for WonderSwan (Japan) (Rev 1) | `F016DFE1` | — |
+| ✅ | **Sotsugyou for WonderSwan (Japan) (Rev 1)** | `F016DFE1` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sotsugyou-v1.0) |
 |  | Space Invaders (Japan) | `8D83014F` | — |
 |  | Super Robot Taisen Compact (Japan) | `8A8C5AA8` | — |
 |  | Super Robot Taisen Compact (Japan) (Rev 1) | `7572E478` | — |
 |  | Super Robot Taisen Compact (Japan) (Rev 2) | `7021D54F` | — |
-| ✅ | **Super Robot Taisen Compact 2 - Dai-1-bu - Chijou Gekidou Hen (Japan)** | `782877BC` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part1-v1.0) |
-| ✅ | **Super Robot Taisen Compact 2 - Dai-2-bu - Uchuu Gekishin Hen (Japan) (Rev 4)** | `ECBB46DE` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part2-v1.0) |
-| ✅ | **Super Robot Taisen Compact 2 - Dai-3-bu - Ginga Kessen Hen (Japan) (Rev 2)** | `0B0F8981` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part3-v1.0) |
+| ✅ | **Super Robot Taisen Compact 2 - Dai-1-bu - Chijou Gekidou Hen (Japan)** | `782877BC` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part1-v1.1) |
+| ✅ | **Super Robot Taisen Compact 2 - Dai-2-bu - Uchuu Gekishin Hen (Japan) (Rev 4)** | `ECBB46DE` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part2-v1.1) |
+| ✅ | **Super Robot Taisen Compact 2 - Dai-3-bu - Ginga Kessen Hen (Japan) (Rev 2)** | `0B0F8981` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part3-v1.1) |
 |  | Taikyoku Igo - Heisei Kiin (Japan) | `5023DB90` | — |
 |  | Taisen Othello Game (World) (Ja) (WonderWitch) | `18597D3C` | — |
 |  | Taitoru Moji Koudo-hyo (World) (Ja) (WonderWitch) | `D497C07D` | — |
@@ -496,7 +499,7 @@ Last change to the patch catalog: 2026-11-28.
 |  | Maze Maze (World) (WonderWitch) | `8C0C49D4` | — |
 | ✅ | **Meitantei Conan - Yuugure no Oujo (Japan) (WS Compatible)** | `9F6E3F8D` | **English**: [mariovirgili v0.9.6](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/v0.9.2) |
 | ✅ | **Memories Off - Festa (Japan)** | `8E123373` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MemoriesOffFesta_0.9) |
-|  | Mikeneko Holmes - Ghost Panic (Japan) | `D75EFFC2` | — |
+| ✅ | **Mikeneko Holmes - Ghost Panic (Japan)** | `D75EFFC2` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mikeneko-holmes-ghost-panic-v1.0) |
 |  | Mini Tennis (World) (WonderWitch) | `02A13DF7` | — |
 |  | Monmon Gunner (World) (Ja) (WonderWitch) | `ACEC2B13` | — |
 |  | Moverang (World) (WonderWitch) | `16566668` | — |
@@ -553,7 +556,7 @@ Last change to the patch catalog: 2026-11-28.
 |  | SD Gundam G Generation - Mono-Eye Gundams (Japan) | `6ACA1F04` | — |
 | ✅ | **SD Gundam G Generation - Mono-Eye Gundams (Japan) (Rev 2)** | `A3ECC9AC` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MonoEyeGundams_0.9.1) |
 |  | Self Produce (World) (Proto) (WonderWitch) | `F1F0A499` | — |
-|  | Senkaiden Ni - TV Animation Senkaiden Houshin Engi Yori (Japan) (WS Compatible) | `9F35D00F` | — |
+| ✅ | **Senkaiden Ni - TV Animation Senkaiden Houshin Engi Yori (Japan) (WS Compatible)** | `9F35D00F` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-ni-v1.0) |
 |  | Shaman King - Asu e no Ishi (Japan) | `6C029674` | — |
 |  | Shaman King - Asu e no Ishi (Japan) (Rev 1) | `34908CB4` | — |
 |  | Shokaku 80186 (World) (WonderWitch) | `E58EF5CB` | — |
@@ -565,8 +568,8 @@ Last change to the patch catalog: 2026-11-28.
 |  | Starlight Waltz (World) (Proto) (WonderWitch) | `B7E179D9` | — |
 |  | Starship (World) (Proto) | `BC2636E8` | — |
 |  | Super Robot Taisen Compact 3 (Japan) (Rev 5) | `6918C824` | — |
-| ✅ | **Super Robot Taisen Compact 3 (Japan) (Rev 6)** | `188CA644` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.0) |
-| ✅ | **Super Robot Taisen Compact for WonderSwan Color (Japan)** | `16E0D929` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.0) |
+| ✅ | **Super Robot Taisen Compact 3 (Japan) (Rev 6)** | `188CA644` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.1) |
+| ✅ | **Super Robot Taisen Compact for WonderSwan Color (Japan)** | `16E0D929` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.1) |
 |  | Surround (World) (Proto) (WonderWitch) | `9F98D0C2` | — |
 |  | Tank Island (World) (WonderWitch) | `A2E09CCC` | — |
 |  | Tank Move Color (World) (WonderWitch) | `EC2E8B11` | — |

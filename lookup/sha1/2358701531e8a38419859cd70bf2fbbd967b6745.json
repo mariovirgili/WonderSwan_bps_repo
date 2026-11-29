@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "2358701531e8a38419859cd70bf2fbbd967b6745"
+ },
+ "crc32": "D75EFFC2",
+ "size": 4194304,
+ "md5": "861083eb47c62024cf3c99141c83a857",
+ "sha1": "2358701531e8a38419859cd70bf2fbbd967b6745",
+ "names": [
+  "Mikeneko Holmes - Ghost Panic (Japan).wsc"
+ ],
+ "patches": [
+  {
+   "id": "cf90cf4938ab6128",
+   "game": "Mikeneko Holmes: Ghost Panic",
+   "variant": "mikeneko-holmes-ghost-panic-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D75EFFC2",
+   "target_crc32": "C75A6FF5",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/mikeneko-holmes-ghost-panic-v1.0/mikeneko-holmes-ghost-panic-en-1.0.bps",
+   "sha256": "cf90cf4938ab612834bb940d7c377c2fc6f59e5b393ca60a0b5cd12b5366397e",
+   "size": 148319,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mikeneko-holmes-ghost-panic-v1.0",
+   "notes": "**Mikeneko Holmes: Ghost Panic** (サウンドコミック 三毛猫ホームズ ゴーストパニック, \"Sound Comic: Mikeneko Holmes, Ghost Panic\") is a \"sound comic\" for the WonderSwan Color, published by Kobunsha with Mint Julep under a Bandai licence in 2001 and played with the console held upright. It is based on Jiro Akagawa's *Mikeneko Holmes* mystery series. Tokyo detective Yoshitaro Katayama, his sister Harumi, his junior Ishizu and the calico cat Holmes go to a castle hotel in Germany, where a crown is swapped for a fake, guests are murdered and the castle is cut off. You read the story page by page in speech balloons over comic panels, with sound effects, and choose at the branch points; the story branches into 11 endings. It was released only in Japan. This patch translates the whole script and redraws the pictures that carry lettering. It comes as two editions: the standard one, and a Debug edition that opens the developers' hidden DEBUG_MODE menu.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**Content note:** the story has neo-Nazi villains (German policemen hunting Nazi treasure), menace to a character held by the villains, a legend …"
+  },
+  {
+   "id": "1d9466d4cec0204f",
+   "game": "Mikeneko Holmes: Ghost Panic",
+   "variant": "mikeneko-holmes-ghost-panic-en-debug-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D75EFFC2",
+   "target_crc32": "96007859",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/mikeneko-holmes-ghost-panic-v1.0/mikeneko-holmes-ghost-panic-en-debug-1.0.bps",
+   "sha256": "1d9466d4cec0204fbe152a9c094c678f8bb43a5d01094dd28b7e0b0f51bc98d0",
+   "size": 148434,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mikeneko-holmes-ghost-panic-v1.0",
+   "notes": "**Mikeneko Holmes: Ghost Panic** (サウンドコミック 三毛猫ホームズ ゴーストパニック, \"Sound Comic: Mikeneko Holmes, Ghost Panic\") is a \"sound comic\" for the WonderSwan Color, published by Kobunsha with Mint Julep under a Bandai licence in 2001 and played with the console held upright. It is based on Jiro Akagawa's *Mikeneko Holmes* mystery series. Tokyo detective Yoshitaro Katayama, his sister Harumi, his junior Ishizu and the calico cat Holmes go to a castle hotel in Germany, where a crown is swapped for a fake, guests are murdered and the castle is cut off. You read the story page by page in speech balloons over comic panels, with sound effects, and choose at the branch points; the story branches into 11 endings. It was released only in Japan. This patch translates the whole script and redraws the pictures that carry lettering. It comes as two editions: the standard one, and a Debug edition that opens the developers' hidden DEBUG_MODE menu.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**Content note:** the story has neo-Nazi villains (German policemen hunting Nazi treasure), menace to a character held by the villains, a legend …"
+  }
+ ],
+ "produced_by": []
+}

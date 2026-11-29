@@ -375,6 +375,34 @@
     }
    ]
   },
+  "089E6CB5": {
+   "crc32": "089E6CB5",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "927c7097b5f92839",
+     "game": "Super Robot Taisen Compact 2 Part 3: Galactic Showdown",
+     "variant": "srw-compact-2-part3-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0B0F8981",
+     "target_crc32": "089E6CB5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-2-part3-v1.1/srw-compact-2-part3-en-1.1.bps",
+     "sha256": "927c7097b5f92839d7066fe82eaa0d3e7be6025ab8805763f3be4ad007cf8a10",
+     "size": 792097,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part3-v1.1",
+     "notes": "**Super Robot Taisen Compact 2 Part 3: Galactic Showdown** (スーパーロボット大戦コンパクト2 第3部 銀河決戦篇) is the third of three cartridges that tell one story: Banpresto's tactical-RPG crossover of the Super Robot Wars series for the monochrome WonderSwan (2001-02). You move your robots on a map, fight with spirit commands and weapons, and read the story between stages. This cartridge's story is set in: Dirad, Earth and space, the Dark Zone, Einst space and the epilogue at Axis. It was released only in Japan. This patch translates all the text the game shows into English. The other two parts are separate patches.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story scenes, the battle quotes, every menu, list and status page, the name-entry screen, the staff roll and the epilogue (21,588 text units in all, 17,021 of them drawn and checked in their real boxes).\n* **Text drawn as pictures:** the episode cards, menu words, credit cards and the like were redrawn in English in the original's style.\n* **Title screen:** the original art is kept untouched; an English line …"
+    }
+   ]
+  },
   "08C0247B": {
    "crc32": "08C0247B",
    "size": 4194304,
@@ -441,7 +469,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "782877BC",
@@ -495,13 +523,53 @@
    ],
    "patches": [
     {
+     "id": "927c7097b5f92839",
+     "game": "Super Robot Taisen Compact 2 Part 3: Galactic Showdown",
+     "variant": "srw-compact-2-part3-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0B0F8981",
+     "target_crc32": "089E6CB5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-2-part3-v1.1/srw-compact-2-part3-en-1.1.bps",
+     "sha256": "927c7097b5f92839d7066fe82eaa0d3e7be6025ab8805763f3be4ad007cf8a10",
+     "size": 792097,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part3-v1.1",
+     "notes": "**Super Robot Taisen Compact 2 Part 3: Galactic Showdown** (スーパーロボット大戦コンパクト2 第3部 銀河決戦篇) is the third of three cartridges that tell one story: Banpresto's tactical-RPG crossover of the Super Robot Wars series for the monochrome WonderSwan (2001-02). You move your robots on a map, fight with spirit commands and weapons, and read the story between stages. This cartridge's story is set in: Dirad, Earth and space, the Dark Zone, Einst space and the epilogue at Axis. It was released only in Japan. This patch translates all the text the game shows into English. The other two parts are separate patches.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story scenes, the battle quotes, every menu, list and status page, the name-entry screen, the staff roll and the epilogue (21,588 text units in all, 17,021 of them drawn and checked in their real boxes).\n* **Text drawn as pictures:** the episode cards, menu words, credit cards and the like were redrawn in English in the original's style.\n* **Title screen:** the original art is kept untouched; an English line …"
+    },
+    {
+     "id": "66dd299ac3e16013",
+     "game": "Super Robot Taisen Compact 2 Part 3: Galactic Showdown",
+     "variant": "srw-compact-2-part3-en-debug-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0B0F8981",
+     "target_crc32": "4F014CD8",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-2-part3-v1.1/srw-compact-2-part3-en-debug-1.1.bps",
+     "sha256": "66dd299ac3e160134ffe44000110dbf49e429d7ddb1fb9c31e068741103cf68d",
+     "size": 796072,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part3-v1.1",
+     "notes": "**Super Robot Taisen Compact 2 Part 3: Galactic Showdown** (スーパーロボット大戦コンパクト2 第3部 銀河決戦篇) is the third of three cartridges that tell one story: Banpresto's tactical-RPG crossover of the Super Robot Wars series for the monochrome WonderSwan (2001-02). You move your robots on a map, fight with spirit commands and weapons, and read the story between stages. This cartridge's story is set in: Dirad, Earth and space, the Dark Zone, Einst space and the epilogue at Axis. It was released only in Japan. This patch translates all the text the game shows into English. The other two parts are separate patches.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story scenes, the battle quotes, every menu, list and status page, the name-entry screen, the staff roll and the epilogue (21,588 text units in all, 17,021 of them drawn and checked in their real boxes).\n* **Text drawn as pictures:** the episode cards, menu words, credit cards and the like were redrawn in English in the original's style.\n* **Title screen:** the original art is kept untouched; an English line …"
+    },
+    {
      "id": "6d80cfadd45a29b9",
      "game": "Super Robot Taisen Compact 2 Part 3: Galactic Showdown",
      "variant": "srw-compact-2-part3-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "0B0F8981",
@@ -521,7 +589,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "0B0F8981",
@@ -606,7 +674,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "188CA644",
@@ -1646,13 +1714,53 @@
    ],
    "patches": [
     {
+     "id": "a13e1826ab182197",
+     "game": "Super Robot Taisen Compact for WonderSwan Color",
+     "variant": "srw-compact-wsc-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "16E0D929",
+     "target_crc32": "74498827",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-wsc-v1.1/srw-compact-wsc-en-1.1.bps",
+     "sha256": "a13e1826ab182197655fef673aad838e61daab1d5b61fd85b9ba625cd22069dd",
+     "size": 648846,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.1",
+     "notes": "**Super Robot Taisen Compact for WonderSwan Color** (スーパーロボット大戦コンパクト for WonderSwan Color) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2001), the colour remake of the first Super Robot Taisen Compact. It is a crossover of mecha anime: Mazinger Z and Great Mazinger, Getter Robo, Brave Raideen, Daimos, Daitarn 3, Dancouga, several Gundam series (the One Year War, Zeta, ZZ, Char's Counterattack, F91, Wing Endless Waltz), Aura Battler Dunbine and Heavy Metal L-Gaim. You move units on a map, fight with battle animations and spoken quotes, and between stages use the intermission menus to upgrade units and pick the next map. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the opening text crawl, the story dialogue, the battle quotes and attack quotes, every menu, list and status page, the title menu, the stage names and Next Map briefings, the HUD marks, the endings and the staff roll. The game's text catalog holds 15,400 text units that the game can show, and the …"
+    },
+    {
+     "id": "8473346ddb37e761",
+     "game": "Super Robot Taisen Compact for WonderSwan Color",
+     "variant": "srw-compact-wsc-en-debug-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "16E0D929",
+     "target_crc32": "8FFB7B79",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-wsc-v1.1/srw-compact-wsc-en-debug-1.1.bps",
+     "sha256": "8473346ddb37e7616c4a3f37a5f721e68a43762f3d4410a4a3eab4d1bb6d1416",
+     "size": 652976,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.1",
+     "notes": "**Super Robot Taisen Compact for WonderSwan Color** (スーパーロボット大戦コンパクト for WonderSwan Color) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2001), the colour remake of the first Super Robot Taisen Compact. It is a crossover of mecha anime: Mazinger Z and Great Mazinger, Getter Robo, Brave Raideen, Daimos, Daitarn 3, Dancouga, several Gundam series (the One Year War, Zeta, ZZ, Char's Counterattack, F91, Wing Endless Waltz), Aura Battler Dunbine and Heavy Metal L-Gaim. You move units on a map, fight with battle animations and spoken quotes, and between stages use the intermission menus to upgrade units and pick the next map. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the opening text crawl, the story dialogue, the battle quotes and attack quotes, every menu, list and status page, the title menu, the stage names and Next Map briefings, the HUD marks, the endings and the staff roll. The game's text catalog holds 15,400 text units that the game can show, and the …"
+    },
+    {
      "id": "26eb1000d3552639",
      "game": "Super Robot Taisen Compact for WonderSwan Color",
      "variant": "srw-compact-wsc-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "16E0D929",
@@ -1672,7 +1780,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "16E0D929",
@@ -1727,13 +1835,73 @@
    ],
    "patches": [
     {
+     "id": "62f7cee2133bfe03",
+     "game": "Super Robot Taisen Compact 3",
+     "variant": "srw-compact-3-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "188CA644",
+     "target_crc32": "4E8E300D",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-3-v1.1/srw-compact-3-en-1.1.bps",
+     "sha256": "62f7cee2133bfe03efb3f0b08ae69ef7d1e447fb90dae2dec6569f9699a7d805",
+     "size": 682849,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.1",
+     "notes": "**Super Robot Taisen Compact 3** (スーパーロボット大戦コンパクト3) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2003). It is a crossover of mecha anime: the Mazinger series, Getter Robo, Combattler V, Mechander Robo, several Gundam series, Aura Battler Dunbine, The Vision of Escaflowne, Betterman and Acrobunch, plus an original side of enemies called the Shura. You move units on a map, fight with battle animations and spoken quotes, and between scenarios use the intermission menus to upgrade units and spend the Stage Bonus on your pilots. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story, the battle quotes, every menu, list and status page, the name-entry screen, the title menu, the 36 chapter cards, the HUD marks, the prologue scroll, the endings and the staff credits. The game's text catalog holds 17,188 text units and all of them are covered; the boot copyright page is romanized.\n* **Names and terms:** pilots, robots, attacks and terms follow official English and …"
+    },
+    {
+     "id": "e67ad9b65a5b93a9",
+     "game": "Super Robot Taisen Compact 3",
+     "variant": "srw-compact-3-en-debug-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "188CA644",
+     "target_crc32": "4BF9FFB6",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-3-v1.1/srw-compact-3-en-debug-1.1.bps",
+     "sha256": "e67ad9b65a5b93a9de3d230c82ee4e45afd62e88ba5b134c411cd8eeb4481aa1",
+     "size": 687442,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.1",
+     "notes": "**Super Robot Taisen Compact 3** (スーパーロボット大戦コンパクト3) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2003). It is a crossover of mecha anime: the Mazinger series, Getter Robo, Combattler V, Mechander Robo, several Gundam series, Aura Battler Dunbine, The Vision of Escaflowne, Betterman and Acrobunch, plus an original side of enemies called the Shura. You move units on a map, fight with battle animations and spoken quotes, and between scenarios use the intermission menus to upgrade units and spend the Stage Bonus on your pilots. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story, the battle quotes, every menu, list and status page, the name-entry screen, the title menu, the 36 chapter cards, the HUD marks, the prologue scroll, the endings and the staff credits. The game's text catalog holds 17,188 text units and all of them are covered; the boot copyright page is romanized.\n* **Names and terms:** pilots, robots, attacks and terms follow official English and …"
+    },
+    {
+     "id": "7c2cbb68fffb016f",
+     "game": "Super Robot Taisen Compact 3",
+     "variant": "srw-compact-3-en-longnames-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "188CA644",
+     "target_crc32": "DB263FA2",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-3-v1.1/srw-compact-3-en-longnames-1.1.bps",
+     "sha256": "7c2cbb68fffb016f0c90cd210a44686f9a8417bbc40b7e834e6b1e25bbb7c401",
+     "size": 682857,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.1",
+     "notes": "**Super Robot Taisen Compact 3** (スーパーロボット大戦コンパクト3) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2003). It is a crossover of mecha anime: the Mazinger series, Getter Robo, Combattler V, Mechander Robo, several Gundam series, Aura Battler Dunbine, The Vision of Escaflowne, Betterman and Acrobunch, plus an original side of enemies called the Shura. You move units on a map, fight with battle animations and spoken quotes, and between scenarios use the intermission menus to upgrade units and spend the Stage Bonus on your pilots. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story, the battle quotes, every menu, list and status page, the name-entry screen, the title menu, the 36 chapter cards, the HUD marks, the prologue scroll, the endings and the staff credits. The game's text catalog holds 17,188 text units and all of them are covered; the boot copyright page is romanized.\n* **Names and terms:** pilots, robots, attacks and terms follow official English and …"
+    },
+    {
      "id": "a99c7e65178d6f02",
      "game": "Super Robot Taisen Compact 3",
      "variant": "srw-compact-3-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "188CA644",
@@ -1753,7 +1921,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "188CA644",
@@ -1773,7 +1941,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "188CA644",
@@ -2079,6 +2247,34 @@
     }
    ],
    "produced_by": []
+  },
+  "1E8FFBC3": {
+   "crc32": "1E8FFBC3",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "810224d077b1eaa8",
+     "game": "Sotsugyou for WonderSwan",
+     "variant": "sotsugyou-en-endings-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F016DFE1",
+     "target_crc32": "1E8FFBC3",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/sotsugyou-v1.0/sotsugyou-en-endings-1.0.bps",
+     "sha256": "810224d077b1eaa8fc60b53cb73626df4c9cc49af899348d33a2b9089d1c9c94",
+     "size": 217312,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sotsugyou-v1.0",
+     "notes": "**Sotsugyou for WonderSwan** (卒業 for WonderSwan, \"Graduation for WonderSwan\") is a school-teacher simulation for the monochrome WonderSwan, published by Bandai Visual (developed by Image Works) in 1999. It is a port of the PC series *Sotsugyou* (\"Graduation\"). You are a new male teacher who takes over class 3-B of Seika Girls' High School, with five problem seniors (Takagi, Arai, Shimura, Kato and Nakamoto) who have no plans for after school. Over one school year you plan their weeks (classes, discipline, rest), run Sunday activities, sit through exams and a quiz, handle random events, and at graduation each girl gets one of 24 endings. The tone is comedy with a lot of risqué material. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering. It comes as two editions: the standard one, and an Ending Viewer edition that shows endings the developers cut.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**Content note (both editions):** the game is a comedy about a teacher and five high-school seniors, and the base game includes adult material. In its …"
+    }
+   ]
   },
   "1F10CA75": {
    "crc32": "1F10CA75",
@@ -4018,7 +4214,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "ECBB46DE",
@@ -4680,6 +4876,34 @@
    ],
    "produced_by": []
   },
+  "45A9DC8D": {
+   "crc32": "45A9DC8D",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "10f5f8c7a32cdf88",
+     "game": "Sotsugyou for WonderSwan",
+     "variant": "sotsugyou-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F016DFE1",
+     "target_crc32": "45A9DC8D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/sotsugyou-v1.0/sotsugyou-en-1.0.bps",
+     "sha256": "10f5f8c7a32cdf8886d478b5709383454968b5270684b10eda56c189addc95ae",
+     "size": 216438,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sotsugyou-v1.0",
+     "notes": "**Sotsugyou for WonderSwan** (卒業 for WonderSwan, \"Graduation for WonderSwan\") is a school-teacher simulation for the monochrome WonderSwan, published by Bandai Visual (developed by Image Works) in 1999. It is a port of the PC series *Sotsugyou* (\"Graduation\"). You are a new male teacher who takes over class 3-B of Seika Girls' High School, with five problem seniors (Takagi, Arai, Shimura, Kato and Nakamoto) who have no plans for after school. Over one school year you plan their weeks (classes, discipline, rest), run Sunday activities, sit through exams and a quiz, handle random events, and at graduation each girl gets one of 24 endings. The tone is comedy with a lot of risqué material. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering. It comes as two editions: the standard one, and an Ending Viewer edition that shows endings the developers cut.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**Content note (both editions):** the game is a comedy about a teacher and five high-school seniors, and the base game includes adult material. In its …"
+    }
+   ]
+  },
   "45BA9049": {
    "crc32": "45BA9049",
    "size": 4194304,
@@ -4901,6 +5125,34 @@
      "size": 29330,
      "source": "Gand46/Densha-de-Go-2-Wonderswan-English-Translation-AI_GPT",
      "page": "https://github.com/Gand46/Densha-de-Go-2-Wonderswan-English-Translation-AI_GPT/blob/main/patches/Densha_de_Go_2_EN_v0.4.19_ORIGINAL_TITLE_CUMULATIVE.bps"
+    }
+   ]
+  },
+  "4BF9FFB6": {
+   "crc32": "4BF9FFB6",
+   "size": 8388608,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e67ad9b65a5b93a9",
+     "game": "Super Robot Taisen Compact 3",
+     "variant": "srw-compact-3-en-debug-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "188CA644",
+     "target_crc32": "4BF9FFB6",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-3-v1.1/srw-compact-3-en-debug-1.1.bps",
+     "sha256": "e67ad9b65a5b93a9de3d230c82ee4e45afd62e88ba5b134c411cd8eeb4481aa1",
+     "size": 687442,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.1",
+     "notes": "**Super Robot Taisen Compact 3** (スーパーロボット大戦コンパクト3) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2003). It is a crossover of mecha anime: the Mazinger series, Getter Robo, Combattler V, Mechander Robo, several Gundam series, Aura Battler Dunbine, The Vision of Escaflowne, Betterman and Acrobunch, plus an original side of enemies called the Shura. You move units on a map, fight with battle animations and spoken quotes, and between scenarios use the intermission menus to upgrade units and spend the Stage Bonus on your pilots. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story, the battle quotes, every menu, list and status page, the name-entry screen, the title menu, the 36 chapter cards, the HUD marks, the prologue scroll, the endings and the staff credits. The game's text catalog holds 17,188 text units and all of them are covered; the boot copyright page is romanized.\n* **Names and terms:** pilots, robots, attacks and terms follow official English and …"
     }
    ]
   },
@@ -5306,6 +5558,62 @@
     }
    ],
    "produced_by": []
+  },
+  "4E8E300D": {
+   "crc32": "4E8E300D",
+   "size": 8388608,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "62f7cee2133bfe03",
+     "game": "Super Robot Taisen Compact 3",
+     "variant": "srw-compact-3-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "188CA644",
+     "target_crc32": "4E8E300D",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-3-v1.1/srw-compact-3-en-1.1.bps",
+     "sha256": "62f7cee2133bfe03efb3f0b08ae69ef7d1e447fb90dae2dec6569f9699a7d805",
+     "size": 682849,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.1",
+     "notes": "**Super Robot Taisen Compact 3** (スーパーロボット大戦コンパクト3) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2003). It is a crossover of mecha anime: the Mazinger series, Getter Robo, Combattler V, Mechander Robo, several Gundam series, Aura Battler Dunbine, The Vision of Escaflowne, Betterman and Acrobunch, plus an original side of enemies called the Shura. You move units on a map, fight with battle animations and spoken quotes, and between scenarios use the intermission menus to upgrade units and spend the Stage Bonus on your pilots. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story, the battle quotes, every menu, list and status page, the name-entry screen, the title menu, the 36 chapter cards, the HUD marks, the prologue scroll, the endings and the staff credits. The game's text catalog holds 17,188 text units and all of them are covered; the boot copyright page is romanized.\n* **Names and terms:** pilots, robots, attacks and terms follow official English and …"
+    }
+   ]
+  },
+  "4F014CD8": {
+   "crc32": "4F014CD8",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "66dd299ac3e16013",
+     "game": "Super Robot Taisen Compact 2 Part 3: Galactic Showdown",
+     "variant": "srw-compact-2-part3-en-debug-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0B0F8981",
+     "target_crc32": "4F014CD8",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-2-part3-v1.1/srw-compact-2-part3-en-debug-1.1.bps",
+     "sha256": "66dd299ac3e160134ffe44000110dbf49e429d7ddb1fb9c31e068741103cf68d",
+     "size": 796072,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part3-v1.1",
+     "notes": "**Super Robot Taisen Compact 2 Part 3: Galactic Showdown** (スーパーロボット大戦コンパクト2 第3部 銀河決戦篇) is the third of three cartridges that tell one story: Banpresto's tactical-RPG crossover of the Super Robot Wars series for the monochrome WonderSwan (2001-02). You move your robots on a map, fight with spirit commands and weapons, and read the story between stages. This cartridge's story is set in: Dirad, Earth and space, the Dark Zone, Einst space and the epilogue at Axis. It was released only in Japan. This patch translates all the text the game shows into English. The other two parts are separate patches.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story scenes, the battle quotes, every menu, list and status page, the name-entry screen, the staff roll and the epilogue (21,588 text units in all, 17,021 of them drawn and checked in their real boxes).\n* **Text drawn as pictures:** the episode cards, menu words, credit cards and the like were redrawn in English in the original's style.\n* **Title screen:** the original art is kept untouched; an English line …"
+    }
+   ]
   },
   "4F1D0B29": {
    "crc32": "4F1D0B29",
@@ -6281,7 +6589,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "0B0F8981",
@@ -6449,7 +6757,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "16E0D929",
@@ -7010,7 +7318,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "0B0F8981",
@@ -7595,7 +7903,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "782877BC",
@@ -7607,6 +7915,34 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part1-v1.0",
      "notes": "**Super Robot Taisen Compact 2 Part 1: Earth Upheaval** (スーパーロボット大戦コンパクト2 第1部 地上激動篇) is the first of three cartridges that tell one story: Banpresto's tactical-RPG crossover of the Super Robot Wars series for the monochrome WonderSwan (2001-02). You move your robots on a map, fight with spirit commands and weapons, and read the story between stages. This cartridge's story is set in: Earth: Japan, the world, Byston Well and Jaburo. It was released only in Japan. This patch translates all the text the game shows into English. The other two parts are separate patches.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story scenes, the battle quotes, every menu, list and status page, the name-entry screen, the staff roll and the epilogue (17,280 text units in all, 11,665 of them drawn and checked in their real boxes).\n* **Text drawn as pictures:** the episode cards, menu words, credit cards and the like were redrawn in English in the original's style.\n* **Title screen:** the original art is kept untouched; an English line \"PART 1: EARTH UPHEAVAL\" sits …"
+    }
+   ]
+  },
+  "74498827": {
+   "crc32": "74498827",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a13e1826ab182197",
+     "game": "Super Robot Taisen Compact for WonderSwan Color",
+     "variant": "srw-compact-wsc-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "16E0D929",
+     "target_crc32": "74498827",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-wsc-v1.1/srw-compact-wsc-en-1.1.bps",
+     "sha256": "a13e1826ab182197655fef673aad838e61daab1d5b61fd85b9ba625cd22069dd",
+     "size": 648846,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.1",
+     "notes": "**Super Robot Taisen Compact for WonderSwan Color** (スーパーロボット大戦コンパクト for WonderSwan Color) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2001), the colour remake of the first Super Robot Taisen Compact. It is a crossover of mecha anime: Mazinger Z and Great Mazinger, Getter Robo, Brave Raideen, Daimos, Daitarn 3, Dancouga, several Gundam series (the One Year War, Zeta, ZZ, Char's Counterattack, F91, Wing Endless Waltz), Aura Battler Dunbine and Heavy Metal L-Gaim. You move units on a map, fight with battle animations and spoken quotes, and between stages use the intermission menus to upgrade units and pick the next map. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the opening text crawl, the story dialogue, the battle quotes and attack quotes, every menu, list and status page, the title menu, the stage names and Next Map briefings, the HUD marks, the endings and the staff roll. The game's text catalog holds 15,400 text units that the game can show, and the …"
     }
    ]
   },
@@ -7725,13 +8061,53 @@
    ],
    "patches": [
     {
+     "id": "c7d5d1b7beb0b876",
+     "game": "Super Robot Taisen Compact 2 Part 1: Earth Upheaval",
+     "variant": "srw-compact-2-part1-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "782877BC",
+     "target_crc32": "AA88E0A3",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-2-part1-v1.1/srw-compact-2-part1-en-1.1.bps",
+     "sha256": "c7d5d1b7beb0b876ffa0eebcf7318ca92ca14b4a2fe21828a29f64cc059f92fa",
+     "size": 573296,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part1-v1.1",
+     "notes": "**Super Robot Taisen Compact 2 Part 1: Earth Upheaval** (スーパーロボット大戦コンパクト2 第1部 地上激動篇) is the first of three cartridges that tell one story: Banpresto's tactical-RPG crossover of the Super Robot Wars series for the monochrome WonderSwan (2001-02). You move your robots on a map, fight with spirit commands and weapons, and read the story between stages. This cartridge's story is set in: Earth: Japan, the world, Byston Well and Jaburo. It was released only in Japan. This patch translates all the text the game shows into English. The other two parts are separate patches.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story scenes, the battle quotes, every menu, list and status page, the name-entry screen, the staff roll and the epilogue (17,280 text units in all, 11,665 of them drawn and checked in their real boxes).\n* **Text drawn as pictures:** the episode cards, menu words, credit cards and the like were redrawn in English in the original's style.\n* **Title screen:** the original art is kept untouched; an English line \"PART 1: EARTH UPHEAVAL\" sits …"
+    },
+    {
+     "id": "7c89af2b68da92df",
+     "game": "Super Robot Taisen Compact 2 Part 1: Earth Upheaval",
+     "variant": "srw-compact-2-part1-en-debug-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "782877BC",
+     "target_crc32": "A37089E8",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-2-part1-v1.1/srw-compact-2-part1-en-debug-1.1.bps",
+     "sha256": "7c89af2b68da92dff9b5e103e81602d966791062654c421220615aa224f4886f",
+     "size": 577271,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part1-v1.1",
+     "notes": "**Super Robot Taisen Compact 2 Part 1: Earth Upheaval** (スーパーロボット大戦コンパクト2 第1部 地上激動篇) is the first of three cartridges that tell one story: Banpresto's tactical-RPG crossover of the Super Robot Wars series for the monochrome WonderSwan (2001-02). You move your robots on a map, fight with spirit commands and weapons, and read the story between stages. This cartridge's story is set in: Earth: Japan, the world, Byston Well and Jaburo. It was released only in Japan. This patch translates all the text the game shows into English. The other two parts are separate patches.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story scenes, the battle quotes, every menu, list and status page, the name-entry screen, the staff roll and the epilogue (17,280 text units in all, 11,665 of them drawn and checked in their real boxes).\n* **Text drawn as pictures:** the episode cards, menu words, credit cards and the like were redrawn in English in the original's style.\n* **Title screen:** the original art is kept untouched; an English line \"PART 1: EARTH UPHEAVAL\" sits …"
+    },
+    {
      "id": "50ced688528c588a",
      "game": "Super Robot Taisen Compact 2 Part 1: Earth Upheaval",
      "variant": "srw-compact-2-part1-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "782877BC",
@@ -7751,7 +8127,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "782877BC",
@@ -9548,6 +9924,34 @@
     }
    ]
   },
+  "8FFB7B79": {
+   "crc32": "8FFB7B79",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8473346ddb37e761",
+     "game": "Super Robot Taisen Compact for WonderSwan Color",
+     "variant": "srw-compact-wsc-en-debug-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "16E0D929",
+     "target_crc32": "8FFB7B79",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-wsc-v1.1/srw-compact-wsc-en-debug-1.1.bps",
+     "sha256": "8473346ddb37e7616c4a3f37a5f721e68a43762f3d4410a4a3eab4d1bb6d1416",
+     "size": 652976,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.1",
+     "notes": "**Super Robot Taisen Compact for WonderSwan Color** (スーパーロボット大戦コンパクト for WonderSwan Color) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2001), the colour remake of the first Super Robot Taisen Compact. It is a crossover of mecha anime: Mazinger Z and Great Mazinger, Getter Robo, Brave Raideen, Daimos, Daitarn 3, Dancouga, several Gundam series (the One Year War, Zeta, ZZ, Char's Counterattack, F91, Wing Endless Waltz), Aura Battler Dunbine and Heavy Metal L-Gaim. You move units on a map, fight with battle animations and spoken quotes, and between stages use the intermission menus to upgrade units and pick the next map. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the opening text crawl, the story dialogue, the battle quotes and attack quotes, every menu, list and status page, the title menu, the stage names and Next Map briefings, the HUD marks, the endings and the staff roll. The game's text catalog holds 15,400 text units that the game can show, and the …"
+    }
+   ]
+  },
   "905C44E9": {
    "crc32": "905C44E9",
    "size": 4194304,
@@ -9773,6 +10177,34 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-fuuun-emaki-v1.0",
      "notes": "**Inuyasha: Fuuun Emaki** (犬夜叉 風雲絵巻) is a story-driven action-adventure for the WonderSwan Color, based on Rumiko Takahashi's Inuyasha (Bandai, 2002-07-27). You follow the story chapter by chapter over a map: portrait dialogue scenes, side-scrolling battles against demons, a skill board that grows between fights and save prompts. The title menu also offers a Versus mode and, after you have saved, 100 Fights. It was released only in Japan. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** 3,484 story and interface messages (3,483 translated; one is empty): the dialogue and chapter scenes, skills, battle and board text, save prompts, the Versus mode, 100 Fights and the ending.\n* **Text drawn as pictures:** the title subtitle and the \"Press a button\" prompt, the title menu (Story, Versus, 100 Fights), the battle banners (One Round, Begin!, Decided!, Victory, Defeat), the chapter headings (Chapter 1 to 8), the map plates, the status and rank labels, the Versus buttons and name plaques, the link …"
+    }
+   ]
+  },
+  "96007859": {
+   "crc32": "96007859",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1d9466d4cec0204f",
+     "game": "Mikeneko Holmes: Ghost Panic",
+     "variant": "mikeneko-holmes-ghost-panic-en-debug-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D75EFFC2",
+     "target_crc32": "96007859",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/mikeneko-holmes-ghost-panic-v1.0/mikeneko-holmes-ghost-panic-en-debug-1.0.bps",
+     "sha256": "1d9466d4cec0204fbe152a9c094c678f8bb43a5d01094dd28b7e0b0f51bc98d0",
+     "size": 148434,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mikeneko-holmes-ghost-panic-v1.0",
+     "notes": "**Mikeneko Holmes: Ghost Panic** (サウンドコミック 三毛猫ホームズ ゴーストパニック, \"Sound Comic: Mikeneko Holmes, Ghost Panic\") is a \"sound comic\" for the WonderSwan Color, published by Kobunsha with Mint Julep under a Bandai licence in 2001 and played with the console held upright. It is based on Jiro Akagawa's *Mikeneko Holmes* mystery series. Tokyo detective Yoshitaro Katayama, his sister Harumi, his junior Ishizu and the calico cat Holmes go to a castle hotel in Germany, where a crown is swapped for a fake, guests are murdered and the castle is cut off. You read the story page by page in speech balloons over comic panels, with sound effects, and choose at the branch points; the story branches into 11 endings. It was released only in Japan. This patch translates the whole script and redraws the pictures that carry lettering. It comes as two editions: the standard one, and a Debug edition that opens the developers' hidden DEBUG_MODE menu.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**Content note:** the story has neo-Nazi villains (German policemen hunting Nazi treasure), menace to a character held by the villains, a legend …"
     }
    ]
   },
@@ -10021,6 +10453,34 @@
     }
    ]
   },
+  "9AF65B38": {
+   "crc32": "9AF65B38",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a3c20e802b4f2161",
+     "game": "Senkaiden Ni: TV Animation Senkaiden Houshin Engi Yori",
+     "variant": "senkaiden-ni-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9F35D00F",
+     "target_crc32": "9AF65B38",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/senkaiden-ni-v1.0/senkaiden-ni-en-1.0.bps",
+     "sha256": "a3c20e802b4f21617ac198eb50cea82a06807a77399b51e07d8ca10c8190be47",
+     "size": 496038,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-ni-v1.0",
+     "notes": "**Senkaiden Ni: TV Animation Senkaiden Houshin Engi Yori** (仙界伝 弐 TVアニメーション 仙界伝封神演義より, \"Senkaiden 2: from the TV animation Senkaiden Houshin Engi\") is a story RPG for the WonderSwan Color, published by Bandai in 2000. It is a tie-in to the TV anime of Ryu Fujisaki's manga *Houshin Engi* (*Hoshin Engi* in English). You play Tensho Ko (Huang Tianxiang), the youngest son of Hiko Ko, in the time after the manga's Hoshin Project: you walk through towns and fields, talk to people, buy food and gear in shops, and fight turn-based battles with a party that includes your talking sword Hito. Dakki, the villain of the manga, comes back with a new plan, and the story follows the hero's party against her. There is no name entry: the game picks your companion's name from the birth month stored in the console. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** the whole script (5,883 script messages, 4,768 distinct English lines), battle messages, menus, shops, …"
+    }
+   ]
+  },
   "9B24E923": {
    "crc32": "9B24E923",
    "size": 2097152,
@@ -10090,7 +10550,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "188CA644",
@@ -10326,6 +10786,39 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/langrisser-millennium-v1.0",
      "notes": "**Langrisser Millennium WS: The Last Century** (ラングリッサーミレニアムWS THE LAST CENTURY) is a tactical RPG for the original (monochrome) WonderSwan, made by NCS and released by Masaya/Bandai in Japan in 2000. Zion, a boy from a frontier ranch, is drawn into a war between the Neo-Empire, the Federation and the Mithra Church over the legacy of the lost super-civilization Suluktan: an ark, the Archangel and the Archdemon. Hire mercenaries for your commanders, place them, and fight 8 common scenarios, then one of two routes of 9 with their own endings, plus two hidden joke stages. This patch translates it into English.\n\nThis is a release of **wakabayashy's Langrisser Millennium WS English translation project**, which I have been helping with. See Credits below.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* Everything with text: the prologue captions, the title and its menus, the opening and the birthday quiz, all 29 scenarios on both routes (with the hidden X1 and X2 stages), every story and battle line, the scenario title cards, introductions and victory/defeat conditions.\n* The preparation …"
+    }
+   ],
+   "produced_by": []
+  },
+  "9F35D00F": {
+   "crc32": "9F35D00F",
+   "size": 4194304,
+   "md5": "29badb7011c6d4d7b2047249f24fafb9",
+   "sha1": "df9e831842072d9af613effbee7162229849de58",
+   "names": [
+    "Senkaiden Ni - TV Animation Senkaiden Houshin Engi Yori (Japan) (WS Compatible).wsc",
+    "Senkaiden Ni - TV Animation Senkaiden Houshin Engi Yori (Japan).wsc"
+   ],
+   "patches": [
+    {
+     "id": "a3c20e802b4f2161",
+     "game": "Senkaiden Ni: TV Animation Senkaiden Houshin Engi Yori",
+     "variant": "senkaiden-ni-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9F35D00F",
+     "target_crc32": "9AF65B38",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/senkaiden-ni-v1.0/senkaiden-ni-en-1.0.bps",
+     "sha256": "a3c20e802b4f21617ac198eb50cea82a06807a77399b51e07d8ca10c8190be47",
+     "size": 496038,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-ni-v1.0",
+     "notes": "**Senkaiden Ni: TV Animation Senkaiden Houshin Engi Yori** (仙界伝 弐 TVアニメーション 仙界伝封神演義より, \"Senkaiden 2: from the TV animation Senkaiden Houshin Engi\") is a story RPG for the WonderSwan Color, published by Bandai in 2000. It is a tie-in to the TV anime of Ryu Fujisaki's manga *Houshin Engi* (*Hoshin Engi* in English). You play Tensho Ko (Huang Tianxiang), the youngest son of Hiko Ko, in the time after the manga's Hoshin Project: you walk through towns and fields, talk to people, buy food and gear in shops, and fight turn-based battles with a party that includes your talking sword Hito. Dakki, the villain of the manga, comes back with a new plan, and the story follows the hero's party against her. There is no name entry: the game picks your companion's name from the birth month stored in the console. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** the whole script (5,883 script messages, 4,768 distinct English lines), battle messages, menus, shops, …"
     }
    ],
    "produced_by": []
@@ -10713,6 +11206,34 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/pocket-fighter-v1.0",
      "notes": "**Pocket Fighter** is the WonderSwan version of Capcom's chibi fighting game (known in English as Super Gem Fighter Mini Mix), made for Bandai by Soft Machine and released only in Japan in April 2000 for the original (monochrome) WonderSwan. Twelve fighters from Street Fighter, Darkstalkers and Red Earth brawl, collect gems and level up their special moves; on top of the arcade-style story mode with an ending for every fighter, the WonderSwan version adds Point Battle, a 131-card collection with its own turn-based Card Battle mode and Card Gallery, link-cable play, and online features through Bandai's Mobile WonderGate phone adapter.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Story mode:** every opening, rival meeting and ending (36 scenes, 274 pages), and the conversations shown over the fight stages.\n* **Fights:** all 193 win quotes and the CONTINUE? hints.\n* **Cards:** the 131 card names (GET CARD and Point Battle), and every picture in Card Battle: the card plates and categories, the 77 move names, the comparison icons (INI / ATK / …"
+    }
+   ]
+  },
+  "A37089E8": {
+   "crc32": "A37089E8",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7c89af2b68da92df",
+     "game": "Super Robot Taisen Compact 2 Part 1: Earth Upheaval",
+     "variant": "srw-compact-2-part1-en-debug-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "782877BC",
+     "target_crc32": "A37089E8",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-2-part1-v1.1/srw-compact-2-part1-en-debug-1.1.bps",
+     "sha256": "7c89af2b68da92dff9b5e103e81602d966791062654c421220615aa224f4886f",
+     "size": 577271,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part1-v1.1",
+     "notes": "**Super Robot Taisen Compact 2 Part 1: Earth Upheaval** (スーパーロボット大戦コンパクト2 第1部 地上激動篇) is the first of three cartridges that tell one story: Banpresto's tactical-RPG crossover of the Super Robot Wars series for the monochrome WonderSwan (2001-02). You move your robots on a map, fight with spirit commands and weapons, and read the story between stages. This cartridge's story is set in: Earth: Japan, the world, Byston Well and Jaburo. It was released only in Japan. This patch translates all the text the game shows into English. The other two parts are separate patches.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story scenes, the battle quotes, every menu, list and status page, the name-entry screen, the staff roll and the epilogue (17,280 text units in all, 11,665 of them drawn and checked in their real boxes).\n* **Text drawn as pictures:** the episode cards, menu words, credit cards and the like were redrawn in English in the original's style.\n* **Title screen:** the original art is kept untouched; an English line \"PART 1: EARTH UPHEAVAL\" sits …"
     }
    ]
   },
@@ -11130,6 +11651,34 @@
     }
    ],
    "produced_by": []
+  },
+  "AA88E0A3": {
+   "crc32": "AA88E0A3",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c7d5d1b7beb0b876",
+     "game": "Super Robot Taisen Compact 2 Part 1: Earth Upheaval",
+     "variant": "srw-compact-2-part1-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "782877BC",
+     "target_crc32": "AA88E0A3",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-2-part1-v1.1/srw-compact-2-part1-en-1.1.bps",
+     "sha256": "c7d5d1b7beb0b876ffa0eebcf7318ca92ca14b4a2fe21828a29f64cc059f92fa",
+     "size": 573296,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part1-v1.1",
+     "notes": "**Super Robot Taisen Compact 2 Part 1: Earth Upheaval** (スーパーロボット大戦コンパクト2 第1部 地上激動篇) is the first of three cartridges that tell one story: Banpresto's tactical-RPG crossover of the Super Robot Wars series for the monochrome WonderSwan (2001-02). You move your robots on a map, fight with spirit commands and weapons, and read the story between stages. This cartridge's story is set in: Earth: Japan, the world, Byston Well and Jaburo. It was released only in Japan. This patch translates all the text the game shows into English. The other two parts are separate patches.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story scenes, the battle quotes, every menu, list and status page, the name-entry screen, the staff roll and the epilogue (17,280 text units in all, 11,665 of them drawn and checked in their real boxes).\n* **Text drawn as pictures:** the episode cards, menu words, credit cards and the like were redrawn in English in the original's style.\n* **Title screen:** the original art is kept untouched; an English line \"PART 1: EARTH UPHEAVAL\" sits …"
+    }
+   ]
   },
   "AABA651B": {
    "crc32": "AABA651B",
@@ -11886,7 +12435,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "188CA644",
@@ -11975,7 +12524,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "16E0D929",
@@ -12607,6 +13156,34 @@
     }
    ]
   },
+  "C4BBF252": {
+   "crc32": "C4BBF252",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3b91aa2b50e8685f",
+     "game": "Super Robot Taisen Compact 2 Part 2: Space Quake",
+     "variant": "srw-compact-2-part2-en-debug-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ECBB46DE",
+     "target_crc32": "C4BBF252",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-2-part2-v1.1/srw-compact-2-part2-en-debug-1.1.bps",
+     "sha256": "3b91aa2b50e8685fc50815677d5dd9ab9b175b6527c8ab6c7e6b7f818280f254",
+     "size": 662710,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part2-v1.1",
+     "notes": "**Super Robot Taisen Compact 2 Part 2: Space Quake** (スーパーロボット大戦コンパクト2 第2部 宇宙激震篇) is the second of three cartridges that tell one story: Banpresto's tactical-RPG crossover of the Super Robot Wars series for the monochrome WonderSwan (2001-02). You move your robots on a map, fight with spirit commands and weapons, and read the story between stages. This cartridge's story is set in: Earth orbit, the Moon, the colonies and the approach of Dirad. It was released only in Japan. This patch translates all the text the game shows into English. The other two parts are separate patches.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story scenes, the battle quotes, every menu, list and status page, the name-entry screen, the staff roll and the epilogue (18,908 text units in all, 13,638 of them drawn and checked in their real boxes).\n* **Text drawn as pictures:** the episode cards, menu words, credit cards and the like were redrawn in English in the original's style.\n* **Title screen:** the original art is kept untouched; an English line \"PART 2: SPACE …"
+    }
+   ]
+  },
   "C5A88BEB": {
    "crc32": "C5A88BEB",
    "size": 2097152,
@@ -12696,6 +13273,34 @@
     }
    ]
   },
+  "C75A6FF5": {
+   "crc32": "C75A6FF5",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "cf90cf4938ab6128",
+     "game": "Mikeneko Holmes: Ghost Panic",
+     "variant": "mikeneko-holmes-ghost-panic-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D75EFFC2",
+     "target_crc32": "C75A6FF5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/mikeneko-holmes-ghost-panic-v1.0/mikeneko-holmes-ghost-panic-en-1.0.bps",
+     "sha256": "cf90cf4938ab612834bb940d7c377c2fc6f59e5b393ca60a0b5cd12b5366397e",
+     "size": 148319,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mikeneko-holmes-ghost-panic-v1.0",
+     "notes": "**Mikeneko Holmes: Ghost Panic** (サウンドコミック 三毛猫ホームズ ゴーストパニック, \"Sound Comic: Mikeneko Holmes, Ghost Panic\") is a \"sound comic\" for the WonderSwan Color, published by Kobunsha with Mint Julep under a Bandai licence in 2001 and played with the console held upright. It is based on Jiro Akagawa's *Mikeneko Holmes* mystery series. Tokyo detective Yoshitaro Katayama, his sister Harumi, his junior Ishizu and the calico cat Holmes go to a castle hotel in Germany, where a crown is swapped for a fake, guests are murdered and the castle is cut off. You read the story page by page in speech balloons over comic panels, with sound effects, and choose at the branch points; the story branches into 11 endings. It was released only in Japan. This patch translates the whole script and redraws the pictures that carry lettering. It comes as two editions: the standard one, and a Debug edition that opens the developers' hidden DEBUG_MODE menu.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**Content note:** the story has neo-Nazi villains (German policemen hunting Nazi treasure), menace to a character held by the villains, a legend …"
+    }
+   ]
+  },
   "C8CBEAA5": {
    "crc32": "C8CBEAA5",
    "size": 4194304,
@@ -12709,7 +13314,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "ECBB46DE",
@@ -13744,6 +14349,58 @@
     }
    ]
   },
+  "D75EFFC2": {
+   "crc32": "D75EFFC2",
+   "size": 4194304,
+   "md5": "861083eb47c62024cf3c99141c83a857",
+   "sha1": "2358701531e8a38419859cd70bf2fbbd967b6745",
+   "names": [
+    "Mikeneko Holmes - Ghost Panic (Japan).wsc"
+   ],
+   "patches": [
+    {
+     "id": "cf90cf4938ab6128",
+     "game": "Mikeneko Holmes: Ghost Panic",
+     "variant": "mikeneko-holmes-ghost-panic-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D75EFFC2",
+     "target_crc32": "C75A6FF5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/mikeneko-holmes-ghost-panic-v1.0/mikeneko-holmes-ghost-panic-en-1.0.bps",
+     "sha256": "cf90cf4938ab612834bb940d7c377c2fc6f59e5b393ca60a0b5cd12b5366397e",
+     "size": 148319,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mikeneko-holmes-ghost-panic-v1.0",
+     "notes": "**Mikeneko Holmes: Ghost Panic** (サウンドコミック 三毛猫ホームズ ゴーストパニック, \"Sound Comic: Mikeneko Holmes, Ghost Panic\") is a \"sound comic\" for the WonderSwan Color, published by Kobunsha with Mint Julep under a Bandai licence in 2001 and played with the console held upright. It is based on Jiro Akagawa's *Mikeneko Holmes* mystery series. Tokyo detective Yoshitaro Katayama, his sister Harumi, his junior Ishizu and the calico cat Holmes go to a castle hotel in Germany, where a crown is swapped for a fake, guests are murdered and the castle is cut off. You read the story page by page in speech balloons over comic panels, with sound effects, and choose at the branch points; the story branches into 11 endings. It was released only in Japan. This patch translates the whole script and redraws the pictures that carry lettering. It comes as two editions: the standard one, and a Debug edition that opens the developers' hidden DEBUG_MODE menu.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**Content note:** the story has neo-Nazi villains (German policemen hunting Nazi treasure), menace to a character held by the villains, a legend …"
+    },
+    {
+     "id": "1d9466d4cec0204f",
+     "game": "Mikeneko Holmes: Ghost Panic",
+     "variant": "mikeneko-holmes-ghost-panic-en-debug-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D75EFFC2",
+     "target_crc32": "96007859",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/mikeneko-holmes-ghost-panic-v1.0/mikeneko-holmes-ghost-panic-en-debug-1.0.bps",
+     "sha256": "1d9466d4cec0204fbe152a9c094c678f8bb43a5d01094dd28b7e0b0f51bc98d0",
+     "size": 148434,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mikeneko-holmes-ghost-panic-v1.0",
+     "notes": "**Mikeneko Holmes: Ghost Panic** (サウンドコミック 三毛猫ホームズ ゴーストパニック, \"Sound Comic: Mikeneko Holmes, Ghost Panic\") is a \"sound comic\" for the WonderSwan Color, published by Kobunsha with Mint Julep under a Bandai licence in 2001 and played with the console held upright. It is based on Jiro Akagawa's *Mikeneko Holmes* mystery series. Tokyo detective Yoshitaro Katayama, his sister Harumi, his junior Ishizu and the calico cat Holmes go to a castle hotel in Germany, where a crown is swapped for a fake, guests are murdered and the castle is cut off. You read the story page by page in speech balloons over comic panels, with sound effects, and choose at the branch points; the story branches into 11 endings. It was released only in Japan. This patch translates the whole script and redraws the pictures that carry lettering. It comes as two editions: the standard one, and a Debug edition that opens the developers' hidden DEBUG_MODE menu.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**Content note:** the story has neo-Nazi villains (German policemen hunting Nazi treasure), menace to a character held by the villains, a legend …"
+    }
+   ],
+   "produced_by": []
+  },
   "D7A0AB74": {
    "crc32": "D7A0AB74",
    "size": 4194304,
@@ -13941,6 +14598,34 @@
     }
    ],
    "produced_by": []
+  },
+  "DB263FA2": {
+   "crc32": "DB263FA2",
+   "size": 8388608,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7c2cbb68fffb016f",
+     "game": "Super Robot Taisen Compact 3",
+     "variant": "srw-compact-3-en-longnames-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "188CA644",
+     "target_crc32": "DB263FA2",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-3-v1.1/srw-compact-3-en-longnames-1.1.bps",
+     "sha256": "7c2cbb68fffb016f0c90cd210a44686f9a8417bbc40b7e834e6b1e25bbb7c401",
+     "size": 682857,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.1",
+     "notes": "**Super Robot Taisen Compact 3** (スーパーロボット大戦コンパクト3) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2003). It is a crossover of mecha anime: the Mazinger series, Getter Robo, Combattler V, Mechander Robo, several Gundam series, Aura Battler Dunbine, The Vision of Escaflowne, Betterman and Acrobunch, plus an original side of enemies called the Shura. You move units on a map, fight with battle animations and spoken quotes, and between scenarios use the intermission menus to upgrade units and spend the Stage Bonus on your pilots. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story, the battle quotes, every menu, list and status page, the name-entry screen, the title menu, the 36 chapter cards, the HUD marks, the prologue scroll, the endings and the staff credits. The game's text catalog holds 17,188 text units and all of them are covered; the boot copyright page is romanized.\n* **Names and terms:** pilots, robots, attacks and terms follow official English and …"
+    }
+   ]
   },
   "DCAAFE90": {
    "crc32": "DCAAFE90",
@@ -14420,6 +15105,34 @@
     }
    ],
    "produced_by": []
+  },
+  "E40C8F77": {
+   "crc32": "E40C8F77",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3746bddb0e5c0c2b",
+     "game": "Super Robot Taisen Compact 2 Part 2: Space Quake",
+     "variant": "srw-compact-2-part2-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ECBB46DE",
+     "target_crc32": "E40C8F77",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-2-part2-v1.1/srw-compact-2-part2-en-1.1.bps",
+     "sha256": "3746bddb0e5c0c2b2b3a9f6879a9c5030976d3263b342507abcbdbc003bab7eb",
+     "size": 658735,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part2-v1.1",
+     "notes": "**Super Robot Taisen Compact 2 Part 2: Space Quake** (スーパーロボット大戦コンパクト2 第2部 宇宙激震篇) is the second of three cartridges that tell one story: Banpresto's tactical-RPG crossover of the Super Robot Wars series for the monochrome WonderSwan (2001-02). You move your robots on a map, fight with spirit commands and weapons, and read the story between stages. This cartridge's story is set in: Earth orbit, the Moon, the colonies and the approach of Dirad. It was released only in Japan. This patch translates all the text the game shows into English. The other two parts are separate patches.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story scenes, the battle quotes, every menu, list and status page, the name-entry screen, the staff roll and the epilogue (18,908 text units in all, 13,638 of them drawn and checked in their real boxes).\n* **Text drawn as pictures:** the episode cards, menu words, credit cards and the like were redrawn in English in the original's style.\n* **Title screen:** the original art is kept untouched; an English line \"PART 2: SPACE …"
+    }
+   ]
   },
   "E41617CA": {
    "crc32": "E41617CA",
@@ -14923,13 +15636,53 @@
    ],
    "patches": [
     {
+     "id": "3746bddb0e5c0c2b",
+     "game": "Super Robot Taisen Compact 2 Part 2: Space Quake",
+     "variant": "srw-compact-2-part2-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ECBB46DE",
+     "target_crc32": "E40C8F77",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-2-part2-v1.1/srw-compact-2-part2-en-1.1.bps",
+     "sha256": "3746bddb0e5c0c2b2b3a9f6879a9c5030976d3263b342507abcbdbc003bab7eb",
+     "size": 658735,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part2-v1.1",
+     "notes": "**Super Robot Taisen Compact 2 Part 2: Space Quake** (スーパーロボット大戦コンパクト2 第2部 宇宙激震篇) is the second of three cartridges that tell one story: Banpresto's tactical-RPG crossover of the Super Robot Wars series for the monochrome WonderSwan (2001-02). You move your robots on a map, fight with spirit commands and weapons, and read the story between stages. This cartridge's story is set in: Earth orbit, the Moon, the colonies and the approach of Dirad. It was released only in Japan. This patch translates all the text the game shows into English. The other two parts are separate patches.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story scenes, the battle quotes, every menu, list and status page, the name-entry screen, the staff roll and the epilogue (18,908 text units in all, 13,638 of them drawn and checked in their real boxes).\n* **Text drawn as pictures:** the episode cards, menu words, credit cards and the like were redrawn in English in the original's style.\n* **Title screen:** the original art is kept untouched; an English line \"PART 2: SPACE …"
+    },
+    {
+     "id": "3b91aa2b50e8685f",
+     "game": "Super Robot Taisen Compact 2 Part 2: Space Quake",
+     "variant": "srw-compact-2-part2-en-debug-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "ECBB46DE",
+     "target_crc32": "C4BBF252",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-2-part2-v1.1/srw-compact-2-part2-en-debug-1.1.bps",
+     "sha256": "3b91aa2b50e8685fc50815677d5dd9ab9b175b6527c8ab6c7e6b7f818280f254",
+     "size": 662710,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part2-v1.1",
+     "notes": "**Super Robot Taisen Compact 2 Part 2: Space Quake** (スーパーロボット大戦コンパクト2 第2部 宇宙激震篇) is the second of three cartridges that tell one story: Banpresto's tactical-RPG crossover of the Super Robot Wars series for the monochrome WonderSwan (2001-02). You move your robots on a map, fight with spirit commands and weapons, and read the story between stages. This cartridge's story is set in: Earth orbit, the Moon, the colonies and the approach of Dirad. It was released only in Japan. This patch translates all the text the game shows into English. The other two parts are separate patches.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story scenes, the battle quotes, every menu, list and status page, the name-entry screen, the staff roll and the epilogue (18,908 text units in all, 13,638 of them drawn and checked in their real boxes).\n* **Text drawn as pictures:** the episode cards, menu words, credit cards and the like were redrawn in English in the original's style.\n* **Title screen:** the original art is kept untouched; an English line \"PART 2: SPACE …"
+    },
+    {
      "id": "05e8feb651338c0e",
      "game": "Super Robot Taisen Compact 2 Part 2: Space Quake",
      "variant": "srw-compact-2-part2-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "ECBB46DE",
@@ -14949,7 +15702,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "ECBB46DE",
@@ -15075,6 +15828,59 @@
      "notes": "**SD Gundam Eiyuu Den: Musha Densetsu** is a 2001 WonderSwan Color RPG by Bandai. It was released only in Japan.\n\nMusha Gundam and the samurai of Ark face the invasion of King Zard and his generals, with knights from Lacroa at their side.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps to *SD Gundam Eiyuu Den - Musha Densetsu (Japan).wsc* (4 MB, CRC32 18ECFFB8) with Floating IPS, beat or ROM Patcher JS. The result is 8 MB, CRC32 EFB9B834; keep the .wsc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SD Gundam Eiyuu Den - Musha Densetsu (EN v0.9).bps\" \"SD Gundam Eiyuu Den - Musha Densetsu (Japan).wsc\" \"SD Gundam Eiyuu Den - Musha Densetsu (EN v0.9).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\n**What is translated**\n\n* The whole script: 1,582 messages (1,402 unique), credits included.\n* Unit, skill and item names, item descriptions, battle messages and quotes, link and trade texts, status and menu texts.\n* A new font of letter pairs: each 16-pixel cell of the original renderer shows two characters.\n* Graphics: …"
     }
    ]
+  },
+  "F016DFE1": {
+   "crc32": "F016DFE1",
+   "size": 2097152,
+   "md5": "2030ae7ddc9f47307165859d75026f13",
+   "sha1": "e461762566d529d1b103f119da50353902d180d7",
+   "names": [
+    "Sotsugyou for WonderSwan (Japan) (Rev 1).ws",
+    "Sotsugyou for WonderSwan (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "10f5f8c7a32cdf88",
+     "game": "Sotsugyou for WonderSwan",
+     "variant": "sotsugyou-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F016DFE1",
+     "target_crc32": "45A9DC8D",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/sotsugyou-v1.0/sotsugyou-en-1.0.bps",
+     "sha256": "10f5f8c7a32cdf8886d478b5709383454968b5270684b10eda56c189addc95ae",
+     "size": 216438,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sotsugyou-v1.0",
+     "notes": "**Sotsugyou for WonderSwan** (卒業 for WonderSwan, \"Graduation for WonderSwan\") is a school-teacher simulation for the monochrome WonderSwan, published by Bandai Visual (developed by Image Works) in 1999. It is a port of the PC series *Sotsugyou* (\"Graduation\"). You are a new male teacher who takes over class 3-B of Seika Girls' High School, with five problem seniors (Takagi, Arai, Shimura, Kato and Nakamoto) who have no plans for after school. Over one school year you plan their weeks (classes, discipline, rest), run Sunday activities, sit through exams and a quiz, handle random events, and at graduation each girl gets one of 24 endings. The tone is comedy with a lot of risqué material. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering. It comes as two editions: the standard one, and an Ending Viewer edition that shows endings the developers cut.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**Content note (both editions):** the game is a comedy about a teacher and five high-school seniors, and the base game includes adult material. In its …"
+    },
+    {
+     "id": "810224d077b1eaa8",
+     "game": "Sotsugyou for WonderSwan",
+     "variant": "sotsugyou-en-endings-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F016DFE1",
+     "target_crc32": "1E8FFBC3",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/sotsugyou-v1.0/sotsugyou-en-endings-1.0.bps",
+     "sha256": "810224d077b1eaa8fc60b53cb73626df4c9cc49af899348d33a2b9089d1c9c94",
+     "size": 217312,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sotsugyou-v1.0",
+     "notes": "**Sotsugyou for WonderSwan** (卒業 for WonderSwan, \"Graduation for WonderSwan\") is a school-teacher simulation for the monochrome WonderSwan, published by Bandai Visual (developed by Image Works) in 1999. It is a port of the PC series *Sotsugyou* (\"Graduation\"). You are a new male teacher who takes over class 3-B of Seika Girls' High School, with five problem seniors (Takagi, Arai, Shimura, Kato and Nakamoto) who have no plans for after school. Over one school year you plan their weeks (classes, discipline, rest), run Sunday activities, sit through exams and a quiz, handle random events, and at graduation each girl gets one of 24 endings. The tone is comedy with a lot of risqué material. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering. It comes as two editions: the standard one, and an Ending Viewer edition that shows endings the developers cut.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**Content note (both editions):** the game is a comedy about a teacher and five high-school seniors, and the base game includes adult material. In its …"
+    }
+   ],
+   "produced_by": []
   },
   "F0577B77": {
    "crc32": "F0577B77",
@@ -16403,9 +17209,11 @@
   "1e8bca5c31f62a9dd1121884351a2885": "E7C608E5",
   "1ea61538422bc2d6349c321fa15b334f": "99027238",
   "1eb91e6b46ab5624c7b707ea7b7abe9d": "D7A12BD5",
+  "2030ae7ddc9f47307165859d75026f13": "F016DFE1",
   "209a77802e1c1a5d73c0dfc9dc726f7d": "44453234",
   "24fd819c4f4866d7c5c340d0273acbf9": "7FFF2520",
   "26c76cfcb14c5c8799dbe4367184d4a5": "66B617D5",
+  "29badb7011c6d4d7b2047249f24fafb9": "9F35D00F",
   "30e5f0895254ea2952f4a6a707ace47c": "D7A0AB74",
   "3584e4a63a6ae9fa546722a349f88573": "4E467626",
   "367e9ef3630061fdf91a2110911611a7": "84A46949",
@@ -16445,6 +17253,7 @@
   "7b2180e38b4720ce711768a73c33c9df": "B62E5DD0",
   "7fa6a3034b8c03fca0b756fb5526ce62": "F8A1DD2B",
   "852740c38184f0dbb27ee2bdf670869a": "0D1048F0",
+  "861083eb47c62024cf3c99141c83a857": "D75EFFC2",
   "8756f7653d5d7dd201c1048078ff1cd0": "0E467D97",
   "893ac7863337a65c919780b41bc52406": "12FB8B28",
   "8b8ea655dbea4a3152b300126556404c": "6F304DCA",
@@ -16530,6 +17339,7 @@
   "20b671bc14a8ab6373deecc641479d09658ac21f": "D4061551",
   "211e051db3fd4d7ae1ea143e043f87cfbcec5f1c": "62D419CD",
   "221f48e97ec2c6d0046213956e1f36e923c0dec2": "8E120B5A",
+  "2358701531e8a38419859cd70bf2fbbd967b6745": "D75EFFC2",
   "2410690ad46667c52b63402df9e95fc8a75cee62": "427056C4",
   "26628eb76c16880b6faf2e706778d91a60144078": "B7243E88",
   "29e72e7f96f145a0ff56e447f577310df2ec463b": "08C0247B",
@@ -16628,10 +17438,12 @@
   "dd1878279a6667fb66dd1ac44a2cdb9a5acbe415": "5793BDDA",
   "dd6fe0f278cdec2670d3be8552dbb0cf6a3a2841": "188CA644",
   "df1a794f7e3992b1e1e9de14141b607746202202": "39A1391A",
+  "df9e831842072d9af613effbee7162229849de58": "9F35D00F",
   "e03332ebbd3fed88084bc96030c65a9b531e6ed1": "40E63922",
   "e212bba4fac51bbfcf440966da0e67b1686dcfc5": "27B3CC18",
   "e26410d4eee4cc8cec5e2e369604aedf26d69d0c": "130AF567",
   "e31bfa54cbf539a9d28090b372d8e669a93c3e28": "1E760C41",
+  "e461762566d529d1b103f119da50353902d180d7": "F016DFE1",
   "e5684789e81f9d739010db575022a12a448b5509": "E226863B",
   "e6911e5bb0a742ba299e05b20ee81f2faa4854a5": "782877BC",
   "ea878a485a20abd5251065fd66e82d9d8b8a669d": "D9401F0A",
