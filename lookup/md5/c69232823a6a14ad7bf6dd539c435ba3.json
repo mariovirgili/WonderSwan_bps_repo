@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "c69232823a6a14ad7bf6dd539c435ba3"
+ },
+ "crc32": "6142FD9D",
+ "size": 4194304,
+ "md5": "c69232823a6a14ad7bf6dd539c435ba3",
+ "sha1": "efcf8f92357ffc6f6ec0e4aa960cd97a5070836e",
+ "names": [
+  "Kinnikuman II-Sei - Choujin Seisenshi (Japan).wsc"
+ ],
+ "patches": [
+  {
+   "id": "36f2962bb4a0b87c",
+   "game": "Kinnikuman II-Sei - Choujin Seisenshi",
+   "variant": "Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "6142FD9D",
+   "target_crc32": "6B4335BA",
+   "target_size": 8388608,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/KinnikumanCS_0.9/Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.bps",
+   "sha256": "36f2962bb4a0b87c5759460a310762887a7f1cf13bfabd18b07ae79d8997dba1",
+   "size": 948602,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KinnikumanCS_0.9",
+   "notes": "Kinnikuman II-Sei: Choujin Seisenshi is Bandai's wrestling RPG for the WonderSwan Color, based on Kinnikuman II-Sei (known in the West as *Ultimate Muscle*) and released only in Japan. You create your own Choujin, graduate from the Hercules Factory and fight alongside Kid Muscle and his friends through battles taken from the history of Kinnikuman (the Devil Knights, the Devil Shogun, the Throne Battle and more), choosing Throw, Lock or Strike in every exchange and learning special moves from famous Choujin.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Kinnikuman II-Sei - Choujin Seisenshi (Japan).wsc* (4 MB, CRC32 6142FD9D) with Floating IPS, beat or ROM Patcher JS. The result is 8 MB; keep the .wsc extension.\n\n* Normal: `Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.bps`, patched ROM CRC32 6B4335BA.\n* ALL CAPS: `Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 56320192.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  },
+  {
+   "id": "f2a008e6ecde0096",
+   "game": "Kinnikuman II-Sei - Choujin Seisenshi",
+   "variant": "Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "6142FD9D",
+   "target_crc32": "56320192",
+   "target_size": 8388608,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/KinnikumanCS_0.9/Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "f2a008e6ecde009646806fb0ca0bbaa2898092866cf3f3187327b65359b139c0",
+   "size": 952568,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KinnikumanCS_0.9",
+   "notes": "Kinnikuman II-Sei: Choujin Seisenshi is Bandai's wrestling RPG for the WonderSwan Color, based on Kinnikuman II-Sei (known in the West as *Ultimate Muscle*) and released only in Japan. You create your own Choujin, graduate from the Hercules Factory and fight alongside Kid Muscle and his friends through battles taken from the history of Kinnikuman (the Devil Knights, the Devil Shogun, the Throne Battle and more), choosing Throw, Lock or Strike in every exchange and learning special moves from famous Choujin.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Kinnikuman II-Sei - Choujin Seisenshi (Japan).wsc* (4 MB, CRC32 6142FD9D) with Floating IPS, beat or ROM Patcher JS. The result is 8 MB; keep the .wsc extension.\n\n* Normal: `Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.bps`, patched ROM CRC32 6B4335BA.\n* ALL CAPS: `Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 56320192.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  }
+ ],
+ "produced_by": []
+}

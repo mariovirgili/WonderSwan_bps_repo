@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-11-30T22:20:57+00:00",
+  "generated_at": "2026-11-30T23:20:26+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 343,
+  "count": 345,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -9272,6 +9272,114 @@
         "release_notes": "**Kidou Senshi Gundam Vol. 3: A Baoa Qu** (機動戦士ガンダム Vol.3 -A BAOA QU-, \"Mobile Suit Gundam Vol. 3: A Baoa Qu\") is Bandai's 2002 game for the WonderSwan Color, released only in Japan, and the last of three cartridges that retell the 1979 anime *Mobile Suit Gundam*. It covers episodes 31-43: the White Base back in space, Solomon, Lalah Sune and the Elmeth, and the final battle at A Baoa Qu. Each episode is told in story scenes, with mobile-suit battles in between; a new game can carry over Amuro's skill from the earlier volumes.\n\nThis patch translates it into English. Vol. 1, Vol. 2 and Vol. 3 each have their own patch and their own page.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* The whole script: every story scene and narration, the battle chatter and radio calls, the battle report comments, the tips, the epilogue and the staff credits.\n* Every menu and prompt: the map and destination prompts, the event list, saving, quitting and continuing.\n* Everything drawn as a picture: the title logo (MOBILE SUIT GUNDAM), the episode title cards, the battle report panel, the carry-over …"
       },
       "first_seen": "2026-11-02"
+    },
+    {
+      "id": "f2a008e6ecde0096",
+      "game": "Kinnikuman II-Sei - Choujin Seisenshi",
+      "variant": "Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "6142FD9D",
+      "target_crc32": "56320192",
+      "source_rom": {
+        "crc32": "6142FD9D",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Kinnikuman II-Sei - Choujin Seisenshi (Japan).wsc"
+      },
+      "target_rom": {
+        "crc32": "56320192",
+        "size": 8388608,
+        "crc32_from": "bps"
+      },
+      "file_name": "Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/KinnikumanCS_0.9/Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/KinnikumanCS_0.9/Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.ALL.CAPS.bps",
+      "size": 952568,
+      "sha256": "f2a008e6ecde009646806fb0ca0bbaa2898092866cf3f3187327b65359b139c0",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 8388608,
+      "patch_crc32_footer": "4B9DC9E7",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "KinnikumanCS_0.9",
+        "release_name": "[Release] Kinnikuman II-Sei - Choujin Seisenshi (WonderSwan Color) - English v0.9 (normal and ALL CAPS)",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KinnikumanCS_0.9",
+        "published_at": "2026-11-30T23:18:52Z",
+        "prerelease": false,
+        "asset_name": "Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/KinnikumanCS_0.9/Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:814878036:2026-11-30T23:18:24Z:952568",
+        "release_notes": "Kinnikuman II-Sei: Choujin Seisenshi is Bandai's wrestling RPG for the WonderSwan Color, based on Kinnikuman II-Sei (known in the West as *Ultimate Muscle*) and released only in Japan. You create your own Choujin, graduate from the Hercules Factory and fight alongside Kid Muscle and his friends through battles taken from the history of Kinnikuman (the Devil Knights, the Devil Shogun, the Throne Battle and more), choosing Throw, Lock or Strike in every exchange and learning special moves from famous Choujin.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Kinnikuman II-Sei - Choujin Seisenshi (Japan).wsc* (4 MB, CRC32 6142FD9D) with Floating IPS, beat or ROM Patcher JS. The result is 8 MB; keep the .wsc extension.\n\n* Normal: `Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.bps`, patched ROM CRC32 6B4335BA.\n* ALL CAPS: `Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 56320192.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+      },
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "36f2962bb4a0b87c",
+      "game": "Kinnikuman II-Sei - Choujin Seisenshi",
+      "variant": "Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "6142FD9D",
+      "target_crc32": "6B4335BA",
+      "source_rom": {
+        "crc32": "6142FD9D",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Kinnikuman II-Sei - Choujin Seisenshi (Japan).wsc"
+      },
+      "target_rom": {
+        "crc32": "6B4335BA",
+        "size": 8388608,
+        "crc32_from": "bps"
+      },
+      "file_name": "Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/KinnikumanCS_0.9/Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/KinnikumanCS_0.9/Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.bps",
+      "size": 948602,
+      "sha256": "36f2962bb4a0b87c5759460a310762887a7f1cf13bfabd18b07ae79d8997dba1",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 8388608,
+      "patch_crc32_footer": "61F7D291",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "KinnikumanCS_0.9",
+        "release_name": "[Release] Kinnikuman II-Sei - Choujin Seisenshi (WonderSwan Color) - English v0.9 (normal and ALL CAPS)",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KinnikumanCS_0.9",
+        "published_at": "2026-11-30T23:18:52Z",
+        "prerelease": false,
+        "asset_name": "Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/KinnikumanCS_0.9/Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:814877971:2026-11-30T23:18:23Z:948602",
+        "release_notes": "Kinnikuman II-Sei: Choujin Seisenshi is Bandai's wrestling RPG for the WonderSwan Color, based on Kinnikuman II-Sei (known in the West as *Ultimate Muscle*) and released only in Japan. You create your own Choujin, graduate from the Hercules Factory and fight alongside Kid Muscle and his friends through battles taken from the history of Kinnikuman (the Devil Knights, the Devil Shogun, the Throne Battle and more), choosing Throw, Lock or Strike in every exchange and learning special moves from famous Choujin.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Kinnikuman II-Sei - Choujin Seisenshi (Japan).wsc* (4 MB, CRC32 6142FD9D) with Floating IPS, beat or ROM Patcher JS. The result is 8 MB; keep the .wsc extension.\n\n* Normal: `Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.bps`, patched ROM CRC32 6B4335BA.\n* ALL CAPS: `Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 56320192.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+      },
+      "first_seen": "2026-11-30"
     },
     {
       "id": "96776780c463a401",

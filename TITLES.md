@@ -5,11 +5,11 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | WonderSwan | 219 | 58 (+5 ⚠️ another dump) |
-| WonderSwan Color | 229 | 65 (+1 ⚠️ another dump) |
+| WonderSwan Color | 229 | 66 (+1 ⚠️ another dump) |
 
 Last change to the patch catalog: 2026-11-30.
 
-## Titles with translation patches (129)
+## Titles with translation patches (130)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -80,6 +80,7 @@ Last change to the patch catalog: 2026-11-30.
 | ✅ | Kidou Senshi Gundam Vol. 1 - Side 7 (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol1-side7-v1.1) |
 | ✅ | Kidou Senshi Gundam Vol. 2 - Jaburo (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol2-jaburo-v1.1) |
 | ✅ | Kidou Senshi Gundam Vol. 3 - A Baoa Qu (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol3-a-baoa-qu-v1.1) |
+| ✅ | Kinnikuman II-Sei - Choujin Seisenshi (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KinnikumanCS_0.9) |
 | ✅ | Kinnikuman II-Sei - Dream Tag Match (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kinnikuman_0.9) |
 | ✅ | Kiss Yori... - Seaside Serenade (Japan) (Rev 2) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kiss-yori-seaside-serenade-v1.0) |
 | ✅ | Kurupara! (Japan) (Rev 1) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kurupara_0.9) |
@@ -486,7 +487,7 @@ Last change to the patch catalog: 2026-11-30.
 | ✅ | **Kidou Senshi Gundam Vol. 1 - Side 7 (Japan)** | `08C0247B` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol1-side7-v1.1) |
 | ✅ | **Kidou Senshi Gundam Vol. 2 - Jaburo (Japan)** | `39A1391A` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol2-jaburo-v1.1) |
 | ✅ | **Kidou Senshi Gundam Vol. 3 - A Baoa Qu (Japan)** | `A9F5BF54` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol3-a-baoa-qu-v1.1) |
-|  | Kinnikuman II-Sei - Choujin Seisenshi (Japan) | `6142FD9D` | — |
+| ✅ | **Kinnikuman II-Sei - Choujin Seisenshi (Japan)** | `6142FD9D` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KinnikumanCS_0.9) |
 | ✅ | **Kinnikuman II-Sei - Dream Tag Match (Japan)** | `462F9275` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kinnikuman_0.9) |
 | ✅ | **Kurupara! (Japan) (Rev 1)** | `274719F5` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kurupara_0.9) |
 |  | Kuttsuke Su (World) (Ja) (WonderWitch) | `09A94F00` | — |
