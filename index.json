@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-11-29T13:29:51+00:00",
+  "generated_at": "2026-11-30T19:48:13+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 341,
+  "count": 343,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -9272,6 +9272,114 @@
         "release_notes": "**Kidou Senshi Gundam Vol. 3: A Baoa Qu** (機動戦士ガンダム Vol.3 -A BAOA QU-, \"Mobile Suit Gundam Vol. 3: A Baoa Qu\") is Bandai's 2002 game for the WonderSwan Color, released only in Japan, and the last of three cartridges that retell the 1979 anime *Mobile Suit Gundam*. It covers episodes 31-43: the White Base back in space, Solomon, Lalah Sune and the Elmeth, and the final battle at A Baoa Qu. Each episode is told in story scenes, with mobile-suit battles in between; a new game can carry over Amuro's skill from the earlier volumes.\n\nThis patch translates it into English. Vol. 1, Vol. 2 and Vol. 3 each have their own patch and their own page.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* The whole script: every story scene and narration, the battle chatter and radio calls, the battle report comments, the tips, the epilogue and the staff credits.\n* Every menu and prompt: the map and destination prompts, the event list, saving, quitting and continuing.\n* Everything drawn as a picture: the title logo (MOBILE SUIT GUNDAM), the episode title cards, the battle report panel, the carry-over …"
       },
       "first_seen": "2026-11-02"
+    },
+    {
+      "id": "96776780c463a401",
+      "game": "Kinnikuman II-Sei - Dream Tag Match",
+      "variant": "Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "462F9275",
+      "target_crc32": "B426FF8F",
+      "source_rom": {
+        "crc32": "462F9275",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Kinnikuman II-Sei - Dream Tag Match (Japan).wsc"
+      },
+      "target_rom": {
+        "crc32": "B426FF8F",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/Kinnikuman_0.9/Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Kinnikuman_0.9/Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.ALL.CAPS.bps",
+      "size": 120720,
+      "sha256": "96776780c463a40118094300e31bbbf78ba3fc3d08fb7e6ae976e3937baeaca4",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "14B56EF0",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "Kinnikuman_0.9",
+        "release_name": "[Release] Kinnikuman II-Sei - Dream Tag Match (WonderSwan Color) - English v0.9 (normal and ALL CAPS)",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kinnikuman_0.9",
+        "published_at": "2026-11-30T19:45:18Z",
+        "prerelease": false,
+        "asset_name": "Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/Kinnikuman_0.9/Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:814167485:2026-11-30T19:44:33Z:120720",
+        "release_notes": "Kinnikuman II-Sei: Dream Tag Match is Bandai's 2002 tag-team wrestling game for the WonderSwan Color, based on Kinnikuman II-Sei (known in the West as *Ultimate Muscle*) and released only in Japan. Kid Muscle enters the Muscle League Tournament, fights his way through 13 rounds and ends up facing Scarface. The game has a Story mode, a Tag Match mode, link battles over the cable and unlockable fighters, each with three special moves shown in a cut-in.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Kinnikuman II-Sei - Dream Tag Match (Japan).wsc* (2 MB, CRC32 462F9275) with Floating IPS, beat or ROM Patcher JS. The result is still 2 MB; keep the .wsc extension.\n\n* Normal: `Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps`, patched ROM CRC32 CFDDFCB4.\n* ALL CAPS: `Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 B426FF8F.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps\" \"Kinnikuman II-Sei - Dream Tag Match (Japan).wsc\" …"
+      },
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "07941613b5830b1d",
+      "game": "Kinnikuman II-Sei - Dream Tag Match",
+      "variant": "Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "462F9275",
+      "target_crc32": "CFDDFCB4",
+      "source_rom": {
+        "crc32": "462F9275",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Kinnikuman II-Sei - Dream Tag Match (Japan).wsc"
+      },
+      "target_rom": {
+        "crc32": "CFDDFCB4",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/Kinnikuman_0.9/Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Kinnikuman_0.9/Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps",
+      "size": 117259,
+      "sha256": "07941613b5830b1d5afd9e7de44addb074bdd010747ec018fc72c4476796eb7a",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "3819A81C",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "Kinnikuman_0.9",
+        "release_name": "[Release] Kinnikuman II-Sei - Dream Tag Match (WonderSwan Color) - English v0.9 (normal and ALL CAPS)",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kinnikuman_0.9",
+        "published_at": "2026-11-30T19:45:18Z",
+        "prerelease": false,
+        "asset_name": "Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/Kinnikuman_0.9/Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:814167579:2026-11-30T19:44:34Z:117259",
+        "release_notes": "Kinnikuman II-Sei: Dream Tag Match is Bandai's 2002 tag-team wrestling game for the WonderSwan Color, based on Kinnikuman II-Sei (known in the West as *Ultimate Muscle*) and released only in Japan. Kid Muscle enters the Muscle League Tournament, fights his way through 13 rounds and ends up facing Scarface. The game has a Story mode, a Tag Match mode, link battles over the cable and unlockable fighters, each with three special moves shown in a cut-in.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Kinnikuman II-Sei - Dream Tag Match (Japan).wsc* (2 MB, CRC32 462F9275) with Floating IPS, beat or ROM Patcher JS. The result is still 2 MB; keep the .wsc extension.\n\n* Normal: `Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps`, patched ROM CRC32 CFDDFCB4.\n* ALL CAPS: `Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 B426FF8F.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps\" \"Kinnikuman II-Sei - Dream Tag Match (Japan).wsc\" …"
+      },
+      "first_seen": "2026-11-30"
     },
     {
       "id": "7bada2faf5795c5c",

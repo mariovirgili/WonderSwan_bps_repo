@@ -4932,6 +4932,58 @@
     }
    ]
   },
+  "462F9275": {
+   "crc32": "462F9275",
+   "size": 2097152,
+   "md5": "3d41e27fb5cc7eee9187ef275acb86b9",
+   "sha1": "81dd3124cce8a1aafd423bfe0814187fb7c646cb",
+   "names": [
+    "Kinnikuman II-Sei - Dream Tag Match (Japan).wsc"
+   ],
+   "patches": [
+    {
+     "id": "07941613b5830b1d",
+     "game": "Kinnikuman II-Sei - Dream Tag Match",
+     "variant": "Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "462F9275",
+     "target_crc32": "CFDDFCB4",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Kinnikuman_0.9/Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps",
+     "sha256": "07941613b5830b1d5afd9e7de44addb074bdd010747ec018fc72c4476796eb7a",
+     "size": 117259,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kinnikuman_0.9",
+     "notes": "Kinnikuman II-Sei: Dream Tag Match is Bandai's 2002 tag-team wrestling game for the WonderSwan Color, based on Kinnikuman II-Sei (known in the West as *Ultimate Muscle*) and released only in Japan. Kid Muscle enters the Muscle League Tournament, fights his way through 13 rounds and ends up facing Scarface. The game has a Story mode, a Tag Match mode, link battles over the cable and unlockable fighters, each with three special moves shown in a cut-in.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Kinnikuman II-Sei - Dream Tag Match (Japan).wsc* (2 MB, CRC32 462F9275) with Floating IPS, beat or ROM Patcher JS. The result is still 2 MB; keep the .wsc extension.\n\n* Normal: `Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps`, patched ROM CRC32 CFDDFCB4.\n* ALL CAPS: `Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 B426FF8F.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps\" \"Kinnikuman II-Sei - Dream Tag Match (Japan).wsc\" …"
+    },
+    {
+     "id": "96776780c463a401",
+     "game": "Kinnikuman II-Sei - Dream Tag Match",
+     "variant": "Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "462F9275",
+     "target_crc32": "B426FF8F",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Kinnikuman_0.9/Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "96776780c463a40118094300e31bbbf78ba3fc3d08fb7e6ae976e3937baeaca4",
+     "size": 120720,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kinnikuman_0.9",
+     "notes": "Kinnikuman II-Sei: Dream Tag Match is Bandai's 2002 tag-team wrestling game for the WonderSwan Color, based on Kinnikuman II-Sei (known in the West as *Ultimate Muscle*) and released only in Japan. Kid Muscle enters the Muscle League Tournament, fights his way through 13 rounds and ends up facing Scarface. The game has a Story mode, a Tag Match mode, link battles over the cable and unlockable fighters, each with three special moves shown in a cut-in.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Kinnikuman II-Sei - Dream Tag Match (Japan).wsc* (2 MB, CRC32 462F9275) with Floating IPS, beat or ROM Patcher JS. The result is still 2 MB; keep the .wsc extension.\n\n* Normal: `Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps`, patched ROM CRC32 CFDDFCB4.\n* ALL CAPS: `Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 B426FF8F.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps\" \"Kinnikuman II-Sei - Dream Tag Match (Japan).wsc\" …"
+    }
+   ],
+   "produced_by": []
+  },
   "4660BF80": {
    "crc32": "4660BF80",
    "size": 2097152,
@@ -12313,6 +12365,34 @@
     }
    ]
   },
+  "B426FF8F": {
+   "crc32": "B426FF8F",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "96776780c463a401",
+     "game": "Kinnikuman II-Sei - Dream Tag Match",
+     "variant": "Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "462F9275",
+     "target_crc32": "B426FF8F",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Kinnikuman_0.9/Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "96776780c463a40118094300e31bbbf78ba3fc3d08fb7e6ae976e3937baeaca4",
+     "size": 120720,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kinnikuman_0.9",
+     "notes": "Kinnikuman II-Sei: Dream Tag Match is Bandai's 2002 tag-team wrestling game for the WonderSwan Color, based on Kinnikuman II-Sei (known in the West as *Ultimate Muscle*) and released only in Japan. Kid Muscle enters the Muscle League Tournament, fights his way through 13 rounds and ends up facing Scarface. The game has a Story mode, a Tag Match mode, link battles over the cable and unlockable fighters, each with three special moves shown in a cut-in.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Kinnikuman II-Sei - Dream Tag Match (Japan).wsc* (2 MB, CRC32 462F9275) with Floating IPS, beat or ROM Patcher JS. The result is still 2 MB; keep the .wsc extension.\n\n* Normal: `Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps`, patched ROM CRC32 CFDDFCB4.\n* ALL CAPS: `Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 B426FF8F.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps\" \"Kinnikuman II-Sei - Dream Tag Match (Japan).wsc\" …"
+    }
+   ]
+  },
   "B45C8939": {
    "crc32": "B45C8939",
    "size": 4194304,
@@ -13981,6 +14061,34 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PuyoPuyoTsuu_0.9",
      "notes": "**Puyo Puyo Tsuu** (Puyo Puyo 2) is the 1999 WonderSwan version of Compile's puzzle classic, published by Bandai and released only in Japan. Arle climbs Satan's \"Tower\" floor by floor and beats its monsters at Puyo Puyo: link four puyo of the same colour to pop them, build chains and bury the rival under nuisance puyo. There is also Toko Puyo (endless practice), two-player link matches and a rule editor.\n\nThe translation comes in four versions with the same English text:\n\n* **Black and white:** the game as it was made, a black-and-white WonderSwan game with its original graphics and shades. Normal (upper and lower case) or **ALL CAPS**.\n* **Colour:** the game turned into a WonderSwan Color game, normal or ALL CAPS. The five puyo colours are green, yellow, blue, red and purple; each main screen has its own colours, and on the title, the mode and difficulty select, the Tower and the rival select every character, bean, portrait and logo letter gets its own palette. It needs a WonderSwan Color or SwanCrystal, or an emulator.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Images**\n\nColour version:\n\nBlack-and-white version:\n\nALL CAPS versions:\n\n**How to patch**\n\nAll four patches go on *Puyo Puyo Tsuu (Japan).ws* (1 MB, …"
+    }
+   ]
+  },
+  "CFDDFCB4": {
+   "crc32": "CFDDFCB4",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "07941613b5830b1d",
+     "game": "Kinnikuman II-Sei - Dream Tag Match",
+     "variant": "Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "462F9275",
+     "target_crc32": "CFDDFCB4",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Kinnikuman_0.9/Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps",
+     "sha256": "07941613b5830b1d5afd9e7de44addb074bdd010747ec018fc72c4476796eb7a",
+     "size": 117259,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kinnikuman_0.9",
+     "notes": "Kinnikuman II-Sei: Dream Tag Match is Bandai's 2002 tag-team wrestling game for the WonderSwan Color, based on Kinnikuman II-Sei (known in the West as *Ultimate Muscle*) and released only in Japan. Kid Muscle enters the Muscle League Tournament, fights his way through 13 rounds and ends up facing Scarface. The game has a Story mode, a Tag Match mode, link battles over the cable and unlockable fighters, each with three special moves shown in a cut-in.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Kinnikuman II-Sei - Dream Tag Match (Japan).wsc* (2 MB, CRC32 462F9275) with Floating IPS, beat or ROM Patcher JS. The result is still 2 MB; keep the .wsc extension.\n\n* Normal: `Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps`, patched ROM CRC32 CFDDFCB4.\n* ALL CAPS: `Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 B426FF8F.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Kinnikuman.II-Sei.Dream.Tag.Match.EN.v0.9.bps\" \"Kinnikuman II-Sei - Dream Tag Match (Japan).wsc\" …"
     }
    ]
   },
@@ -17220,6 +17328,7 @@
   "3944c5d21434e5836f414b319af96331": "C60E5162",
   "399e48a3347c378554de65848f1f496c": "D4061551",
   "39a4626ba187933297b3155180147778": "E4EB3AB1",
+  "3d41e27fb5cc7eee9187ef275acb86b9": "462F9275",
   "3da84c8d458cb9ef07b923dadb209990": "D9401F0A",
   "3e62a6b6af656fcac225cd02446acb9d": "2460B45A",
   "3f81d86b97a81ed8fb2fd90a20b94c7a": "08C0247B",
@@ -17382,6 +17491,7 @@
   "6d707e88c85d1b5ef708631e709668006a9ee244": "F699D6D1",
   "6d8f8fd330f32374b55cf6b998196a7db2131073": "9750BC2A",
   "708288e70b3186f6c0ef07acaef1b50fe6b7ab22": "301436AC",
+  "81dd3124cce8a1aafd423bfe0814187fb7c646cb": "462F9275",
   "821bb81917445b63ac663c706ab4ce27de28543f": "392DD813",
   "83e190af2e25fbb3e93b1d5835c52fe6f1d279ce": "B1CAEC06",
   "8542649963efe0976015759382c180b7c056be9a": "6E8A792D",
