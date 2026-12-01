@@ -2922,6 +2922,34 @@
    ],
    "produced_by": []
   },
+  "2B6AD9D5": {
+   "crc32": "2B6AD9D5",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d3b1e32d4f7a5ad7",
+     "game": "Shaman King: Asu e no Ishi",
+     "variant": "shaman-king-asu-e-no-ishi-en-debug-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "34908CB4",
+     "target_crc32": "2B6AD9D5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/shaman-king-asu-e-no-ishi-v1.0/shaman-king-asu-e-no-ishi-en-debug-1.0.bps",
+     "sha256": "d3b1e32d4f7a5ad7ef045c1e3dfb9905c56708318e5d527078d30d9b087c30cf",
+     "size": 313458,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shaman-king-asu-e-no-ishi-v1.0",
+     "notes": "**Shaman King: Asu e no Ishi** (シャーマンキング 未来への意志, \"Shaman King: Will for the Future\") is a story RPG for the WonderSwan Color, published by Bandai in 2002. Based on Hiroyuki Takei's manga *Shaman King*, it follows Yoh Asakura, Amidamaru, Anna, Manta, Ren, Horohoro, Ryu, Faust, Chocolove, Lyserg and the rest of the cast through 31 chapters from Funbari Hill to the Shaman Fight and the battles against Hao. Between story chapters you visit locations on the Funbari Hill map, grow your shamans and guardian ghosts on the Training Ground board using Five-Element Seals, and fight turn-based battles with Arts, elemental attacks and Over Souls; it also supports 2-player co-op link battles against the CPU. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** all 3,861 dialogue and event messages, menus, items, special moves, battle messages, the 86 skill descriptions of the developers' memo list, battle cries (including the 31 lines of the developers' …"
+    }
+   ]
+  },
   "2C14DE6F": {
    "crc32": "2C14DE6F",
    "size": 2097152,
@@ -3565,6 +3593,59 @@
      "notes": "**Wild Card** (ワイルドカード) is a card-driven adventure game from Square, released in Japan on 29 March 2001 for the WonderSwan Color. Characters, scenarios, terrain, monsters, spells, items and events are all cards, and the field screen is also the battle screen. A comet appears over the Kingdom of Alan and everyone starts hunting the Star Fragments. An opening quiz picks one of nine heroes, and the game has seven stages made of short scenarios.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the opening quiz and each hero's opening, the title and file menus, name entry, the towns and taverns, all seven stages with their events, the card battles (menus, HUD, results, status messages), the shops, the Album, the link-cable card trade, both endings, the staff roll and the game-over screens. The game stores 4,820 text units and all of them are covered.\n* **Card names:** all 930 are translated. A name has to fit 16 letters in the game's own label, so 51 are shortened (for example \"Salamander Breath\" is shown as …"
     }
    ]
+  },
+  "34908CB4": {
+   "crc32": "34908CB4",
+   "size": 4194304,
+   "md5": "0383d7778eac82483efb4e9d276581c6",
+   "sha1": "473195666a633573c777d3be98d7e8f46569c84b",
+   "sha256": "97f77e0401d4d2e42e83aa21b04e8a29a90ac76d94f0666bc28cca59e0dddb47",
+   "names": [
+    "Shaman King - Asu e no Ishi (Japan) (Rev 1).wsc"
+   ],
+   "patches": [
+    {
+     "id": "c81f5d769cbd542d",
+     "game": "Shaman King: Asu e no Ishi",
+     "variant": "shaman-king-asu-e-no-ishi-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "34908CB4",
+     "target_crc32": "CAC549DB",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/shaman-king-asu-e-no-ishi-v1.0/shaman-king-asu-e-no-ishi-en-1.0.bps",
+     "sha256": "c81f5d769cbd542de944c9cd6000a5919200b5db150f0f4c162f17eb5b81b5d2",
+     "size": 313336,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shaman-king-asu-e-no-ishi-v1.0",
+     "notes": "**Shaman King: Asu e no Ishi** (シャーマンキング 未来への意志, \"Shaman King: Will for the Future\") is a story RPG for the WonderSwan Color, published by Bandai in 2002. Based on Hiroyuki Takei's manga *Shaman King*, it follows Yoh Asakura, Amidamaru, Anna, Manta, Ren, Horohoro, Ryu, Faust, Chocolove, Lyserg and the rest of the cast through 31 chapters from Funbari Hill to the Shaman Fight and the battles against Hao. Between story chapters you visit locations on the Funbari Hill map, grow your shamans and guardian ghosts on the Training Ground board using Five-Element Seals, and fight turn-based battles with Arts, elemental attacks and Over Souls; it also supports 2-player co-op link battles against the CPU. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** all 3,861 dialogue and event messages, menus, items, special moves, battle messages, the 86 skill descriptions of the developers' memo list, battle cries (including the 31 lines of the developers' …"
+    },
+    {
+     "id": "d3b1e32d4f7a5ad7",
+     "game": "Shaman King: Asu e no Ishi",
+     "variant": "shaman-king-asu-e-no-ishi-en-debug-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "34908CB4",
+     "target_crc32": "2B6AD9D5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/shaman-king-asu-e-no-ishi-v1.0/shaman-king-asu-e-no-ishi-en-debug-1.0.bps",
+     "sha256": "d3b1e32d4f7a5ad7ef045c1e3dfb9905c56708318e5d527078d30d9b087c30cf",
+     "size": 313458,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shaman-king-asu-e-no-ishi-v1.0",
+     "notes": "**Shaman King: Asu e no Ishi** (シャーマンキング 未来への意志, \"Shaman King: Will for the Future\") is a story RPG for the WonderSwan Color, published by Bandai in 2002. Based on Hiroyuki Takei's manga *Shaman King*, it follows Yoh Asakura, Amidamaru, Anna, Manta, Ren, Horohoro, Ryu, Faust, Chocolove, Lyserg and the rest of the cast through 31 chapters from Funbari Hill to the Shaman Fight and the battles against Hao. Between story chapters you visit locations on the Funbari Hill map, grow your shamans and guardian ghosts on the Training Ground board using Five-Element Seals, and fight turn-based battles with Arts, elemental attacks and Over Souls; it also supports 2-player co-op link battles against the CPU. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** all 3,861 dialogue and event messages, menus, items, special moves, battle messages, the 86 skill descriptions of the developers' memo list, battle cries (including the 31 lines of the developers' …"
+    }
+   ],
+   "produced_by": []
   },
   "34A7D483": {
    "crc32": "34A7D483",
@@ -6078,6 +6159,58 @@
      "notes": "**Final Lap 2000** (ファイナルラップ2000) is Namco's 2000 Formula racer for the original (monochrome) WonderSwan, published with Bandai and released only in Japan (March 2000). It brings the arcade Final Lap series to a handheld: an Arcade mode against the clock, a World Tour season of 15 rounds plus a special round, Time Trial, a course editor, and link-cable racing and course swapping with a second WonderSwan.\n\nMost of the game was already in English: the menus, the race screens, the results, the rankings and the staff credits. The Japanese was hidden in pictures: the Arcade entry screen everyone sees, the course-exchange messages, the link-play error, a hidden online-ranking menu, and billboards beside the tracks. This patch translates all of it.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Arcade entry screen**, the 15-second \"now accepting entries\" countdown before every Arcade race: NOW ACCEPTING ENTRIES / TIME LEFT 15 SEC, in the game's own lettering.\n* **Course Edit > Exchange** (swapping a course over the link cable): all four messages, including the ones you see without a cable …"
     }
    ]
+  },
+  "5555D95C": {
+   "crc32": "5555D95C",
+   "size": 2097152,
+   "md5": "9d600bfe28196609fbe4fb5b89486cbc",
+   "sha1": "209232f1e91c05140529d466c0ef6b7ad3386de1",
+   "names": [
+    "Mr. Driller (Japan).wsc"
+   ],
+   "patches": [
+    {
+     "id": "2339cfb806c535cc",
+     "game": "Mr. Driller",
+     "variant": "Mr.Driller.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5555D95C",
+     "target_crc32": "8996C8D9",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MrDriller_0.9/Mr.Driller.EN.v0.9.bps",
+     "sha256": "2339cfb806c535cccadb7f32e86899187862db60168131eb9908b73d9a513be8",
+     "size": 90932,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MrDriller_0.9",
+     "notes": "Mr. Driller is Namco's block-digging puzzle game, released for the WonderSwan Color only in Japan. Susumu Hori, the \"Driller\", digs down through colored blocks before his air runs out, in three modes: a 500 m trial, a 1000 m challenge and an endless mode.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Mr. Driller (Japan).wsc* (2 MB, CRC32 5555D95C) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Mr.Driller.EN.v0.9.bps`, patched ROM CRC32 8996C8D9.\n* ALL CAPS: `Mr.Driller.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 F9843ED8.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mr.Driller.EN.v0.9.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9).wsc\"\n\n    flips --apply \"Mr.Driller.EN.v0.9.ALL.CAPS.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
+    },
+    {
+     "id": "a5103476cd162d7e",
+     "game": "Mr. Driller",
+     "variant": "Mr.Driller.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5555D95C",
+     "target_crc32": "F9843ED8",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MrDriller_0.9/Mr.Driller.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "a5103476cd162d7efe71d9d4a037ffb9411a85a22fea663c95d2dbfda00acb5b",
+     "size": 96040,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MrDriller_0.9",
+     "notes": "Mr. Driller is Namco's block-digging puzzle game, released for the WonderSwan Color only in Japan. Susumu Hori, the \"Driller\", digs down through colored blocks before his air runs out, in three modes: a 500 m trial, a 1000 m challenge and an endless mode.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Mr. Driller (Japan).wsc* (2 MB, CRC32 5555D95C) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Mr.Driller.EN.v0.9.bps`, patched ROM CRC32 8996C8D9.\n* ALL CAPS: `Mr.Driller.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 F9843ED8.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mr.Driller.EN.v0.9.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9).wsc\"\n\n    flips --apply \"Mr.Driller.EN.v0.9.ALL.CAPS.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
+    }
+   ],
+   "produced_by": []
   },
   "5599CE18": {
    "crc32": "5599CE18",
@@ -9563,6 +9696,34 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_PT-BR_0.1",
      "notes": "**Saint Seiya: Ougon Densetsu Hen Perfect Edition** is a 2003 WonderSwan Color game by Bandai, a remake of the 1987 Famicom game, released only in Japan. This is a **Brazilian Portuguese** version of the English translation v0.9.6, made at the request of a Brazilian player. It uses the names of the Brazilian dub, *Os Cavaleiros do Zodíaco*: Cavaleiros, Armaduras, Atena, Grande Mestre, Mestre Ancião, Máscara da Morte, Aioria, Miro, Afrodite, Meteoro de Pégaso, Cólera do Dragão, Pó de Diamante...\n\n**v0.1.2 is a test version for review:** it has not been checked by a native speaker yet.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the .bps patches to *Saint Seiya - Ougon Densetsu Hen - Perfect Edition (Japan).wsc* (2 MB, CRC32 6E8A792D) with Floating IPS, beat or ROM Patcher JS. Keep the .wsc extension.\n\n* Normal: `Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.1.2).bps`, result CRC32 6BD12B48.\n* ALL CAPS: `Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.1.2, ALL CAPS).bps`, result CRC32 892B0306.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.1.2).bps\" \"Saint Seiya - Ougon Densetsu Hen - …"
+    }
+   ]
+  },
+  "8996C8D9": {
+   "crc32": "8996C8D9",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2339cfb806c535cc",
+     "game": "Mr. Driller",
+     "variant": "Mr.Driller.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5555D95C",
+     "target_crc32": "8996C8D9",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MrDriller_0.9/Mr.Driller.EN.v0.9.bps",
+     "sha256": "2339cfb806c535cccadb7f32e86899187862db60168131eb9908b73d9a513be8",
+     "size": 90932,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MrDriller_0.9",
+     "notes": "Mr. Driller is Namco's block-digging puzzle game, released for the WonderSwan Color only in Japan. Susumu Hori, the \"Driller\", digs down through colored blocks before his air runs out, in three modes: a 500 m trial, a 1000 m challenge and an endless mode.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Mr. Driller (Japan).wsc* (2 MB, CRC32 5555D95C) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Mr.Driller.EN.v0.9.bps`, patched ROM CRC32 8996C8D9.\n* ALL CAPS: `Mr.Driller.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 F9843ED8.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mr.Driller.EN.v0.9.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9).wsc\"\n\n    flips --apply \"Mr.Driller.EN.v0.9.ALL.CAPS.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
     }
    ]
   },
@@ -13573,6 +13734,34 @@
     }
    ]
   },
+  "CAC549DB": {
+   "crc32": "CAC549DB",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c81f5d769cbd542d",
+     "game": "Shaman King: Asu e no Ishi",
+     "variant": "shaman-king-asu-e-no-ishi-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "34908CB4",
+     "target_crc32": "CAC549DB",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/shaman-king-asu-e-no-ishi-v1.0/shaman-king-asu-e-no-ishi-en-1.0.bps",
+     "sha256": "c81f5d769cbd542de944c9cd6000a5919200b5db150f0f4c162f17eb5b81b5d2",
+     "size": 313336,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shaman-king-asu-e-no-ishi-v1.0",
+     "notes": "**Shaman King: Asu e no Ishi** (シャーマンキング 未来への意志, \"Shaman King: Will for the Future\") is a story RPG for the WonderSwan Color, published by Bandai in 2002. Based on Hiroyuki Takei's manga *Shaman King*, it follows Yoh Asakura, Amidamaru, Anna, Manta, Ren, Horohoro, Ryu, Faust, Chocolove, Lyserg and the rest of the cast through 31 chapters from Funbari Hill to the Shaman Fight and the battles against Hao. Between story chapters you visit locations on the Funbari Hill map, grow your shamans and guardian ghosts on the Training Ground board using Five-Element Seals, and fight turn-based battles with Arts, elemental attacks and Over Souls; it also supports 2-player co-op link battles against the CPU. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** all 3,861 dialogue and event messages, menus, items, special moves, battle messages, the 86 skill descriptions of the developers' memo list, battle cries (including the 31 lines of the developers' …"
+    }
+   ]
+  },
   "CB01825F": {
    "crc32": "CB01825F",
    "size": 4194304,
@@ -17151,6 +17340,34 @@
     }
    ]
   },
+  "F9843ED8": {
+   "crc32": "F9843ED8",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a5103476cd162d7e",
+     "game": "Mr. Driller",
+     "variant": "Mr.Driller.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5555D95C",
+     "target_crc32": "F9843ED8",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MrDriller_0.9/Mr.Driller.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "a5103476cd162d7efe71d9d4a037ffb9411a85a22fea663c95d2dbfda00acb5b",
+     "size": 96040,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MrDriller_0.9",
+     "notes": "Mr. Driller is Namco's block-digging puzzle game, released for the WonderSwan Color only in Japan. Susumu Hori, the \"Driller\", digs down through colored blocks before his air runs out, in three modes: a 500 m trial, a 1000 m challenge and an endless mode.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Mr. Driller (Japan).wsc* (2 MB, CRC32 5555D95C) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Mr.Driller.EN.v0.9.bps`, patched ROM CRC32 8996C8D9.\n* ALL CAPS: `Mr.Driller.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 F9843ED8.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mr.Driller.EN.v0.9.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9).wsc\"\n\n    flips --apply \"Mr.Driller.EN.v0.9.ALL.CAPS.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
+    }
+   ]
+  },
   "FAC52CAE": {
    "crc32": "FAC52CAE",
    "size": 2097152,
@@ -17412,6 +17629,7 @@
  },
  "by_md5": {
   "0215c4b8a395f6fcf8f5b07605eae08b": "BF8D9212",
+  "0383d7778eac82483efb4e9d276581c6": "34908CB4",
   "0870f205e8a0148cc75d642f00558057": "B07E6A56",
   "0e4369d3f611377433272b3563325ca2": "9E0854E2",
   "0eb951b486fe25f37371835be81eed75": "AA525C04",
@@ -17481,6 +17699,7 @@
   "9a41ed23b82a090ec4508d3725e19f9b": "7DA6ACB9",
   "9b15b2236cae605f7bc3bea3859fdd36": "B25A0635",
   "9bfcf86bf65c9fdae4a0f88fadafd0d8": "2F9E2560",
+  "9d600bfe28196609fbe4fb5b89486cbc": "5555D95C",
   "9f612c697b72b2d5e87776edd95de077": "5793BDDA",
   "a002e1af08611506555e9a2fe559eddc": "91117D1B",
   "a23a6c63016540a3e6e1ed6f7eb5e5cc": "8E123373",
@@ -17554,6 +17773,7 @@
   "1f42c5694a798de8ff3c68f63dfc7395be1669a5": "AA525C04",
   "1f7c28d9d575b260d973f8526ecadda834032149": "A3ECC9AC",
   "207a3ceb9a09eabca6e455deeb7035e7e04c9795": "80C6EF12",
+  "209232f1e91c05140529d466c0ef6b7ad3386de1": "5555D95C",
   "20b671bc14a8ab6373deecc641479d09658ac21f": "D4061551",
   "211e051db3fd4d7ae1ea143e043f87cfbcec5f1c": "62D419CD",
   "221f48e97ec2c6d0046213956e1f36e923c0dec2": "8E120B5A",
@@ -17578,6 +17798,7 @@
   "3c752694ab651f9a00ccd39c334a2e3ff78f5cb2": "2F9E2560",
   "3d5a1ed77e721908eb1145aaedef17c0ee6355ae": "89E7D950",
   "3f295f1396d7157db783dae90c35fd3f4b9ddfec": "1209B679",
+  "473195666a633573c777d3be98d7e8f46569c84b": "34908CB4",
   "4a756dab81e0101475dc2e5494270f3df7dac1e6": "8655269E",
   "4c3f092b095bdb0afdaf8d32d4c54b4d6c209c96": "B07E6A56",
   "4c8166e0632bdb8c098d586a7b1522ed7b63b5f7": "812020EF",
@@ -17689,6 +17910,7 @@
   "885eb8268ad8594c1ee5e229db22b0f639da5498a22f262e0d4c0884a1401b51": "80D995EA",
   "8f58e49ab4e509ff26e3b43e0c793755898be0d8b570de3ddc8437324d366c8f": "5795C7E3",
   "95e8cf36832d7652146859ac16888b724e5a77c671cfe27ad041fca149698f0a": "E4034CDD",
+  "97f77e0401d4d2e42e83aa21b04e8a29a90ac76d94f0666bc28cca59e0dddb47": "34908CB4",
   "bed365a706e13338c8bebc17723fc40f3804a114520524d3ad62f180d44f42c0": "E8DAEE38",
   "d0c870149cc424b2a599bcc7d2a2693a4c6b9699187cf173646f4c8b88dc7639": "4CB3DAEE",
   "d1d21d5199971b345e9907861c04a080ac7b44e07303f96717fd7f603f9ba380": "2F9E2560"

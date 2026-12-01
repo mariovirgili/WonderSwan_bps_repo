@@ -5,11 +5,11 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | WonderSwan | 219 | 58 (+5 ⚠️ another dump) |
-| WonderSwan Color | 229 | 66 (+1 ⚠️ another dump) |
+| WonderSwan Color | 229 | 68 (+1 ⚠️ another dump) |
 
-Last change to the patch catalog: 2026-11-30.
+Last change to the patch catalog: 2026-12-01.
 
-## Titles with translation patches (130)
+## Titles with translation patches (132)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -99,6 +99,7 @@ Last change to the patch catalog: 2026-11-30.
 | ✅ | Memories Off - Festa (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MemoriesOffFesta_0.9) |
 | ✅ | Mikeneko Holmes - Ghost Panic (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mikeneko-holmes-ghost-panic-v1.0) |
 | ✅ | MobileWonderGate (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mobile-wondergate-v1.0) |
+| ✅ | Mr. Driller (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MrDriller_0.9) |
 | ✅ | Namco Super Wars (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/NamcoSuperWars_0.9.1) |
 | ✅ | Naruto - Konoha Ninpouchou (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/naruto-konoha-ninpouchou-v1.0) |
 | ✅ | Neon Genesis Evangelion - Shito Ikusei (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Evangelion_ShitoIkusei_0.9.1) |
@@ -121,6 +122,7 @@ Last change to the patch catalog: 2026-11-30.
 | ✅ | SD Gundam G Generation - Mono-Eye Gundams (Japan) (Rev 2) | WonderSwan Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MonoEyeGundams_0.9.1) |
 | ✅ | Senkaiden Ni - TV Animation Senkaiden Houshin Engi Yori (Japan) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-ni-v1.0) |
 | ✅ | Sennou Millennium (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sennou-millennium-v1.0) |
+| ✅ | Shaman King - Asu e no Ishi (Japan) (Rev 1) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shaman-king-asu-e-no-ishi-v1.0) |
 | ✅ | Side Pocket for WonderSwan (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SidePocket_0.9.1) |
 | ✅ | Sorobang (Japan) (Rev 1) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sorobang-v1.0) |
 | ✅ | Sotsugyou for WonderSwan (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sotsugyou-v1.0) |
@@ -505,7 +507,7 @@ Last change to the patch catalog: 2026-11-30.
 |  | Mini Tennis (World) (WonderWitch) | `02A13DF7` | — |
 |  | Monmon Gunner (World) (Ja) (WonderWitch) | `ACEC2B13` | — |
 |  | Moverang (World) (WonderWitch) | `16566668` | — |
-|  | Mr. Driller (Japan) | `5555D95C` | — |
+| ✅ | **Mr. Driller (Japan)** | `5555D95C` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MrDriller_0.9) |
 |  | Multi-BoaRD (World) (WonderWitch) | `196FD1CE` | — |
 | ✅ | **Namco Super Wars (Japan)** | `8CE4652F` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/NamcoSuperWars_0.9.1) |
 |  | Nametry (World) (v1.00) (WonderWitch) (WWGP2001) | `23F6215D` | — |
@@ -560,7 +562,7 @@ Last change to the patch catalog: 2026-11-30.
 |  | Self Produce (World) (Proto) (WonderWitch) | `F1F0A499` | — |
 | ✅ | **Senkaiden Ni - TV Animation Senkaiden Houshin Engi Yori (Japan) (WS Compatible)** | `9F35D00F` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-ni-v1.0) |
 |  | Shaman King - Asu e no Ishi (Japan) | `6C029674` | — |
-|  | Shaman King - Asu e no Ishi (Japan) (Rev 1) | `34908CB4` | — |
+| ✅ | **Shaman King - Asu e no Ishi (Japan) (Rev 1)** | `34908CB4` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shaman-king-asu-e-no-ishi-v1.0) |
 |  | Shokaku 80186 (World) (WonderWitch) | `E58EF5CB` | — |
 |  | Solfege (World) (WonderWitch) | `9EF5C2C9` | — |
 | ✅ | **Sorobang (Japan) (Rev 1) (WS Compatible)** | `0E467D97` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sorobang-v1.0) |

@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "473195666a633573c777d3be98d7e8f46569c84b"
+ },
+ "crc32": "34908CB4",
+ "size": 4194304,
+ "md5": "0383d7778eac82483efb4e9d276581c6",
+ "sha1": "473195666a633573c777d3be98d7e8f46569c84b",
+ "sha256": "97f77e0401d4d2e42e83aa21b04e8a29a90ac76d94f0666bc28cca59e0dddb47",
+ "names": [
+  "Shaman King - Asu e no Ishi (Japan) (Rev 1).wsc"
+ ],
+ "patches": [
+  {
+   "id": "c81f5d769cbd542d",
+   "game": "Shaman King: Asu e no Ishi",
+   "variant": "shaman-king-asu-e-no-ishi-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "34908CB4",
+   "target_crc32": "CAC549DB",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/shaman-king-asu-e-no-ishi-v1.0/shaman-king-asu-e-no-ishi-en-1.0.bps",
+   "sha256": "c81f5d769cbd542de944c9cd6000a5919200b5db150f0f4c162f17eb5b81b5d2",
+   "size": 313336,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shaman-king-asu-e-no-ishi-v1.0",
+   "notes": "**Shaman King: Asu e no Ishi** (シャーマンキング 未来への意志, \"Shaman King: Will for the Future\") is a story RPG for the WonderSwan Color, published by Bandai in 2002. Based on Hiroyuki Takei's manga *Shaman King*, it follows Yoh Asakura, Amidamaru, Anna, Manta, Ren, Horohoro, Ryu, Faust, Chocolove, Lyserg and the rest of the cast through 31 chapters from Funbari Hill to the Shaman Fight and the battles against Hao. Between story chapters you visit locations on the Funbari Hill map, grow your shamans and guardian ghosts on the Training Ground board using Five-Element Seals, and fight turn-based battles with Arts, elemental attacks and Over Souls; it also supports 2-player co-op link battles against the CPU. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** all 3,861 dialogue and event messages, menus, items, special moves, battle messages, the 86 skill descriptions of the developers' memo list, battle cries (including the 31 lines of the developers' …"
+  },
+  {
+   "id": "d3b1e32d4f7a5ad7",
+   "game": "Shaman King: Asu e no Ishi",
+   "variant": "shaman-king-asu-e-no-ishi-en-debug-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "34908CB4",
+   "target_crc32": "2B6AD9D5",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/shaman-king-asu-e-no-ishi-v1.0/shaman-king-asu-e-no-ishi-en-debug-1.0.bps",
+   "sha256": "d3b1e32d4f7a5ad7ef045c1e3dfb9905c56708318e5d527078d30d9b087c30cf",
+   "size": 313458,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shaman-king-asu-e-no-ishi-v1.0",
+   "notes": "**Shaman King: Asu e no Ishi** (シャーマンキング 未来への意志, \"Shaman King: Will for the Future\") is a story RPG for the WonderSwan Color, published by Bandai in 2002. Based on Hiroyuki Takei's manga *Shaman King*, it follows Yoh Asakura, Amidamaru, Anna, Manta, Ren, Horohoro, Ryu, Faust, Chocolove, Lyserg and the rest of the cast through 31 chapters from Funbari Hill to the Shaman Fight and the battles against Hao. Between story chapters you visit locations on the Funbari Hill map, grow your shamans and guardian ghosts on the Training Ground board using Five-Element Seals, and fight turn-based battles with Arts, elemental attacks and Over Souls; it also supports 2-player co-op link battles against the CPU. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** all 3,861 dialogue and event messages, menus, items, special moves, battle messages, the 86 skill descriptions of the developers' memo list, battle cries (including the 31 lines of the developers' …"
+  }
+ ],
+ "produced_by": []
+}
