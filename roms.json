@@ -213,6 +213,34 @@
    ],
    "produced_by": []
   },
+  "02FB692C": {
+   "crc32": "02FB692C",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3b1e174f33581e20",
+     "game": "Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan",
+     "variant": "Fever.Sankyo.Koushiki.Pachinko.Simulation.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8922DD0B",
+     "target_crc32": "02FB692C",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/FeverSankyo_0.9/Fever.Sankyo.Koushiki.Pachinko.Simulation.EN.v0.9.bps",
+     "sha256": "3b1e174f33581e20ecc26bced3a2883c9b965caf07f4f25f31b619f4303f69b5",
+     "size": 285047,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FeverSankyo_0.9",
+     "notes": "**Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan** is a 1999 pachinko simulator for the WonderSwan, released only in Japan, with SANKYO's official CR Fever Zeus SX and CR Fever Casino RX machines. It has four modes: a **Strategy Mode** where you change the jackpot odds and the nails, a **Payout Forecast** that predicts up to 13 hours of play, a **Beginner's Mode** that explains how pachinko works (how to play, parlor trouble Q&A, trivia and a glossary), and a **Hall Simulation** where you visit pachinko parlors, buy items and collect the scattered parts of the mascot Drum-kun.\n\nThis patch translates all the text of the game. The game has no font: every word on screen is a picture, and the text pictures were redrawn in English.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan).ws* (2 MB, CRC32 8922DD0B) with Floating IPS, beat or ROM Patcher JS. The size does not change; the patched ROM has CRC32 02FB692C.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Fever.Sankyo.Koushiki.Pachinko.Simulation.EN.v0.9.bps\" \"Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan).ws\" \"Fever - Sankyo …"
+    }
+   ]
+  },
   "0311B0F8": {
    "crc32": "0311B0F8",
    "size": 4194304,
@@ -9939,6 +9967,38 @@
     }
    ]
   },
+  "8922DD0B": {
+   "crc32": "8922DD0B",
+   "size": 2097152,
+   "md5": "ae2e0e9da1f25119cb4ad24a821446ba",
+   "sha1": "f26b0215c49e04cb8ef6f031b627dff6a49d2015",
+   "names": [
+    "Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "3b1e174f33581e20",
+     "game": "Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan",
+     "variant": "Fever.Sankyo.Koushiki.Pachinko.Simulation.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8922DD0B",
+     "target_crc32": "02FB692C",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/FeverSankyo_0.9/Fever.Sankyo.Koushiki.Pachinko.Simulation.EN.v0.9.bps",
+     "sha256": "3b1e174f33581e20ecc26bced3a2883c9b965caf07f4f25f31b619f4303f69b5",
+     "size": 285047,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FeverSankyo_0.9",
+     "notes": "**Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan** is a 1999 pachinko simulator for the WonderSwan, released only in Japan, with SANKYO's official CR Fever Zeus SX and CR Fever Casino RX machines. It has four modes: a **Strategy Mode** where you change the jackpot odds and the nails, a **Payout Forecast** that predicts up to 13 hours of play, a **Beginner's Mode** that explains how pachinko works (how to play, parlor trouble Q&A, trivia and a glossary), and a **Hall Simulation** where you visit pachinko parlors, buy items and collect the scattered parts of the mascot Drum-kun.\n\nThis patch translates all the text of the game. The game has no font: every word on screen is a picture, and the text pictures were redrawn in English.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan).ws* (2 MB, CRC32 8922DD0B) with Floating IPS, beat or ROM Patcher JS. The size does not change; the patched ROM has CRC32 02FB692C.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Fever.Sankyo.Koushiki.Pachinko.Simulation.EN.v0.9.bps\" \"Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan).ws\" \"Fever - Sankyo …"
+    }
+   ],
+   "produced_by": []
+  },
   "892B0306": {
    "crc32": "892B0306",
    "size": 2097152,
@@ -18272,6 +18332,7 @@
   "a466797b353d610f43a0f030cec721c1": "CE2F1A1D",
   "a4862ef07e13231ae429a98ef667a74a": "9C98D97D",
   "aa46ad69657bedf13ebd524959b23c86": "1A50FABF",
+  "ae2e0e9da1f25119cb4ad24a821446ba": "8922DD0B",
   "af355adec937a9db1d447980bf85aa2e": "782877BC",
   "b017d367af1ba43171beba3e184d9ee9": "85C4C9A1",
   "b1832d4e48ba931adbfaf2ed35314fe0": "62CB398B",
@@ -18461,6 +18522,7 @@
   "ecbaf210f92c75a55df9dff4777ea364596ae0c9": "F75CE82C",
   "ecea24db6e65254ab4d6e312de0eb951c7df716f": "AB59DE2E",
   "efcf8f92357ffc6f6ec0e4aa960cd97a5070836e": "6142FD9D",
+  "f26b0215c49e04cb8ef6f031b627dff6a49d2015": "8922DD0B",
   "f38c28a858ff27826be3f4df8d8b32012609c3b8": "43BD6D16",
   "f47b4ab9197999bbec351750601baa20fbbd7177": "8E123373",
   "f79451034b6d844f0e10c825306bbc26f26a5466": "4E467626",

@@ -4,12 +4,12 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| WonderSwan | 219 | 61 (+5 ⚠️ another dump) |
+| WonderSwan | 219 | 62 (+5 ⚠️ another dump) |
 | WonderSwan Color | 229 | 68 (+1 ⚠️ another dump) |
 
 Last change to the patch catalog: 2026-12-01.
 
-## Titles with translation patches (135)
+## Titles with translation patches (136)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -43,6 +43,7 @@ Last change to the patch catalog: 2026-12-01.
 | ✅ | Dokodemo Hamster (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-v1.0) |
 | ✅ | Dragon Ball (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DragonBall_0.9) |
 | ✅ | Engacho! for WonderSwan (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/engacho-v1.0) |
+| ✅ | Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FeverSankyo_0.9) |
 | ✅ | Final Fantasy (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FFI_v0.9) |
 | ✅ | Final Fantasy II (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FFII_0.9.2) |
 | ✅ | Final Fantasy IV (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FFIV) |
@@ -209,7 +210,7 @@ Last change to the patch catalog: 2026-12-01.
 |  | EF-Cribbage (World) (Ja) (v0.28) (Proto) (WonderWitch) | `A1722E79` | — |
 | ✅ | **Engacho! for WonderSwan (Japan)** | `4E467626` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/engacho-v1.0) |
 |  | Features (World) (v2.001) (WonderWitch) | `F6569CC8` | — |
-|  | Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan) | `8922DD0B` | — |
+| ✅ | **Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan)** | `8922DD0B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FeverSankyo_0.9) |
 | ✅ | **Final Lap 2000 (Japan)** | `CE2F1A1D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/final-lap-2000-v1.0) |
 | ✅ | **Fire Pro Wrestling for WonderSwan (Japan) (Rev 5)** | `F246A68E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/fire-pro-v1.0) |
 | ✅ | **Fishing Freaks - Bass Rise for WonderSwan (Japan)** | `A1FB16FC` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/fishing-freaks-v1.1) |

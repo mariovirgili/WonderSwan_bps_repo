@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "ae2e0e9da1f25119cb4ad24a821446ba"
+ },
+ "crc32": "8922DD0B",
+ "size": 2097152,
+ "md5": "ae2e0e9da1f25119cb4ad24a821446ba",
+ "sha1": "f26b0215c49e04cb8ef6f031b627dff6a49d2015",
+ "names": [
+  "Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "3b1e174f33581e20",
+   "game": "Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan",
+   "variant": "Fever.Sankyo.Koushiki.Pachinko.Simulation.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8922DD0B",
+   "target_crc32": "02FB692C",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/FeverSankyo_0.9/Fever.Sankyo.Koushiki.Pachinko.Simulation.EN.v0.9.bps",
+   "sha256": "3b1e174f33581e20ecc26bced3a2883c9b965caf07f4f25f31b619f4303f69b5",
+   "size": 285047,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FeverSankyo_0.9",
+   "notes": "**Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan** is a 1999 pachinko simulator for the WonderSwan, released only in Japan, with SANKYO's official CR Fever Zeus SX and CR Fever Casino RX machines. It has four modes: a **Strategy Mode** where you change the jackpot odds and the nails, a **Payout Forecast** that predicts up to 13 hours of play, a **Beginner's Mode** that explains how pachinko works (how to play, parlor trouble Q&A, trivia and a glossary), and a **Hall Simulation** where you visit pachinko parlors, buy items and collect the scattered parts of the mascot Drum-kun.\n\nThis patch translates all the text of the game. The game has no font: every word on screen is a picture, and the text pictures were redrawn in English.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan).ws* (2 MB, CRC32 8922DD0B) with Floating IPS, beat or ROM Patcher JS. The size does not change; the patched ROM has CRC32 02FB692C.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Fever.Sankyo.Koushiki.Pachinko.Simulation.EN.v0.9.bps\" \"Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan).ws\" \"Fever - Sankyo …"
+  }
+ ],
+ "produced_by": []
+}

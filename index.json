@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-01T20:18:13+00:00",
+  "generated_at": "2026-12-01T21:31:36+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 360,
+  "count": 361,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -4956,6 +4956,60 @@
         "release_notes": "**Engacho!** (えんがちょ! for ワンダースワン) is Nihon Application's (NAC) 1999 step puzzle for the original (monochrome) WonderSwan, with characters by UrumaDelvi, released only in Japan. You guide Sunzuki, a schoolboy, to the exit of each board within a step limit without touching the five \"dirty\" creatures. They don't chase you: each one reacts to your moves by a fixed rule (same direction as you, toward your right hand, opposite, toward your left hand, or not at all), so every stage is a little logic problem. Push them off the edge, trap them in dead ends, merge and split them. \"Engacho\" is what Japanese kids shout to ward off something dirty, like \"cooties\".\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* Every Japanese string: menus, the status bar and stage names, step limits, pause menus, options and the sound test, the save prompt, the VS COM messages, and the two-player BATTLE mode's text.\n* The House Rules: the 50 hint scrolls shown before each training stage, re-set horizontally in a proportional font (the original writes them vertically in kanji), and the five creature …"
       },
       "first_seen": "2026-11-02"
+    },
+    {
+      "id": "3b1e174f33581e20",
+      "game": "Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan",
+      "variant": "Fever.Sankyo.Koushiki.Pachinko.Simulation.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "8922DD0B",
+      "target_crc32": "02FB692C",
+      "source_rom": {
+        "crc32": "8922DD0B",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan).ws"
+      },
+      "target_rom": {
+        "crc32": "02FB692C",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Fever.Sankyo.Koushiki.Pachinko.Simulation.EN.v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/FeverSankyo_0.9/Fever.Sankyo.Koushiki.Pachinko.Simulation.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/FeverSankyo_0.9/Fever.Sankyo.Koushiki.Pachinko.Simulation.EN.v0.9.bps",
+      "size": 285047,
+      "sha256": "3b1e174f33581e20ecc26bced3a2883c9b965caf07f4f25f31b619f4303f69b5",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "FE6E7DA7",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "FeverSankyo_0.9",
+        "release_name": "[Release] Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (WonderSwan) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FeverSankyo_0.9",
+        "published_at": "2026-12-01T21:29:37Z",
+        "prerelease": false,
+        "asset_name": "Fever.Sankyo.Koushiki.Pachinko.Simulation.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/FeverSankyo_0.9/Fever.Sankyo.Koushiki.Pachinko.Simulation.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:819309636:2026-12-01T21:28:55Z:285047",
+        "release_notes": "**Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan** is a 1999 pachinko simulator for the WonderSwan, released only in Japan, with SANKYO's official CR Fever Zeus SX and CR Fever Casino RX machines. It has four modes: a **Strategy Mode** where you change the jackpot odds and the nails, a **Payout Forecast** that predicts up to 13 hours of play, a **Beginner's Mode** that explains how pachinko works (how to play, parlor trouble Q&A, trivia and a glossary), and a **Hall Simulation** where you visit pachinko parlors, buy items and collect the scattered parts of the mascot Drum-kun.\n\nThis patch translates all the text of the game. The game has no font: every word on screen is a picture, and the text pictures were redrawn in English.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan).ws* (2 MB, CRC32 8922DD0B) with Floating IPS, beat or ROM Patcher JS. The size does not change; the patched ROM has CRC32 02FB692C.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Fever.Sankyo.Koushiki.Pachinko.Simulation.EN.v0.9.bps\" \"Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan).ws\" \"Fever - Sankyo …"
+      },
+      "first_seen": "2026-12-01"
     },
     {
       "id": "866bdf748ccd7ec3",
