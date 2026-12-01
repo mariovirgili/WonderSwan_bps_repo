@@ -6346,6 +6346,34 @@
     }
    ]
   },
+  "5636141F": {
+   "crc32": "5636141F",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1a9fb8ea799a61b7",
+     "game": "Digimon Adventure: Anode Tamer",
+     "variant": "Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6E9DD148",
+     "target_crc32": "5636141F",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "1a9fb8ea799a61b7cd3c11372095e1f915964e8e6fa78fa2000f4f4cb62ccf2b",
+     "size": 145662,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonAnodeTamer_0.9",
+     "notes": "Digimon Adventure: Anode Tamer is a Bandai strategy RPG (the twin version of Cathode Tamer) for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws* (2 MB, CRC32 6E9DD148) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Anode.Tamer.EN.v0.9.bps`, patched ROM CRC32 A1862B6B.\n* ALL CAPS: `Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 5636141F.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode Tamer (EN v0.9).ws\"\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode …"
+    }
+   ]
+  },
   "56E2C069": {
    "crc32": "56E2C069",
    "size": 2097152,
@@ -7957,6 +7985,58 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_PT-BR_0.1",
      "notes": "**Saint Seiya: Ougon Densetsu Hen Perfect Edition** is a 2003 WonderSwan Color game by Bandai, a remake of the 1987 Famicom game, released only in Japan. This is a **Brazilian Portuguese** version of the English translation v0.9.6, made at the request of a Brazilian player. It uses the names of the Brazilian dub, *Os Cavaleiros do Zodíaco*: Cavaleiros, Armaduras, Atena, Grande Mestre, Mestre Ancião, Máscara da Morte, Aioria, Miro, Afrodite, Meteoro de Pégaso, Cólera do Dragão, Pó de Diamante...\n\n**v0.1.2 is a test version for review:** it has not been checked by a native speaker yet.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the .bps patches to *Saint Seiya - Ougon Densetsu Hen - Perfect Edition (Japan).wsc* (2 MB, CRC32 6E8A792D) with Floating IPS, beat or ROM Patcher JS. Keep the .wsc extension.\n\n* Normal: `Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.1.2).bps`, result CRC32 6BD12B48.\n* ALL CAPS: `Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.1.2, ALL CAPS).bps`, result CRC32 892B0306.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.1.2).bps\" \"Saint Seiya - Ougon Densetsu Hen - …"
+    }
+   ],
+   "produced_by": []
+  },
+  "6E9DD148": {
+   "crc32": "6E9DD148",
+   "size": 2097152,
+   "md5": "ba249ee5c5ccb1512e0fb6af200a361a",
+   "sha1": "9db54826c2887dea07aac774bd15e092596e37af",
+   "names": [
+    "Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws"
+   ],
+   "patches": [
+    {
+     "id": "4731d92b92519986",
+     "game": "Digimon Adventure: Anode Tamer",
+     "variant": "Digimon.Adventure.Anode.Tamer.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6E9DD148",
+     "target_crc32": "A1862B6B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.bps",
+     "sha256": "4731d92b925199869138cfea59ed0eb8d570c977c9bbbc291164c2b2eabd2765",
+     "size": 148506,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonAnodeTamer_0.9",
+     "notes": "Digimon Adventure: Anode Tamer is a Bandai strategy RPG (the twin version of Cathode Tamer) for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws* (2 MB, CRC32 6E9DD148) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Anode.Tamer.EN.v0.9.bps`, patched ROM CRC32 A1862B6B.\n* ALL CAPS: `Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 5636141F.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode Tamer (EN v0.9).ws\"\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode …"
+    },
+    {
+     "id": "1a9fb8ea799a61b7",
+     "game": "Digimon Adventure: Anode Tamer",
+     "variant": "Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6E9DD148",
+     "target_crc32": "5636141F",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "1a9fb8ea799a61b7cd3c11372095e1f915964e8e6fa78fa2000f4f4cb62ccf2b",
+     "size": 145662,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonAnodeTamer_0.9",
+     "notes": "Digimon Adventure: Anode Tamer is a Bandai strategy RPG (the twin version of Cathode Tamer) for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws* (2 MB, CRC32 6E9DD148) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Anode.Tamer.EN.v0.9.bps`, patched ROM CRC32 A1862B6B.\n* ALL CAPS: `Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 5636141F.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode Tamer (EN v0.9).ws\"\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode …"
     }
    ],
    "produced_by": []
@@ -11417,6 +11497,34 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/grand-battle-v1.2",
      "notes": "**From TV Animation One Piece: Grand Battle Swan Colosseum** is Bandai and Dimps' 2002 fighting game for the WonderSwan Color, released only in Japan. It covers the story up to the Alabasta saga: Twin Capes, Whisky Peak, Little Garden, Drum Island, then Alabasta. In Event Battle each of the 13 fighters takes on seven opponents across seven stages, with a short exchange before every fight. Most of them replay a moment from the series, and a few are \"what if\" match-ups that never happened in canon. Along the way there's a Kung-fu Dugong bonus round, a final showdown with Crocodile in the underground temple, and 60 wanted posters to collect, each with its own effect.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call and played the build before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* All the game's text: every Event Battle scene, all 13 endings, the battle call-outs, the wanted posters and their effects, and the Luffy vs Crocodile finale.\n* Graphics: the title menu, banners, buttons, settings, the Continue screen, the poster screen, the character name tags on select and VS screens, stage names, …"
+    }
+   ]
+  },
+  "A1862B6B": {
+   "crc32": "A1862B6B",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4731d92b92519986",
+     "game": "Digimon Adventure: Anode Tamer",
+     "variant": "Digimon.Adventure.Anode.Tamer.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6E9DD148",
+     "target_crc32": "A1862B6B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.bps",
+     "sha256": "4731d92b925199869138cfea59ed0eb8d570c977c9bbbc291164c2b2eabd2765",
+     "size": 148506,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonAnodeTamer_0.9",
+     "notes": "Digimon Adventure: Anode Tamer is a Bandai strategy RPG (the twin version of Cathode Tamer) for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws* (2 MB, CRC32 6E9DD148) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Anode.Tamer.EN.v0.9.bps`, patched ROM CRC32 A1862B6B.\n* ALL CAPS: `Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 5636141F.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode Tamer (EN v0.9).ws\"\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode …"
     }
    ]
   },
@@ -17823,6 +17931,7 @@
   "b7f9c3d80b83178ba192297ea755d066": "0C9CB12C",
   "b814e71eb1d079466a9535566d605280": "324622C9",
   "b9020cfae65fe791bd52723cbff31707": "F75CE82C",
+  "ba249ee5c5ccb1512e0fb6af200a361a": "6E9DD148",
   "bb1cf0d7237d7ae2c8aac562fc62906d": "ECBB46DE",
   "bb9f130931b2b7d1f646f44d1667ad63": "7F3A14C0",
   "bce82b55b44a7d9b8eeb06cdcc884968": "86B56511",
@@ -17952,6 +18061,7 @@
   "99d5bdde193685a1d09ea73bb79a54b4da82625d": "3FF5791F",
   "99d9d7f951ae589059f34e76aea7489ae4cd79f1": "B18CDC0D",
   "9b4786adca7b83fe66a9d4b9fd4ffaf32abe7656": "1F10CA75",
+  "9db54826c2887dea07aac774bd15e092596e37af": "6E9DD148",
   "9ef89b6fe68c5a06d34344e8c783ec24114ad959": "3B4C60C6",
   "9fdf3f5821f2a4488139525fe49e87b23de4571f": "9E0854E2",
   "a1e24771dbc388af98781e894fc064fadd83517b": "DCAAFE90",

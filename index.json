@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-01T13:25:11+00:00",
+  "generated_at": "2026-12-01T13:57:55+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 351,
+  "count": 353,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -3660,6 +3660,114 @@
         "release_notes": "**Dicing Knight.** (賽目騎士遊戯) is an action roguelike by Platine Dispositif. It began as a winner of the WonderWitch programming contest and was released on cartridge in Japan in 2002 for the WonderSwan Color. You guide a hungry knight through randomly built dungeon floors, rolling dice to attack and watching your food.\n\nNearly all of the game is already in English: the menus, the item names and the messages. What is Japanese is four captions drawn as pictures. This patch puts those into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The intro caption:** \"This is the story of a hungry knight and an endless dream.\"\n* **The party-join message** when Princess R'lyeh gets up and looks at you. The original parodies a famous RPG recruitment line, and the English follows that formula: \"She looks at you as if she wants to join you!\"\n* **The bonus-dungeon ending caption** (\"Good work! (lol)\").\n* **The lockout screen** a black-and-white WonderSwan shows: \"This is only for WonderSwan Color or SwanCrystal!\"\n* **One fix to the game's own English:** DEFFENCE UP is now DEFENSE UP.\n* **File …"
       },
       "first_seen": "2026-11-12"
+    },
+    {
+      "id": "1a9fb8ea799a61b7",
+      "game": "Digimon Adventure: Anode Tamer",
+      "variant": "Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "6E9DD148",
+      "target_crc32": "5636141F",
+      "source_rom": {
+        "crc32": "6E9DD148",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws"
+      },
+      "target_rom": {
+        "crc32": "5636141F",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps",
+      "size": 145662,
+      "sha256": "1a9fb8ea799a61b7cd3c11372095e1f915964e8e6fa78fa2000f4f4cb62ccf2b",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "F3FE7226",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "DigimonAnodeTamer_0.9",
+        "release_name": "[Release] Digimon Adventure: Anode Tamer (WonderSwan) - English v0.9 (normal and ALL CAPS)",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonAnodeTamer_0.9",
+        "published_at": "2026-12-01T13:56:21Z",
+        "prerelease": false,
+        "asset_name": "Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:817648880:2026-12-01T13:55:47Z:145662",
+        "release_notes": "Digimon Adventure: Anode Tamer is a Bandai strategy RPG (the twin version of Cathode Tamer) for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws* (2 MB, CRC32 6E9DD148) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Anode.Tamer.EN.v0.9.bps`, patched ROM CRC32 A1862B6B.\n* ALL CAPS: `Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 5636141F.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode Tamer (EN v0.9).ws\"\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode …"
+      },
+      "first_seen": "2026-12-01"
+    },
+    {
+      "id": "4731d92b92519986",
+      "game": "Digimon Adventure: Anode Tamer",
+      "variant": "Digimon.Adventure.Anode.Tamer.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "6E9DD148",
+      "target_crc32": "A1862B6B",
+      "source_rom": {
+        "crc32": "6E9DD148",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws"
+      },
+      "target_rom": {
+        "crc32": "A1862B6B",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Digimon.Adventure.Anode.Tamer.EN.v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.bps",
+      "size": 148506,
+      "sha256": "4731d92b925199869138cfea59ed0eb8d570c977c9bbbc291164c2b2eabd2765",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "CD859BD8",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "DigimonAnodeTamer_0.9",
+        "release_name": "[Release] Digimon Adventure: Anode Tamer (WonderSwan) - English v0.9 (normal and ALL CAPS)",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonAnodeTamer_0.9",
+        "published_at": "2026-12-01T13:56:21Z",
+        "prerelease": false,
+        "asset_name": "Digimon.Adventure.Anode.Tamer.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:817648752:2026-12-01T13:55:47Z:148506",
+        "release_notes": "Digimon Adventure: Anode Tamer is a Bandai strategy RPG (the twin version of Cathode Tamer) for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws* (2 MB, CRC32 6E9DD148) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Anode.Tamer.EN.v0.9.bps`, patched ROM CRC32 A1862B6B.\n* ALL CAPS: `Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 5636141F.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode Tamer (EN v0.9).ws\"\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode …"
+      },
+      "first_seen": "2026-12-01"
     },
     {
       "id": "9bbe9acd4b6097f8",
