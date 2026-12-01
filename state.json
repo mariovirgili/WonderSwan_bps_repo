@@ -1030,6 +1030,45 @@
   "asset:PokemonGoDB/wonderswan-english-patches:815812258:2026-12-01T04:44:18Z:242607": {
    "entries": []
   },
+  "asset:PokemonGoDB/wonderswan-english-patches:818039455:2026-12-01T15:34:59Z:573392": {
+   "entries": [
+    "0d20a46eee1db390190db8aba990838879c36b9f981e601c6440016df47bc2bb"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:818039457:2026-12-01T15:34:59Z:577367": {
+   "entries": [
+    "7d0f2890cf0a5f663f86303b4352e37a29f43eb494132bd6385be460f8f6bec0"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:818039618:2026-12-01T15:35:03Z:662777": {
+   "entries": [
+    "dafb9587dd6059fa74137c84b3bf10027706a9ccd9d43212ce75b04e9c39781f"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:818039619:2026-12-01T15:35:03Z:658802": {
+   "entries": [
+    "9f18a399ef471c5a6c61b939354481054a4b3e17e54556f32a9328c2836cf98e"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:818039803:2026-12-01T15:35:06Z:792176": {
+   "entries": [
+    "3c458d25a13d673d64c32102c831fabf721ce2c7bab73a53a544db528d001854"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:818039807:2026-12-01T15:35:06Z:796151": {
+   "entries": [
+    "6b2e13e82fce9dc8e1852db1d821de484c0a46c5b2e593a7d0c4aeba886a0f8f"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:818075066:2026-12-01T15:43:58Z:217379": {
+   "entries": []
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:818075152:2026-12-01T15:44:00Z:182467": {
+   "entries": []
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:818075220:2026-12-01T15:44:01Z:208854": {
+   "entries": []
+  },
   "asset:mariovirgili/WonderSwanColor-AI_Translation:598779217:2026-09-29T17:21:38Z:176856": {
    "entries": [
     "7052719ae50c224335854e0bbefb3d52c4e9e30686ad86e8126504014a44281f"
@@ -1863,17 +1902,6 @@
   "asset:mariovirgili/WonderSwanColor-AI_Translation:814394504:2026-11-30T20:49:57Z:158401": {
    "entries": []
   },
-  "asset:mariovirgili/WonderSwanColor-AI_Translation:814687971:2026-11-30T22:18:45Z:80861": {
-   "entries": [
-    "fb5fbd0b58823679b4b951a52fd273c245c8a5af7a7f1be3c83ae2242176354b"
-   ]
-  },
-  "asset:mariovirgili/WonderSwanColor-AI_Translation:814688102:2026-11-30T22:18:45Z:67487": {
-   "entries": []
-  },
-  "asset:mariovirgili/WonderSwanColor-AI_Translation:814688130:2026-11-30T22:18:46Z:87454": {
-   "entries": []
-  },
   "asset:mariovirgili/WonderSwanColor-AI_Translation:814877971:2026-11-30T23:18:23Z:948602": {
    "entries": [
     "36f2962bb4a0b87c5759460a310762887a7f1cf13bfabd18b07ae79d8997dba1"
@@ -1930,6 +1958,17 @@
    ]
   },
   "asset:mariovirgili/WonderSwanColor-AI_Translation:817649003:2026-12-01T13:55:49Z:143313": {
+   "entries": []
+  },
+  "asset:mariovirgili/WonderSwanColor-AI_Translation:818864373:2026-12-01T19:20:55Z:80883": {
+   "entries": [
+    "0f0d8b4e2d0509a154024b682de2b6844e5b08711489beab52c832d494b21fd4"
+   ]
+  },
+  "asset:mariovirgili/WonderSwanColor-AI_Translation:818864445:2026-12-01T19:20:55Z:67895": {
+   "entries": []
+  },
+  "asset:mariovirgili/WonderSwanColor-AI_Translation:818864468:2026-12-01T19:20:55Z:88332": {
    "entries": []
   },
   "blob:Gand46/BlueWingBlitz-Wonderswan-English-Translation-AI_GPT:1ba4d77bf8f71be12be042beec307d9d1103b015:patch/Blue_Wing_Blitz_EN_Phase50_v5.0.0-test.1.bps": {
