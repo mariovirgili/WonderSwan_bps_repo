@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "deb2c37baea996386b2af10bdd0ca3b1"
+ },
+ "crc32": "AB59DE2E",
+ "size": 2097152,
+ "md5": "deb2c37baea996386b2af10bdd0ca3b1",
+ "sha1": "ecea24db6e65254ab4d6e312de0eb951c7df716f",
+ "names": [
+  "Digital Monster - Ver. WonderSwan (Japan) (Rev 1).ws"
+ ],
+ "patches": [
+  {
+   "id": "2af01ad0f2fb5cab",
+   "game": "Digital Monster Ver. WonderSwan",
+   "variant": "Digital.Monster.Ver.WonderSwan.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "AB59DE2E",
+   "target_crc32": "B0470F4E",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigitalMonsterWS_0.9/Digital.Monster.Ver.WonderSwan.EN.v0.9.bps",
+   "sha256": "2af01ad0f2fb5cabcfe76d924fa9effe956dd84f2b9352345a4d889009763398",
+   "size": 39410,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigitalMonsterWS_0.9",
+   "notes": "**Digital Monster Ver. WonderSwan** is Bandai's 1999 virtual pet game for the WonderSwan, released only in Japan. It brings the original Digimon pets to the WonderSwan: raise up to five Digimon, train them, feed them, battle the computer or friends, and unlock the Digimon of Ver. 1 to Ver. 4 and Pendulum 1.0.\n\nMost menus of the original game are already in English. This patch translates the rest: the names of all **82 Digimon** (English dub names), the **shop items** and their descriptions, the shop and item messages, the data erase prompts and the **name entry** screen (with a Latin letter grid).\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Digital Monster - Ver. WonderSwan (Japan) (Rev 1).ws* (2 MB, CRC32 AB59DE2E) with Floating IPS, beat or ROM Patcher JS. The size does not change; the patched ROM has CRC32 B0470F4E.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digital.Monster.Ver.WonderSwan.EN.v0.9.bps\" \"Digital Monster - Ver. WonderSwan (Japan) (Rev 1).ws\" \"Digital Monster - Ver. WonderSwan (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
+  }
+ ],
+ "produced_by": []
+}

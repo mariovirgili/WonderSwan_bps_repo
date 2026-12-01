@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-01T19:37:04+00:00",
+  "generated_at": "2026-12-01T20:18:13+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 359,
+  "count": 360,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -4469,6 +4469,60 @@
         "release_notes": "**Digimon Tamers: Digimon Medley** is Bandai's 2001 Digimon game for the WonderSwan Color, released only in Japan. Impmon has kidnapped Calumon, and Takato, Rika or Henry chase him with their partner through the stories of Digimon Adventure and Digimon Adventure 02, episode by episode, teaming up with the kids of those series. Battles are short minigames.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and it doesn't belong there.\n\n**How it was made**\n\n* **Claude** found the game's text formats in the ROM, extracted every Japanese text (3,483 entries) and translated it directly from the Japanese of the WonderSwan Color game, keeping the same meaning and tone.\n* **ChatGPT** reviewed it line by line against the Japanese (meaning, tone, names, English) and proposed 30 changes; **Claude** checked every suggestion again against the Japanese and the game and applied 23 of them.\n* For v0.9.2, **ChatGPT** reviewed the whole script again against the Japanese, in 25 blocks; **Claude** checked each suggestion and updated 126 dialogue texts.\n* **Claude** also did all the ROM hacking (text engine, font, text insertion, graphics) and the emulator tests; /u/Gio-74 did only a final check.\n\n**Tools**\n\n* Claude (Anthropic): …"
       },
       "first_seen": "2026-11-09"
+    },
+    {
+      "id": "2af01ad0f2fb5cab",
+      "game": "Digital Monster Ver. WonderSwan",
+      "variant": "Digital.Monster.Ver.WonderSwan.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "AB59DE2E",
+      "target_crc32": "B0470F4E",
+      "source_rom": {
+        "crc32": "AB59DE2E",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Digital Monster - Ver. WonderSwan (Japan) (Rev 1).ws"
+      },
+      "target_rom": {
+        "crc32": "B0470F4E",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Digital.Monster.Ver.WonderSwan.EN.v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/DigitalMonsterWS_0.9/Digital.Monster.Ver.WonderSwan.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigitalMonsterWS_0.9/Digital.Monster.Ver.WonderSwan.EN.v0.9.bps",
+      "size": 39410,
+      "sha256": "2af01ad0f2fb5cabcfe76d924fa9effe956dd84f2b9352345a4d889009763398",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "22AE1C82",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "DigitalMonsterWS_0.9",
+        "release_name": "[Release] Digital Monster Ver. WonderSwan (WonderSwan) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigitalMonsterWS_0.9",
+        "published_at": "2026-12-01T20:16:04Z",
+        "prerelease": false,
+        "asset_name": "Digital.Monster.Ver.WonderSwan.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/DigitalMonsterWS_0.9/Digital.Monster.Ver.WonderSwan.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:819052122:2026-12-01T20:15:32Z:39410",
+        "release_notes": "**Digital Monster Ver. WonderSwan** is Bandai's 1999 virtual pet game for the WonderSwan, released only in Japan. It brings the original Digimon pets to the WonderSwan: raise up to five Digimon, train them, feed them, battle the computer or friends, and unlock the Digimon of Ver. 1 to Ver. 4 and Pendulum 1.0.\n\nMost menus of the original game are already in English. This patch translates the rest: the names of all **82 Digimon** (English dub names), the **shop items** and their descriptions, the shop and item messages, the data erase prompts and the **name entry** screen (with a Latin letter grid).\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Digital Monster - Ver. WonderSwan (Japan) (Rev 1).ws* (2 MB, CRC32 AB59DE2E) with Floating IPS, beat or ROM Patcher JS. The size does not change; the patched ROM has CRC32 B0470F4E.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digital.Monster.Ver.WonderSwan.EN.v0.9.bps\" \"Digital Monster - Ver. WonderSwan (Japan) (Rev 1).ws\" \"Digital Monster - Ver. WonderSwan (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
+      },
+      "first_seen": "2026-12-01"
     },
     {
       "id": "9125e54795d6f2ab",

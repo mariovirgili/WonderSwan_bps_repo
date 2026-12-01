@@ -4,12 +4,12 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| WonderSwan | 219 | 60 (+5 ⚠️ another dump) |
+| WonderSwan | 219 | 61 (+5 ⚠️ another dump) |
 | WonderSwan Color | 229 | 68 (+1 ⚠️ another dump) |
 
 Last change to the patch catalog: 2026-12-01.
 
-## Titles with translation patches (134)
+## Titles with translation patches (135)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -37,6 +37,7 @@ Last change to the patch catalog: 2026-12-01.
 | ✅ | Digimon Tamers - Brave Tamer (Japan) (Rev 1) | WonderSwan Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Digimon-tamers_v0.9) |
 | ✅ | Digimon Tamers - Digimon Medley (Japan) (Rev 1) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonMedley_0.9.2) |
 | ✅ | Digital Monster - D-Project (Japan) (Rev 2) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/D-Project_v0.9) |
+| ✅ | Digital Monster - Ver. WonderSwan (Japan) (Rev 1) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigitalMonsterWS_0.9) |
 | ✅ | Digital Monster Card Game - Ver. WonderSwan Color (Japan) (Rev 2) | WonderSwan Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/v0.9) |
 | ✅ | Digital Partner (Japan) | WonderSwan | **English**: [PokemonGoDB v1.8](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/digital-partner-v1.8) |
 | ✅ | Dokodemo Hamster (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-v1.0) |
@@ -200,7 +201,7 @@ Last change to the patch catalog: 2026-12-01.
 |  | Digimon Adventure 02 - Tag Tamers (Japan) | `56CE1BC5` | — |
 |  | Digimon Adventure 02 - Tag Tamers (Japan) (Rev 1) | `6EDEDAF8` | — |
 |  | Digimon Adventure Campaign (Japan) (Limited Version) | `7E03E8DA` | — |
-|  | Digital Monster - Ver. WonderSwan (Japan) (Rev 1) | `AB59DE2E` | — |
+| ✅ | **Digital Monster - Ver. WonderSwan (Japan) (Rev 1)** | `AB59DE2E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigitalMonsterWS_0.9) |
 | ✅ | **Digital Partner (Japan)** | `B5E675AE` | **English**: [PokemonGoDB v1.8](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/digital-partner-v1.8) |
 |  | Disc Upper (World) (WonderWitch) | `3FFF34BA` | — |
 | ✅ | **Dokodemo Hamster (Japan)** | `89E7D950` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-v1.0) |
