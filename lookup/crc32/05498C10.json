@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "05498C10"
+ },
+ "crc32": "05498C10",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "9ea6e1cdb8622d7e",
+   "game": "Digimon Adventure: Cathode Tamer",
+   "variant": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.1",
+   "version": "0.9.1",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "42AD238B",
+   "target_crc32": "05498C10",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps",
+   "sha256": "9ea6e1cdb8622d7e8d80f7b4bcf74f3e2a06f3522d8093b06a66cf6a1748f5d7",
+   "size": 148565,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonCathodeTamer_0.9",
+   "notes": "Digimon Adventure: Cathode Tamer is a Bandai strategy RPG for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Cathode Tamer (Japan).ws* (2 MB, CRC32 42AD238B) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps`, patched ROM CRC32 05498C10.\n* ALL CAPS: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps`, patched ROM CRC32 F0B1CFDF.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.1).ws\"\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.1 ALL …"
+  }
+ ]
+}

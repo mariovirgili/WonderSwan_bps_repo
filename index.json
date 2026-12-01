@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-01T12:37:50+00:00",
+  "generated_at": "2026-12-01T13:25:11+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -3662,10 +3662,10 @@
       "first_seen": "2026-11-12"
     },
     {
-      "id": "f11555c97a2e9cef",
+      "id": "9bbe9acd4b6097f8",
       "game": "Digimon Adventure: Cathode Tamer",
-      "variant": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.ALL.CAPS",
-      "version": "0.9",
+      "variant": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS",
+      "version": "0.9.1",
       "language": "en",
       "platform": "wonderswan",
       "latest": true,
@@ -3675,7 +3675,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "42AD238B",
-      "target_crc32": "F42AD63D",
+      "target_crc32": "F0B1CFDF",
       "source_rom": {
         "crc32": "42AD238B",
         "size": 2097152,
@@ -3683,19 +3683,19 @@
         "name": "Digimon Adventure - Cathode Tamer (Japan).ws"
       },
       "target_rom": {
-        "crc32": "F42AD63D",
+        "crc32": "F0B1CFDF",
         "size": 2097152,
         "crc32_from": "bps"
       },
-      "file_name": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.ALL.CAPS.bps",
-      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.ALL.CAPS.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.ALL.CAPS.bps",
-      "size": 143369,
-      "sha256": "f11555c97a2e9cefc83866cb2a24cdf4da75b5a1f00d909ed92973b0e66ae9a3",
+      "file_name": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps",
+      "size": 145721,
+      "sha256": "9bbe9acd4b6097f8d57e1680d51e06390260539ca0a1af2b3d460319bc2431c5",
       "patch_crc32": "2144DF1C",
       "source_size": 2097152,
       "target_size": 2097152,
-      "patch_crc32_footer": "F837AFF4",
+      "patch_crc32_footer": "2D39CEA4",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -3703,23 +3703,23 @@
         "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
         "kind": "release_asset",
         "release_tag": "DigimonCathodeTamer_0.9",
-        "release_name": "[Release] Digimon Adventure: Cathode Tamer (WonderSwan) - English v0.9 (normal and ALL CAPS)",
+        "release_name": "[Release] Digimon Adventure: Cathode Tamer (WonderSwan) - English v0.9.1 (normal and ALL CAPS)",
         "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonCathodeTamer_0.9",
         "published_at": "2026-12-01T12:35:37Z",
         "prerelease": false,
-        "asset_name": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.ALL.CAPS.bps",
-        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.ALL.CAPS.bps",
+        "asset_name": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:817357120:2026-12-01T12:34:53Z:143369",
-        "release_notes": "Digimon Adventure: Cathode Tamer is a Bandai strategy RPG for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Cathode Tamer (Japan).ws* (2 MB, CRC32 42AD238B) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.bps`, patched ROM CRC32 9C2C46DA.\n* ALL CAPS: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 F42AD63D.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9).ws\"\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.ALL.CAPS.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9 ALL CAPS).ws\"\n\nYou must …"
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:817531267:2026-12-01T13:23:25Z:145721",
+        "release_notes": "Digimon Adventure: Cathode Tamer is a Bandai strategy RPG for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Cathode Tamer (Japan).ws* (2 MB, CRC32 42AD238B) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps`, patched ROM CRC32 05498C10.\n* ALL CAPS: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps`, patched ROM CRC32 F0B1CFDF.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.1).ws\"\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.1 ALL …"
       },
       "first_seen": "2026-12-01"
     },
     {
-      "id": "99db00524068230c",
+      "id": "9ea6e1cdb8622d7e",
       "game": "Digimon Adventure: Cathode Tamer",
-      "variant": "Digimon.Adventure.Cathode.Tamer.EN.v0.9",
-      "version": "0.9",
+      "variant": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.1",
+      "version": "0.9.1",
       "language": "en",
       "platform": "wonderswan",
       "latest": true,
@@ -3729,7 +3729,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "42AD238B",
-      "target_crc32": "9C2C46DA",
+      "target_crc32": "05498C10",
       "source_rom": {
         "crc32": "42AD238B",
         "size": 2097152,
@@ -3737,19 +3737,19 @@
         "name": "Digimon Adventure - Cathode Tamer (Japan).ws"
       },
       "target_rom": {
-        "crc32": "9C2C46DA",
+        "crc32": "05498C10",
         "size": 2097152,
         "crc32_from": "bps"
       },
-      "file_name": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.bps",
-      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.bps",
-      "size": 146210,
-      "sha256": "99db00524068230cc3f544b40e24f2f32f2590b14427d64c0d98c8edf22d3d14",
+      "file_name": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps",
+      "size": 148565,
+      "sha256": "9ea6e1cdb8622d7e8d80f7b4bcf74f3e2a06f3522d8093b06a66cf6a1748f5d7",
       "patch_crc32": "2144DF1C",
       "source_size": 2097152,
       "target_size": 2097152,
-      "patch_crc32_footer": "5EF870A9",
+      "patch_crc32_footer": "9B03FF93",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -3757,15 +3757,15 @@
         "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
         "kind": "release_asset",
         "release_tag": "DigimonCathodeTamer_0.9",
-        "release_name": "[Release] Digimon Adventure: Cathode Tamer (WonderSwan) - English v0.9 (normal and ALL CAPS)",
+        "release_name": "[Release] Digimon Adventure: Cathode Tamer (WonderSwan) - English v0.9.1 (normal and ALL CAPS)",
         "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonCathodeTamer_0.9",
         "published_at": "2026-12-01T12:35:37Z",
         "prerelease": false,
-        "asset_name": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.bps",
-        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.bps",
+        "asset_name": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:817357040:2026-12-01T12:34:52Z:146210",
-        "release_notes": "Digimon Adventure: Cathode Tamer is a Bandai strategy RPG for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Cathode Tamer (Japan).ws* (2 MB, CRC32 42AD238B) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.bps`, patched ROM CRC32 9C2C46DA.\n* ALL CAPS: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 F42AD63D.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9).ws\"\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.ALL.CAPS.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9 ALL CAPS).ws\"\n\nYou must …"
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:817531223:2026-12-01T13:23:24Z:148565",
+        "release_notes": "Digimon Adventure: Cathode Tamer is a Bandai strategy RPG for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Cathode Tamer (Japan).ws* (2 MB, CRC32 42AD238B) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps`, patched ROM CRC32 05498C10.\n* ALL CAPS: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps`, patched ROM CRC32 F0B1CFDF.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.1).ws\"\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.1 ALL …"
       },
       "first_seen": "2026-12-01"
     },
