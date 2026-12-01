@@ -5055,24 +5055,24 @@
    ],
    "patches": [
     {
-     "id": "0f0d8b4e2d0509a1",
+     "id": "ef4d042050394736",
      "game": "Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Game Boy Color)",
-     "variant": "Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.3",
-     "version": "0.9.3",
+     "variant": "Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.4",
+     "version": "0.9.4",
      "language": "en",
      "platform": "wonderswan",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "459A126B",
-     "target_crc32": "FBA49D26",
+     "target_crc32": "9E69EA0B",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/BistroRecipeGBC_0.9/Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.3.bps",
-     "sha256": "0f0d8b4e2d0509a154024b682de2b6844e5b08711489beab52c832d494b21fd4",
-     "size": 80883,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/BistroRecipeGBC_0.9/Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.4.bps",
+     "sha256": "ef4d0420503947361eeaf7b48e4bf507006681be1a41bf942ccbe48be4157a1e",
+     "size": 81165,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipeGBC_0.9",
-     "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. Young Zen and his little sister Karin set out to find their father Tsukiji, a Bistra who vanished in a tournament set up by Don Cook and his Bishokker Corps. Cook dishes, turn them into fighting Foodons with Recipe Cards, battle rival Bistras, learn their recipes and free the four continents on the way to Bistgarm. It is the first Game Boy Color game in this repository.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 459A126B) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 FBA49D26. Keep the .gbc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. Young Zen and his little sister Karin set out to find their father Tsukiji, a Bistra who vanished in a tournament set up by Don Cook and his Bishokker Corps. Cook dishes, turn them into fighting Foodons with Recipe Cards, battle rival Bistras, learn their recipes and free the four continents on the way to Bistgarm. It is the first Game Boy Color game in this repository.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 459A126B) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 9E69EA0B. Keep the .gbc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ],
    "produced_by": []
@@ -11378,6 +11378,34 @@
     }
    ],
    "produced_by": []
+  },
+  "9E69EA0B": {
+   "crc32": "9E69EA0B",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ef4d042050394736",
+     "game": "Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Game Boy Color)",
+     "variant": "Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.4",
+     "version": "0.9.4",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "459A126B",
+     "target_crc32": "9E69EA0B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/BistroRecipeGBC_0.9/Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.4.bps",
+     "sha256": "ef4d0420503947361eeaf7b48e4bf507006681be1a41bf942ccbe48be4157a1e",
+     "size": 81165,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipeGBC_0.9",
+     "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. Young Zen and his little sister Karin set out to find their father Tsukiji, a Bistra who vanished in a tournament set up by Don Cook and his Bishokker Corps. Cook dishes, turn them into fighting Foodons with Recipe Cards, battle rival Bistras, learn their recipes and free the four continents on the way to Bistgarm. It is the first Game Boy Color game in this repository.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 459A126B) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 9E69EA0B. Keep the .gbc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
   },
   "9F35D00F": {
    "crc32": "9F35D00F",
@@ -17869,34 +17897,6 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipe_0.9",
      "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Wonder Battle Hen** is Banpresto's 1999 WonderSwan game based on the anime known in English as **Fighting Foodons**, released only in Japan. Chase, son of the great Bistro Chef Jack, travels with his little sister Kayla to the Foodon Battle Tournament of the mysterious King Gorgeous Gorge. Chefs cook dishes, turn them into living fighting Foodons with Blank Meal Tickets and battle them: the game mixes town exploration, shopping for ingredients, cooking and Foodon battles.\n\nThe translation comes in two versions with the same English text: **normal** (upper and lower case) and **ALL CAPS**. Each also comes with the **Fighting Foodons names**: the English dub's names for the Foodons that appear in the anime, where they fit the game's name field. All are made from the same Japanese ROM; pick the one you prefer.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Images**\n\n**How to patch**\n\nApply one of the patches to *Kakutou Ryouri Densetsu Bistro Recipe - Wonder Battle Hen (Japan).ws* (1 MB, CRC32 4D103236) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB; keep the .ws extension.\n\n* Normal: `Bistro.Recipe.EN.v1.0.bps`, CRC32 B93750A3.\n* ALL CAPS: …"
-    }
-   ]
-  },
-  "FBA49D26": {
-   "crc32": "FBA49D26",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "0f0d8b4e2d0509a1",
-     "game": "Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Game Boy Color)",
-     "variant": "Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.3",
-     "version": "0.9.3",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "459A126B",
-     "target_crc32": "FBA49D26",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/BistroRecipeGBC_0.9/Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.3.bps",
-     "sha256": "0f0d8b4e2d0509a154024b682de2b6844e5b08711489beab52c832d494b21fd4",
-     "size": 80883,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipeGBC_0.9",
-     "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. Young Zen and his little sister Karin set out to find their father Tsukiji, a Bistra who vanished in a tournament set up by Don Cook and his Bishokker Corps. Cook dishes, turn them into fighting Foodons with Recipe Cards, battle rival Bistras, learn their recipes and free the four continents on the way to Bistgarm. It is the first Game Boy Color game in this repository.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 459A126B) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 FBA49D26. Keep the .gbc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ]
   },

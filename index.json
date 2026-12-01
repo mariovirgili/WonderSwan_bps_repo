@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-01T19:24:00+00:00",
+  "generated_at": "2026-12-01T19:37:04+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -8673,10 +8673,10 @@
       "first_seen": "2026-11-14"
     },
     {
-      "id": "0f0d8b4e2d0509a1",
+      "id": "ef4d042050394736",
       "game": "Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Game Boy Color)",
-      "variant": "Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.3",
-      "version": "0.9.3",
+      "variant": "Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.4",
+      "version": "0.9.4",
       "language": "en",
       "platform": "wonderswan",
       "latest": true,
@@ -8686,7 +8686,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "459A126B",
-      "target_crc32": "FBA49D26",
+      "target_crc32": "9E69EA0B",
       "source_rom": {
         "crc32": "459A126B",
         "size": 1048576,
@@ -8694,19 +8694,19 @@
         "name": "Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible)"
       },
       "target_rom": {
-        "crc32": "FBA49D26",
+        "crc32": "9E69EA0B",
         "size": 2097152,
         "crc32_from": "bps"
       },
-      "file_name": "Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.3.bps",
-      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/BistroRecipeGBC_0.9/Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.3.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/BistroRecipeGBC_0.9/Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.3.bps",
-      "size": 80883,
-      "sha256": "0f0d8b4e2d0509a154024b682de2b6844e5b08711489beab52c832d494b21fd4",
+      "file_name": "Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.4.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/BistroRecipeGBC_0.9/Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.4.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/BistroRecipeGBC_0.9/Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.4.bps",
+      "size": 81165,
+      "sha256": "ef4d0420503947361eeaf7b48e4bf507006681be1a41bf942ccbe48be4157a1e",
       "patch_crc32": "2144DF1C",
       "source_size": 1048576,
       "target_size": 2097152,
-      "patch_crc32_footer": "CFD38FBE",
+      "patch_crc32_footer": "7AF815E7",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -8714,15 +8714,15 @@
         "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
         "kind": "release_asset",
         "release_tag": "BistroRecipeGBC_0.9",
-        "release_name": "[GBC Release] Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Game Boy Color) - English v0.9.3",
+        "release_name": "[GBC Release] Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Game Boy Color) - English v0.9.4",
         "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipeGBC_0.9",
         "published_at": "2026-11-18T00:05:12Z",
         "prerelease": false,
-        "asset_name": "Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.3.bps",
-        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/BistroRecipeGBC_0.9/Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.3.bps",
+        "asset_name": "Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.4.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/BistroRecipeGBC_0.9/Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.4.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:818864373:2026-12-01T19:20:55Z:80883",
-        "release_notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. Young Zen and his little sister Karin set out to find their father Tsukiji, a Bistra who vanished in a tournament set up by Don Cook and his Bishokker Corps. Cook dishes, turn them into fighting Foodons with Recipe Cards, battle rival Bistras, learn their recipes and free the four continents on the way to Bistgarm. It is the first Game Boy Color game in this repository.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 459A126B) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 FBA49D26. Keep the .gbc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:818915121:2026-12-01T19:35:01Z:81165",
+        "release_notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. Young Zen and his little sister Karin set out to find their father Tsukiji, a Bistra who vanished in a tournament set up by Don Cook and his Bishokker Corps. Cook dishes, turn them into fighting Foodons with Recipe Cards, battle rival Bistras, learn their recipes and free the four continents on the way to Bistgarm. It is the first Game Boy Color game in this repository.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 459A126B) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 9E69EA0B. Keep the .gbc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
       },
       "first_seen": "2026-12-01"
     },
