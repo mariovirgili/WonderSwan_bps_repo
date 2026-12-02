@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "24A4E1A6"
+ },
+ "crc32": "24A4E1A6",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "58828ea9d87c8a64",
+   "game": "Taikyoku Igo: Heisei Kiin",
+   "variant": "taikyoku-igo-heisei-kiin-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9597F37F",
+   "target_crc32": "24A4E1A6",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/taikyoku-igo-heisei-kiin-v1.0/taikyoku-igo-heisei-kiin-en-1.0.bps",
+   "sha256": "58828ea9d87c8a645609d98d1aacb42579d48b8d54ecf45bc1af7f35c36dee9e",
+   "size": 83089,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/taikyoku-igo-heisei-kiin-v1.0",
+   "notes": "**Taikyoku Igo: Heisei Kiin** (対局囲碁 平成棋院, \"Match Go: Heisei Kiin\") is a Go game for the monochrome WonderSwan from 1999. The title screen reads \"(C) KenChen / SUCCESS MGI-Ver2, LICENSED BY BANDAI\", and the thinking engine is credited to Dr. Ken Chen. You play Go against the computer on a 9x9 or 13x13 board, with a choice of colour, four levels, komi and handicap, and you can ask for a hint, an estimate of the territory, or take a move back. The game also has a 2-player mode over the link cable and a Go course (BASICS) of an introduction and eight chapters that teaches the rules page by page, with diagrams. It was released only in Japan. This patch translates the whole game and redraws every picture that carries lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The whole Go course:** the introduction (7 pages) and the eight chapters (103 pages), retyped in English by a new variable-width text renderer that I wrote for the cartridge. The English has the same 103 chapter pages as the Japanese, but the page breaks fall in different places: chapters 1, 2 and 6 have the same page …"
+  }
+ ]
+}

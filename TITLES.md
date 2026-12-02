@@ -5,11 +5,11 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | WonderSwan | 219 | 63 (+6 ⚠️ another dump) |
-| WonderSwan Color | 229 | 68 (+1 ⚠️ another dump) |
+| WonderSwan Color | 229 | 69 (+1 ⚠️ another dump) |
 
 Last change to the patch catalog: 2026-12-02.
 
-## Titles with translation patches (138)
+## Titles with translation patches (139)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -61,6 +61,7 @@ Last change to the patch catalog: 2026-12-02.
 | ✅ | Ganso Jajamaru-kun (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/jajamaru-v1.0) |
 | ✅ | Gensou Maden Saiyuuki Retribution - Hi no Ataru Basho de (Japan) (Rev 2) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GensouMaden_0.9) |
 | ⚠️ | Glocal Hexcite (Japan) | WonderSwan | ⚠️ for another dump of this title (ROM CRC32 `8FCD6D2C`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/glocal-hexcite-v1.0) |
+| ✅ | Golden Axe (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GoldenAxe_0.9) |
 | ⚠️ | Gomoku Narabe & Reversi - Touryuumon (Japan) | WonderSwan | ⚠️ for another dump of this title (ROM CRC32 `6CD1411E`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gomoku-reversi-v1.0) |
 | ✅ | Goraku Ou Tango! (Japan) (Rev 2) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/goraku-ou-tango-v1.0) |
 | ✅ | Guilty Gear Petit (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Petit_0.9) |
@@ -454,7 +455,7 @@ Last change to the patch catalog: 2026-12-02.
 |  | Gansaku Shuu Watch (World) (Ja) (WonderWitch) | `C9C7BA79` | — |
 |  | Gekitou! Crash Gear Turbo - Gear Champion League (Japan) | `8A8B827C` | — |
 | ✅ | **Gensou Maden Saiyuuki Retribution - Hi no Ataru Basho de (Japan) (Rev 2)** | `446E2581` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GensouMaden_0.9) |
-|  | Golden Axe (Japan) | `BC944A98` | — |
+| ✅ | **Golden Axe (Japan)** | `BC944A98` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GoldenAxe_0.9) |
 |  | GPS TOOL for WonderSwan (World) (Ja) (WonderWitch) | `982F57F7` | — |
 |  | Gransta Chronicle (Japan) | `AF24F95C` | — |
 | ✅ | **Guilty Gear Petit (Japan)** | `9750BC2A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Petit_0.9) |
@@ -610,7 +611,7 @@ Last change to the patch catalog: 2026-12-02.
 |  | Yuuki Paint (World) (v1.01) (WonderWitch) (WWGP2001) | `B560F389` | — |
 |  | Yuuki Paint (World) (v1.20) (WonderWitch) | `21FA994C` | — |
 
-## Other ROM versions with patches (7)
+## Other ROM versions with patches (8)
 
 Patches made for a ROM that is not in the lists above (another dump, revision or a modified ROM).
 
@@ -623,3 +624,4 @@ Patches made for a ROM that is not in the lists above (another dump, revision or
 | Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Game Boy Color) | `459A126B` | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipeGBC_0.9) |
 | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen (Game Boy Color) | `4FBEC464` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
 | Memories Off Pure (Neo Geo Pocket Color) | `7F919DDE` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MemoriesOffPure_0.9) |
+| Taikyoku Igo: Heisei Kiin | `9597F37F` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/taikyoku-igo-heisei-kiin-v1.0) |

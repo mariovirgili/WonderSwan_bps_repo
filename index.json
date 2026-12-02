@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-02T18:51:11+00:00",
+  "generated_at": "2026-12-02T20:10:48+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 370,
+  "count": 373,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -7413,6 +7413,114 @@
         "release_notes": "Test site, nothing to see here...."
       },
       "first_seen": "2026-11-02"
+    },
+    {
+      "id": "4dfc362a3238e772",
+      "game": "Golden Axe",
+      "variant": "Golden.Axe.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "BC944A98",
+      "target_crc32": "8775D675",
+      "source_rom": {
+        "crc32": "BC944A98",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Golden Axe (Japan).wsc"
+      },
+      "target_rom": {
+        "crc32": "8775D675",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "Golden.Axe.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/GoldenAxe_0.9/Golden.Axe.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/GoldenAxe_0.9/Golden.Axe.EN.v0.9.ALL.CAPS.bps",
+      "size": 74443,
+      "sha256": "4dfc362a3238e7729e3b27d488ebcb89d52de9b7728e12f7ea928b9f730eb1d1",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 4194304,
+      "patch_crc32_footer": "F4E17723",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "GoldenAxe_0.9",
+        "release_name": "[Release] Golden Axe (WonderSwan Color) - English v0.9 (normal and ALL CAPS)",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GoldenAxe_0.9",
+        "published_at": "2026-12-02T20:08:39Z",
+        "prerelease": false,
+        "asset_name": "Golden.Axe.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/GoldenAxe_0.9/Golden.Axe.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:823879516:2026-12-02T20:08:21Z:74443",
+        "release_notes": "Golden Axe is Sega's 2002 WonderSwan Color version of the 1989 arcade hack-and-slash game, released only in Japan. Ax Battler, Tyris Flare and Gilius Thunderhead set out to defeat Death Adder, who has taken the King and the Princess of Firewood and stolen the Golden Axe.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Golden Axe (Japan).wsc* (4 MB, CRC32 BC944A98) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Golden.Axe.EN.v0.9.bps`, patched ROM CRC32 234D0BA2.\n* ALL CAPS: `Golden.Axe.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 8775D675.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Golden.Axe.EN.v0.9.bps\" \"Golden Axe (Japan).wsc\" \"Golden Axe (EN v0.9).wsc\"\n\n    flips --apply \"Golden.Axe.EN.v0.9.ALL.CAPS.bps\" \"Golden Axe (Japan).wsc\" \"Golden Axe (EN v0.9 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
+      "id": "570c98b967c4e34c",
+      "game": "Golden Axe",
+      "variant": "Golden.Axe.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "BC944A98",
+      "target_crc32": "234D0BA2",
+      "source_rom": {
+        "crc32": "BC944A98",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Golden Axe (Japan).wsc"
+      },
+      "target_rom": {
+        "crc32": "234D0BA2",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "Golden.Axe.EN.v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/GoldenAxe_0.9/Golden.Axe.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/GoldenAxe_0.9/Golden.Axe.EN.v0.9.bps",
+      "size": 75114,
+      "sha256": "570c98b967c4e34c15343cd962ce94b045e19e15c8132f6e118990dbd3a117d2",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 4194304,
+      "patch_crc32_footer": "B537E115",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "GoldenAxe_0.9",
+        "release_name": "[Release] Golden Axe (WonderSwan Color) - English v0.9 (normal and ALL CAPS)",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GoldenAxe_0.9",
+        "published_at": "2026-12-02T20:08:39Z",
+        "prerelease": false,
+        "asset_name": "Golden.Axe.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/GoldenAxe_0.9/Golden.Axe.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:823879577:2026-12-02T20:08:21Z:75114",
+        "release_notes": "Golden Axe is Sega's 2002 WonderSwan Color version of the 1989 arcade hack-and-slash game, released only in Japan. Ax Battler, Tyris Flare and Gilius Thunderhead set out to defeat Death Adder, who has taken the King and the Princess of Firewood and stolen the Golden Axe.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Golden Axe (Japan).wsc* (4 MB, CRC32 BC944A98) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Golden.Axe.EN.v0.9.bps`, patched ROM CRC32 234D0BA2.\n* ALL CAPS: `Golden.Axe.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 8775D675.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Golden.Axe.EN.v0.9.bps\" \"Golden Axe (Japan).wsc\" \"Golden Axe (EN v0.9).wsc\"\n\n    flips --apply \"Golden.Axe.EN.v0.9.ALL.CAPS.bps\" \"Golden Axe (Japan).wsc\" \"Golden Axe (EN v0.9 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "573290295993f1cf",
@@ -18703,6 +18811,59 @@
         "archive_member": null,
         "key": "asset:PokemonGoDB/wonderswan-english-patches:820672041:2026-12-02T04:54:35Z:653005",
         "release_notes": "**Super Robot Taisen Compact for WonderSwan Color** (スーパーロボット大戦コンパクト for WonderSwan Color) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2001), the colour remake of the first Super Robot Taisen Compact. It is a crossover of mecha anime: Mazinger Z and Great Mazinger, Getter Robo, Brave Raideen, Daimos, Daitarn 3, Dancouga, several Gundam series (the One Year War, Zeta, ZZ, Char's Counterattack, F91, Wing Endless Waltz), Aura Battler Dunbine and Heavy Metal L-Gaim. You move units on a map, fight with battle animations and spoken quotes, and between stages use the intermission menus to upgrade units and pick the next map. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the opening text crawl, the story dialogue, the battle quotes and attack quotes, every menu, list and status page, the title menu, the stage names and Next Map briefings, the HUD marks, the endings and the staff roll. The game's text catalog holds 15,400 text units that the game can show, and the …"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
+      "id": "58828ea9d87c8a64",
+      "game": "Taikyoku Igo: Heisei Kiin",
+      "variant": "taikyoku-igo-heisei-kiin-en-1.0",
+      "version": "1.0",
+      "language": "en",
+      "platform": "wonderswan",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "9597F37F",
+      "target_crc32": "24A4E1A6",
+      "source_rom": {
+        "crc32": "9597F37F",
+        "size": 524288,
+        "crc32_from": "bps"
+      },
+      "target_rom": {
+        "crc32": "24A4E1A6",
+        "size": 524288,
+        "crc32_from": "bps"
+      },
+      "file_name": "taikyoku-igo-heisei-kiin-en-1.0.bps",
+      "path": "patches/PokemonGoDB/wonderswan-english-patches/taikyoku-igo-heisei-kiin-v1.0/taikyoku-igo-heisei-kiin-en-1.0.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/taikyoku-igo-heisei-kiin-v1.0/taikyoku-igo-heisei-kiin-en-1.0.bps",
+      "size": 83089,
+      "sha256": "58828ea9d87c8a645609d98d1aacb42579d48b8d54ecf45bc1af7f35c36dee9e",
+      "patch_crc32": "2144DF1C",
+      "source_size": 524288,
+      "target_size": 524288,
+      "patch_crc32_footer": "66BCCDD1",
+      "patch_checksum_ok": true,
+      "bps_metadata": "Star Hearts: Hoshi to Daichi no Shisha - English translation",
+      "origin": {
+        "source": "PokemonGoDB/wonderswan-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/wonderswan-english-patches",
+        "kind": "release_asset",
+        "release_tag": "taikyoku-igo-heisei-kiin-v1.0",
+        "release_name": "[Release] Taikyoku Igo: Heisei Kiin (WonderSwan) - AI English translation patch v1.0",
+        "release_url": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/taikyoku-igo-heisei-kiin-v1.0",
+        "published_at": "2026-12-02T19:17:05Z",
+        "prerelease": false,
+        "asset_name": "taikyoku-igo-heisei-kiin-en-1.0.bps",
+        "download_url": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/download/taikyoku-igo-heisei-kiin-v1.0/taikyoku-igo-heisei-kiin-en-1.0.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/wonderswan-english-patches:823683576:2026-12-02T19:17:04Z:83089",
+        "release_notes": "**Taikyoku Igo: Heisei Kiin** (対局囲碁 平成棋院, \"Match Go: Heisei Kiin\") is a Go game for the monochrome WonderSwan from 1999. The title screen reads \"(C) KenChen / SUCCESS MGI-Ver2, LICENSED BY BANDAI\", and the thinking engine is credited to Dr. Ken Chen. You play Go against the computer on a 9x9 or 13x13 board, with a choice of colour, four levels, komi and handicap, and you can ask for a hint, an estimate of the territory, or take a move back. The game also has a 2-player mode over the link cable and a Go course (BASICS) of an introduction and eight chapters that teaches the rules page by page, with diagrams. It was released only in Japan. This patch translates the whole game and redraws every picture that carries lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The whole Go course:** the introduction (7 pages) and the eight chapters (103 pages), retyped in English by a new variable-width text renderer that I wrote for the cartridge. The English has the same 103 chapter pages as the Japanese, but the page breaks fall in different places: chapters 1, 2 and 6 have the same page …"
       },
       "first_seen": "2026-12-02"
     },

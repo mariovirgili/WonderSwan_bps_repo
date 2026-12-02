@@ -2793,6 +2793,34 @@
     }
    ]
   },
+  "234D0BA2": {
+   "crc32": "234D0BA2",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "570c98b967c4e34c",
+     "game": "Golden Axe",
+     "variant": "Golden.Axe.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC944A98",
+     "target_crc32": "234D0BA2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/GoldenAxe_0.9/Golden.Axe.EN.v0.9.bps",
+     "sha256": "570c98b967c4e34c15343cd962ce94b045e19e15c8132f6e118990dbd3a117d2",
+     "size": 75114,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GoldenAxe_0.9",
+     "notes": "Golden Axe is Sega's 2002 WonderSwan Color version of the 1989 arcade hack-and-slash game, released only in Japan. Ax Battler, Tyris Flare and Gilius Thunderhead set out to defeat Death Adder, who has taken the King and the Princess of Firewood and stolen the Golden Axe.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Golden Axe (Japan).wsc* (4 MB, CRC32 BC944A98) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Golden.Axe.EN.v0.9.bps`, patched ROM CRC32 234D0BA2.\n* ALL CAPS: `Golden.Axe.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 8775D675.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Golden.Axe.EN.v0.9.bps\" \"Golden Axe (Japan).wsc\" \"Golden Axe (EN v0.9).wsc\"\n\n    flips --apply \"Golden.Axe.EN.v0.9.ALL.CAPS.bps\" \"Golden Axe (Japan).wsc\" \"Golden Axe (EN v0.9 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
+    }
+   ]
+  },
   "2460B45A": {
    "crc32": "2460B45A",
    "size": 8388608,
@@ -2905,6 +2933,34 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonCathodeTamer_0.9",
      "notes": "Digimon Adventure: Cathode Tamer is a Bandai strategy RPG for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Cathode Tamer (Japan).ws* (2 MB, CRC32 42AD238B) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.bps`, patched ROM CRC32 61230CC9.\n* ALL CAPS: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.ALL.CAPS.bps`, patched ROM CRC32 2467004D.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.2).ws\"\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.ALL.CAPS.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.2 ALL …"
+    }
+   ]
+  },
+  "24A4E1A6": {
+   "crc32": "24A4E1A6",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "58828ea9d87c8a64",
+     "game": "Taikyoku Igo: Heisei Kiin",
+     "variant": "taikyoku-igo-heisei-kiin-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9597F37F",
+     "target_crc32": "24A4E1A6",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/taikyoku-igo-heisei-kiin-v1.0/taikyoku-igo-heisei-kiin-en-1.0.bps",
+     "sha256": "58828ea9d87c8a645609d98d1aacb42579d48b8d54ecf45bc1af7f35c36dee9e",
+     "size": 83089,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/taikyoku-igo-heisei-kiin-v1.0",
+     "notes": "**Taikyoku Igo: Heisei Kiin** (対局囲碁 平成棋院, \"Match Go: Heisei Kiin\") is a Go game for the monochrome WonderSwan from 1999. The title screen reads \"(C) KenChen / SUCCESS MGI-Ver2, LICENSED BY BANDAI\", and the thinking engine is credited to Dr. Ken Chen. You play Go against the computer on a 9x9 or 13x13 board, with a choice of colour, four levels, komi and handicap, and you can ask for a hint, an estimate of the territory, or take a move back. The game also has a 2-player mode over the link cable and a Go course (BASICS) of an introduction and eight chapters that teaches the rules page by page, with diagrams. It was released only in Japan. This patch translates the whole game and redraws every picture that carries lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The whole Go course:** the introduction (7 pages) and the eight chapters (103 pages), retyped in English by a new variable-width text renderer that I wrote for the cartridge. The English has the same 103 chapter pages as the Japanese, but the page breaks fall in different places: chapters 1, 2 and 6 have the same page …"
     }
    ]
   },
@@ -10100,6 +10156,34 @@
     }
    ]
   },
+  "8775D675": {
+   "crc32": "8775D675",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4dfc362a3238e772",
+     "game": "Golden Axe",
+     "variant": "Golden.Axe.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC944A98",
+     "target_crc32": "8775D675",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/GoldenAxe_0.9/Golden.Axe.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "4dfc362a3238e7729e3b27d488ebcb89d52de9b7728e12f7ea928b9f730eb1d1",
+     "size": 74443,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GoldenAxe_0.9",
+     "notes": "Golden Axe is Sega's 2002 WonderSwan Color version of the 1989 arcade hack-and-slash game, released only in Japan. Ax Battler, Tyris Flare and Gilius Thunderhead set out to defeat Death Adder, who has taken the King and the Princess of Firewood and stolen the Golden Axe.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Golden Axe (Japan).wsc* (4 MB, CRC32 BC944A98) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Golden.Axe.EN.v0.9.bps`, patched ROM CRC32 234D0BA2.\n* ALL CAPS: `Golden.Axe.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 8775D675.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Golden.Axe.EN.v0.9.bps\" \"Golden Axe (Japan).wsc\" \"Golden Axe (EN v0.9).wsc\"\n\n    flips --apply \"Golden.Axe.EN.v0.9.ALL.CAPS.bps\" \"Golden Axe (Japan).wsc\" \"Golden Axe (EN v0.9 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
+    }
+   ]
+  },
   "87D18020": {
    "crc32": "87D18020",
    "size": 4194304,
@@ -11117,6 +11201,34 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/hxh-michibikareshi-mono-v1.0",
      "notes": "**Hunter x Hunter: Michibikareshi Mono** (ハンター×ハンター 導かれし者, \"The Guided\") is a story and investigation adventure for the WonderSwan Color, based on Yoshihiro Togashi's Hunter x Hunter (Bandai, 2001). It follows the Yorknew City arc: you move over a city map where the time of day matters, choose who to talk to and what to ask from command menus, fight the Phantom Troupe in a command battle, bid in the Cyber Auction and unlock a password bonus corner with mini games. It was released only in Japan. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** all 2,172 messages (13,263 pages) the game can show: dialogue, the talk and map menus, the command battle's messages, item names and descriptions, the Cyber Auction, the password screens and the game's replies, the bonus corner with its mini games, save and load screens, the endings and the staff roll. Two dialogue blocks that the cartridge never displays were left as they are.\n* **Text drawn as pictures:** the title and its menu (New Game, Continue, …"
+    }
+   ],
+   "produced_by": []
+  },
+  "9597F37F": {
+   "crc32": "9597F37F",
+   "size": 524288,
+   "names": [],
+   "patches": [
+    {
+     "id": "58828ea9d87c8a64",
+     "game": "Taikyoku Igo: Heisei Kiin",
+     "variant": "taikyoku-igo-heisei-kiin-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9597F37F",
+     "target_crc32": "24A4E1A6",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/taikyoku-igo-heisei-kiin-v1.0/taikyoku-igo-heisei-kiin-en-1.0.bps",
+     "sha256": "58828ea9d87c8a645609d98d1aacb42579d48b8d54ecf45bc1af7f35c36dee9e",
+     "size": 83089,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/taikyoku-igo-heisei-kiin-v1.0",
+     "notes": "**Taikyoku Igo: Heisei Kiin** (対局囲碁 平成棋院, \"Match Go: Heisei Kiin\") is a Go game for the monochrome WonderSwan from 1999. The title screen reads \"(C) KenChen / SUCCESS MGI-Ver2, LICENSED BY BANDAI\", and the thinking engine is credited to Dr. Ken Chen. You play Go against the computer on a 9x9 or 13x13 board, with a choice of colour, four levels, komi and handicap, and you can ask for a hint, an estimate of the territory, or take a move back. The game also has a 2-player mode over the link cable and a Go course (BASICS) of an introduction and eight chapters that teaches the rules page by page, with diagrams. It was released only in Japan. This patch translates the whole game and redraws every picture that carries lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The whole Go course:** the introduction (7 pages) and the eight chapters (103 pages), retyped in English by a new variable-width text renderer that I wrote for the cartridge. The English has the same 103 chapter pages as the Japanese, but the page breaks fall in different places: chapters 1, 2 and 6 have the same page …"
     }
    ],
    "produced_by": []
@@ -13946,6 +14058,58 @@
      "notes": "**Digimon Tamers: Brave Tamer** is a 2001 Bandai RPG for the WonderSwan Color that never left Japan. You play as Ryo Akiyama, the \"legendary Tamer\" of the WonderSwan games. He wakes up with no memory in ENIAC's world, next to his partner Monodramon, while Millenniummon attacks the past through black crevasses. The story goes through the worlds of the Adventure, Adventure 02 and Tamers kids, with card slashes, plug-ins, P-Factors and the Radar Chart.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **only with AI** (Claude), **for personal use**. I'm sharing it as it is for anyone who wants to play it, but it must **never be uploaded to romhacking sites** (romhacking.net and similar). It isn't worthy of them: it isn't a real fan translation, and it doesn't belong there.\n\n**What's translated**\n\n* All the dialogue (about 3,000 messages): the story, every NPC, the tutorials, the shops, Jijimon's Lab, the Otamamon Inn and the Digimon quiz show, with a new variable-width font.\n* Battles: every battle message, including the Digimon and technique names inserted into them, the EXP and BIT results, and the command menus.\n* All 310 Digimon names, every technique, item, P-Factor and card name, and the 289 card descriptions.\n* Menus: title menu, field menu, and the Status, Plug-in, P-Factor and Radar Chart screens.\n* Name entry, with a new English keyboard.\n* Jijimon's name chain game, adapted to English names.\n* Graphics: the \"Brave Tamer\" subtitle …"
     }
    ]
+  },
+  "BC944A98": {
+   "crc32": "BC944A98",
+   "size": 4194304,
+   "md5": "55c9cc830000f0aaf721eac69d1703cc",
+   "sha1": "87661841ca63e99b04c0f6dc4ba3454c897e0c6d",
+   "names": [
+    "Golden Axe (Japan).wsc"
+   ],
+   "patches": [
+    {
+     "id": "570c98b967c4e34c",
+     "game": "Golden Axe",
+     "variant": "Golden.Axe.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC944A98",
+     "target_crc32": "234D0BA2",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/GoldenAxe_0.9/Golden.Axe.EN.v0.9.bps",
+     "sha256": "570c98b967c4e34c15343cd962ce94b045e19e15c8132f6e118990dbd3a117d2",
+     "size": 75114,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GoldenAxe_0.9",
+     "notes": "Golden Axe is Sega's 2002 WonderSwan Color version of the 1989 arcade hack-and-slash game, released only in Japan. Ax Battler, Tyris Flare and Gilius Thunderhead set out to defeat Death Adder, who has taken the King and the Princess of Firewood and stolen the Golden Axe.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Golden Axe (Japan).wsc* (4 MB, CRC32 BC944A98) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Golden.Axe.EN.v0.9.bps`, patched ROM CRC32 234D0BA2.\n* ALL CAPS: `Golden.Axe.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 8775D675.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Golden.Axe.EN.v0.9.bps\" \"Golden Axe (Japan).wsc\" \"Golden Axe (EN v0.9).wsc\"\n\n    flips --apply \"Golden.Axe.EN.v0.9.ALL.CAPS.bps\" \"Golden Axe (Japan).wsc\" \"Golden Axe (EN v0.9 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
+    },
+    {
+     "id": "4dfc362a3238e772",
+     "game": "Golden Axe",
+     "variant": "Golden.Axe.EN.v0.9.ALL.CAPS",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BC944A98",
+     "target_crc32": "8775D675",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/GoldenAxe_0.9/Golden.Axe.EN.v0.9.ALL.CAPS.bps",
+     "sha256": "4dfc362a3238e7729e3b27d488ebcb89d52de9b7728e12f7ea928b9f730eb1d1",
+     "size": 74443,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GoldenAxe_0.9",
+     "notes": "Golden Axe is Sega's 2002 WonderSwan Color version of the 1989 arcade hack-and-slash game, released only in Japan. Ax Battler, Tyris Flare and Gilius Thunderhead set out to defeat Death Adder, who has taken the King and the Princess of Firewood and stolen the Golden Axe.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Golden Axe (Japan).wsc* (4 MB, CRC32 BC944A98) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Golden.Axe.EN.v0.9.bps`, patched ROM CRC32 234D0BA2.\n* ALL CAPS: `Golden.Axe.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 8775D675.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Golden.Axe.EN.v0.9.bps\" \"Golden Axe (Japan).wsc\" \"Golden Axe (EN v0.9).wsc\"\n\n    flips --apply \"Golden.Axe.EN.v0.9.ALL.CAPS.bps\" \"Golden Axe (Japan).wsc\" \"Golden Axe (EN v0.9 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
+    }
+   ],
+   "produced_by": []
   },
   "BCA70F0E": {
    "crc32": "BCA70F0E",
@@ -18747,6 +18911,7 @@
   "50a6fd0e2a65487b5ea2672d2b93a862": "12F10B27",
   "5432d188664bc4e5dae0fc859580cda1": "56E2C069",
   "547501367ccf6262a70d0030e68cc75e": "427056C4",
+  "55c9cc830000f0aaf721eac69d1703cc": "BC944A98",
   "5883b9d0f63fe8daa9c1a2259c154466": "F1F4D41F",
   "5898c0dfee65ff9b47ce6ec1be2014d5": "15C4552E",
   "59c20a67961e60791360d8d29d937ef0": "16E0D929",
@@ -18911,6 +19076,7 @@
   "8542649963efe0976015759382c180b7c056be9a": "6E8A792D",
   "862e59fc9322b1177cfff86d405f288fa904788c": "62CB398B",
   "866c67737a4fbb5f09a0b13bbdb89397bcab1f55": "91117D1B",
+  "87661841ca63e99b04c0f6dc4ba3454c897e0c6d": "BC944A98",
   "897ceb34d685fcd501f0c15b9c9ec5dd6c6b88ab": "1A50FABF",
   "8f3f97be31f3bd0e6922ab7795aa6f04bc5cfe2a": "92FBF7FB",
   "92d4a6ff6f2b1152d8935025f38f910155e5d709": "80DE367D",

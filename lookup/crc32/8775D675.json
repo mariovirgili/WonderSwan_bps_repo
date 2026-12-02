@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "8775D675"
+ },
+ "crc32": "8775D675",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "4dfc362a3238e772",
+   "game": "Golden Axe",
+   "variant": "Golden.Axe.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BC944A98",
+   "target_crc32": "8775D675",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/GoldenAxe_0.9/Golden.Axe.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "4dfc362a3238e7729e3b27d488ebcb89d52de9b7728e12f7ea928b9f730eb1d1",
+   "size": 74443,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GoldenAxe_0.9",
+   "notes": "Golden Axe is Sega's 2002 WonderSwan Color version of the 1989 arcade hack-and-slash game, released only in Japan. Ax Battler, Tyris Flare and Gilius Thunderhead set out to defeat Death Adder, who has taken the King and the Princess of Firewood and stolen the Golden Axe.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Golden Axe (Japan).wsc* (4 MB, CRC32 BC944A98) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Golden.Axe.EN.v0.9.bps`, patched ROM CRC32 234D0BA2.\n* ALL CAPS: `Golden.Axe.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 8775D675.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Golden.Axe.EN.v0.9.bps\" \"Golden Axe (Japan).wsc\" \"Golden Axe (EN v0.9).wsc\"\n\n    flips --apply \"Golden.Axe.EN.v0.9.ALL.CAPS.bps\" \"Golden Axe (Japan).wsc\" \"Golden Axe (EN v0.9 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
+  }
+ ]
+}
