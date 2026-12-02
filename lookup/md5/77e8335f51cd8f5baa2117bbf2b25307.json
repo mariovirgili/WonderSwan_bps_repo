@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "77e8335f51cd8f5baa2117bbf2b25307"
+ },
+ "crc32": "2B61BB2B",
+ "size": 4194304,
+ "md5": "77e8335f51cd8f5baa2117bbf2b25307",
+ "sha1": "57338999b949589c36ce116a30f433e9618685e4",
+ "names": [
+  "Pocket no Naka no Doraemon (Japan) (WS Compatible).wsc",
+  "Pocket no Naka no Doraemon (Japan).wsc"
+ ],
+ "patches": [
+  {
+   "id": "02a2dc3d689599ea",
+   "game": "Pocket no Naka no Doraemon",
+   "variant": "Pocket.no.Naka.no.Doraemon.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "2B61BB2B",
+   "target_crc32": "24BA1B72",
+   "target_size": 8388608,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/PocketDoraemon_0.9/Pocket.no.Naka.no.Doraemon.EN.v0.9.bps",
+   "sha256": "02a2dc3d689599ead4d299718fb2c2e0e96b2a6d4ed3bd47921692288d075b72",
+   "size": 722521,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PocketDoraemon_0.9",
+   "notes": "Pocket no Naka no Doraemon (\"Doraemon in Your Pocket\") is a 2001 Epoch life-simulation game for the WonderSwan Color, released only in Japan. Doraemon comes out of the Anywhere Door into your room and leaves you a tiny Mini-Dora to look after. You talk with Doraemon every day, answer with the X1-X4 buttons, teach the Mini-Dora new words and send it shopping, fishing and on trips; its personality (Nobita type, Shizuka type, Gian type, Suneo type...) grows from the way you answer. Dorami also sends you mails.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Pocket no Naka no Doraemon (Japan).wsc* (4 MB, CRC32 2B61BB2B) with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB: the English text is stored in the new upper half. Keep the .wsc extension.\n\n* Normal: `Pocket.no.Naka.no.Doraemon.EN.v0.9.bps`, patched ROM CRC32 24BA1B72.\n* ALL CAPS: `Pocket.no.Naka.no.Doraemon.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 EE47B3F8.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  },
+  {
+   "id": "27b0ffdaedd4e868",
+   "game": "Pocket no Naka no Doraemon",
+   "variant": "Pocket.no.Naka.no.Doraemon.EN.v0.9.ALL.CAPS",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "2B61BB2B",
+   "target_crc32": "EE47B3F8",
+   "target_size": 8388608,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/PocketDoraemon_0.9/Pocket.no.Naka.no.Doraemon.EN.v0.9.ALL.CAPS.bps",
+   "sha256": "27b0ffdaedd4e8682a9b81f7a7d72b0d36ef4af8adc918a9ca9fabe80ada0d13",
+   "size": 722765,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PocketDoraemon_0.9",
+   "notes": "Pocket no Naka no Doraemon (\"Doraemon in Your Pocket\") is a 2001 Epoch life-simulation game for the WonderSwan Color, released only in Japan. Doraemon comes out of the Anywhere Door into your room and leaves you a tiny Mini-Dora to look after. You talk with Doraemon every day, answer with the X1-X4 buttons, teach the Mini-Dora new words and send it shopping, fishing and on trips; its personality (Nobita type, Shizuka type, Gian type, Suneo type...) grows from the way you answer. Dorami also sends you mails.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Pocket no Naka no Doraemon (Japan).wsc* (4 MB, CRC32 2B61BB2B) with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB: the English text is stored in the new upper half. Keep the .wsc extension.\n\n* Normal: `Pocket.no.Naka.no.Doraemon.EN.v0.9.bps`, patched ROM CRC32 24BA1B72.\n* ALL CAPS: `Pocket.no.Naka.no.Doraemon.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 EE47B3F8.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+  }
+ ],
+ "produced_by": []
+}

@@ -5,11 +5,11 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | WonderSwan | 219 | 63 (+6 ⚠️ another dump) |
-| WonderSwan Color | 229 | 69 (+1 ⚠️ another dump) |
+| WonderSwan Color | 229 | 70 (+1 ⚠️ another dump) |
 
 Last change to the patch catalog: 2026-12-02.
 
-## Titles with translation patches (139)
+## Titles with translation patches (140)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -109,6 +109,7 @@ Last change to the patch catalog: 2026-12-02.
 | ✅ | Naruto - Konoha Ninpouchou (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/naruto-konoha-ninpouchou-v1.0) |
 | ✅ | Neon Genesis Evangelion - Shito Ikusei (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Evangelion_ShitoIkusei_0.9.1) |
 | ✅ | Pocket Fighter (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/pocket-fighter-v1.0) |
+| ✅ | Pocket no Naka no Doraemon (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PocketDoraemon_0.9) |
 | ✅ | Puyo Puyo Tsuu (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PuyoPuyoTsuu_0.9) |
 | ✅ | Puzzle Bobble (Japan) | WonderSwan | **English**: [mariovirgili v0.9.5.16](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PuzzleBobble_0.9.5) |
 | ✅ | Raku Jongg (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/raku-jongg-v1.0) |
@@ -537,7 +538,7 @@ Last change to the patch catalog: 2026-12-02.
 |  | Pink Passer (World) (Ja) (v0.01) (Proto) (WonderWitch) | `588CB4E5` | — |
 |  | Pittari! (World) (Ja) (WonderWitch) | `85DAFAD7` | — |
 |  | Pladel 2 (World) (WonderWitch) | `9FDC9413` | — |
-|  | Pocket no Naka no Doraemon (Japan) (WS Compatible) | `2B61BB2B` | — |
+| ✅ | **Pocket no Naka no Doraemon (Japan) (WS Compatible)** | `2B61BB2B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PocketDoraemon_0.9) |
 |  | Poker (World) (Ja) (WonderWitch) | `727116FC` | — |
 |  | Project E-Force (World) (Proto) (WonderWitch) | `0900B618` | — |
 |  | Project E-Force (World) (Proto) (WonderWitch) | `7E86E88E` | — |

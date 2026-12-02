@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-02T22:43:49+00:00",
+  "generated_at": "2026-12-02T22:57:56+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 373,
+  "count": 375,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -12561,6 +12561,114 @@
         "release_notes": "**Pocket Fighter** is the WonderSwan version of Capcom's chibi fighting game (known in English as Super Gem Fighter Mini Mix), made for Bandai by Soft Machine and released only in Japan in April 2000 for the original (monochrome) WonderSwan. Twelve fighters from Street Fighter, Darkstalkers and Red Earth brawl, collect gems and level up their special moves; on top of the arcade-style story mode with an ending for every fighter, the WonderSwan version adds Point Battle, a 131-card collection with its own turn-based Card Battle mode and Card Gallery, link-cable play, and online features through Bandai's Mobile WonderGate phone adapter.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Story mode:** every opening, rival meeting and ending (36 scenes, 274 pages), and the conversations shown over the fight stages.\n* **Fights:** all 193 win quotes and the CONTINUE? hints.\n* **Cards:** the 131 card names (GET CARD and Point Battle), and every picture in Card Battle: the card plates and categories, the 77 move names, the comparison icons (INI / ATK / …"
       },
       "first_seen": "2026-11-02"
+    },
+    {
+      "id": "27b0ffdaedd4e868",
+      "game": "Pocket no Naka no Doraemon",
+      "variant": "Pocket.no.Naka.no.Doraemon.EN.v0.9.ALL.CAPS",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "2B61BB2B",
+      "target_crc32": "EE47B3F8",
+      "source_rom": {
+        "crc32": "2B61BB2B",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Pocket no Naka no Doraemon (Japan).wsc"
+      },
+      "target_rom": {
+        "crc32": "EE47B3F8",
+        "size": 8388608,
+        "crc32_from": "bps"
+      },
+      "file_name": "Pocket.no.Naka.no.Doraemon.EN.v0.9.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/PocketDoraemon_0.9/Pocket.no.Naka.no.Doraemon.EN.v0.9.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/PocketDoraemon_0.9/Pocket.no.Naka.no.Doraemon.EN.v0.9.ALL.CAPS.bps",
+      "size": 722765,
+      "sha256": "27b0ffdaedd4e8682a9b81f7a7d72b0d36ef4af8adc918a9ca9fabe80ada0d13",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 8388608,
+      "patch_crc32_footer": "16768B4E",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "PocketDoraemon_0.9",
+        "release_name": "[Release] Pocket no Naka no Doraemon (WonderSwan Color) - English v0.9 (normal and ALL CAPS)",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PocketDoraemon_0.9",
+        "published_at": "2026-12-02T22:56:22Z",
+        "prerelease": false,
+        "asset_name": "Pocket.no.Naka.no.Doraemon.EN.v0.9.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/PocketDoraemon_0.9/Pocket.no.Naka.no.Doraemon.EN.v0.9.ALL.CAPS.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:824483658:2026-12-02T22:55:54Z:722765",
+        "release_notes": "Pocket no Naka no Doraemon (\"Doraemon in Your Pocket\") is a 2001 Epoch life-simulation game for the WonderSwan Color, released only in Japan. Doraemon comes out of the Anywhere Door into your room and leaves you a tiny Mini-Dora to look after. You talk with Doraemon every day, answer with the X1-X4 buttons, teach the Mini-Dora new words and send it shopping, fishing and on trips; its personality (Nobita type, Shizuka type, Gian type, Suneo type...) grows from the way you answer. Dorami also sends you mails.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Pocket no Naka no Doraemon (Japan).wsc* (4 MB, CRC32 2B61BB2B) with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB: the English text is stored in the new upper half. Keep the .wsc extension.\n\n* Normal: `Pocket.no.Naka.no.Doraemon.EN.v0.9.bps`, patched ROM CRC32 24BA1B72.\n* ALL CAPS: `Pocket.no.Naka.no.Doraemon.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 EE47B3F8.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+      },
+      "first_seen": "2026-12-02"
+    },
+    {
+      "id": "02a2dc3d689599ea",
+      "game": "Pocket no Naka no Doraemon",
+      "variant": "Pocket.no.Naka.no.Doraemon.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "2B61BB2B",
+      "target_crc32": "24BA1B72",
+      "source_rom": {
+        "crc32": "2B61BB2B",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Pocket no Naka no Doraemon (Japan).wsc"
+      },
+      "target_rom": {
+        "crc32": "24BA1B72",
+        "size": 8388608,
+        "crc32_from": "bps"
+      },
+      "file_name": "Pocket.no.Naka.no.Doraemon.EN.v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/PocketDoraemon_0.9/Pocket.no.Naka.no.Doraemon.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/PocketDoraemon_0.9/Pocket.no.Naka.no.Doraemon.EN.v0.9.bps",
+      "size": 722521,
+      "sha256": "02a2dc3d689599ead4d299718fb2c2e0e96b2a6d4ed3bd47921692288d075b72",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 8388608,
+      "patch_crc32_footer": "04B98F77",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "PocketDoraemon_0.9",
+        "release_name": "[Release] Pocket no Naka no Doraemon (WonderSwan Color) - English v0.9 (normal and ALL CAPS)",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PocketDoraemon_0.9",
+        "published_at": "2026-12-02T22:56:22Z",
+        "prerelease": false,
+        "asset_name": "Pocket.no.Naka.no.Doraemon.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/PocketDoraemon_0.9/Pocket.no.Naka.no.Doraemon.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:824483531:2026-12-02T22:55:53Z:722521",
+        "release_notes": "Pocket no Naka no Doraemon (\"Doraemon in Your Pocket\") is a 2001 Epoch life-simulation game for the WonderSwan Color, released only in Japan. Doraemon comes out of the Anywhere Door into your room and leaves you a tiny Mini-Dora to look after. You talk with Doraemon every day, answer with the X1-X4 buttons, teach the Mini-Dora new words and send it shopping, fishing and on trips; its personality (Nobita type, Shizuka type, Gian type, Suneo type...) grows from the way you answer. Dorami also sends you mails.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Pocket no Naka no Doraemon (Japan).wsc* (4 MB, CRC32 2B61BB2B) with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB: the English text is stored in the new upper half. Keep the .wsc extension.\n\n* Normal: `Pocket.no.Naka.no.Doraemon.EN.v0.9.bps`, patched ROM CRC32 24BA1B72.\n* ALL CAPS: `Pocket.no.Naka.no.Doraemon.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 EE47B3F8.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+      },
+      "first_seen": "2026-12-02"
     },
     {
       "id": "135ee81f6570ea31",
