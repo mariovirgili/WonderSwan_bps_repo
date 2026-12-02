@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "07A3DD46"
+ },
+ "crc32": "07A3DD46",
+ "size": 2097152,
+ "md5": "0230c5ed802e72a9c6bb690e262a302b",
+ "sha1": "fc8b0b9b7efeac54812e7ae54153b7ae0cb9c12f",
+ "names": [
+  "Senkaiden - TV Animation Senkaiden Houshin Engi Yori (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "c50eef422271a45a",
+   "game": "Senkaiden: TV Animation Senkaiden Houshin Engi Yori",
+   "variant": "senkaiden-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "07A3DD46",
+   "target_crc32": "74BD9F9B",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/senkaiden-v1.0/senkaiden-en-1.0.bps",
+   "sha256": "c50eef422271a45ab70deeba99f7d8b5029908bfe7dc5ac2b42c9a01adddea21",
+   "size": 342061,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-v1.0",
+   "notes": "**Senkaiden: TV Animation Senkaiden Houshin Engi Yori** (仙界伝 TVアニメーション 仙界伝封神演義より, \"Senkaiden: from the TV animation Senkaiden Houshin Engi\") is a story RPG for the monochrome WonderSwan, published by Bandai in 1999 and 2000. It is a licensed tie-in to the TV anime of Ryu Fujisaki's manga *Houshin Engi* (*Hoshin Engi* in English), and the first of two Senkaiden games (the second, *Senkaiden Ni*, is already in this collection). You play Sosho, a Doshi of Mount Kongrong who has lost his memory, in an original story told alongside Taikobo's: you walk through field maps, towns and dungeons, talk to people, collect paope blueprints and stones, and fight turn-based battles. The menus keep two running counters, Virtue and Friend, and the game has link battles between two consoles. There is no name entry: the game picks the hero's name from the birth month stored in the console. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\nThe sequel, Senkaiden Ni, has its own release.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All …"
+  }
+ ],
+ "produced_by": []
+}

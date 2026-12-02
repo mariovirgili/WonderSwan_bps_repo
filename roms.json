@@ -269,34 +269,6 @@
     }
    ]
   },
-  "05498C10": {
-   "crc32": "05498C10",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "9ea6e1cdb8622d7e",
-     "game": "Digimon Adventure: Cathode Tamer",
-     "variant": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.1",
-     "version": "0.9.1",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "42AD238B",
-     "target_crc32": "05498C10",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps",
-     "sha256": "9ea6e1cdb8622d7e8d80f7b4bcf74f3e2a06f3522d8093b06a66cf6a1748f5d7",
-     "size": 148565,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonCathodeTamer_0.9",
-     "notes": "Digimon Adventure: Cathode Tamer is a Bandai strategy RPG for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Cathode Tamer (Japan).ws* (2 MB, CRC32 42AD238B) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps`, patched ROM CRC32 05498C10.\n* ALL CAPS: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps`, patched ROM CRC32 F0B1CFDF.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.1).ws\"\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.1 ALL …"
-    }
-   ]
-  },
   "067238D1": {
    "crc32": "067238D1",
    "size": 2097152,
@@ -402,6 +374,38 @@
      "notes": "This release contains two editions:\n\n* **4-colour edition v0.9** (normal and ALL CAPS): the translated game in the WonderSwan Color 4-colour mode.\n* **16-colour edition (beta, TEST v39, English v0.8)**: every Vision repainted in the 16-colour mode, 4 MB ROM.\n\nKlonoa's only WonderSwan adventure, *Kaze no Klonoa: Moonlight Museum* (Namco, 1999), was a black-and-white game. This patch turns it into a **WonderSwan Color game** and adds a **brand-new English translation**.\n\nThe translation was made **from scratch**, directly from the Japanese ROM. An English fan translation of this game already exists. This is an independent new translation that does not use or reuse any of that existing work.\n\nThe colorization, the translation and the ROM hacking were done entirely by Claude (Anthropic's AI); /u/Gio-74 only did the final check. It is an AI-only project made for personal use and shared here as is.\n\n### What's in it\n\n**Colorization (4 colours per palette, WonderSwan Color mode)**\n- Each of the 30 Visions has its own colour set. The palettes follow *Klonoa: Empire of Dreams* (GBA): Klonoa with a blue cap, white gloves and a navy body, pink hearts, a deeper blue sky.\n- Tiles that the original game draws with several palettes were matched across tile borders, so objects don't break into coloured blocks.\n- The HUD bar has one uniform background colour.\n- The namco logo at start-up is shown in red.\n- Menus, story scenes and the staff roll use one soft blue tint.\n\n**English …"
     }
    ]
+  },
+  "07A3DD46": {
+   "crc32": "07A3DD46",
+   "size": 2097152,
+   "md5": "0230c5ed802e72a9c6bb690e262a302b",
+   "sha1": "fc8b0b9b7efeac54812e7ae54153b7ae0cb9c12f",
+   "names": [
+    "Senkaiden - TV Animation Senkaiden Houshin Engi Yori (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "c50eef422271a45a",
+     "game": "Senkaiden: TV Animation Senkaiden Houshin Engi Yori",
+     "variant": "senkaiden-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "07A3DD46",
+     "target_crc32": "74BD9F9B",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/senkaiden-v1.0/senkaiden-en-1.0.bps",
+     "sha256": "c50eef422271a45ab70deeba99f7d8b5029908bfe7dc5ac2b42c9a01adddea21",
+     "size": 342061,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-v1.0",
+     "notes": "**Senkaiden: TV Animation Senkaiden Houshin Engi Yori** (仙界伝 TVアニメーション 仙界伝封神演義より, \"Senkaiden: from the TV animation Senkaiden Houshin Engi\") is a story RPG for the monochrome WonderSwan, published by Bandai in 1999 and 2000. It is a licensed tie-in to the TV anime of Ryu Fujisaki's manga *Houshin Engi* (*Hoshin Engi* in English), and the first of two Senkaiden games (the second, *Senkaiden Ni*, is already in this collection). You play Sosho, a Doshi of Mount Kongrong who has lost his memory, in an original story told alongside Taikobo's: you walk through field maps, towns and dungeons, talk to people, collect paope blueprints and stones, and fight turn-based battles. The menus keep two running counters, Virtue and Friend, and the game has link battles between two consoles. There is no name entry: the game picks the hero's name from the birth month stored in the console. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\nThe sequel, Senkaiden Ni, has its own release.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All …"
+    }
+   ],
+   "produced_by": []
   },
   "081D6182": {
    "crc32": "081D6182",
@@ -1772,6 +1776,34 @@
     }
    ]
   },
+  "15F7764C": {
+   "crc32": "15F7764C",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d8004058074faccd",
+     "game": "Super Robot Taisen Compact for WonderSwan Color",
+     "variant": "srw-compact-wsc-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "16E0D929",
+     "target_crc32": "15F7764C",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-wsc-v1.2/srw-compact-wsc-en-1.2.bps",
+     "sha256": "d8004058074faccd126c23b7eb544b3551c3c725ae1044b845fd63f1c2e00e81",
+     "size": 648859,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.2",
+     "notes": "**Super Robot Taisen Compact for WonderSwan Color** (スーパーロボット大戦コンパクト for WonderSwan Color) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2001), the colour remake of the first Super Robot Taisen Compact. It is a crossover of mecha anime: Mazinger Z and Great Mazinger, Getter Robo, Brave Raideen, Daimos, Daitarn 3, Dancouga, several Gundam series (the One Year War, Zeta, ZZ, Char's Counterattack, F91, Wing Endless Waltz), Aura Battler Dunbine and Heavy Metal L-Gaim. You move units on a map, fight with battle animations and spoken quotes, and between stages use the intermission menus to upgrade units and pick the next map. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the opening text crawl, the story dialogue, the battle quotes and attack quotes, every menu, list and status page, the title menu, the stage names and Next Map briefings, the HUD marks, the endings and the staff roll. The game's text catalog holds 15,400 text units that the game can show, and the …"
+    }
+   ]
+  },
   "16998248": {
    "crc32": "16998248",
    "size": 1048576,
@@ -1810,13 +1842,53 @@
    ],
    "patches": [
     {
+     "id": "d8004058074faccd",
+     "game": "Super Robot Taisen Compact for WonderSwan Color",
+     "variant": "srw-compact-wsc-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "16E0D929",
+     "target_crc32": "15F7764C",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-wsc-v1.2/srw-compact-wsc-en-1.2.bps",
+     "sha256": "d8004058074faccd126c23b7eb544b3551c3c725ae1044b845fd63f1c2e00e81",
+     "size": 648859,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.2",
+     "notes": "**Super Robot Taisen Compact for WonderSwan Color** (スーパーロボット大戦コンパクト for WonderSwan Color) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2001), the colour remake of the first Super Robot Taisen Compact. It is a crossover of mecha anime: Mazinger Z and Great Mazinger, Getter Robo, Brave Raideen, Daimos, Daitarn 3, Dancouga, several Gundam series (the One Year War, Zeta, ZZ, Char's Counterattack, F91, Wing Endless Waltz), Aura Battler Dunbine and Heavy Metal L-Gaim. You move units on a map, fight with battle animations and spoken quotes, and between stages use the intermission menus to upgrade units and pick the next map. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the opening text crawl, the story dialogue, the battle quotes and attack quotes, every menu, list and status page, the title menu, the stage names and Next Map briefings, the HUD marks, the endings and the staff roll. The game's text catalog holds 15,400 text units that the game can show, and the …"
+    },
+    {
+     "id": "3b04e48cbc983fd9",
+     "game": "Super Robot Taisen Compact for WonderSwan Color",
+     "variant": "srw-compact-wsc-en-debug-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "16E0D929",
+     "target_crc32": "436164BD",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-wsc-v1.2/srw-compact-wsc-en-debug-1.2.bps",
+     "sha256": "3b04e48cbc983fd9889e2461d95eddfdff0ccebc90306033c8db2d3f9bcd9a5a",
+     "size": 653005,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.2",
+     "notes": "**Super Robot Taisen Compact for WonderSwan Color** (スーパーロボット大戦コンパクト for WonderSwan Color) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2001), the colour remake of the first Super Robot Taisen Compact. It is a crossover of mecha anime: Mazinger Z and Great Mazinger, Getter Robo, Brave Raideen, Daimos, Daitarn 3, Dancouga, several Gundam series (the One Year War, Zeta, ZZ, Char's Counterattack, F91, Wing Endless Waltz), Aura Battler Dunbine and Heavy Metal L-Gaim. You move units on a map, fight with battle animations and spoken quotes, and between stages use the intermission menus to upgrade units and pick the next map. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the opening text crawl, the story dialogue, the battle quotes and attack quotes, every menu, list and status page, the title menu, the stage names and Next Map briefings, the HUD marks, the endings and the staff roll. The game's text catalog holds 15,400 text units that the game can show, and the …"
+    },
+    {
      "id": "a13e1826ab182197",
      "game": "Super Robot Taisen Compact for WonderSwan Color",
      "variant": "srw-compact-wsc-en-1.1",
      "version": "1.1",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "16E0D929",
@@ -1836,7 +1908,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "16E0D929",
@@ -1931,13 +2003,73 @@
    ],
    "patches": [
     {
+     "id": "9b10066ddb737c4a",
+     "game": "Super Robot Taisen Compact 3",
+     "variant": "srw-compact-3-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "188CA644",
+     "target_crc32": "AC6D6A70",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-3-v1.2/srw-compact-3-en-1.2.bps",
+     "sha256": "9b10066ddb737c4ad1958b1fd0c0f568e88411cc047aa730ce6abf5afd492cff",
+     "size": 682835,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.2",
+     "notes": "**Super Robot Taisen Compact 3** (スーパーロボット大戦コンパクト3) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2003). It is a crossover of mecha anime: the Mazinger series, Getter Robo, Combattler V, Mechander Robo, several Gundam series, Aura Battler Dunbine, The Vision of Escaflowne, Betterman and Acrobunch, plus an original side of enemies called the Shura. You move units on a map, fight with battle animations and spoken quotes, and between scenarios use the intermission menus to upgrade units and spend the Stage Bonus on your pilots. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story, the battle quotes, every menu, list and status page, the name-entry screen, the title menu, the 36 chapter cards, the HUD marks, the prologue scroll, the endings and the staff credits. The game's text catalog holds 17,188 text units and all of them are covered; the boot copyright page is romanized.\n* **Names and terms:** pilots, robots, attacks and terms follow official English and …"
+    },
+    {
+     "id": "125f61868fb54aec",
+     "game": "Super Robot Taisen Compact 3",
+     "variant": "srw-compact-3-en-debug-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "188CA644",
+     "target_crc32": "3C9E8169",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-3-v1.2/srw-compact-3-en-debug-1.2.bps",
+     "sha256": "125f61868fb54aec685802cdf531a1823ba545d47a64644cef696a787f921cf2",
+     "size": 687428,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.2",
+     "notes": "**Super Robot Taisen Compact 3** (スーパーロボット大戦コンパクト3) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2003). It is a crossover of mecha anime: the Mazinger series, Getter Robo, Combattler V, Mechander Robo, several Gundam series, Aura Battler Dunbine, The Vision of Escaflowne, Betterman and Acrobunch, plus an original side of enemies called the Shura. You move units on a map, fight with battle animations and spoken quotes, and between scenarios use the intermission menus to upgrade units and spend the Stage Bonus on your pilots. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story, the battle quotes, every menu, list and status page, the name-entry screen, the title menu, the 36 chapter cards, the HUD marks, the prologue scroll, the endings and the staff credits. The game's text catalog holds 17,188 text units and all of them are covered; the boot copyright page is romanized.\n* **Names and terms:** pilots, robots, attacks and terms follow official English and …"
+    },
+    {
+     "id": "dd93d22b70261872",
+     "game": "Super Robot Taisen Compact 3",
+     "variant": "srw-compact-3-en-longnames-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "188CA644",
+     "target_crc32": "C9BC2ADA",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-3-v1.2/srw-compact-3-en-longnames-1.2.bps",
+     "sha256": "dd93d22b70261872eaee50c711f369cd8004ab6c0cc9f892934f7cb4b3a94bb8",
+     "size": 682843,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.2",
+     "notes": "**Super Robot Taisen Compact 3** (スーパーロボット大戦コンパクト3) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2003). It is a crossover of mecha anime: the Mazinger series, Getter Robo, Combattler V, Mechander Robo, several Gundam series, Aura Battler Dunbine, The Vision of Escaflowne, Betterman and Acrobunch, plus an original side of enemies called the Shura. You move units on a map, fight with battle animations and spoken quotes, and between scenarios use the intermission menus to upgrade units and spend the Stage Bonus on your pilots. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story, the battle quotes, every menu, list and status page, the name-entry screen, the title menu, the 36 chapter cards, the HUD marks, the prologue scroll, the endings and the staff credits. The game's text catalog holds 17,188 text units and all of them are covered; the boot copyright page is romanized.\n* **Names and terms:** pilots, robots, attacks and terms follow official English and …"
+    },
+    {
      "id": "62f7cee2133bfe03",
      "game": "Super Robot Taisen Compact 3",
      "variant": "srw-compact-3-en-1.1",
      "version": "1.1",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "188CA644",
@@ -1957,7 +2089,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "188CA644",
@@ -1977,7 +2109,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "188CA644",
@@ -2747,6 +2879,34 @@
     }
    ],
    "produced_by": []
+  },
+  "2467004D": {
+   "crc32": "2467004D",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "763470a72ea75848",
+     "game": "Digimon Adventure: Cathode Tamer",
+     "variant": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "42AD238B",
+     "target_crc32": "2467004D",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "763470a72ea75848eb2ec690f5930566ad4f34fdcfc0dc665a6d86120ca8483f",
+     "size": 122643,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonCathodeTamer_0.9",
+     "notes": "Digimon Adventure: Cathode Tamer is a Bandai strategy RPG for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Cathode Tamer (Japan).ws* (2 MB, CRC32 42AD238B) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.bps`, patched ROM CRC32 61230CC9.\n* ALL CAPS: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.ALL.CAPS.bps`, patched ROM CRC32 2467004D.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.2).ws\"\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.ALL.CAPS.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.2 ALL …"
+    }
+   ]
   },
   "257A7788": {
    "crc32": "257A7788",
@@ -4490,6 +4650,34 @@
     }
    ]
   },
+  "3C9E8169": {
+   "crc32": "3C9E8169",
+   "size": 8388608,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "125f61868fb54aec",
+     "game": "Super Robot Taisen Compact 3",
+     "variant": "srw-compact-3-en-debug-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "188CA644",
+     "target_crc32": "3C9E8169",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-3-v1.2/srw-compact-3-en-debug-1.2.bps",
+     "sha256": "125f61868fb54aec685802cdf531a1823ba545d47a64644cef696a787f921cf2",
+     "size": 687428,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.2",
+     "notes": "**Super Robot Taisen Compact 3** (スーパーロボット大戦コンパクト3) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2003). It is a crossover of mecha anime: the Mazinger series, Getter Robo, Combattler V, Mechander Robo, several Gundam series, Aura Battler Dunbine, The Vision of Escaflowne, Betterman and Acrobunch, plus an original side of enemies called the Shura. You move units on a map, fight with battle animations and spoken quotes, and between scenarios use the intermission menus to upgrade units and spend the Stage Bonus on your pilots. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story, the battle quotes, every menu, list and status page, the name-entry screen, the title menu, the 36 chapter cards, the HUD marks, the prologue scroll, the endings and the staff credits. The game's text catalog holds 17,188 text units and all of them are covered; the boot copyright page is romanized.\n* **Names and terms:** pilots, robots, attacks and terms follow official English and …"
+    }
+   ]
+  },
   "3CFAF6B3": {
    "crc32": "3CFAF6B3",
    "size": 524288,
@@ -4912,47 +5100,75 @@
    ],
    "patches": [
     {
-     "id": "9ea6e1cdb8622d7e",
+     "id": "dd982803bb4c2021",
      "game": "Digimon Adventure: Cathode Tamer",
-     "variant": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.1",
-     "version": "0.9.1",
+     "variant": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.2",
+     "version": "0.9.2",
      "language": "en",
      "platform": "wonderswan",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "42AD238B",
-     "target_crc32": "05498C10",
+     "target_crc32": "61230CC9",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps",
-     "sha256": "9ea6e1cdb8622d7e8d80f7b4bcf74f3e2a06f3522d8093b06a66cf6a1748f5d7",
-     "size": 148565,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.bps",
+     "sha256": "dd982803bb4c20213bd898d1e1b4c6fe72e05d1f96b1bb807901879f99a30aaf",
+     "size": 122397,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonCathodeTamer_0.9",
-     "notes": "Digimon Adventure: Cathode Tamer is a Bandai strategy RPG for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Cathode Tamer (Japan).ws* (2 MB, CRC32 42AD238B) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps`, patched ROM CRC32 05498C10.\n* ALL CAPS: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps`, patched ROM CRC32 F0B1CFDF.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.1).ws\"\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.1 ALL …"
+     "notes": "Digimon Adventure: Cathode Tamer is a Bandai strategy RPG for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Cathode Tamer (Japan).ws* (2 MB, CRC32 42AD238B) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.bps`, patched ROM CRC32 61230CC9.\n* ALL CAPS: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.ALL.CAPS.bps`, patched ROM CRC32 2467004D.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.2).ws\"\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.ALL.CAPS.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.2 ALL …"
     },
     {
-     "id": "9bbe9acd4b6097f8",
+     "id": "763470a72ea75848",
      "game": "Digimon Adventure: Cathode Tamer",
-     "variant": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS",
-     "version": "0.9.1",
+     "variant": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.ALL.CAPS",
+     "version": "0.9.2",
      "language": "en",
      "platform": "wonderswan",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "42AD238B",
-     "target_crc32": "F0B1CFDF",
+     "target_crc32": "2467004D",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps",
-     "sha256": "9bbe9acd4b6097f8d57e1680d51e06390260539ca0a1af2b3d460319bc2431c5",
-     "size": 145721,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.ALL.CAPS.bps",
+     "sha256": "763470a72ea75848eb2ec690f5930566ad4f34fdcfc0dc665a6d86120ca8483f",
+     "size": 122643,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonCathodeTamer_0.9",
-     "notes": "Digimon Adventure: Cathode Tamer is a Bandai strategy RPG for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Cathode Tamer (Japan).ws* (2 MB, CRC32 42AD238B) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps`, patched ROM CRC32 05498C10.\n* ALL CAPS: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps`, patched ROM CRC32 F0B1CFDF.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.1).ws\"\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.1 ALL …"
+     "notes": "Digimon Adventure: Cathode Tamer is a Bandai strategy RPG for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Cathode Tamer (Japan).ws* (2 MB, CRC32 42AD238B) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.bps`, patched ROM CRC32 61230CC9.\n* ALL CAPS: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.ALL.CAPS.bps`, patched ROM CRC32 2467004D.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.2).ws\"\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.ALL.CAPS.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.2 ALL …"
     }
    ],
    "produced_by": []
+  },
+  "436164BD": {
+   "crc32": "436164BD",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3b04e48cbc983fd9",
+     "game": "Super Robot Taisen Compact for WonderSwan Color",
+     "variant": "srw-compact-wsc-en-debug-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "16E0D929",
+     "target_crc32": "436164BD",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-wsc-v1.2/srw-compact-wsc-en-debug-1.2.bps",
+     "sha256": "3b04e48cbc983fd9889e2461d95eddfdff0ccebc90306033c8db2d3f9bcd9a5a",
+     "size": 653005,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.2",
+     "notes": "**Super Robot Taisen Compact for WonderSwan Color** (スーパーロボット大戦コンパクト for WonderSwan Color) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2001), the colour remake of the first Super Robot Taisen Compact. It is a crossover of mecha anime: Mazinger Z and Great Mazinger, Getter Robo, Brave Raideen, Daimos, Daitarn 3, Dancouga, several Gundam series (the One Year War, Zeta, ZZ, Char's Counterattack, F91, Wing Endless Waltz), Aura Battler Dunbine and Heavy Metal L-Gaim. You move units on a map, fight with battle animations and spoken quotes, and between stages use the intermission menus to upgrade units and pick the next map. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the opening text crawl, the story dialogue, the battle quotes and attack quotes, every menu, list and status page, the title menu, the stage names and Next Map briefings, the HUD marks, the endings and the staff roll. The game's text catalog holds 15,400 text units that the game can show, and the …"
+    }
+   ]
   },
   "43BD6D16": {
    "crc32": "43BD6D16",
@@ -5382,6 +5598,34 @@
     }
    ]
   },
+  "4A5B645D": {
+   "crc32": "4A5B645D",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "cecdfad0ea270c1a",
+     "game": "Digimon Adventure: Anode Tamer",
+     "variant": "Digimon.Adventure.Anode.Tamer.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6E9DD148",
+     "target_crc32": "4A5B645D",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.1.bps",
+     "sha256": "cecdfad0ea270c1a99d693f8c5b861974016f4078fb5bb57a09628da6e8dbfb3",
+     "size": 122338,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonAnodeTamer_0.9",
+     "notes": "Digimon Adventure: Anode Tamer is a Bandai strategy RPG (the twin version of Cathode Tamer) for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws* (2 MB, CRC32 6E9DD148) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Anode.Tamer.EN.v0.9.1.bps`, patched ROM CRC32 4A5B645D.\n* ALL CAPS: `Digimon.Adventure.Anode.Tamer.EN.v0.9.1.ALL.CAPS.bps`, patched ROM CRC32 69C8B6E1.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.1.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode Tamer (EN v0.9.1).ws\"\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.1.ALL.CAPS.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - …"
+    }
+   ]
+  },
   "4AD36F14": {
    "crc32": "4AD36F14",
    "size": 4194304,
@@ -5422,7 +5666,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "188CA644",
@@ -5853,7 +6097,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "188CA644",
@@ -6383,34 +6627,6 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KinnikumanCS_0.9",
      "notes": "Kinnikuman II-Sei: Choujin Seisenshi is Bandai's wrestling RPG for the WonderSwan Color, based on Kinnikuman II-Sei (known in the West as *Ultimate Muscle*) and released only in Japan. You create your own Choujin, graduate from the Hercules Factory and fight alongside Kid Muscle and his friends through battles taken from the history of Kinnikuman (the Devil Knights, the Devil Shogun, the Throne Battle and more), choosing Throw, Lock or Strike in every exchange and learning special moves from famous Choujin.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Kinnikuman II-Sei - Choujin Seisenshi (Japan).wsc* (4 MB, CRC32 6142FD9D) with Floating IPS, beat or ROM Patcher JS. The result is 8 MB; keep the .wsc extension.\n\n* Normal: `Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.bps`, patched ROM CRC32 6B4335BA.\n* ALL CAPS: `Kinnikuman.II-Sei.Choujin.Seisenshi.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 56320192.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
-    }
-   ]
-  },
-  "5636141F": {
-   "crc32": "5636141F",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "1a9fb8ea799a61b7",
-     "game": "Digimon Adventure: Anode Tamer",
-     "variant": "Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "6E9DD148",
-     "target_crc32": "5636141F",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "1a9fb8ea799a61b7cd3c11372095e1f915964e8e6fa78fa2000f4f4cb62ccf2b",
-     "size": 145662,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonAnodeTamer_0.9",
-     "notes": "Digimon Adventure: Anode Tamer is a Bandai strategy RPG (the twin version of Cathode Tamer) for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws* (2 MB, CRC32 6E9DD148) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Anode.Tamer.EN.v0.9.bps`, patched ROM CRC32 A1862B6B.\n* ALL CAPS: `Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 5636141F.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode Tamer (EN v0.9).ws\"\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode …"
     }
    ]
   },
@@ -7105,6 +7321,34 @@
     }
    ]
   },
+  "61230CC9": {
+   "crc32": "61230CC9",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "dd982803bb4c2021",
+     "game": "Digimon Adventure: Cathode Tamer",
+     "variant": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.2",
+     "version": "0.9.2",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "42AD238B",
+     "target_crc32": "61230CC9",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.bps",
+     "sha256": "dd982803bb4c20213bd898d1e1b4c6fe72e05d1f96b1bb807901879f99a30aaf",
+     "size": 122397,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonCathodeTamer_0.9",
+     "notes": "Digimon Adventure: Cathode Tamer is a Bandai strategy RPG for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Cathode Tamer (Japan).ws* (2 MB, CRC32 42AD238B) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.bps`, patched ROM CRC32 61230CC9.\n* ALL CAPS: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.ALL.CAPS.bps`, patched ROM CRC32 2467004D.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.2).ws\"\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.2.ALL.CAPS.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.2 ALL …"
+    }
+   ]
+  },
   "6142FD9D": {
    "crc32": "6142FD9D",
    "size": 4194304,
@@ -7718,6 +7962,34 @@
     }
    ]
   },
+  "69C8B6E1": {
+   "crc32": "69C8B6E1",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "7275c906fe6dfd46",
+     "game": "Digimon Adventure: Anode Tamer",
+     "variant": "Digimon.Adventure.Anode.Tamer.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6E9DD148",
+     "target_crc32": "69C8B6E1",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "7275c906fe6dfd46ee07500634d5963ce4b3acde49d3871ed354c54be07e79b9",
+     "size": 122583,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonAnodeTamer_0.9",
+     "notes": "Digimon Adventure: Anode Tamer is a Bandai strategy RPG (the twin version of Cathode Tamer) for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws* (2 MB, CRC32 6E9DD148) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Anode.Tamer.EN.v0.9.1.bps`, patched ROM CRC32 4A5B645D.\n* ALL CAPS: `Digimon.Adventure.Anode.Tamer.EN.v0.9.1.ALL.CAPS.bps`, patched ROM CRC32 69C8B6E1.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.1.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode Tamer (EN v0.9.1).ws\"\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.1.ALL.CAPS.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - …"
+    }
+   ]
+  },
   "6A88E21E": {
    "crc32": "6A88E21E",
    "size": 2097152,
@@ -8039,44 +8311,44 @@
    ],
    "patches": [
     {
-     "id": "4731d92b92519986",
+     "id": "cecdfad0ea270c1a",
      "game": "Digimon Adventure: Anode Tamer",
-     "variant": "Digimon.Adventure.Anode.Tamer.EN.v0.9",
-     "version": "0.9",
+     "variant": "Digimon.Adventure.Anode.Tamer.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "wonderswan",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "6E9DD148",
-     "target_crc32": "A1862B6B",
+     "target_crc32": "4A5B645D",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.bps",
-     "sha256": "4731d92b925199869138cfea59ed0eb8d570c977c9bbbc291164c2b2eabd2765",
-     "size": 148506,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.1.bps",
+     "sha256": "cecdfad0ea270c1a99d693f8c5b861974016f4078fb5bb57a09628da6e8dbfb3",
+     "size": 122338,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonAnodeTamer_0.9",
-     "notes": "Digimon Adventure: Anode Tamer is a Bandai strategy RPG (the twin version of Cathode Tamer) for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws* (2 MB, CRC32 6E9DD148) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Anode.Tamer.EN.v0.9.bps`, patched ROM CRC32 A1862B6B.\n* ALL CAPS: `Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 5636141F.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode Tamer (EN v0.9).ws\"\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode …"
+     "notes": "Digimon Adventure: Anode Tamer is a Bandai strategy RPG (the twin version of Cathode Tamer) for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws* (2 MB, CRC32 6E9DD148) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Anode.Tamer.EN.v0.9.1.bps`, patched ROM CRC32 4A5B645D.\n* ALL CAPS: `Digimon.Adventure.Anode.Tamer.EN.v0.9.1.ALL.CAPS.bps`, patched ROM CRC32 69C8B6E1.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.1.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode Tamer (EN v0.9.1).ws\"\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.1.ALL.CAPS.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - …"
     },
     {
-     "id": "1a9fb8ea799a61b7",
+     "id": "7275c906fe6dfd46",
      "game": "Digimon Adventure: Anode Tamer",
-     "variant": "Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "Digimon.Adventure.Anode.Tamer.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "wonderswan",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "6E9DD148",
-     "target_crc32": "5636141F",
+     "target_crc32": "69C8B6E1",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "1a9fb8ea799a61b7cd3c11372095e1f915964e8e6fa78fa2000f4f4cb62ccf2b",
-     "size": 145662,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "7275c906fe6dfd46ee07500634d5963ce4b3acde49d3871ed354c54be07e79b9",
+     "size": 122583,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonAnodeTamer_0.9",
-     "notes": "Digimon Adventure: Anode Tamer is a Bandai strategy RPG (the twin version of Cathode Tamer) for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws* (2 MB, CRC32 6E9DD148) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Anode.Tamer.EN.v0.9.bps`, patched ROM CRC32 A1862B6B.\n* ALL CAPS: `Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 5636141F.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode Tamer (EN v0.9).ws\"\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode …"
+     "notes": "Digimon Adventure: Anode Tamer is a Bandai strategy RPG (the twin version of Cathode Tamer) for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws* (2 MB, CRC32 6E9DD148) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Anode.Tamer.EN.v0.9.1.bps`, patched ROM CRC32 4A5B645D.\n* ALL CAPS: `Digimon.Adventure.Anode.Tamer.EN.v0.9.1.ALL.CAPS.bps`, patched ROM CRC32 69C8B6E1.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.1.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode Tamer (EN v0.9.1).ws\"\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.1.ALL.CAPS.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - …"
     }
    ],
    "produced_by": []
@@ -8396,7 +8668,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "16E0D929",
@@ -8408,6 +8680,34 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.1",
      "notes": "**Super Robot Taisen Compact for WonderSwan Color** (スーパーロボット大戦コンパクト for WonderSwan Color) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2001), the colour remake of the first Super Robot Taisen Compact. It is a crossover of mecha anime: Mazinger Z and Great Mazinger, Getter Robo, Brave Raideen, Daimos, Daitarn 3, Dancouga, several Gundam series (the One Year War, Zeta, ZZ, Char's Counterattack, F91, Wing Endless Waltz), Aura Battler Dunbine and Heavy Metal L-Gaim. You move units on a map, fight with battle animations and spoken quotes, and between stages use the intermission menus to upgrade units and pick the next map. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the opening text crawl, the story dialogue, the battle quotes and attack quotes, every menu, list and status page, the title menu, the stage names and Next Map briefings, the HUD marks, the endings and the staff roll. The game's text catalog holds 15,400 text units that the game can show, and the …"
+    }
+   ]
+  },
+  "74BD9F9B": {
+   "crc32": "74BD9F9B",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c50eef422271a45a",
+     "game": "Senkaiden: TV Animation Senkaiden Houshin Engi Yori",
+     "variant": "senkaiden-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "07A3DD46",
+     "target_crc32": "74BD9F9B",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/senkaiden-v1.0/senkaiden-en-1.0.bps",
+     "sha256": "c50eef422271a45ab70deeba99f7d8b5029908bfe7dc5ac2b42c9a01adddea21",
+     "size": 342061,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-v1.0",
+     "notes": "**Senkaiden: TV Animation Senkaiden Houshin Engi Yori** (仙界伝 TVアニメーション 仙界伝封神演義より, \"Senkaiden: from the TV animation Senkaiden Houshin Engi\") is a story RPG for the monochrome WonderSwan, published by Bandai in 1999 and 2000. It is a licensed tie-in to the TV anime of Ryu Fujisaki's manga *Houshin Engi* (*Hoshin Engi* in English), and the first of two Senkaiden games (the second, *Senkaiden Ni*, is already in this collection). You play Sosho, a Doshi of Mount Kongrong who has lost his memory, in an original story told alongside Taikobo's: you walk through field maps, towns and dungeons, talk to people, collect paope blueprints and stones, and fight turn-based battles. The menus keep two running counters, Virtue and Friend, and the game has link battles between two consoles. There is no name entry: the game picks the hero's name from the birth month stored in the console. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\nThe sequel, Senkaiden Ni, has its own release.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All …"
     }
    ]
   },
@@ -8689,7 +8989,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "91117D1B",
@@ -10558,7 +10858,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "16E0D929",
@@ -10639,13 +10939,33 @@
    ],
    "patches": [
     {
+     "id": "d7ab3c6f3638104d",
+     "game": "Tokyo Majin Gakuen: Fuju Houroku",
+     "variant": "tokyo-majin-gakuen-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "91117D1B",
+     "target_crc32": "A5BE7694",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/tokyo-majin-gakuen-v1.1/tokyo-majin-gakuen-en-1.1.bps",
+     "sha256": "d7ab3c6f3638104d9b5fcec7bde92f0fa8f86fdccf57057b2c24e85b098fd02d",
+     "size": 975772,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tokyo-majin-gakuen-v1.1",
+     "notes": "# Tokyo Majin Gakuen: Fuju Houroku (WonderSwan) - AI English translation patch v1.1\n\n**Tokyo Majin Gakuen: Fuju Houroku** (東京魔人學園 符咒封録) is a story-driven spell-card battle game for the WonderSwan, made by Shout! Designworks and published by Asmik Ace Entertainment (12 October 2000), based on the *Tokyo Majin* series. You play a hero who is made the tutelary god of two teenagers, Shun Yamura and Isuzu Mizukane, and together you seal the evil (邪気) spreading across Tokyo by fighting with spell cards, over 13 chapters. The console is held on its side. This patch translates the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The story:** 18,130 text boxes across the 13 chapters, the 120 card-character conversations, narration and the ending with the staff roll. The villains' threats and the dark scenes are kept at full strength, as the Japanese has them (decision items 11-14).\n* **Menus and systems:** the title and settings menus, name entry (Latin letters, 6 per part), birthplace, birthday and blood type, the deck editor, card lists and card details, …"
+    },
+    {
      "id": "1a178daed2d99a21",
      "game": "Tokyo Majin Gakuen: Fuju Houroku",
      "variant": "tokyo-majin-gakuen-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "91117D1B",
@@ -11115,7 +11435,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "9F35D00F",
@@ -11478,13 +11798,33 @@
    ],
    "patches": [
     {
+     "id": "44bede8b5d19ff88",
+     "game": "Senkaiden Ni: TV Animation Senkaiden Houshin Engi Yori",
+     "variant": "senkaiden-ni-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9F35D00F",
+     "target_crc32": "DA2DC4B5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/senkaiden-ni-v1.1/senkaiden-ni-en-1.1.bps",
+     "sha256": "44bede8b5d19ff8822c8e5d8e7abf9c39a0d026545192ef7922b993d8f6d2259",
+     "size": 507333,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-ni-v1.1",
+     "notes": "**Senkaiden Ni: TV Animation Senkaiden Houshin Engi Yori** (仙界伝 弐 TVアニメーション 仙界伝封神演義より, \"Senkaiden 2: from the TV animation Senkaiden Houshin Engi\") is a story RPG for the WonderSwan Color, published by Bandai in 2000. It is a tie-in to the TV anime of Ryu Fujisaki's manga *Houshin Engi* (*Hoshin Engi* in English). You play Tensho Ko (Huang Tianxiang), the youngest son of Hiko Ko, in the time after the manga's Hoshin Project: you walk through towns and fields, talk to people, buy food and gear in shops, and fight turn-based battles with a party that includes your talking sword Hito. Dakki, the villain of the manga, comes back with a new plan, and the story follows the hero's party against her. There is no name entry: the game picks your companion's name from the birth month stored in the console. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** the whole script (5,883 script messages, 4,768 distinct English lines), battle messages, menus, shops, …"
+    },
+    {
      "id": "a3c20e802b4f2161",
      "game": "Senkaiden Ni: TV Animation Senkaiden Houshin Engi Yori",
      "variant": "senkaiden-ni-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "9F35D00F",
@@ -11721,34 +12061,6 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/grand-battle-v1.2",
      "notes": "**From TV Animation One Piece: Grand Battle Swan Colosseum** is Bandai and Dimps' 2002 fighting game for the WonderSwan Color, released only in Japan. It covers the story up to the Alabasta saga: Twin Capes, Whisky Peak, Little Garden, Drum Island, then Alabasta. In Event Battle each of the 13 fighters takes on seven opponents across seven stages, with a short exchange before every fight. Most of them replay a moment from the series, and a few are \"what if\" match-ups that never happened in canon. Along the way there's a Kung-fu Dugong bonus round, a final showdown with Crocodile in the underground temple, and 60 wanted posters to collect, each with its own effect.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call and played the build before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* All the game's text: every Event Battle scene, all 13 endings, the battle call-outs, the wanted posters and their effects, and the Luffy vs Crocodile finale.\n* Graphics: the title menu, banners, buttons, settings, the Continue screen, the poster screen, the character name tags on select and VS screens, stage names, …"
-    }
-   ]
-  },
-  "A1862B6B": {
-   "crc32": "A1862B6B",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "4731d92b92519986",
-     "game": "Digimon Adventure: Anode Tamer",
-     "variant": "Digimon.Adventure.Anode.Tamer.EN.v0.9",
-     "version": "0.9",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "6E9DD148",
-     "target_crc32": "A1862B6B",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonAnodeTamer_0.9/Digimon.Adventure.Anode.Tamer.EN.v0.9.bps",
-     "sha256": "4731d92b925199869138cfea59ed0eb8d570c977c9bbbc291164c2b2eabd2765",
-     "size": 148506,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonAnodeTamer_0.9",
-     "notes": "Digimon Adventure: Anode Tamer is a Bandai strategy RPG (the twin version of Cathode Tamer) for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws* (2 MB, CRC32 6E9DD148) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Anode.Tamer.EN.v0.9.bps`, patched ROM CRC32 A1862B6B.\n* ALL CAPS: `Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 5636141F.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode Tamer (EN v0.9).ws\"\n\n    flips --apply \"Digimon.Adventure.Anode.Tamer.EN.v0.9.ALL.CAPS.bps\" \"Digimon Adventure - Anode Tamer (Japan) (Rev 1).ws\" \"Digimon Adventure - Anode …"
     }
    ]
   },
@@ -12122,6 +12434,34 @@
    ],
    "produced_by": []
   },
+  "A5BE7694": {
+   "crc32": "A5BE7694",
+   "size": 8388608,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d7ab3c6f3638104d",
+     "game": "Tokyo Majin Gakuen: Fuju Houroku",
+     "variant": "tokyo-majin-gakuen-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "91117D1B",
+     "target_crc32": "A5BE7694",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/tokyo-majin-gakuen-v1.1/tokyo-majin-gakuen-en-1.1.bps",
+     "sha256": "d7ab3c6f3638104d9b5fcec7bde92f0fa8f86fdccf57057b2c24e85b098fd02d",
+     "size": 975772,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tokyo-majin-gakuen-v1.1",
+     "notes": "# Tokyo Majin Gakuen: Fuju Houroku (WonderSwan) - AI English translation patch v1.1\n\n**Tokyo Majin Gakuen: Fuju Houroku** (東京魔人學園 符咒封録) is a story-driven spell-card battle game for the WonderSwan, made by Shout! Designworks and published by Asmik Ace Entertainment (12 October 2000), based on the *Tokyo Majin* series. You play a hero who is made the tutelary god of two teenagers, Shun Yamura and Isuzu Mizukane, and together you seal the evil (邪気) spreading across Tokyo by fighting with spell cards, over 13 chapters. The console is held on its side. This patch translates the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The story:** 18,130 text boxes across the 13 chapters, the 120 card-character conversations, narration and the ending with the staff roll. The villains' threats and the dark scenes are kept at full strength, as the Japanese has them (decision items 11-14).\n* **Menus and systems:** the title and settings menus, name entry (Latin letters, 6 per part), birthplace, birthday and blood type, the deck editor, card lists and card details, …"
+    }
+   ]
+  },
   "A66CF44F": {
    "crc32": "A66CF44F",
    "size": 2097152,
@@ -12444,6 +12784,34 @@
     }
    ],
    "produced_by": []
+  },
+  "AC6D6A70": {
+   "crc32": "AC6D6A70",
+   "size": 8388608,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9b10066ddb737c4a",
+     "game": "Super Robot Taisen Compact 3",
+     "variant": "srw-compact-3-en-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "188CA644",
+     "target_crc32": "AC6D6A70",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-3-v1.2/srw-compact-3-en-1.2.bps",
+     "sha256": "9b10066ddb737c4ad1958b1fd0c0f568e88411cc047aa730ce6abf5afd492cff",
+     "size": 682835,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.2",
+     "notes": "**Super Robot Taisen Compact 3** (スーパーロボット大戦コンパクト3) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2003). It is a crossover of mecha anime: the Mazinger series, Getter Robo, Combattler V, Mechander Robo, several Gundam series, Aura Battler Dunbine, The Vision of Escaflowne, Betterman and Acrobunch, plus an original side of enemies called the Shura. You move units on a map, fight with battle animations and spoken quotes, and between scenarios use the intermission menus to upgrade units and spend the Stage Bonus on your pilots. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story, the battle quotes, every menu, list and status page, the name-entry screen, the title menu, the 36 chapter cards, the HUD marks, the prologue scroll, the endings and the staff credits. The game's text catalog holds 17,188 text units and all of them are covered; the boot copyright page is romanized.\n* **Names and terms:** pilots, robots, attacks and terms follow official English and …"
+    }
+   ]
   },
   "AD5D5163": {
    "crc32": "AD5D5163",
@@ -14150,6 +14518,34 @@
     }
    ]
   },
+  "C9BC2ADA": {
+   "crc32": "C9BC2ADA",
+   "size": 8388608,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "dd93d22b70261872",
+     "game": "Super Robot Taisen Compact 3",
+     "variant": "srw-compact-3-en-longnames-1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "188CA644",
+     "target_crc32": "C9BC2ADA",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-3-v1.2/srw-compact-3-en-longnames-1.2.bps",
+     "sha256": "dd93d22b70261872eaee50c711f369cd8004ab6c0cc9f892934f7cb4b3a94bb8",
+     "size": 682843,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.2",
+     "notes": "**Super Robot Taisen Compact 3** (スーパーロボット大戦コンパクト3) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2003). It is a crossover of mecha anime: the Mazinger series, Getter Robo, Combattler V, Mechander Robo, several Gundam series, Aura Battler Dunbine, The Vision of Escaflowne, Betterman and Acrobunch, plus an original side of enemies called the Shura. You move units on a map, fight with battle animations and spoken quotes, and between scenarios use the intermission menus to upgrade units and spend the Stage Bonus on your pilots. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story, the battle quotes, every menu, list and status page, the name-entry screen, the title menu, the 36 chapter cards, the HUD marks, the prologue scroll, the endings and the staff credits. The game's text catalog holds 17,188 text units and all of them are covered; the boot copyright page is romanized.\n* **Names and terms:** pilots, robots, attacks and terms follow official English and …"
+    }
+   ]
+  },
   "C9C1EC3A": {
    "crc32": "C9C1EC3A",
    "size": 4194304,
@@ -15472,6 +15868,34 @@
     }
    ]
   },
+  "DA2DC4B5": {
+   "crc32": "DA2DC4B5",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "44bede8b5d19ff88",
+     "game": "Senkaiden Ni: TV Animation Senkaiden Houshin Engi Yori",
+     "variant": "senkaiden-ni-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9F35D00F",
+     "target_crc32": "DA2DC4B5",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/senkaiden-ni-v1.1/senkaiden-ni-en-1.1.bps",
+     "sha256": "44bede8b5d19ff8822c8e5d8e7abf9c39a0d026545192ef7922b993d8f6d2259",
+     "size": 507333,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-ni-v1.1",
+     "notes": "**Senkaiden Ni: TV Animation Senkaiden Houshin Engi Yori** (仙界伝 弐 TVアニメーション 仙界伝封神演義より, \"Senkaiden 2: from the TV animation Senkaiden Houshin Engi\") is a story RPG for the WonderSwan Color, published by Bandai in 2000. It is a tie-in to the TV anime of Ryu Fujisaki's manga *Houshin Engi* (*Hoshin Engi* in English). You play Tensho Ko (Huang Tianxiang), the youngest son of Hiko Ko, in the time after the manga's Hoshin Project: you walk through towns and fields, talk to people, buy food and gear in shops, and fight turn-based battles with a party that includes your talking sword Hito. Dakki, the villain of the manga, comes back with a new plan, and the story follows the hero's party against her. There is no name entry: the game picks your companion's name from the birth month stored in the console. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** the whole script (5,883 script messages, 4,768 distinct English lines), battle messages, menus, shops, …"
+    }
+   ]
+  },
   "DA4479BF": {
    "crc32": "DA4479BF",
    "size": 4194304,
@@ -15517,7 +15941,7 @@
      "version": "1.1",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "188CA644",
@@ -16747,6 +17171,34 @@
     }
    ]
   },
+  "EE3020DB": {
+   "crc32": "EE3020DB",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2ee74b9d5a015552",
+     "game": "Slither Link",
+     "variant": "slither-link-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F00A0330",
+     "target_crc32": "EE3020DB",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/slither-link-v1.0/slither-link-en-1.0.bps",
+     "sha256": "2ee74b9d5a01555207ed9b0ddef32f395b4374d8b4efc01fa9d289027eaa4565",
+     "size": 79529,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/slither-link-v1.0",
+     "notes": "**Slither Link** (スリザーリンク, \"Surizaa Rinku\") is a pencil-and-paper logic puzzle for the monochrome WonderSwan, published by Bandai in 2000 and made with Nikoli, the Japanese puzzle publisher (the title screen reads \"©nikoli 2000 ©BANDAI 2000\"; Tomcat System is credited for the programming). It is the Nikoli puzzle *Slitherlink*: you join the dots with lines to make one closed loop, and each number tells you how many of that square's four sides the loop uses. You play stages in six STEPs (easy STEP 1-3, normal STEP 4-6), there is a hint-number prompt at the start of a puzzle, and Free mode makes new puzzles for you once you have cleared the easy stages. The game is played with the console held upright. It was released only in Japan.\n\nThe game has no text strings at all: every word is a picture (tiles and maps) stored in the ROM, so this patch is a redraw. Every menu, the rules, controls and theory pages, the worked example, the stage and clear screens, the options and record boxes, the dialogs and the staff credits are drawn again in English, including the SLITHER LINK title logo, the CLEAR!! burst and the free-mode wallpaper. The puzzles and the rules are unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** …"
+    }
+   ]
+  },
   "EE8B3230": {
    "crc32": "EE8B3230",
    "size": 2097152,
@@ -16857,6 +17309,36 @@
      "notes": "**Super Robot Taisen Compact 2 Part 1: Earth Upheaval** (スーパーロボット大戦コンパクト2 第1部 地上激動篇) is the first of three cartridges that tell one story: Banpresto's tactical-RPG crossover of the Super Robot Wars series for the monochrome WonderSwan (2001-02). You move your robots on a map, fight with spirit commands and weapons, and read the story between stages. This cartridge's story is set in: Earth: Japan, the world, Byston Well and Jaburo. It was released only in Japan. This patch translates all the text the game shows into English. The other two parts are separate patches.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story scenes, the battle quotes, every menu, list and status page, the name-entry screen, the staff roll and the epilogue (17,280 text units in all, 11,665 of them drawn and checked in their real boxes).\n* **Text drawn as pictures:** the episode cards, menu words, credit cards and the like were redrawn in English in the original's style.\n* **Title screen:** the original art is kept untouched; an English line \"PART 1: EARTH UPHEAVAL\" sits …"
     }
    ]
+  },
+  "F00A0330": {
+   "crc32": "F00A0330",
+   "size": 524288,
+   "names": [
+    "Slither Link (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "2ee74b9d5a015552",
+     "game": "Slither Link",
+     "variant": "slither-link-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F00A0330",
+     "target_crc32": "EE3020DB",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/slither-link-v1.0/slither-link-en-1.0.bps",
+     "sha256": "2ee74b9d5a01555207ed9b0ddef32f395b4374d8b4efc01fa9d289027eaa4565",
+     "size": 79529,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/slither-link-v1.0",
+     "notes": "**Slither Link** (スリザーリンク, \"Surizaa Rinku\") is a pencil-and-paper logic puzzle for the monochrome WonderSwan, published by Bandai in 2000 and made with Nikoli, the Japanese puzzle publisher (the title screen reads \"©nikoli 2000 ©BANDAI 2000\"; Tomcat System is credited for the programming). It is the Nikoli puzzle *Slitherlink*: you join the dots with lines to make one closed loop, and each number tells you how many of that square's four sides the loop uses. You play stages in six STEPs (easy STEP 1-3, normal STEP 4-6), there is a hint-number prompt at the start of a puzzle, and Free mode makes new puzzles for you once you have cleared the easy stages. The game is played with the console held upright. It was released only in Japan.\n\nThe game has no text strings at all: every word is a picture (tiles and maps) stored in the ROM, so this patch is a redraw. Every menu, the rules, controls and theory pages, the worked example, the stage and clear screens, the options and record boxes, the dialogs and the staff credits are drawn again in English, including the SLITHER LINK title logo, the CLEAR!! burst and the free-mode wallpaper. The puzzles and the rules are unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** …"
+    }
+   ],
+   "produced_by": []
   },
   "F016DFE1": {
    "crc32": "F016DFE1",
@@ -17065,34 +17547,6 @@
     }
    ],
    "produced_by": []
-  },
-  "F0B1CFDF": {
-   "crc32": "F0B1CFDF",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "9bbe9acd4b6097f8",
-     "game": "Digimon Adventure: Cathode Tamer",
-     "variant": "Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS",
-     "version": "0.9.1",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "42AD238B",
-     "target_crc32": "F0B1CFDF",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonCathodeTamer_0.9/Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps",
-     "sha256": "9bbe9acd4b6097f8d57e1680d51e06390260539ca0a1af2b3d460319bc2431c5",
-     "size": 145721,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonCathodeTamer_0.9",
-     "notes": "Digimon Adventure: Cathode Tamer is a Bandai strategy RPG for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Cathode Tamer (Japan).ws* (2 MB, CRC32 42AD238B) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps`, patched ROM CRC32 05498C10.\n* ALL CAPS: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps`, patched ROM CRC32 F0B1CFDF.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.1).ws\"\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.1.ALL.CAPS.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.1 ALL …"
-    }
-   ]
   },
   "F112AAD4": {
    "crc32": "F112AAD4",
@@ -18253,6 +18707,7 @@
  },
  "by_md5": {
   "0215c4b8a395f6fcf8f5b07605eae08b": "BF8D9212",
+  "0230c5ed802e72a9c6bb690e262a302b": "07A3DD46",
   "0383d7778eac82483efb4e9d276581c6": "34908CB4",
   "0870f205e8a0148cc75d642f00558057": "B07E6A56",
   "0e4369d3f611377433272b3563325ca2": "9E0854E2",
@@ -18531,6 +18986,7 @@
   "f8f077da30f227f3793e97c7f1d656559f08b9d4": "A1FB16FC",
   "fb8d0f4e58a4192989ec71eb6e392d182aaa3eec": "35361250",
   "fbb745b016cc710ff6f82ec3091a181415d8de61": "F246A68E",
+  "fc8b0b9b7efeac54812e7ae54153b7ae0cb9c12f": "07A3DD46",
   "fdb8e9f37a4b097350b7c5b1b8ee381ca51dc0b6": "F504CD84"
  },
  "by_sha256": {

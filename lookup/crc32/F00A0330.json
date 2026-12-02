@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F00A0330"
+ },
+ "crc32": "F00A0330",
+ "size": 524288,
+ "names": [
+  "Slither Link (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "2ee74b9d5a015552",
+   "game": "Slither Link",
+   "variant": "slither-link-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F00A0330",
+   "target_crc32": "EE3020DB",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/slither-link-v1.0/slither-link-en-1.0.bps",
+   "sha256": "2ee74b9d5a01555207ed9b0ddef32f395b4374d8b4efc01fa9d289027eaa4565",
+   "size": 79529,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/slither-link-v1.0",
+   "notes": "**Slither Link** (スリザーリンク, \"Surizaa Rinku\") is a pencil-and-paper logic puzzle for the monochrome WonderSwan, published by Bandai in 2000 and made with Nikoli, the Japanese puzzle publisher (the title screen reads \"©nikoli 2000 ©BANDAI 2000\"; Tomcat System is credited for the programming). It is the Nikoli puzzle *Slitherlink*: you join the dots with lines to make one closed loop, and each number tells you how many of that square's four sides the loop uses. You play stages in six STEPs (easy STEP 1-3, normal STEP 4-6), there is a hint-number prompt at the start of a puzzle, and Free mode makes new puzzles for you once you have cleared the easy stages. The game is played with the console held upright. It was released only in Japan.\n\nThe game has no text strings at all: every word is a picture (tiles and maps) stored in the ROM, so this patch is a redraw. Every menu, the rules, controls and theory pages, the worked example, the stage and clear screens, the options and record boxes, the dialogs and the staff credits are drawn again in English, including the SLITHER LINK title logo, the CLEAR!! burst and the free-mode wallpaper. The puzzles and the rules are unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** …"
+  }
+ ],
+ "produced_by": []
+}
