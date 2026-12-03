@@ -4614,6 +4614,34 @@
     }
    ]
   },
+  "3A971AA6": {
+   "crc32": "3A971AA6",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "25cb6e000fe9c267",
+     "game": "Kidou Senshi Gundam SEED",
+     "variant": "gundam-seed-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BCE15137",
+     "target_crc32": "3A971AA6",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/gundam-seed-v1.0/gundam-seed-en-1.0.bps",
+     "sha256": "25cb6e000fe9c26783176089be7a58a2dededb1cc85da09b72439e10d2c20be0",
+     "size": 25673,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-seed-v1.0",
+     "notes": "**Mobile Suit Gundam SEED** (機動戦士ガンダムSEED, *Kidou Senshi Gundam SEED*) is a 2D lock-on shooter for the WonderSwan Color, published by Bandai in 2003. It is a tie-in to the TV anime *Mobile Suit Gundam SEED*: you fly Kira Yamato's Strike Gundam through eight stages, lining a cursor up on the enemy and pressing a button to lock on, and the story is told in typed dialogue boxes with character portraits. The game also has a bonus game mode. It was released only in Japan. This patch translates the whole story and the staff roll and redraws the title logo; the menus and the HUD were already in English in the original.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the story text:** 449 messages (narration with and without portraits, stage events and the staff roll), written in English and drawn with a proportional font by a new text renderer, about 35 characters per narration line where the Japanese fits 12.\n* **Pictures redrawn in English:** the title logo (MOBILE SUIT / GUNDAM in the original's chrome style, version D, which I picked on 2026-12-02) and the copyright line under …"
+    }
+   ]
+  },
   "3B4C60C6": {
    "crc32": "3B4C60C6",
    "size": 2097152,
@@ -6415,6 +6443,34 @@
      "size": 176256,
      "source": "Gand46/Front-Mission-Wonderswan-English-Translation-AI_GPT",
      "page": "https://github.com/Gand46/Front-Mission-Wonderswan-English-Translation-AI_GPT/blob/main/history/v034/patches/v034_TEST_from_clean.ips"
+    }
+   ]
+  },
+  "4F912660": {
+   "crc32": "4F912660",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e0e87f940cacec34",
+     "game": "SD Gundam: Emotional Jam",
+     "variant": "sd-gundam-emotional-jam-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AE83F873",
+     "target_crc32": "4F912660",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/sd-gundam-emotional-jam-v1.0/sd-gundam-emotional-jam-en-1.0.bps",
+     "sha256": "e0e87f940cacec34ad98488fe0c72ac48a4f8dea6392c0af5cd3906c46fc3aeb",
+     "size": 403329,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sd-gundam-emotional-jam-v1.0",
+     "notes": "**SD Gundam: Emotional Jam** (SDガンダム エモーショナルジャム) is a turn-based strategy game for the monochrome WonderSwan, published by Bandai in 1999. It is a crossover of the Gundam series in the super-deformed style: you run a tactical map with units and ships from the different shows, build mobile suits and ships at your base, and see each attack play out as a short battle scene with pilot quotes. It also has a versus mode with team selection and a 2-player option, and a Continue option for saves. It was released only in Japan. This patch translates the whole game: menus, unit, ship, character and weapon names, the unit descriptions, the story narration, the staff roll, and all the battle and event dialogue, plus the text drawn in pictures (title logo strip, banners, windows).\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Names and menus:** About 1,800 names, labels and descriptions: units, ships, characters, weapons, abilities, map names, and the base, battle, map and versus menus, drawn with a proportional English font by a new text renderer.\n* **The 233 unit descriptions:** read out by …"
     }
    ]
   },
@@ -13032,6 +13088,39 @@
     }
    ]
   },
+  "AE83F873": {
+   "crc32": "AE83F873",
+   "size": 2097152,
+   "md5": "6620592b79b06d1857b449508fe1d557",
+   "sha1": "ae54a1f8916a2d37a1e0c82c5a9b5d8fe0eeae51",
+   "names": [
+    "SD Gundam - Emotional Jam (Japan) (Rev 3).ws",
+    "SD Gundam - Emotional Jam (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "e0e87f940cacec34",
+     "game": "SD Gundam: Emotional Jam",
+     "variant": "sd-gundam-emotional-jam-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AE83F873",
+     "target_crc32": "4F912660",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/sd-gundam-emotional-jam-v1.0/sd-gundam-emotional-jam-en-1.0.bps",
+     "sha256": "e0e87f940cacec34ad98488fe0c72ac48a4f8dea6392c0af5cd3906c46fc3aeb",
+     "size": 403329,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sd-gundam-emotional-jam-v1.0",
+     "notes": "**SD Gundam: Emotional Jam** (SDガンダム エモーショナルジャム) is a turn-based strategy game for the monochrome WonderSwan, published by Bandai in 1999. It is a crossover of the Gundam series in the super-deformed style: you run a tactical map with units and ships from the different shows, build mobile suits and ships at your base, and see each attack play out as a short battle scene with pilot quotes. It also has a versus mode with team selection and a 2-player option, and a Continue option for saves. It was released only in Japan. This patch translates the whole game: menus, unit, ship, character and weapon names, the unit descriptions, the story narration, the staff roll, and all the battle and event dialogue, plus the text drawn in pictures (title logo strip, banners, windows).\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Names and menus:** About 1,800 names, labels and descriptions: units, ships, characters, weapons, abilities, map names, and the base, battle, map and versus menus, drawn with a proportional English font by a new text renderer.\n* **The 233 unit descriptions:** read out by …"
+    }
+   ],
+   "produced_by": []
+  },
   "AF6BB971": {
    "crc32": "AF6BB971",
    "size": 2097152,
@@ -14163,6 +14252,39 @@
      "notes": "**SD Gundam Eiyuu Den: Kishi Densetsu** is a 2001 WonderSwan Color RPG by Bandai. It was released only in Japan.\n\nMine, the young pilot of Knight Gundam, and the knights of Lacroa face the invasion of Zard and its Western Big Four.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps to *SD Gundam Eiyuu Den - Kishi Densetsu (Japan).wsc* (4 MB, CRC32 C60E5162) with Floating IPS, beat or ROM Patcher JS. The result is 8 MB, CRC32 BCA70F0E; keep the .wsc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"SD Gundam Eiyuu Den - Kishi Densetsu (EN v0.9.1).bps\" \"SD Gundam Eiyuu Den - Kishi Densetsu (Japan).wsc\" \"SD Gundam Eiyuu Den - Kishi Densetsu (EN v0.9.1).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\n**What is translated**\n\n* The whole script: 1,917 messages (1,721 unique), credits included.\n* Unit, skill and item names, item descriptions, battle messages and quotes, link and trade texts, status and menu texts.\n* A new font of letter pairs: each 16-pixel cell of the original renderer shows two characters.\n* Graphics: the …"
     }
    ]
+  },
+  "BCE15137": {
+   "crc32": "BCE15137",
+   "size": 4194304,
+   "md5": "8e7aabf85435384bd5e80a1eb6e6409a",
+   "sha1": "e933ff8eace56a462019ae4654b0bab1b21b1d6c",
+   "names": [
+    "Kidou Senshi Gundam SEED (Japan).wsc",
+    "Kidou Senshi Gundam Seed (Japan).wsc"
+   ],
+   "patches": [
+    {
+     "id": "25cb6e000fe9c267",
+     "game": "Kidou Senshi Gundam SEED",
+     "variant": "gundam-seed-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BCE15137",
+     "target_crc32": "3A971AA6",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/gundam-seed-v1.0/gundam-seed-en-1.0.bps",
+     "sha256": "25cb6e000fe9c26783176089be7a58a2dededb1cc85da09b72439e10d2c20be0",
+     "size": 25673,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-seed-v1.0",
+     "notes": "**Mobile Suit Gundam SEED** (機動戦士ガンダムSEED, *Kidou Senshi Gundam SEED*) is a 2D lock-on shooter for the WonderSwan Color, published by Bandai in 2003. It is a tie-in to the TV anime *Mobile Suit Gundam SEED*: you fly Kira Yamato's Strike Gundam through eight stages, lining a cursor up on the enemy and pressing a button to lock on, and the story is told in typed dialogue boxes with character portraits. The game also has a bonus game mode. It was released only in Japan. This patch translates the whole story and the staff roll and redraws the title logo; the menus and the HUD were already in English in the original.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the story text:** 449 messages (narration with and without portraits, stage events and the staff roll), written in English and drawn with a proportional font by a new text renderer, about 35 characters per narration line where the Japanese fits 12.\n* **Pictures redrawn in English:** the title logo (MOBILE SUIT / GUNDAM in the original's chrome style, version D, which I picked on 2026-12-02) and the copyright line under …"
+    }
+   ],
+   "produced_by": []
   },
   "BD9C7FF5": {
    "crc32": "BD9C7FF5",
@@ -19029,6 +19151,7 @@
   "5ee55daa90d63f97a01a569ef5023431": "DA4479BF",
   "5f742027ef79b71b0007ff5654e9565f": "71556E6A",
   "611d42816a979ece34dd8221d3023c9c": "3B4C60C6",
+  "6620592b79b06d1857b449508fe1d557": "AE83F873",
   "694042e6f8eaa2423693c0a9bba8aef0": "62D419CD",
   "6c1949e0201437ed16d9182956b67b0e": "4D21A347",
   "6c1b75de270e7e96df161833a5522b7d": "31E09BED",
@@ -19048,6 +19171,7 @@
   "893ac7863337a65c919780b41bc52406": "12FB8B28",
   "8b8ea655dbea4a3152b300126556404c": "6F304DCA",
   "8be5abfaef7ad77d14f92f10b2460098": "4D103236",
+  "8e7aabf85435384bd5e80a1eb6e6409a": "BCE15137",
   "9450a7cf7d4adea3aa9a97529bcd5b4b": "274719F5",
   "95b2632395ce85fc5f0cdb762e665136": "39A1391A",
   "98e88544d8b7df359e37bf2c17dd0641": "92FBF7FB",
@@ -19212,6 +19336,7 @@
   "ad77d2e8429d5ed926d514d926050086f4edbeee": "7DA6ACB9",
   "adbe6e38a0bc6a2d19da64a444071977b771f14f": "446E2581",
   "ae31488cee1c91f383efbe3083b4abec092dda36": "BF8D9212",
+  "ae54a1f8916a2d37a1e0c82c5a9b5d8fe0eeae51": "AE83F873",
   "af3fe9da3f5ee0f5a7b06b0440223db88fcb3bf2": "00137E86",
   "b019f41207e396d9fe3509dccdbe1cc6e7ac46bb": "DA4479BF",
   "b156084890146912700f81e44642f27607f7583d": "B25E410B",
@@ -19248,6 +19373,7 @@
   "e461762566d529d1b103f119da50353902d180d7": "F016DFE1",
   "e5684789e81f9d739010db575022a12a448b5509": "E226863B",
   "e6911e5bb0a742ba299e05b20ee81f2faa4854a5": "782877BC",
+  "e933ff8eace56a462019ae4654b0bab1b21b1d6c": "BCE15137",
   "ea878a485a20abd5251065fd66e82d9d8b8a669d": "D9401F0A",
   "eb538b82c5516fae8ce38778e41fb118aa5c830f": "7FFF2520",
   "ebd4b37ade6df717f7b637747a4d3c45a6cca037": "C60E5162",

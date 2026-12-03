@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-02T22:57:56+00:00",
+  "generated_at": "2026-12-03T03:56:39+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 375,
+  "count": 377,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -9376,6 +9376,60 @@
       "first_seen": "2026-11-09"
     },
     {
+      "id": "25cb6e000fe9c267",
+      "game": "Kidou Senshi Gundam SEED",
+      "variant": "gundam-seed-en-1.0",
+      "version": "1.0",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "BCE15137",
+      "target_crc32": "3A971AA6",
+      "source_rom": {
+        "crc32": "BCE15137",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Kidou Senshi Gundam Seed (Japan).wsc"
+      },
+      "target_rom": {
+        "crc32": "3A971AA6",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "gundam-seed-en-1.0.bps",
+      "path": "patches/PokemonGoDB/wonderswan-english-patches/gundam-seed-v1.0/gundam-seed-en-1.0.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/gundam-seed-v1.0/gundam-seed-en-1.0.bps",
+      "size": 25673,
+      "sha256": "25cb6e000fe9c26783176089be7a58a2dededb1cc85da09b72439e10d2c20be0",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 4194304,
+      "patch_crc32_footer": "DB45B92F",
+      "patch_checksum_ok": true,
+      "bps_metadata": "Kidou Senshi Gundam SEED - English translation",
+      "origin": {
+        "source": "PokemonGoDB/wonderswan-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/wonderswan-english-patches",
+        "kind": "release_asset",
+        "release_tag": "gundam-seed-v1.0",
+        "release_name": "[Release] Kidou Senshi Gundam SEED (WonderSwan Color) - AI English translation patch v1.0",
+        "release_url": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-seed-v1.0",
+        "published_at": "2026-12-03T00:45:35Z",
+        "prerelease": false,
+        "asset_name": "gundam-seed-en-1.0.bps",
+        "download_url": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/download/gundam-seed-v1.0/gundam-seed-en-1.0.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/wonderswan-english-patches:824815628:2026-12-03T00:45:34Z:25673",
+        "release_notes": "**Mobile Suit Gundam SEED** (機動戦士ガンダムSEED, *Kidou Senshi Gundam SEED*) is a 2D lock-on shooter for the WonderSwan Color, published by Bandai in 2003. It is a tie-in to the TV anime *Mobile Suit Gundam SEED*: you fly Kira Yamato's Strike Gundam through eight stages, lining a cursor up on the enemy and pressing a button to lock on, and the story is told in typed dialogue boxes with character portraits. The game also has a bonus game mode. It was released only in Japan. This patch translates the whole story and the staff roll and redraws the title logo; the menus and the HUD were already in English in the original.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the story text:** 449 messages (narration with and without portraits, stage events and the staff roll), written in English and drawn with a proportional font by a new text renderer, about 35 characters per narration line where the Japanese fits 12.\n* **Pictures redrawn in English:** the title logo (MOBILE SUIT / GUNDAM in the original's chrome style, version D, which I picked on 2026-12-02) and the copyright line under …"
+      },
+      "first_seen": "2026-12-03"
+    },
+    {
       "id": "14089efad00f8662",
       "game": "Kidou Senshi Gundam Vol. 1: Side 7",
       "variant": "gundam-vol1-side7-en-1.0",
@@ -15890,6 +15944,60 @@
         "release_notes": "**SD Gundam G Generation: Gather Beat 2** (SDガンダム Gジェネレーション ギャザービート2) is Bandai's 2001 G Generation strategy game for the WonderSwan Color, released only in Japan. You command a mixed force of mobile suits and ships from across the Gundam series on grid maps, replaying battles from Mobile Suit Gundam, The 08th MS Team, 0083, Zeta, ZZ, Char's Counterattack, Victory, G Gundam, Gundam Wing, Gundam X, Turn A and more. Pilots fire ID commands (special abilities with their own speech), between stages you manage the Backstage (buying, developing and modifying units, assigning pilots), and the game adds an encyclopedia of characters and mobile suits, adventure scenes, two endings and unit trading over the link cable. This patch translates it into English. (The first Gather Beat has its own patch and release.)\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* All story, map and battle dialogue, ID and battle speech, the adventure scenes, menus and names, the encyclopedia (684 entries), and the narration of both endings.\n* Link cable: the Unit Trade screens and messages.\n* WonderGate: the shop …"
       },
       "first_seen": "2026-11-14"
+    },
+    {
+      "id": "e0e87f940cacec34",
+      "game": "SD Gundam: Emotional Jam",
+      "variant": "sd-gundam-emotional-jam-en-1.0",
+      "version": "1.0",
+      "language": "en",
+      "platform": "wonderswan",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "AE83F873",
+      "target_crc32": "4F912660",
+      "source_rom": {
+        "crc32": "AE83F873",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "SD Gundam - Emotional Jam (Japan).ws"
+      },
+      "target_rom": {
+        "crc32": "4F912660",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "sd-gundam-emotional-jam-en-1.0.bps",
+      "path": "patches/PokemonGoDB/wonderswan-english-patches/sd-gundam-emotional-jam-v1.0/sd-gundam-emotional-jam-en-1.0.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/sd-gundam-emotional-jam-v1.0/sd-gundam-emotional-jam-en-1.0.bps",
+      "size": 403329,
+      "sha256": "e0e87f940cacec34ad98488fe0c72ac48a4f8dea6392c0af5cd3906c46fc3aeb",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "85E4DD82",
+      "patch_checksum_ok": true,
+      "bps_metadata": "Star Hearts: Hoshi to Daichi no Shisha - English translation",
+      "origin": {
+        "source": "PokemonGoDB/wonderswan-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/wonderswan-english-patches",
+        "kind": "release_asset",
+        "release_tag": "sd-gundam-emotional-jam-v1.0",
+        "release_name": "[Release] SD Gundam: Emotional Jam (WonderSwan) - AI English translation patch v1.0",
+        "release_url": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sd-gundam-emotional-jam-v1.0",
+        "published_at": "2026-12-03T00:54:48Z",
+        "prerelease": false,
+        "asset_name": "sd-gundam-emotional-jam-en-1.0.bps",
+        "download_url": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/download/sd-gundam-emotional-jam-v1.0/sd-gundam-emotional-jam-en-1.0.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/wonderswan-english-patches:824843251:2026-12-03T00:54:47Z:403329",
+        "release_notes": "**SD Gundam: Emotional Jam** (SDガンダム エモーショナルジャム) is a turn-based strategy game for the monochrome WonderSwan, published by Bandai in 1999. It is a crossover of the Gundam series in the super-deformed style: you run a tactical map with units and ships from the different shows, build mobile suits and ships at your base, and see each attack play out as a short battle scene with pilot quotes. It also has a versus mode with team selection and a 2-player option, and a Continue option for saves. It was released only in Japan. This patch translates the whole game: menus, unit, ship, character and weapon names, the unit descriptions, the story narration, the staff roll, and all the battle and event dialogue, plus the text drawn in pictures (title logo strip, banners, windows).\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Names and menus:** About 1,800 names, labels and descriptions: units, ships, characters, weapons, abilities, map names, and the base, battle, map and versus menus, drawn with a proportional English font by a new text renderer.\n* **The 233 unit descriptions:** read out by …"
+      },
+      "first_seen": "2026-12-03"
     },
     {
       "id": "a8602c3030339574",

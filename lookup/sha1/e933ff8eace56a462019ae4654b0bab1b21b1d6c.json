@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "e933ff8eace56a462019ae4654b0bab1b21b1d6c"
+ },
+ "crc32": "BCE15137",
+ "size": 4194304,
+ "md5": "8e7aabf85435384bd5e80a1eb6e6409a",
+ "sha1": "e933ff8eace56a462019ae4654b0bab1b21b1d6c",
+ "names": [
+  "Kidou Senshi Gundam SEED (Japan).wsc",
+  "Kidou Senshi Gundam Seed (Japan).wsc"
+ ],
+ "patches": [
+  {
+   "id": "25cb6e000fe9c267",
+   "game": "Kidou Senshi Gundam SEED",
+   "variant": "gundam-seed-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BCE15137",
+   "target_crc32": "3A971AA6",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/gundam-seed-v1.0/gundam-seed-en-1.0.bps",
+   "sha256": "25cb6e000fe9c26783176089be7a58a2dededb1cc85da09b72439e10d2c20be0",
+   "size": 25673,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-seed-v1.0",
+   "notes": "**Mobile Suit Gundam SEED** (機動戦士ガンダムSEED, *Kidou Senshi Gundam SEED*) is a 2D lock-on shooter for the WonderSwan Color, published by Bandai in 2003. It is a tie-in to the TV anime *Mobile Suit Gundam SEED*: you fly Kira Yamato's Strike Gundam through eight stages, lining a cursor up on the enemy and pressing a button to lock on, and the story is told in typed dialogue boxes with character portraits. The game also has a bonus game mode. It was released only in Japan. This patch translates the whole story and the staff roll and redraws the title logo; the menus and the HUD were already in English in the original.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the story text:** 449 messages (narration with and without portraits, stage events and the staff roll), written in English and drawn with a proportional font by a new text renderer, about 35 characters per narration line where the Japanese fits 12.\n* **Pictures redrawn in English:** the title logo (MOBILE SUIT / GUNDAM in the original's chrome style, version D, which I picked on 2026-12-02) and the copyright line under …"
+  }
+ ],
+ "produced_by": []
+}

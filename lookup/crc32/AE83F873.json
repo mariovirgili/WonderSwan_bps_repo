@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "AE83F873"
+ },
+ "crc32": "AE83F873",
+ "size": 2097152,
+ "md5": "6620592b79b06d1857b449508fe1d557",
+ "sha1": "ae54a1f8916a2d37a1e0c82c5a9b5d8fe0eeae51",
+ "names": [
+  "SD Gundam - Emotional Jam (Japan) (Rev 3).ws",
+  "SD Gundam - Emotional Jam (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "e0e87f940cacec34",
+   "game": "SD Gundam: Emotional Jam",
+   "variant": "sd-gundam-emotional-jam-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "AE83F873",
+   "target_crc32": "4F912660",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/sd-gundam-emotional-jam-v1.0/sd-gundam-emotional-jam-en-1.0.bps",
+   "sha256": "e0e87f940cacec34ad98488fe0c72ac48a4f8dea6392c0af5cd3906c46fc3aeb",
+   "size": 403329,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sd-gundam-emotional-jam-v1.0",
+   "notes": "**SD Gundam: Emotional Jam** (SDガンダム エモーショナルジャム) is a turn-based strategy game for the monochrome WonderSwan, published by Bandai in 1999. It is a crossover of the Gundam series in the super-deformed style: you run a tactical map with units and ships from the different shows, build mobile suits and ships at your base, and see each attack play out as a short battle scene with pilot quotes. It also has a versus mode with team selection and a 2-player option, and a Continue option for saves. It was released only in Japan. This patch translates the whole game: menus, unit, ship, character and weapon names, the unit descriptions, the story narration, the staff roll, and all the battle and event dialogue, plus the text drawn in pictures (title logo strip, banners, windows).\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Names and menus:** About 1,800 names, labels and descriptions: units, ships, characters, weapons, abilities, map names, and the base, battle, map and versus menus, drawn with a proportional English font by a new text renderer.\n* **The 233 unit descriptions:** read out by …"
+  }
+ ],
+ "produced_by": []
+}
