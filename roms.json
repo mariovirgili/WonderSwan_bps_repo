@@ -6699,44 +6699,44 @@
    ],
    "patches": [
     {
-     "id": "2339cfb806c535cc",
+     "id": "dec9221995d04dce",
      "game": "Mr. Driller",
-     "variant": "Mr.Driller.EN.v0.9",
-     "version": "0.9",
+     "variant": "Mr.Driller.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "wonderswan_color",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "5555D95C",
-     "target_crc32": "8996C8D9",
+     "target_crc32": "CE835CD0",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MrDriller_0.9/Mr.Driller.EN.v0.9.bps",
-     "sha256": "2339cfb806c535cccadb7f32e86899187862db60168131eb9908b73d9a513be8",
-     "size": 90932,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MrDriller_0.9/Mr.Driller.EN.v0.9.1.bps",
+     "sha256": "dec9221995d04dceed379ab81cd419e3723a97acc70df12fcfa134c2bf20a19d",
+     "size": 90189,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MrDriller_0.9",
-     "notes": "Mr. Driller is Namco's block-digging puzzle game, released for the WonderSwan Color only in Japan. Susumu Hori, the \"Driller\", digs down through colored blocks before his air runs out, in three modes: a 500 m trial, a 1000 m challenge and an endless mode.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Mr. Driller (Japan).wsc* (2 MB, CRC32 5555D95C) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Mr.Driller.EN.v0.9.bps`, patched ROM CRC32 8996C8D9.\n* ALL CAPS: `Mr.Driller.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 F9843ED8.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mr.Driller.EN.v0.9.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9).wsc\"\n\n    flips --apply \"Mr.Driller.EN.v0.9.ALL.CAPS.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
+     "notes": "Mr. Driller is Namco's block-digging puzzle game, released for the WonderSwan Color only in Japan. Susumu Hori, the \"Driller\", digs down through colored blocks before his air runs out, in three modes: a 500 m trial, a 1000 m challenge and an endless mode.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Mr. Driller (Japan).wsc* (2 MB, CRC32 5555D95C) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Mr.Driller.EN.v0.9.1.bps`, patched ROM CRC32 CE835CD0.\n* ALL CAPS: `Mr.Driller.EN.v0.9.1.ALL.CAPS.bps`, patched ROM CRC32 73E08AF4.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mr.Driller.EN.v0.9.1.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9.1).wsc\"\n\n    flips --apply \"Mr.Driller.EN.v0.9.1.ALL.CAPS.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9.1 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
     },
     {
-     "id": "a5103476cd162d7e",
+     "id": "412b498ac579949b",
      "game": "Mr. Driller",
-     "variant": "Mr.Driller.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
+     "variant": "Mr.Driller.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
      "language": "en",
      "platform": "wonderswan_color",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "5555D95C",
-     "target_crc32": "F9843ED8",
+     "target_crc32": "73E08AF4",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MrDriller_0.9/Mr.Driller.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "a5103476cd162d7efe71d9d4a037ffb9411a85a22fea663c95d2dbfda00acb5b",
-     "size": 96040,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MrDriller_0.9/Mr.Driller.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "412b498ac579949b5666bd4263b0c20dc6e1953b4965438327e30403a4fa457d",
+     "size": 95612,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MrDriller_0.9",
-     "notes": "Mr. Driller is Namco's block-digging puzzle game, released for the WonderSwan Color only in Japan. Susumu Hori, the \"Driller\", digs down through colored blocks before his air runs out, in three modes: a 500 m trial, a 1000 m challenge and an endless mode.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Mr. Driller (Japan).wsc* (2 MB, CRC32 5555D95C) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Mr.Driller.EN.v0.9.bps`, patched ROM CRC32 8996C8D9.\n* ALL CAPS: `Mr.Driller.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 F9843ED8.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mr.Driller.EN.v0.9.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9).wsc\"\n\n    flips --apply \"Mr.Driller.EN.v0.9.ALL.CAPS.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
+     "notes": "Mr. Driller is Namco's block-digging puzzle game, released for the WonderSwan Color only in Japan. Susumu Hori, the \"Driller\", digs down through colored blocks before his air runs out, in three modes: a 500 m trial, a 1000 m challenge and an endless mode.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Mr. Driller (Japan).wsc* (2 MB, CRC32 5555D95C) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Mr.Driller.EN.v0.9.1.bps`, patched ROM CRC32 CE835CD0.\n* ALL CAPS: `Mr.Driller.EN.v0.9.1.ALL.CAPS.bps`, patched ROM CRC32 73E08AF4.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mr.Driller.EN.v0.9.1.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9.1).wsc\"\n\n    flips --apply \"Mr.Driller.EN.v0.9.1.ALL.CAPS.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9.1 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
     }
    ],
    "produced_by": []
@@ -8736,6 +8736,34 @@
     }
    ]
   },
+  "73E08AF4": {
+   "crc32": "73E08AF4",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "412b498ac579949b",
+     "game": "Mr. Driller",
+     "variant": "Mr.Driller.EN.v0.9.1.ALL.CAPS",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5555D95C",
+     "target_crc32": "73E08AF4",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MrDriller_0.9/Mr.Driller.EN.v0.9.1.ALL.CAPS.bps",
+     "sha256": "412b498ac579949b5666bd4263b0c20dc6e1953b4965438327e30403a4fa457d",
+     "size": 95612,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MrDriller_0.9",
+     "notes": "Mr. Driller is Namco's block-digging puzzle game, released for the WonderSwan Color only in Japan. Susumu Hori, the \"Driller\", digs down through colored blocks before his air runs out, in three modes: a 500 m trial, a 1000 m challenge and an endless mode.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Mr. Driller (Japan).wsc* (2 MB, CRC32 5555D95C) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Mr.Driller.EN.v0.9.1.bps`, patched ROM CRC32 CE835CD0.\n* ALL CAPS: `Mr.Driller.EN.v0.9.1.ALL.CAPS.bps`, patched ROM CRC32 73E08AF4.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mr.Driller.EN.v0.9.1.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9.1).wsc\"\n\n    flips --apply \"Mr.Driller.EN.v0.9.1.ALL.CAPS.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9.1 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
+    }
+   ]
+  },
   "73F556B0": {
    "crc32": "73F556B0",
    "size": 4194304,
@@ -10461,34 +10489,6 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_PT-BR_0.1",
      "notes": "**Saint Seiya: Ougon Densetsu Hen Perfect Edition** is a 2003 WonderSwan Color game by Bandai, a remake of the 1987 Famicom game, released only in Japan. This is a **Brazilian Portuguese** version of the English translation v0.9.6, made at the request of a Brazilian player. It uses the names of the Brazilian dub, *Os Cavaleiros do Zodíaco*: Cavaleiros, Armaduras, Atena, Grande Mestre, Mestre Ancião, Máscara da Morte, Aioria, Miro, Afrodite, Meteoro de Pégaso, Cólera do Dragão, Pó de Diamante...\n\n**v0.1.2 is a test version for review:** it has not been checked by a native speaker yet.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the .bps patches to *Saint Seiya - Ougon Densetsu Hen - Perfect Edition (Japan).wsc* (2 MB, CRC32 6E8A792D) with Floating IPS, beat or ROM Patcher JS. Keep the .wsc extension.\n\n* Normal: `Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.1.2).bps`, result CRC32 6BD12B48.\n* ALL CAPS: `Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.1.2, ALL CAPS).bps`, result CRC32 892B0306.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.1.2).bps\" \"Saint Seiya - Ougon Densetsu Hen - …"
-    }
-   ]
-  },
-  "8996C8D9": {
-   "crc32": "8996C8D9",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "2339cfb806c535cc",
-     "game": "Mr. Driller",
-     "variant": "Mr.Driller.EN.v0.9",
-     "version": "0.9",
-     "language": "en",
-     "platform": "wonderswan_color",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "5555D95C",
-     "target_crc32": "8996C8D9",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MrDriller_0.9/Mr.Driller.EN.v0.9.bps",
-     "sha256": "2339cfb806c535cccadb7f32e86899187862db60168131eb9908b73d9a513be8",
-     "size": 90932,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MrDriller_0.9",
-     "notes": "Mr. Driller is Namco's block-digging puzzle game, released for the WonderSwan Color only in Japan. Susumu Hori, the \"Driller\", digs down through colored blocks before his air runs out, in three modes: a 500 m trial, a 1000 m challenge and an endless mode.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Mr. Driller (Japan).wsc* (2 MB, CRC32 5555D95C) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Mr.Driller.EN.v0.9.bps`, patched ROM CRC32 8996C8D9.\n* ALL CAPS: `Mr.Driller.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 F9843ED8.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mr.Driller.EN.v0.9.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9).wsc\"\n\n    flips --apply \"Mr.Driller.EN.v0.9.ALL.CAPS.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
     }
    ]
   },
@@ -15540,6 +15540,34 @@
    ],
    "produced_by": []
   },
+  "CE835CD0": {
+   "crc32": "CE835CD0",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "dec9221995d04dce",
+     "game": "Mr. Driller",
+     "variant": "Mr.Driller.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5555D95C",
+     "target_crc32": "CE835CD0",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MrDriller_0.9/Mr.Driller.EN.v0.9.1.bps",
+     "sha256": "dec9221995d04dceed379ab81cd419e3723a97acc70df12fcfa134c2bf20a19d",
+     "size": 90189,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MrDriller_0.9",
+     "notes": "Mr. Driller is Namco's block-digging puzzle game, released for the WonderSwan Color only in Japan. Susumu Hori, the \"Driller\", digs down through colored blocks before his air runs out, in three modes: a 500 m trial, a 1000 m challenge and an endless mode.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Mr. Driller (Japan).wsc* (2 MB, CRC32 5555D95C) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Mr.Driller.EN.v0.9.1.bps`, patched ROM CRC32 CE835CD0.\n* ALL CAPS: `Mr.Driller.EN.v0.9.1.ALL.CAPS.bps`, patched ROM CRC32 73E08AF4.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mr.Driller.EN.v0.9.1.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9.1).wsc\"\n\n    flips --apply \"Mr.Driller.EN.v0.9.1.ALL.CAPS.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9.1 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
+    }
+   ]
+  },
   "CF534EB7": {
    "crc32": "CF534EB7",
    "size": 1048576,
@@ -18810,34 +18838,6 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Giren_0.9",
      "notes": "Gihren's Greed on the WonderSwan Color is now playable in English. Pick Garma Zabi or M'Quve, lead the Earth Attack Force through the One Year War, win the Staff Meeting debates against your rival commanders, and fight it out on the tactical battle maps.\n\nThis translation was made only with AI, for personal use, and is shared as is. Please don't upload it to romhacking sites: it's not worthy of them, since it's an AI translation and not a human one.\n\n**Screenshots** (gallery, in order)\n\n1. Opening narration\n2. Character select\n3. Gihren's briefing\n4. Strategy Phase banner\n5. Federation turn: \"Planning\"\n6. A proposal to the Staff Meeting\n7. Staff Meeting opinion list (Views / Zeal / Clout)\n8. Debate pop-up: \"STIR!\"\n9. Vote: \"VOTE / PASS\"\n10. Main command menu (Talks / Military / Propose / Intel)\n11. Unit formation (Main / Unformed, R M F grid)\n12. Talks: request for reinforcements\n13. Sortie: \"Battle Area\"\n14. Tactical battle unit menu (Move / Attack / Seize / Form / Status)\n15. Battle summary (VS screen)\n16. Battle result: \"DEFENSE WON\"\n17. Intel: weapon data and terrain aptitude\n18. Ending narration\n19. Epilogue\n20. Staff credits\n\n**What's translated**\n\n* The whole script: about 18,800 lines (opening narration, briefings, every Staff Meeting proposal and debate, events, endings, staff credits).\n* All menus, commands, stats, ranks, character, mobile suit, ship and weapon names, and proposal titles.\n* Graphics: character select, Strategy Phase and faction banners and headers, …"
-    }
-   ]
-  },
-  "F9843ED8": {
-   "crc32": "F9843ED8",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "a5103476cd162d7e",
-     "game": "Mr. Driller",
-     "variant": "Mr.Driller.EN.v0.9.ALL.CAPS",
-     "version": "0.9",
-     "language": "en",
-     "platform": "wonderswan_color",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "5555D95C",
-     "target_crc32": "F9843ED8",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MrDriller_0.9/Mr.Driller.EN.v0.9.ALL.CAPS.bps",
-     "sha256": "a5103476cd162d7efe71d9d4a037ffb9411a85a22fea663c95d2dbfda00acb5b",
-     "size": 96040,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MrDriller_0.9",
-     "notes": "Mr. Driller is Namco's block-digging puzzle game, released for the WonderSwan Color only in Japan. Susumu Hori, the \"Driller\", digs down through colored blocks before his air runs out, in three modes: a 500 m trial, a 1000 m challenge and an endless mode.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Mr. Driller (Japan).wsc* (2 MB, CRC32 5555D95C) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension.\n\n* Normal: `Mr.Driller.EN.v0.9.bps`, patched ROM CRC32 8996C8D9.\n* ALL CAPS: `Mr.Driller.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 F9843ED8.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Mr.Driller.EN.v0.9.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9).wsc\"\n\n    flips --apply \"Mr.Driller.EN.v0.9.ALL.CAPS.bps\" \"Mr. Driller (Japan).wsc\" \"Mr. Driller (EN v0.9 ALL CAPS).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: …"
     }
    ]
   },
