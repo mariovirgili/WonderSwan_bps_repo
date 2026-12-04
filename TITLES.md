@@ -4,12 +4,12 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| WonderSwan | 219 | 64 (+6 ⚠️ another dump) |
+| WonderSwan | 219 | 65 (+6 ⚠️ another dump) |
 | WonderSwan Color | 229 | 71 (+1 ⚠️ another dump) |
 
-Last change to the patch catalog: 2026-12-03.
+Last change to the patch catalog: 2026-12-04.
 
-## Titles with translation patches (142)
+## Titles with translation patches (143)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -104,6 +104,7 @@ Last change to the patch catalog: 2026-12-03.
 | ✅ | Meitantei Conan - Yuugure no Oujo (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9.6](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/v0.9.2) |
 | ✅ | Memories Off - Festa (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MemoriesOffFesta_0.9) |
 | ✅ | Mikeneko Holmes - Ghost Panic (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mikeneko-holmes-ghost-panic-v1.0) |
+| ✅ | Mobile Suit Gundam MSVS (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-msvs-v1.0) |
 | ✅ | MobileWonderGate (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mobile-wondergate-v1.0) |
 | ✅ | Mr. Driller (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MrDriller_0.9) |
 | ✅ | Namco Super Wars (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/NamcoSuperWars_0.9.1) |
@@ -270,7 +271,7 @@ Last change to the patch catalog: 2026-12-03.
 |  | Metakomi Theraphy - Nee Kiite! (Japan) | `A3EAD689` | — |
 |  | Migi Mawari no Randi (World) (Proto) (WonderWitch) | `C6412766` | — |
 |  | Mingle Magnet (Japan) (En,Ja) (Rev 1) | `9BAAC7BB` | — |
-|  | Mobile Suit Gundam MSVS (Japan) | `53B9FEF8` | — |
+| ✅ | **Mobile Suit Gundam MSVS (Japan)** | `53B9FEF8` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-msvs-v1.0) |
 | ✅ | **MobileWonderGate (Japan) (Rev 1)** | `80DE367D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mobile-wondergate-v1.0) |
 |  | Moero!! Pro Yakyuu Rookies (Japan) | `EB995E86` | — |
 |  | Mogura Tatake (World) (Ja) (WonderWitch) | `1454110B` | — |

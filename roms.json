@@ -1964,6 +1964,34 @@
    ],
    "produced_by": []
   },
+  "1774174A": {
+   "crc32": "1774174A",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "567c647b33f2e580",
+     "game": "Mobile Suit Gundam MSVS",
+     "variant": "gundam-msvs-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "53B9FEF8",
+     "target_crc32": "1774174A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/gundam-msvs-v1.0/gundam-msvs-en-1.0.bps",
+     "sha256": "567c647b33f2e580180242ca135bc57a5f6e0586640c18914e91418d1fb7a8f5",
+     "size": 72168,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-msvs-v1.0",
+     "notes": "**Mobile Suit Gundam MSVS** (機動戦士ガンダム MSVS, *Kidou Senshi Gundam MSVS*, \"MS Versus\") is a mobile-suit battle game for the original monochrome WonderSwan, published by Bandai in 1999 and played with the console held vertically. In COM mode you take a pilot through 24 stages, each with a situation text, a briefing and a battle; between missions you tune, remodel, buy and sell suits in the MS Dock and enlist new pilots in the Standby Room. There is also a VS mode for two linked consoles. It was released only in Japan. This patch translates the whole game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** about 1,890 pieces of text: 1,152 battle messages, 232 lines of situation and briefing text, the mobile suit, weapon, pilot, area and special-attack names, the staff roll and the result texts.\n* **Pictures redrawn in English:** 97 words that the original draws as pictures, redrawn by hand in the original's style. They include the title menu, the MS Dock buttons, screen headers, ranks, careers, personalities, the battle command bar and both RESULTS layouts. The title …"
+    }
+   ]
+  },
   "179CF58B": {
    "crc32": "179CF58B",
    "size": 8388608,
@@ -6632,6 +6660,38 @@
      "page": "https://github.com/Gand46/Rockman-EXE-N1-Battle-ChipControl-Wonderswan-English-Translation-AI_GPT/blob/main/maintenance/mant04-patches/Rockman_N1_English_QA09_ChipControl_RC6_MANT04_EXPERIMENTAL.bps"
     }
    ]
+  },
+  "53B9FEF8": {
+   "crc32": "53B9FEF8",
+   "size": 2097152,
+   "md5": "3ad90f3b8fdb3f2f5a7769e42ebc0792",
+   "sha1": "2688ca67ac31ce3d5c3523b0e11cad55e70fa257",
+   "names": [
+    "Mobile Suit Gundam MSVS (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "567c647b33f2e580",
+     "game": "Mobile Suit Gundam MSVS",
+     "variant": "gundam-msvs-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "53B9FEF8",
+     "target_crc32": "1774174A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/gundam-msvs-v1.0/gundam-msvs-en-1.0.bps",
+     "sha256": "567c647b33f2e580180242ca135bc57a5f6e0586640c18914e91418d1fb7a8f5",
+     "size": 72168,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-msvs-v1.0",
+     "notes": "**Mobile Suit Gundam MSVS** (機動戦士ガンダム MSVS, *Kidou Senshi Gundam MSVS*, \"MS Versus\") is a mobile-suit battle game for the original monochrome WonderSwan, published by Bandai in 1999 and played with the console held vertically. In COM mode you take a pilot through 24 stages, each with a situation text, a briefing and a battle; between missions you tune, remodel, buy and sell suits in the MS Dock and enlist new pilots in the Standby Room. There is also a VS mode for two linked consoles. It was released only in Japan. This patch translates the whole game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** about 1,890 pieces of text: 1,152 battle messages, 232 lines of situation and briefing text, the mobile suit, weapon, pilot, area and special-attack names, the staff roll and the result texts.\n* **Pictures redrawn in English:** 97 words that the original draws as pictures, redrawn by hand in the original's style. They include the title menu, the MS Dock buttons, screen headers, ranks, careers, personalities, the battle command bar and both RESULTS layouts. The title …"
+    }
+   ],
+   "produced_by": []
   },
   "53BF9C12": {
    "crc32": "53BF9C12",
@@ -19129,6 +19189,7 @@
   "3944c5d21434e5836f414b319af96331": "C60E5162",
   "399e48a3347c378554de65848f1f496c": "D4061551",
   "39a4626ba187933297b3155180147778": "E4EB3AB1",
+  "3ad90f3b8fdb3f2f5a7769e42ebc0792": "53B9FEF8",
   "3d41e27fb5cc7eee9187ef275acb86b9": "462F9275",
   "3da84c8d458cb9ef07b923dadb209990": "D9401F0A",
   "3e62a6b6af656fcac225cd02446acb9d": "2460B45A",
@@ -19263,6 +19324,7 @@
   "2358701531e8a38419859cd70bf2fbbd967b6745": "D75EFFC2",
   "2410690ad46667c52b63402df9e95fc8a75cee62": "427056C4",
   "26628eb76c16880b6faf2e706778d91a60144078": "B7243E88",
+  "2688ca67ac31ce3d5c3523b0e11cad55e70fa257": "53B9FEF8",
   "29e72e7f96f145a0ff56e447f577310df2ec463b": "08C0247B",
   "2b2c2a0566646156bcdde2a00b728c5b8218aa23": "138D1018",
   "2da2a9bcff4813abcb5b2c88095258d89a575378": "D0B20C5A",

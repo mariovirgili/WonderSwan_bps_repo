@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-03T22:49:43+00:00",
+  "generated_at": "2026-12-04T05:19:54+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 377,
+  "count": 378,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -11915,6 +11915,60 @@
         "release_notes": "**Mikeneko Holmes: Ghost Panic** (サウンドコミック 三毛猫ホームズ ゴーストパニック, \"Sound Comic: Mikeneko Holmes, Ghost Panic\") is a \"sound comic\" for the WonderSwan Color, published by Kobunsha with Mint Julep under a Bandai licence in 2001 and played with the console held upright. It is based on Jiro Akagawa's *Mikeneko Holmes* mystery series. Tokyo detective Yoshitaro Katayama, his sister Harumi, his junior Ishizu and the calico cat Holmes go to a castle hotel in Germany, where a crown is swapped for a fake, guests are murdered and the castle is cut off. You read the story page by page in speech balloons over comic panels, with sound effects, and choose at the branch points; the story branches into 11 endings. It was released only in Japan. This patch translates the whole script and redraws the pictures that carry lettering. It comes as two editions: the standard one, and a Debug edition that opens the developers' hidden DEBUG_MODE menu.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**Content note:** the story has neo-Nazi villains (German policemen hunting Nazi treasure), menace to a character held by the villains, a legend …"
       },
       "first_seen": "2026-11-29"
+    },
+    {
+      "id": "567c647b33f2e580",
+      "game": "Mobile Suit Gundam MSVS",
+      "variant": "gundam-msvs-en-1.0",
+      "version": "1.0",
+      "language": "en",
+      "platform": "wonderswan",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "53B9FEF8",
+      "target_crc32": "1774174A",
+      "source_rom": {
+        "crc32": "53B9FEF8",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Mobile Suit Gundam MSVS (Japan).ws"
+      },
+      "target_rom": {
+        "crc32": "1774174A",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "gundam-msvs-en-1.0.bps",
+      "path": "patches/PokemonGoDB/wonderswan-english-patches/gundam-msvs-v1.0/gundam-msvs-en-1.0.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/gundam-msvs-v1.0/gundam-msvs-en-1.0.bps",
+      "size": 72168,
+      "sha256": "567c647b33f2e580180242ca135bc57a5f6e0586640c18914e91418d1fb7a8f5",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "674846CC",
+      "patch_checksum_ok": true,
+      "bps_metadata": "Mobile Suit Gundam MSVS - English translation",
+      "origin": {
+        "source": "PokemonGoDB/wonderswan-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/wonderswan-english-patches",
+        "kind": "release_asset",
+        "release_tag": "gundam-msvs-v1.0",
+        "release_name": "[Release] Mobile Suit Gundam MSVS (WonderSwan) - AI English translation patch v1.0",
+        "release_url": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-msvs-v1.0",
+        "published_at": "2026-12-04T01:27:36Z",
+        "prerelease": false,
+        "asset_name": "gundam-msvs-en-1.0.bps",
+        "download_url": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/download/gundam-msvs-v1.0/gundam-msvs-en-1.0.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/wonderswan-english-patches:829900057:2026-12-04T01:27:36Z:72168",
+        "release_notes": "**Mobile Suit Gundam MSVS** (機動戦士ガンダム MSVS, *Kidou Senshi Gundam MSVS*, \"MS Versus\") is a mobile-suit battle game for the original monochrome WonderSwan, published by Bandai in 1999 and played with the console held vertically. In COM mode you take a pilot through 24 stages, each with a situation text, a briefing and a battle; between missions you tune, remodel, buy and sell suits in the MS Dock and enlist new pilots in the Standby Room. There is also a VS mode for two linked consoles. It was released only in Japan. This patch translates the whole game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** about 1,890 pieces of text: 1,152 battle messages, 232 lines of situation and briefing text, the mobile suit, weapon, pilot, area and special-attack names, the staff roll and the result texts.\n* **Pictures redrawn in English:** 97 words that the original draws as pictures, redrawn by hand in the original's style. They include the title menu, the MS Dock buttons, screen headers, ranks, careers, personalities, the battle command bar and both RESULTS layouts. The title …"
+      },
+      "first_seen": "2026-12-04"
     },
     {
       "id": "febca5ba0f810da6",

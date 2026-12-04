@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "1774174A"
+ },
+ "crc32": "1774174A",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "567c647b33f2e580",
+   "game": "Mobile Suit Gundam MSVS",
+   "variant": "gundam-msvs-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "53B9FEF8",
+   "target_crc32": "1774174A",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/gundam-msvs-v1.0/gundam-msvs-en-1.0.bps",
+   "sha256": "567c647b33f2e580180242ca135bc57a5f6e0586640c18914e91418d1fb7a8f5",
+   "size": 72168,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-msvs-v1.0",
+   "notes": "**Mobile Suit Gundam MSVS** (機動戦士ガンダム MSVS, *Kidou Senshi Gundam MSVS*, \"MS Versus\") is a mobile-suit battle game for the original monochrome WonderSwan, published by Bandai in 1999 and played with the console held vertically. In COM mode you take a pilot through 24 stages, each with a situation text, a briefing and a battle; between missions you tune, remodel, buy and sell suits in the MS Dock and enlist new pilots in the Standby Room. There is also a VS mode for two linked consoles. It was released only in Japan. This patch translates the whole game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** about 1,890 pieces of text: 1,152 battle messages, 232 lines of situation and briefing text, the mobile suit, weapon, pilot, area and special-attack names, the staff roll and the result texts.\n* **Pictures redrawn in English:** 97 words that the original draws as pictures, redrawn by hand in the original's style. They include the title menu, the MS Dock buttons, screen headers, ranks, careers, personalities, the battle command bar and both RESULTS layouts. The title …"
+  }
+ ]
+}
