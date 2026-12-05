@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "7021D54F"
+ },
+ "crc32": "7021D54F",
+ "size": 2097152,
+ "md5": "bd6d4cb18dbd098a797d6c09fad23ccd",
+ "sha1": "e93d58ab5819992e54223f5d1c4d5aeb6983d6a3",
+ "names": [
+  "Super Robot Taisen Compact (Japan) (Rev 2).ws",
+  "Super Robot Taisen Compact (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "e250f8f72d8376d9",
+   "game": "Super Robot Taisen Compact",
+   "variant": "srw-compact-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "7021D54F",
+   "target_crc32": "DD2BA948",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-v1.0/srw-compact-en-1.0.bps",
+   "sha256": "e250f8f72d8376d98c245d0aec364ba1f16c438f809e0a28931926fb69df2bcb",
+   "size": 300113,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-v1.0",
+   "notes": "**Super Robot Taisen Compact** (スーパーロボット大戦コンパクト) is the original, monochrome WonderSwan game from Banpresto (1999): a turn-based strategy RPG that crosses over mecha anime. Mazinger Z and Great Mazinger, Getter Robo, Brave Raideen, Daimos, Daitarn 3, Dancouga, several Gundam series (the One Year War, Zeta, ZZ, Char's Counterattack, F91, Wing Endless Waltz), Aura Battler Dunbine and Heavy Metal L-Gaim all appear. You move units on a map, fight with battle animations and spoken quotes, and between stages use the intermission menus to upgrade units and pick the next map. This patch translates all the text the game shows into English. (The colour remake, *Super Robot Taisen Compact for WonderSwan Color*, has its own patch here; see \"Compared with the WonderSwan Color version\" below.)\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the opening text crawl, the story dialogue, the battle quotes and attack shouts, every menu, list and status page, the title menu, the stage title cards and the battle banners, the HUD marks, the endings and the staff roll. The …"
+  },
+  {
+   "id": "a3d9e70bfd269167",
+   "game": "Super Robot Taisen Compact",
+   "variant": "srw-compact-en-debug-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "7021D54F",
+   "target_crc32": "5AB238BC",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/srw-compact-v1.0/srw-compact-en-debug-1.0.bps",
+   "sha256": "a3d9e70bfd2691679d84a4011c0b5c3bf8633e490b95709d10e8d78ed83ec82a",
+   "size": 303695,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-v1.0",
+   "notes": "**Super Robot Taisen Compact** (スーパーロボット大戦コンパクト) is the original, monochrome WonderSwan game from Banpresto (1999): a turn-based strategy RPG that crosses over mecha anime. Mazinger Z and Great Mazinger, Getter Robo, Brave Raideen, Daimos, Daitarn 3, Dancouga, several Gundam series (the One Year War, Zeta, ZZ, Char's Counterattack, F91, Wing Endless Waltz), Aura Battler Dunbine and Heavy Metal L-Gaim all appear. You move units on a map, fight with battle animations and spoken quotes, and between stages use the intermission menus to upgrade units and pick the next map. This patch translates all the text the game shows into English. (The colour remake, *Super Robot Taisen Compact for WonderSwan Color*, has its own patch here; see \"Compared with the WonderSwan Color version\" below.)\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the opening text crawl, the story dialogue, the battle quotes and attack shouts, every menu, list and status page, the title menu, the stage title cards and the battle banners, the HUD marks, the endings and the staff roll. The …"
+  }
+ ],
+ "produced_by": []
+}

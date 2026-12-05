@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "aff7a473a087e38a1a1a7d5f71ffc426"
+ },
+ "crc32": "21EB4C59",
+ "size": 1048576,
+ "md5": "aff7a473a087e38a1a1a7d5f71ffc426",
+ "sha1": "e6899de5b53f73c8978e3330dca0f2daaf95f140",
+ "names": [
+  "SD Gundam Gashapon Senki - Episode 1 (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "fb392729582d9613",
+   "game": "SD Gundam Gashapon Senki: Episode 1",
+   "variant": "sd-gundam-gashapon-senki-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "21EB4C59",
+   "target_crc32": "4F67814A",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/sd-gundam-gashapon-senki-v1.0/sd-gundam-gashapon-senki-en-1.0.bps",
+   "sha256": "fb392729582d9613577b5c1d3c29ab0b058311028ed6aef29ac5e6ec743daf4f",
+   "size": 76534,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sd-gundam-gashapon-senki-v1.0",
+   "notes": "**SD Gundam Gashapon Senki: Episode 1** (SDガンダム ガシャポン戦記 Episode One) is a turn-based strategy game for the original monochrome WonderSwan, published by Bandai in 1999. Super-deformed Gundam units from four armies (Earth Federation, Zeon, Titans and Axis) fight over map stages: you build units in factories, move them across the map, and every clash plays out as a short battle scene, sometimes opened by a pilot's cut-in shout. There is also a VS mode for two players. It was released only in Japan. This patch translates the whole game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Every word in the game:** this game has no text strings at all; every Japanese word is a small picture. All of them were redrawn in English in the style of the originals: 54 unit-name pictures (62 units), 43 weapon names, the 10 stage titles, the four army names, the title menu, army select, VS setup, the command, production and information boxes, the turn banners, the save and system boxes, the battle and result screens (VICTORY / DEFEAT with the four tallies), and the 31 pilot cut-in shouts.\n* **Pilot …"
+  }
+ ],
+ "produced_by": []
+}

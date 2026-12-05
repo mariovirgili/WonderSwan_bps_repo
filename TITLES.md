@@ -4,12 +4,12 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| WonderSwan | 219 | 65 (+6 ⚠️ another dump) |
+| WonderSwan | 219 | 67 (+6 ⚠️ another dump) |
 | WonderSwan Color | 229 | 71 (+1 ⚠️ another dump) |
 
-Last change to the patch catalog: 2026-12-04.
+Last change to the patch catalog: 2026-12-05.
 
-## Titles with translation patches (143)
+## Titles with translation patches (145)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -127,8 +127,9 @@ Last change to the patch catalog: 2026-12-04.
 | ✅ | SD Gundam Eiyuu Den - Kishi Densetsu (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KishiDensetsu_0.9) |
 | ✅ | SD Gundam Eiyuu Den - Musha Densetsu (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MushaDensetsu_0.9) |
 | ✅ | SD Gundam G Generation - Gather Beat (Japan) | WonderSwan | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gather-beat-v1.3) |
-| ✅ | SD Gundam G Generation - Gather Beat 2 (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.4](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gather-beat-2-v1.4) |
+| ✅ | SD Gundam G Generation - Gather Beat 2 (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.5](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gather-beat-2-v1.5) |
 | ✅ | SD Gundam G Generation - Mono-Eye Gundams (Japan) (Rev 2) | WonderSwan Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MonoEyeGundams_0.9.1) |
+| ✅ | SD Gundam Gashapon Senki - Episode 1 (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sd-gundam-gashapon-senki-v1.0) |
 | ✅ | Senkaiden - TV Animation Senkaiden Houshin Engi Yori (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-v1.0) |
 | ✅ | Senkaiden Ni - TV Animation Senkaiden Houshin Engi Yori (Japan) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-ni-v1.1) |
 | ✅ | Sennou Millennium (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sennou-millennium-v1.0) |
@@ -137,7 +138,8 @@ Last change to the patch catalog: 2026-12-04.
 | ⚠️ | Slither Link (Japan) | WonderSwan | ⚠️ for another dump of this title (ROM CRC32 `F00A0330`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/slither-link-v1.0) |
 | ✅ | Sorobang (Japan) (Rev 1) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sorobang-v1.0) |
 | ✅ | Sotsugyou for WonderSwan (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sotsugyou-v1.0) |
-| ✅ | Star Hearts - Hoshi to Daichi no Shisha (Japan) | WonderSwan Color | **English**: [Gand46](https://github.com/Gand46/StarHearts-Wonderswan-English-Translation-AI_GPT/blob/main/patches/F37/StarHearts_EN_phase13BG_F37_CUMULATIVE_FROM_JP.bps) · [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.2) |
+| ✅ | Star Hearts - Hoshi to Daichi no Shisha (Japan) | WonderSwan Color | **English**: [Gand46](https://github.com/Gand46/StarHearts-Wonderswan-English-Translation-AI_GPT/blob/main/patches/F37/StarHearts_EN_phase13BG_F37_CUMULATIVE_FROM_JP.bps) · [PokemonGoDB v1.3](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.3) |
+| ✅ | Super Robot Taisen Compact (Japan) (Rev 2) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-v1.0) |
 | ✅ | Super Robot Taisen Compact 2 - Dai-1-bu - Chijou Gekidou Hen (Japan) | WonderSwan | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part1-v1.2) |
 | ✅ | Super Robot Taisen Compact 2 - Dai-2-bu - Uchuu Gekishin Hen (Japan) (Rev 4) | WonderSwan | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part2-v1.2) |
 | ✅ | Super Robot Taisen Compact 2 - Dai-3-bu - Ginga Kessen Hen (Japan) (Rev 2) | WonderSwan | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part3-v1.2) |
@@ -317,7 +319,7 @@ Last change to the patch catalog: 2026-12-04.
 |  | SD Gundam - Emotional Jam (Japan) (Rev 2) | `ADFC3048` | — |
 | ✅ | **SD Gundam - Emotional Jam (Japan) (Rev 3)** | `AE83F873` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sd-gundam-emotional-jam-v1.0) |
 | ✅ | **SD Gundam G Generation - Gather Beat (Japan)** | `E4EB3AB1` | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gather-beat-v1.3) |
-|  | SD Gundam Gashapon Senki - Episode 1 (Japan) | `21EB4C59` | — |
+| ✅ | **SD Gundam Gashapon Senki - Episode 1 (Japan)** | `21EB4C59` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sd-gundam-gashapon-senki-v1.0) |
 |  | SD Gundam Gashapon Senki - Episode 1 (Japan) | `2EC1E9C8` | — |
 |  | Senbetsu (World) (Ja) (WonderWitch) | `A2AEEA26` | — |
 | ✅ | **Senkaiden - TV Animation Senkaiden Houshin Engi Yori (Japan)** | `07A3DD46` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-v1.0) |
@@ -335,7 +337,7 @@ Last change to the patch catalog: 2026-12-04.
 |  | Space Invaders (Japan) | `8D83014F` | — |
 |  | Super Robot Taisen Compact (Japan) | `8A8C5AA8` | — |
 |  | Super Robot Taisen Compact (Japan) (Rev 1) | `7572E478` | — |
-|  | Super Robot Taisen Compact (Japan) (Rev 2) | `7021D54F` | — |
+| ✅ | **Super Robot Taisen Compact (Japan) (Rev 2)** | `7021D54F` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-v1.0) |
 | ✅ | **Super Robot Taisen Compact 2 - Dai-1-bu - Chijou Gekidou Hen (Japan)** | `782877BC` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part1-v1.2) |
 | ✅ | **Super Robot Taisen Compact 2 - Dai-2-bu - Uchuu Gekishin Hen (Japan) (Rev 4)** | `ECBB46DE` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part2-v1.2) |
 | ✅ | **Super Robot Taisen Compact 2 - Dai-3-bu - Ginga Kessen Hen (Japan) (Rev 2)** | `0B0F8981` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part3-v1.2) |
@@ -567,7 +569,7 @@ Last change to the patch catalog: 2026-12-04.
 | ✅ | **SD Gundam - Operation U.C. (Japan)** | `F0ACDA5C` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/v0.9.1) |
 | ✅ | **SD Gundam Eiyuu Den - Kishi Densetsu (Japan) (WS Compatible)** | `C60E5162` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KishiDensetsu_0.9) |
 | ✅ | **SD Gundam Eiyuu Den - Musha Densetsu (Japan) (WS Compatible)** | `18ECFFB8` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MushaDensetsu_0.9) |
-| ✅ | **SD Gundam G Generation - Gather Beat 2 (Japan)** | `4D21A347` | **English**: [PokemonGoDB v1.4](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gather-beat-2-v1.4) |
+| ✅ | **SD Gundam G Generation - Gather Beat 2 (Japan)** | `4D21A347` | **English**: [PokemonGoDB v1.5](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gather-beat-2-v1.5) |
 |  | SD Gundam G Generation - Mono-Eye Gundams (Japan) | `6ACA1F04` | — |
 | ✅ | **SD Gundam G Generation - Mono-Eye Gundams (Japan) (Rev 2)** | `A3ECC9AC` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MonoEyeGundams_0.9.1) |
 |  | Self Produce (World) (Proto) (WonderWitch) | `F1F0A499` | — |
@@ -577,7 +579,7 @@ Last change to the patch catalog: 2026-12-04.
 |  | Shokaku 80186 (World) (WonderWitch) | `E58EF5CB` | — |
 |  | Solfege (World) (WonderWitch) | `9EF5C2C9` | — |
 | ✅ | **Sorobang (Japan) (Rev 1) (WS Compatible)** | `0E467D97` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sorobang-v1.0) |
-| ✅ | **Star Hearts - Hoshi to Daichi no Shisha (Japan)** | `138D1018` | **English**: [Gand46](https://github.com/Gand46/StarHearts-Wonderswan-English-Translation-AI_GPT/blob/main/patches/F37/StarHearts_EN_phase13BG_F37_CUMULATIVE_FROM_JP.bps) · [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.2) |
+| ✅ | **Star Hearts - Hoshi to Daichi no Shisha (Japan)** | `138D1018` | **English**: [Gand46](https://github.com/Gand46/StarHearts-Wonderswan-English-Translation-AI_GPT/blob/main/patches/F37/StarHearts_EN_phase13BG_F37_CUMULATIVE_FROM_JP.bps) · [PokemonGoDB v1.3](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.3) |
 |  | Star Hearts - Hoshi to Daichi no Shisha - Taikenban (Japan) (Not For Sale) | `9874E9A2` | — |
 |  | Star Ochi (World) (WonderWitch) | `0CE861D4` | — |
 |  | Starlight Waltz (World) (Proto) (WonderWitch) | `B7E179D9` | — |
