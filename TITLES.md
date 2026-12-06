@@ -4,12 +4,12 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| WonderSwan | 219 | 67 (+6 ⚠️ another dump) |
-| WonderSwan Color | 229 | 71 (+1 ⚠️ another dump) |
+| WonderSwan | 219 | 67 (+7 ⚠️ another dump) |
+| WonderSwan Color | 229 | 72 (+1 ⚠️ another dump) |
 
-Last change to the patch catalog: 2026-12-05.
+Last change to the patch catalog: 2026-12-06.
 
-## Titles with translation patches (145)
+## Titles with translation patches (147)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -51,6 +51,7 @@ Last change to the patch catalog: 2026-12-05.
 | ✅ | Final Lap Special - GT & Formula Machine (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FinalLapSpecial_0.9.1) |
 | ✅ | Fire Pro Wrestling for WonderSwan (Japan) (Rev 5) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/fire-pro-v1.0) |
 | ✅ | Fishing Freaks - Bass Rise for WonderSwan (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/fishing-freaks-v1.1) |
+| ✅ | Flash Koibito-kun (Japan) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/flash-koibito-kun-v1.0) |
 | ✅ | From TV Animation One Piece - Chopper no Daibouken (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/OnePiece_0.9) |
 | ✅ | From TV Animation One Piece - Grand Battle Swan Colosseum (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/grand-battle-v1.3) |
 | ✅ | From TV Animation One Piece - Mezase Kaizoku Ou! (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kaizoku-ou-v1.0) |
@@ -110,6 +111,7 @@ Last change to the patch catalog: 2026-12-05.
 | ✅ | Namco Super Wars (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/NamcoSuperWars_0.9.1) |
 | ✅ | Naruto - Konoha Ninpouchou (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/naruto-konoha-ninpouchou-v1.0) |
 | ✅ | Neon Genesis Evangelion - Shito Ikusei (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Evangelion_ShitoIkusei_0.9.1) |
+| ⚠️ | Nobunaga no Yabou for WonderSwan (Japan) | WonderSwan | ⚠️ for another dump of this title (ROM CRC32 `C1734309`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nobunaga-no-yabou-v1.0) |
 | ✅ | Pocket Fighter (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/pocket-fighter-v1.0) |
 | ✅ | Pocket no Naka no Doraemon (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PocketDoraemon_0.9) |
 | ✅ | Puyo Puyo Tsuu (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PuyoPuyoTsuu_0.9) |
@@ -284,7 +286,7 @@ Last change to the patch catalog: 2026-12-05.
 |  | Nice On (Japan) (Rev 1) | `B5DBCF12` | — |
 |  | Nigero! (World) (WonderWitch) | `CBD54885` | — |
 |  | Nihon Pro Mahjong Renmei Kounin - Tetsuman (Japan) (Rev 2) | `44B3E67C` | — |
-|  | Nobunaga no Yabou for WonderSwan (Japan) | `04531734` | — |
+| ⚠️ | **Nobunaga no Yabou for WonderSwan (Japan)** | `04531734` | ⚠️ for another dump of this title (ROM CRC32 `C1734309`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nobunaga-no-yabou-v1.0) |
 |  | Noiz (World) (v0.62) (Proto) (WonderWitch) | `0C91CA8A` | — |
 |  | Okiraku Daisakusen (World) (Ja) (WonderWitch) | `B86CABEC` | — |
 |  | Omiyage o Kaou! (World) (Ja) (WonderWitch) | `22020909` | — |
@@ -446,7 +448,7 @@ Last change to the patch catalog: 2026-12-05.
 | ✅ | **Final Fantasy II (Japan)** | `F09E752F` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FFII_0.9.2) |
 | ✅ | **Final Fantasy IV (Japan)** | `F699D6D1` | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FFIV) |
 | ✅ | **Final Lap Special - GT & Formula Machine (Japan)** | `B07E6A56` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FinalLapSpecial_0.9.1) |
-|  | Flash Koibito-kun (Japan) (WS Compatible) | `69D8D433` | — |
+| ✅ | **Flash Koibito-kun (Japan) (WS Compatible)** | `69D8D433` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/flash-koibito-kun-v1.0) |
 |  | Flash Masta Firmware (World) | `C071D240` | — |
 |  | Flash Masta Firmware (World) | `AABCE377` | — |
 |  | Flip (World) (Proto) (WonderWitch) | `8111A9B1` | — |

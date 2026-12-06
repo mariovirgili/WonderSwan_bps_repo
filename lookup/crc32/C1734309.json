@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C1734309"
+ },
+ "crc32": "C1734309",
+ "size": 524288,
+ "names": [
+  "Nobunaga no Yabou for WonderSwan (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "fb5d5444a0dd76aa",
+   "game": "Nobunaga's Ambition for WonderSwan",
+   "variant": "nobunaga-no-yabou-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C1734309",
+   "target_crc32": "83678B2E",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/nobunaga-no-yabou-v1.0/nobunaga-no-yabou-en-1.0.bps",
+   "sha256": "fb5d5444a0dd76aa5f410e951a3bae58d53466618b7a02b13c659aca9511d2a4",
+   "size": 39223,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nobunaga-no-yabou-v1.0",
+   "notes": "**Nobunaga no Yabou for WonderSwan** (信長の野望 for WonderSwan) is Koei's historical strategy game for the WonderSwan, released in Japan in 1999 under licence from Bandai. It is the WonderSwan version of *Nobunaga's Ambition*, built on the same simple design as Koei's Game Boy version. You rule one clan in Sengoku-era Japan and, season by season, run your fiefs, raise and train troops, trade rice, deal with rival daimyo and fight battles on a hex map until you unify the country. The WonderSwan version adds family treasures and two dated scenarios. It was released only in Japan. This patch translates the whole game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** every menu and sub-menu, the command bar, the province and officer cards, the battle screens, the treasure list, the scenario and level screens, and all event, report and result messages. That's 782 text units, with no Japanese left in any of them.\n* **Names and terms from Koei's own English release:** game terms follow Koei's English manual for *Nobunaga's Ambition* on Game Boy (Fief, Samurai, Vassal, …"
+  }
+ ],
+ "produced_by": []
+}

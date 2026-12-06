@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "a3d6717efdb8f243fe86b4c3d869a9734a2e02d3"
+ },
+ "crc32": "69D8D433",
+ "size": 2097152,
+ "md5": "ca1526278a8cf00816b1a88a51916b00",
+ "sha1": "a3d6717efdb8f243fe86b4c3d869a9734a2e02d3",
+ "names": [
+  "Flash Koibito-kun (Japan) (WS Compatible).wsc",
+  "Flash Koibito-kun (Japan).wsc"
+ ],
+ "patches": [
+  {
+   "id": "6cbba4b9685b53f2",
+   "game": "Flash Koibito-kun",
+   "variant": "flash-koibito-kun-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "69D8D433",
+   "target_crc32": "1A2F155F",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/flash-koibito-kun-v1.0/flash-koibito-kun-en-1.0.bps",
+   "sha256": "6cbba4b9685b53f2fdfdf1d1d256e105f0e7aa78b55f31297dc54aea31d66a8e",
+   "size": 159349,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/flash-koibito-kun-v1.0",
+   "notes": "**Flash Koibito-kun** (フラッシュ恋人クン) is an action puzzle game for the WonderSwan Color, released in Japan on 28 December 2000. It was developed by Koto, the studio Gunpei Yokoi founded after leaving Nintendo, and published by Kobunsha, the publisher of the photo weekly FLASH. Dumped out of the blue, the hero trains at the Love Dojo under a fox-masked master, then sets out with the cupid Shashamaru to win new sweethearts. Each courtship is a puzzle: you guide a stream of hearts along a path full of holes to the person you are wooing. It was released only in Japan. This patch translates the whole game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the dialogue:** all 472 dialogue strings (1,656 pages of the two-line box), the four intro lines and the 30 ending messages.\n* **Every picture text the game shows,** redrawn in English in the original's style: the title logo, the LOVE DOJO stage banners and the intro gate plaque, the shop and city signs, the DATA and profile screens, the score and result screens, the versus and continue screens, and the 32 opponent names.\n* **Title …"
+  }
+ ],
+ "produced_by": []
+}

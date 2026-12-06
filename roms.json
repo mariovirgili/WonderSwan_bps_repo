@@ -2295,6 +2295,34 @@
     }
    ]
   },
+  "1A2F155F": {
+   "crc32": "1A2F155F",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6cbba4b9685b53f2",
+     "game": "Flash Koibito-kun",
+     "variant": "flash-koibito-kun-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "69D8D433",
+     "target_crc32": "1A2F155F",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/flash-koibito-kun-v1.0/flash-koibito-kun-en-1.0.bps",
+     "sha256": "6cbba4b9685b53f2fdfdf1d1d256e105f0e7aa78b55f31297dc54aea31d66a8e",
+     "size": 159349,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/flash-koibito-kun-v1.0",
+     "notes": "**Flash Koibito-kun** (フラッシュ恋人クン) is an action puzzle game for the WonderSwan Color, released in Japan on 28 December 2000. It was developed by Koto, the studio Gunpei Yokoi founded after leaving Nintendo, and published by Kobunsha, the publisher of the photo weekly FLASH. Dumped out of the blue, the hero trains at the Love Dojo under a fox-masked master, then sets out with the cupid Shashamaru to win new sweethearts. Each courtship is a puzzle: you guide a stream of hearts along a path full of holes to the person you are wooing. It was released only in Japan. This patch translates the whole game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the dialogue:** all 472 dialogue strings (1,656 pages of the two-line box), the four intro lines and the 30 ending messages.\n* **Every picture text the game shows,** redrawn in English in the original's style: the title logo, the LOVE DOJO stage banners and the intro gate plaque, the shop and city signs, the DATA and profile screens, the score and result screens, the versus and continue screens, and the 32 opponent names.\n* **Title …"
+    }
+   ]
+  },
   "1A50FABF": {
    "crc32": "1A50FABF",
    "size": 2097152,
@@ -8335,6 +8363,39 @@
     }
    ]
   },
+  "69D8D433": {
+   "crc32": "69D8D433",
+   "size": 2097152,
+   "md5": "ca1526278a8cf00816b1a88a51916b00",
+   "sha1": "a3d6717efdb8f243fe86b4c3d869a9734a2e02d3",
+   "names": [
+    "Flash Koibito-kun (Japan) (WS Compatible).wsc",
+    "Flash Koibito-kun (Japan).wsc"
+   ],
+   "patches": [
+    {
+     "id": "6cbba4b9685b53f2",
+     "game": "Flash Koibito-kun",
+     "variant": "flash-koibito-kun-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "69D8D433",
+     "target_crc32": "1A2F155F",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/flash-koibito-kun-v1.0/flash-koibito-kun-en-1.0.bps",
+     "sha256": "6cbba4b9685b53f2fdfdf1d1d256e105f0e7aa78b55f31297dc54aea31d66a8e",
+     "size": 159349,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/flash-koibito-kun-v1.0",
+     "notes": "**Flash Koibito-kun** (フラッシュ恋人クン) is an action puzzle game for the WonderSwan Color, released in Japan on 28 December 2000. It was developed by Koto, the studio Gunpei Yokoi founded after leaving Nintendo, and published by Kobunsha, the publisher of the photo weekly FLASH. Dumped out of the blue, the hero trains at the Love Dojo under a fox-masked master, then sets out with the cupid Shashamaru to win new sweethearts. Each courtship is a puzzle: you guide a stream of hearts along a path full of holes to the person you are wooing. It was released only in Japan. This patch translates the whole game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the dialogue:** all 472 dialogue strings (1,656 pages of the two-line box), the four intro lines and the 30 ending messages.\n* **Every picture text the game shows,** redrawn in English in the original's style: the title logo, the LOVE DOJO stage banners and the intro gate plaque, the shop and city signs, the DATA and profile screens, the score and result screens, the versus and continue screens, and the 32 opponent names.\n* **Title …"
+    }
+   ],
+   "produced_by": []
+  },
   "6A88E21E": {
    "crc32": "6A88E21E",
    "size": 2097152,
@@ -10156,6 +10217,34 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-kagome-no-yume-nikki-v1.0",
      "notes": "**Inuyasha: Kagome no Yume Nikki** (犬夜叉 かごめの夢日記, \"Kagome's Dream Diary\") is a raising game for the WonderSwan Color, based on Rumiko Takahashi's Inuyasha (Bandai, 2002). Kagome looks after Inuyasha in a dream: the game runs over 15 days of 6 time slots each, you choose where to go on a map, meet visitors and villagers, give Inuyasha things, and read the results in a dream diary and a status card. A Memory Box (思い出箱) on the title menu keeps a \"Daily Life Guide\" of what you have seen. It was released only in Japan. This patch translates all the text the game shows into English and lets you type your name with Latin letters.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the opening and the dream scenes, the village events, the diary (events, schedule, status), the command menu, the status card, the item list and item notices, the explore map and its prompts, the mini-games' instructions that can be reached, and the staff roll. The project's checks drew 17,262 text strings with the game's own text drawing, with 0 Japanese characters left in them.\n* …"
+    }
+   ]
+  },
+  "83678B2E": {
+   "crc32": "83678B2E",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "fb5d5444a0dd76aa",
+     "game": "Nobunaga's Ambition for WonderSwan",
+     "variant": "nobunaga-no-yabou-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C1734309",
+     "target_crc32": "83678B2E",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/nobunaga-no-yabou-v1.0/nobunaga-no-yabou-en-1.0.bps",
+     "sha256": "fb5d5444a0dd76aa5f410e951a3bae58d53466618b7a02b13c659aca9511d2a4",
+     "size": 39223,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nobunaga-no-yabou-v1.0",
+     "notes": "**Nobunaga no Yabou for WonderSwan** (信長の野望 for WonderSwan) is Koei's historical strategy game for the WonderSwan, released in Japan in 1999 under licence from Bandai. It is the WonderSwan version of *Nobunaga's Ambition*, built on the same simple design as Koei's Game Boy version. You rule one clan in Sengoku-era Japan and, season by season, run your fiefs, raise and train troops, trade rice, deal with rival daimyo and fight battles on a hex map until you unify the country. The WonderSwan version adds family treasures and two dated scenarios. It was released only in Japan. This patch translates the whole game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** every menu and sub-menu, the command bar, the province and officer cards, the battle screens, the treasure list, the scenario and level screens, and all event, report and result messages. That's 782 text units, with no Japanese left in any of them.\n* **Names and terms from Koei's own English release:** game terms follow Koei's English manual for *Nobunaga's Ambition* on Game Boy (Fief, Samurai, Vassal, …"
     }
    ]
   },
@@ -14834,6 +14923,36 @@
      "notes": "**Cardcaptor Sakura: Sakura to Fushigi na Clow Card** (カードキャプターさくら さくらとふしぎなクロウカード) is a game from Bandai, released in Japan in 1999 for the original (monochrome) WonderSwan. It follows the first anime season, with Sakura in grade 4, and wraps it in a weekly life sim: each week you plan lessons and activities with Kero, go out to visit friends, shop, help at home or write the diary, and raise your friends' affinity. The story walks through the Clow Cards in roughly the order of the anime, up to Earthy, Yue and the Final Judgment, and the cards are caught in turn-based battles. There is also a link-cable deck mode.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Story:** all 6,915 story texts, including the Hoe? and Hanyaan catchphrases and the Clow Card chants.\n* **Menus and messages:** all menus, the weekly planner, shop and weekly results, battle messages and card descriptions, and Kero's data screens.\n* **Pictures that contain text:** the title subtitle and start prompt, date cards, profile cards, weekend menu icons, battle command labels …"
     }
    ]
+  },
+  "C1734309": {
+   "crc32": "C1734309",
+   "size": 524288,
+   "names": [
+    "Nobunaga no Yabou for WonderSwan (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "fb5d5444a0dd76aa",
+     "game": "Nobunaga's Ambition for WonderSwan",
+     "variant": "nobunaga-no-yabou-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C1734309",
+     "target_crc32": "83678B2E",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/nobunaga-no-yabou-v1.0/nobunaga-no-yabou-en-1.0.bps",
+     "sha256": "fb5d5444a0dd76aa5f410e951a3bae58d53466618b7a02b13c659aca9511d2a4",
+     "size": 39223,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nobunaga-no-yabou-v1.0",
+     "notes": "**Nobunaga no Yabou for WonderSwan** (信長の野望 for WonderSwan) is Koei's historical strategy game for the WonderSwan, released in Japan in 1999 under licence from Bandai. It is the WonderSwan version of *Nobunaga's Ambition*, built on the same simple design as Koei's Game Boy version. You rule one clan in Sengoku-era Japan and, season by season, run your fiefs, raise and train troops, trade rice, deal with rival daimyo and fight battles on a hex map until you unify the country. The WonderSwan version adds family treasures and two dated scenarios. It was released only in Japan. This patch translates the whole game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** every menu and sub-menu, the command bar, the province and officer cards, the battle screens, the treasure list, the scenario and level screens, and all event, report and result messages. That's 782 text units, with no Japanese left in any of them.\n* **Names and terms from Koei's own English release:** game terms follow Koei's English manual for *Nobunaga's Ambition* on Game Boy (Fief, Samurai, Vassal, …"
+    }
+   ],
+   "produced_by": []
   },
   "C18E3896": {
    "crc32": "C18E3896",
@@ -19582,6 +19701,7 @@
   "c53a5d8c189a23b16c444c4e8ef581af": "392DD813",
   "c69232823a6a14ad7bf6dd539c435ba3": "6142FD9D",
   "c80ab865bc9a93e946354f41815e93c4": "8B74F59A",
+  "ca1526278a8cf00816b1a88a51916b00": "69D8D433",
   "cb58db877b8adfce59f2e34cc4224d8b": "B18CDC0D",
   "cdbcacff7dd0348beffb1e228592e2e1": "446E2581",
   "cf5e9f022baadd1ed9b0a9e88b503e95": "F504CD84",
@@ -19711,6 +19831,7 @@
   "9fdf3f5821f2a4488139525fe49e87b23de4571f": "9E0854E2",
   "a1e24771dbc388af98781e894fc064fadd83517b": "DCAAFE90",
   "a25944969068ee495254f94c2c48dfffcb66ce8d": "637ADA93",
+  "a3d6717efdb8f243fe86b4c3d869a9734a2e02d3": "69D8D433",
   "a8f8d3efc9b2d5741081e05f517d746ee5437f87": "2460B45A",
   "ad77d2e8429d5ed926d514d926050086f4edbeee": "7DA6ACB9",
   "adbe6e38a0bc6a2d19da64a444071977b771f14f": "446E2581",

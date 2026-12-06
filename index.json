@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-05T13:27:32+00:00",
+  "generated_at": "2026-12-06T13:38:22+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 384,
+  "count": 386,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -5766,6 +5766,60 @@
         "release_notes": "**Fishing Freaks: Bass Rise for WonderSwan** (フィッシングフリークス バスライズ for WonderSwan) is Bec's 2000 bass-fishing game for the original (monochrome) WonderSwan, released only in Japan and played holding the console vertically. You pick a lake (a farm pond, Kasumigaura, Lake Biwa, Lake Ikehara, Lake Hibara), a season and a time of day, fill your lure box from 16 lure types in several colours, choose tackle and a rig, then cast, work the lure, set the hook and fight the fish. Lecture Mode has a guide who tips you on lures, colours and spots as you fish; Free Mode has free fishing and three tournament types (Most Weight, Biggest Fish, Most Fish) of three rounds each against 20 rival anglers, with prize lures; win all three for the ending. There's also a Lure Manual, a catch log, a link battle for two consoles, and a hidden sound test.\n\nIts text is a normal 12x12 text engine plus a lot of words drawn as pictures (menus, lure and fish names, place names, headers). This patch translates both.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* All the game's text: the guide's lines, Lecture Mode tips …"
       },
       "first_seen": "2026-11-02"
+    },
+    {
+      "id": "6cbba4b9685b53f2",
+      "game": "Flash Koibito-kun",
+      "variant": "flash-koibito-kun-en-1.0",
+      "version": "1.0",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "69D8D433",
+      "target_crc32": "1A2F155F",
+      "source_rom": {
+        "crc32": "69D8D433",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Flash Koibito-kun (Japan).wsc"
+      },
+      "target_rom": {
+        "crc32": "1A2F155F",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "flash-koibito-kun-en-1.0.bps",
+      "path": "patches/PokemonGoDB/wonderswan-english-patches/flash-koibito-kun-v1.0/flash-koibito-kun-en-1.0.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/flash-koibito-kun-v1.0/flash-koibito-kun-en-1.0.bps",
+      "size": 159349,
+      "sha256": "6cbba4b9685b53f2fdfdf1d1d256e105f0e7aa78b55f31297dc54aea31d66a8e",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "686B0F1D",
+      "patch_checksum_ok": true,
+      "bps_metadata": "Star Hearts: Hoshi to Daichi no Shisha - English translation",
+      "origin": {
+        "source": "PokemonGoDB/wonderswan-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/wonderswan-english-patches",
+        "kind": "release_asset",
+        "release_tag": "flash-koibito-kun-v1.0",
+        "release_name": "[Release] Flash Koibito-kun (WonderSwan Color) - AI English translation patch v1.0",
+        "release_url": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/flash-koibito-kun-v1.0",
+        "published_at": "2026-12-05T13:48:37Z",
+        "prerelease": false,
+        "asset_name": "flash-koibito-kun-en-1.0.bps",
+        "download_url": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/download/flash-koibito-kun-v1.0/flash-koibito-kun-en-1.0.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/wonderswan-english-patches:836866506:2026-12-05T13:48:37Z:159349",
+        "release_notes": "**Flash Koibito-kun** (フラッシュ恋人クン) is an action puzzle game for the WonderSwan Color, released in Japan on 28 December 2000. It was developed by Koto, the studio Gunpei Yokoi founded after leaving Nintendo, and published by Kobunsha, the publisher of the photo weekly FLASH. Dumped out of the blue, the hero trains at the Love Dojo under a fox-masked master, then sets out with the cupid Shashamaru to win new sweethearts. Each courtship is a puzzle: you guide a stream of hearts along a path full of holes to the person you are wooing. It was released only in Japan. This patch translates the whole game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the dialogue:** all 472 dialogue strings (1,656 pages of the two-line box), the four intro lines and the 30 ending messages.\n* **Every picture text the game shows,** redrawn in English in the original's style: the title logo, the LOVE DOJO stage banners and the intro gate plaque, the shop and city signs, the DATA and profile screens, the score and result screens, the versus and continue screens, and the 32 opponent names.\n* **Title …"
+      },
+      "first_seen": "2026-12-06"
     },
     {
       "id": "b6e7348ea27887ac",
@@ -12453,6 +12507,60 @@
         "release_notes": "**Neon Genesis Evangelion: Shito Ikusei** (\"Angel Raising\") is Bandai's 1999 WonderSwan game, released only in Japan. It's a virtual pet with an Evangelion twist: as Ryoji Kaji, you secretly raise an Angel that starts as an embryo of Adam. You feed it energy, change its LCL, train its AT Field and give it items, and the stats you build decide what it grows into. In between, you walk around Tokyo-3 and the GeoFront, talk with the NERV staff and the kids, collect items, and finally send your Angel against the Evangelions of Shinji, Rei and Asuka. A card game and a free battle mode are unlocked along the way.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **entirely with AI** (Claude), as a personal project. I'm sharing it as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n- The whole script: 1,305 messages (story, operators, events, the raising tutorial, random talk, the card game).\n- Menus and data: item names and descriptions, places of the Guide menu, Angel names, growth stages (Adam, Larva, Intermediate, Cocoon, Adult), the data-list messages.\n- The MAGI Archive (the encyclopedia): all 23 entries.\n- Graphics: boot screens (copyright, \"Produced by\", \"Supervised by\", \"Original Angel Design\"), title subtitle and title menu, the command labels of the main …"
       },
       "first_seen": "2026-11-09"
+    },
+    {
+      "id": "fb5d5444a0dd76aa",
+      "game": "Nobunaga's Ambition for WonderSwan",
+      "variant": "nobunaga-no-yabou-en-1.0",
+      "version": "1.0",
+      "language": "en",
+      "platform": "wonderswan",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "C1734309",
+      "target_crc32": "83678B2E",
+      "source_rom": {
+        "crc32": "C1734309",
+        "size": 524288,
+        "crc32_from": "bps",
+        "name": "Nobunaga no Yabou for WonderSwan (Japan).ws"
+      },
+      "target_rom": {
+        "crc32": "83678B2E",
+        "size": 524288,
+        "crc32_from": "bps"
+      },
+      "file_name": "nobunaga-no-yabou-en-1.0.bps",
+      "path": "patches/PokemonGoDB/wonderswan-english-patches/nobunaga-no-yabou-v1.0/nobunaga-no-yabou-en-1.0.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/nobunaga-no-yabou-v1.0/nobunaga-no-yabou-en-1.0.bps",
+      "size": 39223,
+      "sha256": "fb5d5444a0dd76aa5f410e951a3bae58d53466618b7a02b13c659aca9511d2a4",
+      "patch_crc32": "2144DF1C",
+      "source_size": 524288,
+      "target_size": 524288,
+      "patch_crc32_footer": "C87C852B",
+      "patch_checksum_ok": true,
+      "bps_metadata": "Star Hearts: Hoshi to Daichi no Shisha - English translation",
+      "origin": {
+        "source": "PokemonGoDB/wonderswan-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/wonderswan-english-patches",
+        "kind": "release_asset",
+        "release_tag": "nobunaga-no-yabou-v1.0",
+        "release_name": "[Release] Nobunaga's Ambition for WonderSwan (WonderSwan) - AI English translation patch v1.0",
+        "release_url": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nobunaga-no-yabou-v1.0",
+        "published_at": "2026-12-05T21:06:37Z",
+        "prerelease": false,
+        "asset_name": "nobunaga-no-yabou-en-1.0.bps",
+        "download_url": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/download/nobunaga-no-yabou-v1.0/nobunaga-no-yabou-en-1.0.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/wonderswan-english-patches:838253610:2026-12-05T21:06:36Z:39223",
+        "release_notes": "**Nobunaga no Yabou for WonderSwan** (信長の野望 for WonderSwan) is Koei's historical strategy game for the WonderSwan, released in Japan in 1999 under licence from Bandai. It is the WonderSwan version of *Nobunaga's Ambition*, built on the same simple design as Koei's Game Boy version. You rule one clan in Sengoku-era Japan and, season by season, run your fiefs, raise and train troops, trade rice, deal with rival daimyo and fight battles on a hex map until you unify the country. The WonderSwan version adds family treasures and two dated scenarios. It was released only in Japan. This patch translates the whole game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** every menu and sub-menu, the command bar, the province and officer cards, the battle screens, the treasure list, the scenario and level screens, and all event, report and result messages. That's 782 text units, with no Japanese left in any of them.\n* **Names and terms from Koei's own English release:** game terms follow Koei's English manual for *Nobunaga's Ambition* on Game Boy (Fief, Samurai, Vassal, …"
+      },
+      "first_seen": "2026-12-06"
     },
     {
       "id": "9d82d04718fd68d8",
