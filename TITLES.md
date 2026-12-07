@@ -4,12 +4,12 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| WonderSwan | 219 | 69 (+7 ⚠️ another dump) |
+| WonderSwan | 219 | 70 (+7 ⚠️ another dump) |
 | WonderSwan Color | 229 | 73 (+1 ⚠️ another dump) |
 
 Last change to the patch catalog: 2026-12-07.
 
-## Titles with translation patches (150)
+## Titles with translation patches (151)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -112,6 +112,7 @@ Last change to the patch catalog: 2026-12-07.
 | ✅ | Naruto - Konoha Ninpouchou (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/naruto-konoha-ninpouchou-v1.0) |
 | ✅ | Neon Genesis Evangelion - Shito Ikusei (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Evangelion_ShitoIkusei_0.9.1) |
 | ⚠️ | Nobunaga no Yabou for WonderSwan (Japan) | WonderSwan | ⚠️ for another dump of this title (ROM CRC32 `C1734309`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nobunaga-no-yabou-v1.0) |
+| ✅ | Ou-chan no Oekaki Logic (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Ouchan_0.9) |
 | ✅ | Pocket Fighter (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/pocket-fighter-v1.0) |
 | ✅ | Pocket no Naka no Doraemon (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PocketDoraemon_0.9) |
 | ✅ | Puyo Puyo Tsuu (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PuyoPuyoTsuu_0.9) |
@@ -296,7 +297,7 @@ Last change to the patch catalog: 2026-12-07.
 |  | One Kiri (World) (Ja) (WonderWitch) | `A2A7AF25` | — |
 |  | Ore no Kakeibo (World) (Ja) (WonderWitch) | `ED8A7158` | — |
 |  | otto (World) (WonderWitch) | `F0B953D1` | — |
-|  | Ou-chan no Oekaki Logic (Japan) | `631BD97A` | — |
+| ✅ | **Ou-chan no Oekaki Logic (Japan)** | `631BD97A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Ouchan_0.9) |
 |  | Oyogu Kamo (World) (Proto) (WonderWitch) | `0AB76E62` | — |
 |  | Panzer Battle 3 (World) (Ja) (v3.00) (WonderWitch) | `CE510135` | — |
 |  | PDA Mini for WonderWitch (World) (Ja) (WonderWitch) | `E2382A31` | — |

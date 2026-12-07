@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-07T20:43:14+00:00",
+  "generated_at": "2026-12-07T21:39:13+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 389,
+  "count": 390,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -12669,6 +12669,60 @@
         "release_notes": "**From TV Animation One Piece: Grand Battle Swan Colosseum** is Bandai and Dimps' 2002 fighting game for the WonderSwan Color, released only in Japan. It covers the story up to the Alabasta saga: Twin Capes, Whisky Peak, Little Garden, Drum Island, then Alabasta. In Event Battle each of the 13 fighters takes on seven opponents across seven stages, with a short exchange before every fight. Most of them replay a moment from the series, and a few are \"what if\" match-ups that never happened in canon. Along the way there's a Kung-fu Dugong bonus round, a final showdown with Crocodile in the underground temple, and 60 wanted posters to collect, each with its own effect.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call and played the build before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* All the game's text: every Event Battle scene, all 13 endings, the battle call-outs, the wanted posters and their effects, and the Luffy vs Crocodile finale.\n* Graphics: the title menu, banners, buttons, settings, the Continue screen, the poster screen, the character name tags on select and VS screens, stage names, …"
       },
       "first_seen": "2026-11-02"
+    },
+    {
+      "id": "aeca2e0b715726ce",
+      "game": "Ou-chan no Oekaki Logic",
+      "variant": "Ou-chan.no.Oekaki.Logic.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "631BD97A",
+      "target_crc32": "191F45EF",
+      "source_rom": {
+        "crc32": "631BD97A",
+        "size": 524288,
+        "crc32_from": "bps",
+        "name": "Ou-chan no Oekaki Logic (Japan).ws"
+      },
+      "target_rom": {
+        "crc32": "191F45EF",
+        "size": 524288,
+        "crc32_from": "bps"
+      },
+      "file_name": "Ou-chan.no.Oekaki.Logic.EN.v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/Ouchan_0.9/Ou-chan.no.Oekaki.Logic.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Ouchan_0.9/Ou-chan.no.Oekaki.Logic.EN.v0.9.bps",
+      "size": 21118,
+      "sha256": "aeca2e0b715726ce8258baaa49eb4c045b4e3e883993a254faafbf7e6e14288a",
+      "patch_crc32": "2144DF1C",
+      "source_size": 524288,
+      "target_size": 524288,
+      "patch_crc32_footer": "1B4B3185",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "Ouchan_0.9",
+        "release_name": "Ou-chan no Oekaki Logic - English v0.9",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Ouchan_0.9",
+        "published_at": "2026-12-07T21:37:44Z",
+        "prerelease": false,
+        "asset_name": "Ou-chan.no.Oekaki.Logic.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/Ouchan_0.9/Ou-chan.no.Oekaki.Logic.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:847478389:2026-12-07T21:37:13Z:21118",
+        "release_notes": "Ou-chan no Oekaki Logic is Sunsoft's 2000 WonderSwan picture-logic (nonogram / picross) game, released only in Japan. Free mode has four levels of puzzles (Easy, Medium, Hard, Expert), each revealing a named picture; in Story Mode the haughty Ou-chan challenges her \"servants\" (Hebe, Sukezaemon, Jennifer and the others) to puzzle duels on a 3x3 board that builds a big picture; a tutorial explains the rules.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Ou-chan.no.Oekaki.Logic.EN.v0.9.bps` to *Ou-chan no Oekaki Logic (Japan).ws* (512 KB, CRC32 631BD97A) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension. Patched ROM CRC32 191F45EF.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Ou-chan.no.Oekaki.Logic.EN.v0.9.bps\" \"Ou-chan no Oekaki Logic (Japan).ws\" \"Ou-chan no Oekaki Logic (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* The whole Story Mode script (Ou-chan and her eight opponents, each with their …"
+      },
+      "first_seen": "2026-12-07"
     },
     {
       "id": "43ee8fdf67352876",

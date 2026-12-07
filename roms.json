@@ -2294,6 +2294,34 @@
    ],
    "produced_by": []
   },
+  "191F45EF": {
+   "crc32": "191F45EF",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "aeca2e0b715726ce",
+     "game": "Ou-chan no Oekaki Logic",
+     "variant": "Ou-chan.no.Oekaki.Logic.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "631BD97A",
+     "target_crc32": "191F45EF",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Ouchan_0.9/Ou-chan.no.Oekaki.Logic.EN.v0.9.bps",
+     "sha256": "aeca2e0b715726ce8258baaa49eb4c045b4e3e883993a254faafbf7e6e14288a",
+     "size": 21118,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Ouchan_0.9",
+     "notes": "Ou-chan no Oekaki Logic is Sunsoft's 2000 WonderSwan picture-logic (nonogram / picross) game, released only in Japan. Free mode has four levels of puzzles (Easy, Medium, Hard, Expert), each revealing a named picture; in Story Mode the haughty Ou-chan challenges her \"servants\" (Hebe, Sukezaemon, Jennifer and the others) to puzzle duels on a 3x3 board that builds a big picture; a tutorial explains the rules.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Ou-chan.no.Oekaki.Logic.EN.v0.9.bps` to *Ou-chan no Oekaki Logic (Japan).ws* (512 KB, CRC32 631BD97A) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension. Patched ROM CRC32 191F45EF.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Ou-chan.no.Oekaki.Logic.EN.v0.9.bps\" \"Ou-chan no Oekaki Logic (Japan).ws\" \"Ou-chan no Oekaki Logic (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* The whole Story Mode script (Ou-chan and her eight opponents, each with their …"
+    }
+   ]
+  },
   "19AC67B5": {
    "crc32": "19AC67B5",
    "size": 4194304,
@@ -8195,6 +8223,38 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MacrossTLS_0.9",
      "notes": "**Macross - True Love Song** is a 2000 WonderSwan game by Upstar, published by Layup. It was released only in Japan.\n\nIn 2043 the colony ship Odin IV is flung into deep space by a fold accident. Trainee pilot Reiji Starling is drafted early into the Gray Wolves squadron. Each week you plan his schedule: simulator drills in Fighter, GERWALK and Battroid modes, workouts, patrols against the Zentradi, and free days around the ship with Mio, Elena and Mana. It's part dating sim, part Valkyrie battle game, with several endings.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Images**\n\n**How to patch**\n\nApply the .bps to *Macross - True Love Song (Japan).ws* (4 MB, CRC32 62D419CD) with Floating IPS, beat or ROM Patcher JS. The result is 4 MB, CRC32 ED5AEB47; keep the .ws extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Macross - True Love Song (EN v0.9).bps\" \"Macross - True Love Song (Japan).ws\" \"Macross - True Love Song (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\n**What is translated**\n\n* The whole script: 4,980 text boxes (story, dates, …"
+    }
+   ],
+   "produced_by": []
+  },
+  "631BD97A": {
+   "crc32": "631BD97A",
+   "size": 524288,
+   "md5": "5e92e316ce0998edbec00b31a6f2e112",
+   "sha1": "0f73d3112b1184f74e728cf1252ffbee6a146fa6",
+   "names": [
+    "Ou-chan no Oekaki Logic (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "aeca2e0b715726ce",
+     "game": "Ou-chan no Oekaki Logic",
+     "variant": "Ou-chan.no.Oekaki.Logic.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "631BD97A",
+     "target_crc32": "191F45EF",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Ouchan_0.9/Ou-chan.no.Oekaki.Logic.EN.v0.9.bps",
+     "sha256": "aeca2e0b715726ce8258baaa49eb4c045b4e3e883993a254faafbf7e6e14288a",
+     "size": 21118,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Ouchan_0.9",
+     "notes": "Ou-chan no Oekaki Logic is Sunsoft's 2000 WonderSwan picture-logic (nonogram / picross) game, released only in Japan. Free mode has four levels of puzzles (Easy, Medium, Hard, Expert), each revealing a named picture; in Story Mode the haughty Ou-chan challenges her \"servants\" (Hebe, Sukezaemon, Jennifer and the others) to puzzle duels on a 3x3 board that builds a big picture; a tutorial explains the rules.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Ou-chan.no.Oekaki.Logic.EN.v0.9.bps` to *Ou-chan no Oekaki Logic (Japan).ws* (512 KB, CRC32 631BD97A) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension. Patched ROM CRC32 191F45EF.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Ou-chan.no.Oekaki.Logic.EN.v0.9.bps\" \"Ou-chan no Oekaki Logic (Japan).ws\" \"Ou-chan no Oekaki Logic (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* The whole Story Mode script (Ou-chan and her eight opponents, each with their …"
     }
    ],
    "produced_by": []
@@ -19824,6 +19884,7 @@
   "59c20a67961e60791360d8d29d937ef0": "16E0D929",
   "5a571edf5e34793c68a69bdc9dd328e5": "E357D462",
   "5e907dd88b3cfb2855a18fb1bf689860": "80C6EF12",
+  "5e92e316ce0998edbec00b31a6f2e112": "631BD97A",
   "5ee55daa90d63f97a01a569ef5023431": "DA4479BF",
   "5f742027ef79b71b0007ff5654e9565f": "71556E6A",
   "611d42816a979ece34dd8221d3023c9c": "3B4C60C6",
@@ -19931,6 +19992,7 @@
   "0974ad97e90f9782aadb2231cdba86147c0dc9dd": "6E0D789C",
   "0a765180c8f35f5e1123939e25d284aec1a7bc8f": "C2F3CCBD",
   "0b54cc1d350ab92c42ce8214784389b994562bf6": "42AD238B",
+  "0f73d3112b1184f74e728cf1252ffbee6a146fa6": "631BD97A",
   "152c4d63b1b17f2c717a43efc75d718b614f9ddc": "F0ACDA5C",
   "1eb729aa9ab0a7df6f8a3470a6fede59d7622d4a": "0C9CB12C",
   "1f42c5694a798de8ff3c68f63dfc7395be1669a5": "AA525C04",
