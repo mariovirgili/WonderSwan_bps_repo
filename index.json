@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-07T18:51:49+00:00",
+  "generated_at": "2026-12-07T20:19:43+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 388,
+  "count": 389,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -20275,6 +20275,60 @@
         "release_notes": "**Uchuu Senkan Yamato** is Bandai's 2001 Space Battleship Yamato game for the WonderSwan Color. It was released only in Japan. The game follows the Yamato's voyage from the dying Earth to Iscandar, as in the original anime: story scenes with Kodai, Okita, Yuki and the crew alternate with turn-based battles on hex maps against the Gamilas fleets.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like). It isn't up to the standard of a real fan translation and it doesn't belong there.\n\n**Images**\n\n**How to patch**\n\nApply the .bps to *Uchuu Senkan Yamato (Japan)* (4 MB, CRC32 5793BDDA) with Floating IPS, beat or ROM Patcher JS. The result is CRC32 ECB9D7B5. Keep the .wsc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Uchuu Senkan Yamato (EN v0.9).bps\" \"Uchuu Senkan Yamato (Japan).wsc\" \"Uchuu Senkan Yamato (EN v0.9).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\n**How it was made**\n\n* **Claude** found the game's script interpreter and message blocks. It extracted all 1,489 messages (8,865 pages) and 846 menu strings, names and labels, and translated everything directly from the Japanese. Names follow the original Japanese series: Kodai, Yuki, Okita, Desslar, Gamilas, Iscandar.\n* **Claude** also did all the ROM …"
       },
       "first_seen": "2026-11-09"
+    },
+    {
+      "id": "5e1a20a4e6b98edc",
+      "game": "Ultraman - Hikari no Kuni no Shisha",
+      "variant": "Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "DE2208AB",
+      "target_crc32": "D08DB985",
+      "source_rom": {
+        "crc32": "DE2208AB",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Ultraman - Hikari no Kuni no Shisha (Japan).wsc"
+      },
+      "target_rom": {
+        "crc32": "D08DB985",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/Ultraman_0.9/Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Ultraman_0.9/Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.bps",
+      "size": 97806,
+      "sha256": "5e1a20a4e6b98edcf3b1b6def7ce00a01b26d8346c781693bf901a1dae3d39a4",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "6B709C1B",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "Ultraman_0.9",
+        "release_name": "[Release] Ultraman - Hikari no Kuni no Shisha (WonderSwan Color) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Ultraman_0.9",
+        "published_at": "2026-12-07T20:18:03Z",
+        "prerelease": false,
+        "asset_name": "Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/Ultraman_0.9/Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:847209042:2026-12-07T20:17:21Z:97806",
+        "release_notes": "Ultraman - Hikari no Kuni no Shisha (Messenger from the Land of Light) is Bandai's 2001 WonderSwan Color fighting game based on the 1966 TV series, released only in Japan. Story Mode follows the episodes of the show with Captain Muramatsu and the Science Patrol, from Bemular to Zetton; there are also Versus Mode (against the computer or a second player) and Training Mode, where you raise your own Ultraman and trade data with a friend.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.bps` to *Ultraman - Hikari no Kuni no Shisha (Japan).wsc* (2 MB, CRC32 DE2208AB) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension. Patched ROM CRC32 D08DB985.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.bps\" \"Ultraman - Hikari no Kuni no Shisha (Japan).wsc\" \"Ultraman - Hikari no Kuni no Shisha (EN v0.9).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is …"
+      },
+      "first_seen": "2026-12-07"
     },
     {
       "id": "bc0a510ec023fc3e",

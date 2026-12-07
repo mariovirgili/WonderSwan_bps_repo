@@ -5,11 +5,11 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | WonderSwan | 219 | 69 (+7 ⚠️ another dump) |
-| WonderSwan Color | 229 | 72 (+1 ⚠️ another dump) |
+| WonderSwan Color | 229 | 73 (+1 ⚠️ another dump) |
 
 Last change to the patch catalog: 2026-12-07.
 
-## Titles with translation patches (149)
+## Titles with translation patches (150)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -154,6 +154,7 @@ Last change to the patch catalog: 2026-12-07.
 | ✅ | Time Bokan Series - Bokan Densetsu - Buta mo Odaterya Doronboo (Japan) | WonderSwan | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BokanDensetsu_0.9) |
 | ✅ | Tokyo Majin Gakuen - Fuju Houroku (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tokyo-majin-gakuen-v1.1) |
 | ✅ | Uchuu Senkan Yamato (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/UchuuSenkanYamato_0.9) |
+| ✅ | Ultraman - Hikari no Kuni no Shisha (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Ultraman_0.9) |
 | ✅ | Umizuri ni Ikou! (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/umizuri-ni-ikou-v1.0) |
 | ✅ | Uzumaki - Denshi Kaiki Hen (Japan) (Rev 4) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/uzumaki-denshi-kaiki-hen-v1.0) |
 | ✅ | Vaitz Blade (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/vaitz-blade-v1.0) |
@@ -600,7 +601,7 @@ Last change to the patch catalog: 2026-12-07.
 |  | Tonde Stone (World) (WonderWitch) | `BEA730C6` | — |
 |  | Tonpuusou (Japan) (WS Compatible) | `47659B2C` | — |
 | ✅ | **Uchuu Senkan Yamato (Japan) (WS Compatible)** | `5793BDDA` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/UchuuSenkanYamato_0.9) |
-|  | Ultraman - Hikari no Kuni no Shisha (Japan) | `DE2208AB` | — |
+| ✅ | **Ultraman - Hikari no Kuni no Shisha (Japan)** | `DE2208AB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Ultraman_0.9) |
 |  | UnderBabel (Main Data) (World) (Ja) (WonderWitch) | `776D961C` | — |
 |  | UnderBabel (Supporting Data) (World) (Ja) (WonderWitch) | `F0B5886C` | — |
 |  | War Cup (World) (Ja) (Proto) (WonderWitch) | `BD2A1D58` | — |

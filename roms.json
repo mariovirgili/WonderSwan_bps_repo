@@ -16177,6 +16177,34 @@
     }
    ]
   },
+  "D08DB985": {
+   "crc32": "D08DB985",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5e1a20a4e6b98edc",
+     "game": "Ultraman - Hikari no Kuni no Shisha",
+     "variant": "Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DE2208AB",
+     "target_crc32": "D08DB985",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Ultraman_0.9/Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.bps",
+     "sha256": "5e1a20a4e6b98edcf3b1b6def7ce00a01b26d8346c781693bf901a1dae3d39a4",
+     "size": 97806,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Ultraman_0.9",
+     "notes": "Ultraman - Hikari no Kuni no Shisha (Messenger from the Land of Light) is Bandai's 2001 WonderSwan Color fighting game based on the 1966 TV series, released only in Japan. Story Mode follows the episodes of the show with Captain Muramatsu and the Science Patrol, from Bemular to Zetton; there are also Versus Mode (against the computer or a second player) and Training Mode, where you raise your own Ultraman and trade data with a friend.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.bps` to *Ultraman - Hikari no Kuni no Shisha (Japan).wsc* (2 MB, CRC32 DE2208AB) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension. Patched ROM CRC32 D08DB985.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.bps\" \"Ultraman - Hikari no Kuni no Shisha (Japan).wsc\" \"Ultraman - Hikari no Kuni no Shisha (EN v0.9).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is …"
+    }
+   ]
+  },
   "D0B20C5A": {
    "crc32": "D0B20C5A",
    "size": 4194304,
@@ -17016,6 +17044,38 @@
      "notes": "**Super Robot Taisen Compact** (スーパーロボット大戦コンパクト) is the original, monochrome WonderSwan game from Banpresto (1999): a turn-based strategy RPG that crosses over mecha anime. Mazinger Z and Great Mazinger, Getter Robo, Brave Raideen, Daimos, Daitarn 3, Dancouga, several Gundam series (the One Year War, Zeta, ZZ, Char's Counterattack, F91, Wing Endless Waltz), Aura Battler Dunbine and Heavy Metal L-Gaim all appear. You move units on a map, fight with battle animations and spoken quotes, and between stages use the intermission menus to upgrade units and pick the next map. This patch translates all the text the game shows into English. (The colour remake, *Super Robot Taisen Compact for WonderSwan Color*, has its own patch here; see \"Compared with the WonderSwan Color version\" below.)\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the opening text crawl, the story dialogue, the battle quotes and attack shouts, every menu, list and status page, the title menu, the stage title cards and the battle banners, the HUD marks, the endings and the staff roll. The …"
     }
    ]
+  },
+  "DE2208AB": {
+   "crc32": "DE2208AB",
+   "size": 2097152,
+   "md5": "50afa9b3099b822b0f01e32fbecff9bf",
+   "sha1": "bd107befe5ce6c5508d2da8be351b9984166ae1d",
+   "names": [
+    "Ultraman - Hikari no Kuni no Shisha (Japan).wsc"
+   ],
+   "patches": [
+    {
+     "id": "5e1a20a4e6b98edc",
+     "game": "Ultraman - Hikari no Kuni no Shisha",
+     "variant": "Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "DE2208AB",
+     "target_crc32": "D08DB985",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Ultraman_0.9/Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.bps",
+     "sha256": "5e1a20a4e6b98edcf3b1b6def7ce00a01b26d8346c781693bf901a1dae3d39a4",
+     "size": 97806,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Ultraman_0.9",
+     "notes": "Ultraman - Hikari no Kuni no Shisha (Messenger from the Land of Light) is Bandai's 2001 WonderSwan Color fighting game based on the 1966 TV series, released only in Japan. Story Mode follows the episodes of the show with Captain Muramatsu and the Science Patrol, from Bemular to Zetton; there are also Versus Mode (against the computer or a second player) and Training Mode, where you raise your own Ultraman and trade data with a friend.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.bps` to *Ultraman - Hikari no Kuni no Shisha (Japan).wsc* (2 MB, CRC32 DE2208AB) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension. Patched ROM CRC32 D08DB985.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.bps\" \"Ultraman - Hikari no Kuni no Shisha (Japan).wsc\" \"Ultraman - Hikari no Kuni no Shisha (EN v0.9).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is …"
+    }
+   ],
+   "produced_by": []
   },
   "DFDE7471": {
    "crc32": "DFDE7471",
@@ -19754,6 +19814,7 @@
   "496100bcd73fbfa39e473c6ddee190b2": "8655269E",
   "49a2932821583fa7d3ed07312b47ab32": "8FC9E145",
   "50a6fd0e2a65487b5ea2672d2b93a862": "12F10B27",
+  "50afa9b3099b822b0f01e32fbecff9bf": "DE2208AB",
   "5432d188664bc4e5dae0fc859580cda1": "56E2C069",
   "547501367ccf6262a70d0030e68cc75e": "427056C4",
   "55c9cc830000f0aaf721eac69d1703cc": "BC944A98",
@@ -19967,6 +20028,7 @@
   "b7775e8f60fd62dc07f2865f8fad29a11e12dbb5": "0D1048F0",
   "bb138765346d9f4d77615444d090b1328a59818a": "E252919D",
   "bc591fc24d3f8e94b70503fd8b6a35fa58151139": "9402BCA9",
+  "bd107befe5ce6c5508d2da8be351b9984166ae1d": "DE2208AB",
   "bf212cecbbc51ee32ee2655a072f55e7bf70b9ec": "16E0D929",
   "c07f776ac4374b648d1a49efd9d6fcd0db2ac1fa": "AF9D8F42",
   "c1ab4e24f261615ca59f937b866fcf7047b67796": "66B617D5",
