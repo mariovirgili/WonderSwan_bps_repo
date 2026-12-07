@@ -12,24 +12,24 @@
  ],
  "patches": [
   {
-   "id": "5e1a20a4e6b98edc",
+   "id": "fa85510499f27824",
    "game": "Ultraman - Hikari no Kuni no Shisha",
-   "variant": "Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9",
-   "version": "0.9",
+   "variant": "Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.1",
+   "version": "0.9.1",
    "language": "en",
    "platform": "wonderswan_color",
    "latest": true,
    "superseded": false,
    "format": "bps",
    "source_crc32": "DE2208AB",
-   "target_crc32": "D08DB985",
+   "target_crc32": "8FA5F4DC",
    "target_size": 2097152,
-   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Ultraman_0.9/Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.bps",
-   "sha256": "5e1a20a4e6b98edcf3b1b6def7ce00a01b26d8346c781693bf901a1dae3d39a4",
-   "size": 97806,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Ultraman_0.9/Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.1.bps",
+   "sha256": "fa85510499f278241b38eedab02a5f068f43609990ff45fd90fcea52abb778c7",
+   "size": 98039,
    "source": "mariovirgili/WonderSwanColor-AI_Translation",
    "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Ultraman_0.9",
-   "notes": "Ultraman - Hikari no Kuni no Shisha (Messenger from the Land of Light) is Bandai's 2001 WonderSwan Color fighting game based on the 1966 TV series, released only in Japan. Story Mode follows the episodes of the show with Captain Muramatsu and the Science Patrol, from Bemular to Zetton; there are also Versus Mode (against the computer or a second player) and Training Mode, where you raise your own Ultraman and trade data with a friend.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.bps` to *Ultraman - Hikari no Kuni no Shisha (Japan).wsc* (2 MB, CRC32 DE2208AB) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension. Patched ROM CRC32 D08DB985.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.bps\" \"Ultraman - Hikari no Kuni no Shisha (Japan).wsc\" \"Ultraman - Hikari no Kuni no Shisha (EN v0.9).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is …"
+   "notes": "Ultraman - Hikari no Kuni no Shisha (Messenger from the Land of Light) is Bandai's 2001 WonderSwan Color fighting game based on the 1966 TV series, released only in Japan. Story Mode follows the episodes of the show with Captain Muramatsu and the Science Patrol, from Bemular to Zetton; there are also Versus Mode (against the computer or a second player) and Training Mode, where you raise your own Ultraman and trade data with a friend.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.1.bps` to *Ultraman - Hikari no Kuni no Shisha (Japan).wsc* (2 MB, CRC32 DE2208AB) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .wsc extension. Patched ROM CRC32 8FA5F4DC.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Ultraman.Hikari.no.Kuni.no.Shisha.EN.v0.9.1.bps\" \"Ultraman - Hikari no Kuni no Shisha (Japan).wsc\" \"Ultraman - Hikari no Kuni no Shisha (EN v0.9.1).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is …"
   }
  ],
  "produced_by": []
