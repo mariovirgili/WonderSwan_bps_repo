@@ -2957,6 +2957,38 @@
     }
    ]
   },
+  "23BC0309": {
+   "crc32": "23BC0309",
+   "size": 1048576,
+   "md5": "56c33436c90f652e02092d064287b5ce",
+   "sha1": "cb9454a8277bb2a7d5a6e3b4ddc84194fcbb1231",
+   "names": [
+    "Wonder Stadium (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "82fcb4976bed7bed",
+     "game": "Wonder Stadium",
+     "variant": "Wonder.Stadium.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "23BC0309",
+     "target_crc32": "82641B38",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/WonderStadium_0.9/Wonder.Stadium.EN.v0.9.bps",
+     "sha256": "82fcb4976bed7bed70f745313763212bd325d149764da40462c457a17debdbe9",
+     "size": 191683,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium_0.9",
+     "notes": "Wonder Stadium is Namco's baseball game for the WonderSwan, released only in Japan. It has the twelve teams and players of the 1998 Japanese pro league (NPB), plus Namco's own joke teams, and four modes: Play Ball (exhibition games), Training (edit your roster, create an original team and play a pennant race), HR Race and the Score Book.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Wonder.Stadium.EN.v0.9.bps` to *Wonder Stadium (Japan).ws* (1 MB, CRC32 23BC0309) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension. Patched ROM CRC32 82641B38.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Wonder.Stadium.EN.v0.9.bps\" \"Wonder Stadium (Japan).ws\" \"Wonder Stadium (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* All 315 player names, romanized (real NPB players, foreign players with their English names, Namco characters on the joke teams). Each name is a 32-pixel picture, so a few long names use the Kunrei …"
+    }
+   ],
+   "produced_by": []
+  },
   "2460B45A": {
    "crc32": "2460B45A",
    "size": 8388608,
@@ -3179,6 +3211,34 @@
     }
    ],
    "produced_by": []
+  },
+  "2774E5DB": {
+   "crc32": "2774E5DB",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a02739e752acd8b0",
+     "game": "Wonder Stadium '99",
+     "variant": "Wonder.Stadium.99.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E252919D",
+     "target_crc32": "2774E5DB",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/WonderStadium99_0.9/Wonder.Stadium.99.EN.v0.9.bps",
+     "sha256": "a02739e752acd8b04aebd67a9e660c365caa028b6e006e102ebb93a968692f06",
+     "size": 182129,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium99_0.9",
+     "notes": "Wonder Stadium '99 is Namco's 1999 update of its WonderSwan baseball game, released only in Japan. It has the twelve teams and rosters of the 1999 Japanese pro league (NPB), plus Namco's own joke teams, and the same four modes: Play Ball (exhibition games), Training (edit your roster, create an original team and play a pennant race), HR Race and the Score Book.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Wonder.Stadium.99.EN.v0.9.bps` to *Wonder Stadium '99 (Japan).ws* (1 MB, CRC32 E252919D) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension. Patched ROM CRC32 2774E5DB.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Wonder.Stadium.99.EN.v0.9.bps\" \"Wonder Stadium '99 (Japan).ws\" \"Wonder Stadium '99 (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* All 325 player names, romanized (real NPB players, foreign players with their English names, Namco characters on the joke teams). Each name is a 32-pixel …"
+    }
+   ]
   },
   "27B3CC18": {
    "crc32": "27B3CC18",
@@ -10220,6 +10280,34 @@
     }
    ]
   },
+  "82641B38": {
+   "crc32": "82641B38",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "82fcb4976bed7bed",
+     "game": "Wonder Stadium",
+     "variant": "Wonder.Stadium.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "23BC0309",
+     "target_crc32": "82641B38",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/WonderStadium_0.9/Wonder.Stadium.EN.v0.9.bps",
+     "sha256": "82fcb4976bed7bed70f745313763212bd325d149764da40462c457a17debdbe9",
+     "size": 191683,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium_0.9",
+     "notes": "Wonder Stadium is Namco's baseball game for the WonderSwan, released only in Japan. It has the twelve teams and players of the 1998 Japanese pro league (NPB), plus Namco's own joke teams, and four modes: Play Ball (exhibition games), Training (edit your roster, create an original team and play a pennant race), HR Race and the Score Book.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Wonder.Stadium.EN.v0.9.bps` to *Wonder Stadium (Japan).ws* (1 MB, CRC32 23BC0309) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension. Patched ROM CRC32 82641B38.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Wonder.Stadium.EN.v0.9.bps\" \"Wonder Stadium (Japan).ws\" \"Wonder Stadium (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* All 315 player names, romanized (real NPB players, foreign players with their English names, Namco characters on the joke teams). Each name is a 32-pixel picture, so a few long names use the Kunrei …"
+    }
+   ]
+  },
   "83678B2E": {
    "crc32": "83678B2E",
    "size": 524288,
@@ -17098,6 +17186,38 @@
     }
    ]
   },
+  "E252919D": {
+   "crc32": "E252919D",
+   "size": 1048576,
+   "md5": "cbd1f30650653d8ac845915bc2aea608",
+   "sha1": "bb138765346d9f4d77615444d090b1328a59818a",
+   "names": [
+    "Wonder Stadium '99 (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "a02739e752acd8b0",
+     "game": "Wonder Stadium '99",
+     "variant": "Wonder.Stadium.99.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E252919D",
+     "target_crc32": "2774E5DB",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/WonderStadium99_0.9/Wonder.Stadium.99.EN.v0.9.bps",
+     "sha256": "a02739e752acd8b04aebd67a9e660c365caa028b6e006e102ebb93a968692f06",
+     "size": 182129,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium99_0.9",
+     "notes": "Wonder Stadium '99 is Namco's 1999 update of its WonderSwan baseball game, released only in Japan. It has the twelve teams and rosters of the 1999 Japanese pro league (NPB), plus Namco's own joke teams, and the same four modes: Play Ball (exhibition games), Training (edit your roster, create an original team and play a pennant race), HR Race and the Score Book.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Wonder.Stadium.99.EN.v0.9.bps` to *Wonder Stadium '99 (Japan).ws* (1 MB, CRC32 E252919D) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension. Patched ROM CRC32 2774E5DB.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Wonder.Stadium.99.EN.v0.9.bps\" \"Wonder Stadium '99 (Japan).ws\" \"Wonder Stadium '99 (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* All 325 player names, romanized (real NPB players, foreign players with their English names, Namco characters on the joke teams). Each name is a 32-pixel …"
+    }
+   ],
+   "produced_by": []
+  },
   "E357D462": {
    "crc32": "E357D462",
    "size": 2097152,
@@ -19637,6 +19757,7 @@
   "5432d188664bc4e5dae0fc859580cda1": "56E2C069",
   "547501367ccf6262a70d0030e68cc75e": "427056C4",
   "55c9cc830000f0aaf721eac69d1703cc": "BC944A98",
+  "56c33436c90f652e02092d064287b5ce": "23BC0309",
   "5883b9d0f63fe8daa9c1a2259c154466": "F1F4D41F",
   "5898c0dfee65ff9b47ce6ec1be2014d5": "15C4552E",
   "59c20a67961e60791360d8d29d937ef0": "16E0D929",
@@ -19703,6 +19824,7 @@
   "c80ab865bc9a93e946354f41815e93c4": "8B74F59A",
   "ca1526278a8cf00816b1a88a51916b00": "69D8D433",
   "cb58db877b8adfce59f2e34cc4224d8b": "B18CDC0D",
+  "cbd1f30650653d8ac845915bc2aea608": "E252919D",
   "cdbcacff7dd0348beffb1e228592e2e1": "446E2581",
   "cf5e9f022baadd1ed9b0a9e88b503e95": "F504CD84",
   "cf7ee109aa551fdebaadd5bfbe344fd7": "CCCAF8A1",
@@ -19843,6 +19965,7 @@
   "b40fbc7b72921c9ac31330831c0f77e4133ec7d6": "4D103236",
   "b4fbea1a2c50d8566685f72820b360af4b54f82f": "0C23D551",
   "b7775e8f60fd62dc07f2865f8fad29a11e12dbb5": "0D1048F0",
+  "bb138765346d9f4d77615444d090b1328a59818a": "E252919D",
   "bc591fc24d3f8e94b70503fd8b6a35fa58151139": "9402BCA9",
   "bf212cecbbc51ee32ee2655a072f55e7bf70b9ec": "16E0D929",
   "c07f776ac4374b648d1a49efd9d6fcd0db2ac1fa": "AF9D8F42",
@@ -19852,6 +19975,7 @@
   "c48569fd0a46ab7b7ceafeb5698be90420cd4fbe": "8CE4652F",
   "c622f6742ca3f0129fc12dce0a1c17d292388ffb": "B5E675AE",
   "caf4a8de853ded732b2a72619acf2784eeceafc7": "D7A0AB74",
+  "cb9454a8277bb2a7d5a6e3b4ddc84194fcbb1231": "23BC0309",
   "cbf6455e89b20a000b6121e5c485be1a20d1f726": "A193458C",
   "cfb877f0988920c8fe4da5cdd7583197799df621": "8FC9E145",
   "cfcb14be6d2f1dbffdfcefb8c8d83b4f39bc102b": "CE2F1A1D",

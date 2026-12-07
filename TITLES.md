@@ -4,12 +4,12 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| WonderSwan | 219 | 67 (+7 ⚠️ another dump) |
+| WonderSwan | 219 | 69 (+7 ⚠️ another dump) |
 | WonderSwan Color | 229 | 72 (+1 ⚠️ another dump) |
 
-Last change to the patch catalog: 2026-12-06.
+Last change to the patch catalog: 2026-12-07.
 
-## Titles with translation patches (147)
+## Titles with translation patches (149)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -159,6 +159,8 @@ Last change to the patch catalog: 2026-12-06.
 | ✅ | Vaitz Blade (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/vaitz-blade-v1.0) |
 | ✅ | Wild Card (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-v1.0) |
 | ✅ | Wonder Classic (Japan) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wonder-classic-v1.0) |
+| ✅ | Wonder Stadium '99 (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium99_0.9) |
+| ✅ | Wonder Stadium (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium_0.9) |
 | ✅ | X - Card of Fate (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/X-Card_0.9) |
 
 ## WonderSwan (219 titles)
@@ -378,8 +380,8 @@ Last change to the patch catalog: 2026-12-06.
 |  | With a Dory (World) (Ja) (Proto) (WonderWitch) | `8B8CA6EF` | — |
 |  | Wonder Recorder (World) (Ja) (v1.00) (WonderWitch) (WWGP2001) | `CEF38366` | — |
 |  | Wonder Recorder (World) (Ja) (v1.01) (WonderWitch) | `362F2960` | — |
-|  | Wonder Stadium '99 (Japan) | `E252919D` | — |
-|  | Wonder Stadium (Japan) | `23BC0309` | — |
+| ✅ | **Wonder Stadium '99 (Japan)** | `E252919D` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium99_0.9) |
+| ✅ | **Wonder Stadium (Japan)** | `23BC0309` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium_0.9) |
 |  | Wonder Su-Zi- (World) (WonderWitch) | `D62A6AFA` | — |
 |  | WonderSwan Handy Sonar (Japan) (Rev 1) | `2AB9852D` | — |
 |  | WonderSwan Handy Sonar (Japan) (Rev 2) | `D4188811` | — |

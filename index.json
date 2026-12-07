@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-06T13:38:22+00:00",
+  "generated_at": "2026-12-07T18:31:07+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 386,
+  "count": 388,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -20759,6 +20759,114 @@
         "release_notes": "**Wonder Classic** (ナムコワンダークラシック, \"Namco Wonder Classic\") is a golf game for the WonderSwan Color, made by Namco and published by Bandai on 18 January 2001, played with the console held upright. It has no story. You pick one of 12 golfers and play training, stroke play, match play, mini battles, a mini course or a tour on the Wonder Golf Course, choosing club, ball, glove and shoes, reading the wind and lie and timing a three-stage swing meter. Opponents and caddies comment in short lines in boxes with a portrait, and many of the 124 rival golfers are Namco characters or in-jokes. The game also has Mobile WonderGate online screens (net tour, ranking, downloads), which no longer have a server. It was released only in Japan. The English version is a patch with two editions: the standard one, and a Debug Edition that opens the developers' hidden DEBUG_MENU.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text the game draws:** 490 distinct strings: the menus, the Data and Link menus, the item and profile text, the caddie and rival lines, the scorecards and records, the in-hole …"
       },
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "82fcb4976bed7bed",
+      "game": "Wonder Stadium",
+      "variant": "Wonder.Stadium.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "23BC0309",
+      "target_crc32": "82641B38",
+      "source_rom": {
+        "crc32": "23BC0309",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Wonder Stadium (Japan).ws"
+      },
+      "target_rom": {
+        "crc32": "82641B38",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Wonder.Stadium.EN.v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/WonderStadium_0.9/Wonder.Stadium.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/WonderStadium_0.9/Wonder.Stadium.EN.v0.9.bps",
+      "size": 191683,
+      "sha256": "82fcb4976bed7bed70f745313763212bd325d149764da40462c457a17debdbe9",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "34A295D3",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "WonderStadium_0.9",
+        "release_name": "[Release] Wonder Stadium (WonderSwan) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium_0.9",
+        "published_at": "2026-12-07T18:27:36Z",
+        "prerelease": false,
+        "asset_name": "Wonder.Stadium.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/WonderStadium_0.9/Wonder.Stadium.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:846856459:2026-12-07T18:26:51Z:191683",
+        "release_notes": "Wonder Stadium is Namco's baseball game for the WonderSwan, released only in Japan. It has the twelve teams and players of the 1998 Japanese pro league (NPB), plus Namco's own joke teams, and four modes: Play Ball (exhibition games), Training (edit your roster, create an original team and play a pennant race), HR Race and the Score Book.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Wonder.Stadium.EN.v0.9.bps` to *Wonder Stadium (Japan).ws* (1 MB, CRC32 23BC0309) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension. Patched ROM CRC32 82641B38.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Wonder.Stadium.EN.v0.9.bps\" \"Wonder Stadium (Japan).ws\" \"Wonder Stadium (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* All 315 player names, romanized (real NPB players, foreign players with their English names, Namco characters on the joke teams). Each name is a 32-pixel picture, so a few long names use the Kunrei …"
+      },
+      "first_seen": "2026-12-07"
+    },
+    {
+      "id": "a02739e752acd8b0",
+      "game": "Wonder Stadium '99",
+      "variant": "Wonder.Stadium.99.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "E252919D",
+      "target_crc32": "2774E5DB",
+      "source_rom": {
+        "crc32": "E252919D",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Wonder Stadium '99 (Japan).ws"
+      },
+      "target_rom": {
+        "crc32": "2774E5DB",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "Wonder.Stadium.99.EN.v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/WonderStadium99_0.9/Wonder.Stadium.99.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/WonderStadium99_0.9/Wonder.Stadium.99.EN.v0.9.bps",
+      "size": 182129,
+      "sha256": "a02739e752acd8b04aebd67a9e660c365caa028b6e006e102ebb93a968692f06",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "D6A75484",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "WonderStadium99_0.9",
+        "release_name": "[Release] Wonder Stadium '99 (WonderSwan) - English v0.9",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium99_0.9",
+        "published_at": "2026-12-07T18:29:34Z",
+        "prerelease": false,
+        "asset_name": "Wonder.Stadium.99.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/WonderStadium99_0.9/Wonder.Stadium.99.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:846860703:2026-12-07T18:28:04Z:182129",
+        "release_notes": "Wonder Stadium '99 is Namco's 1999 update of its WonderSwan baseball game, released only in Japan. It has the twelve teams and rosters of the 1999 Japanese pro league (NPB), plus Namco's own joke teams, and the same four modes: Play Ball (exhibition games), Training (edit your roster, create an original team and play a pennant race), HR Race and the Score Book.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Wonder.Stadium.99.EN.v0.9.bps` to *Wonder Stadium '99 (Japan).ws* (1 MB, CRC32 E252919D) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension. Patched ROM CRC32 2774E5DB.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Wonder.Stadium.99.EN.v0.9.bps\" \"Wonder Stadium '99 (Japan).ws\" \"Wonder Stadium '99 (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* All 325 player names, romanized (real NPB players, foreign players with their English names, Namco characters on the joke teams). Each name is a 32-pixel …"
+      },
+      "first_seen": "2026-12-07"
     },
     {
       "id": "afcffb3577de2c80",
