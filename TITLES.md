@@ -4,12 +4,12 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| WonderSwan | 219 | 70 (+7 ⚠️ another dump) |
+| WonderSwan | 219 | 71 (+7 ⚠️ another dump) |
 | WonderSwan Color | 229 | 73 (+1 ⚠️ another dump) |
 
-Last change to the patch catalog: 2026-12-07.
+Last change to the patch catalog: 2026-12-08.
 
-## Titles with translation patches (151)
+## Titles with translation patches (152)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -151,6 +151,7 @@ Last change to the patch catalog: 2026-12-07.
 | ✅ | Tanjou Debut for WonderSwan (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tanjou-debut-v1.0) |
 | ✅ | Tare Panda no GunPey (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tare-panda-gunpey-v1.0) |
 | ✅ | Tekken Card Challenge (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tekken-card-challenge-v1.0) |
+| ✅ | Terrors (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Terrors_0.9) |
 | ✅ | Tetsujin 28 Gou (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Tetsujin28_0.9) |
 | ✅ | Time Bokan Series - Bokan Densetsu - Buta mo Odaterya Doronboo (Japan) | WonderSwan | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BokanDensetsu_0.9) |
 | ✅ | Tokyo Majin Gakuen - Fuju Houroku (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tokyo-majin-gakuen-v1.1) |
@@ -354,7 +355,7 @@ Last change to the patch catalog: 2026-12-07.
 | ✅ | **Tare Panda no GunPey (Japan)** | `A5643AA3` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tare-panda-gunpey-v1.0) |
 | ✅ | **Tekken Card Challenge (Japan)** | `E7C608E5` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tekken-card-challenge-v1.0) |
 |  | Tenori-on (Japan) (En) | `6FE79BB1` | — |
-|  | Terrors (Japan) | `EF5B6B82` | — |
+| ✅ | **Terrors (Japan)** | `EF5B6B82` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Terrors_0.9) |
 |  | Testarossa (World) (WonderWitch) | `D291B29B` | — |
 | ✅ | **Tetsujin 28 Gou (Japan)** | `6F304DCA` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Tetsujin28_0.9) |
 | ✅ | **Time Bokan Series - Bokan Densetsu - Buta mo Odaterya Doronboo (Japan)** | `7DA6ACB9` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BokanDensetsu_0.9) |

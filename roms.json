@@ -7754,6 +7754,34 @@
     }
    ]
   },
+  "5CC97437": {
+   "crc32": "5CC97437",
+   "size": 8388608,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "531f545a3a247c06",
+     "game": "Terrors",
+     "variant": "Terrors.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EF5B6B82",
+     "target_crc32": "5CC97437",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Terrors_0.9/Terrors.EN.v0.9.bps",
+     "sha256": "531f545a3a247c068bcb18b308c92505716fab032f8805a4294b60734ea8c71a",
+     "size": 431698,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Terrors_0.9",
+     "notes": "Terrors (テラーズ) is Bandai's 1999 horror sound novel for the WonderSwan, released only in Japan. Six short horror stories are read as text, with live-action pictures, sound and voice, and the reader's choices lead to different branches and endings: *The Cursed Inn*, *Dear Friend*, *The Little Haunted House*, *The Creaking*, *Mother Table* and the *Last Scenario*, where a nameless \"I\" is lost in a mansion whose master writes everyone's fate in a book.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Terrors.EN.v0.9.bps` to *Terrors (Japan).ws* (4 MB, CRC32 EF5B6B82) with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB (the original game is kept in its upper half); keep the .ws extension. Patched ROM CRC32 5CC97437.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Terrors.EN.v0.9.bps\" \"Terrors (Japan).ws\" \"Terrors (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* All six stories: about 3,900 unique texts, every branch, choice and …"
+    }
+   ]
+  },
   "5DC527DC": {
    "crc32": "5DC527DC",
    "size": 8388608,
@@ -18410,6 +18438,38 @@
     }
    ]
   },
+  "EF5B6B82": {
+   "crc32": "EF5B6B82",
+   "size": 4194304,
+   "md5": "b03441b7b71af24450da7f06b4aac718",
+   "sha1": "7148d750f12b5da9a0efd99f5a5a7ccadecbdf60",
+   "names": [
+    "Terrors (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "531f545a3a247c06",
+     "game": "Terrors",
+     "variant": "Terrors.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "EF5B6B82",
+     "target_crc32": "5CC97437",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Terrors_0.9/Terrors.EN.v0.9.bps",
+     "sha256": "531f545a3a247c068bcb18b308c92505716fab032f8805a4294b60734ea8c71a",
+     "size": 431698,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Terrors_0.9",
+     "notes": "Terrors (テラーズ) is Bandai's 1999 horror sound novel for the WonderSwan, released only in Japan. Six short horror stories are read as text, with live-action pictures, sound and voice, and the reader's choices lead to different branches and endings: *The Cursed Inn*, *Dear Friend*, *The Little Haunted House*, *The Creaking*, *Mother Table* and the *Last Scenario*, where a nameless \"I\" is lost in a mansion whose master writes everyone's fate in a book.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Terrors.EN.v0.9.bps` to *Terrors (Japan).ws* (4 MB, CRC32 EF5B6B82) with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB (the original game is kept in its upper half); keep the .ws extension. Patched ROM CRC32 5CC97437.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Terrors.EN.v0.9.bps\" \"Terrors (Japan).ws\" \"Terrors (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* All six stories: about 3,900 unique texts, every branch, choice and …"
+    }
+   ],
+   "produced_by": []
+  },
   "EFB9B834": {
    "crc32": "EFB9B834",
    "size": 8388608,
@@ -19927,6 +19987,7 @@
   "af355adec937a9db1d447980bf85aa2e": "782877BC",
   "aff7a473a087e38a1a1a7d5f71ffc426": "21EB4C59",
   "b017d367af1ba43171beba3e184d9ee9": "85C4C9A1",
+  "b03441b7b71af24450da7f06b4aac718": "EF5B6B82",
   "b1832d4e48ba931adbfaf2ed35314fe0": "62CB398B",
   "b1b20bb24be3767ab5bfcfca54b51c54": "80DE367D",
   "b7f9c3d80b83178ba192297ea755d066": "0C9CB12C",
@@ -20048,6 +20109,7 @@
   "6d707e88c85d1b5ef708631e709668006a9ee244": "F699D6D1",
   "6d8f8fd330f32374b55cf6b998196a7db2131073": "9750BC2A",
   "708288e70b3186f6c0ef07acaef1b50fe6b7ab22": "301436AC",
+  "7148d750f12b5da9a0efd99f5a5a7ccadecbdf60": "EF5B6B82",
   "79bf466b7653dbb9c3322af4da3364bd312dde27": "7B9CBF96",
   "81dd3124cce8a1aafd423bfe0814187fb7c646cb": "462F9275",
   "821bb81917445b63ac663c706ab4ce27de28543f": "392DD813",

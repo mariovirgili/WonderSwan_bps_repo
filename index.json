@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-07T21:39:13+00:00",
+  "generated_at": "2026-12-08T01:14:48+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 390,
+  "count": 391,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -20059,6 +20059,60 @@
         "release_notes": "**Tekken Card Challenge** (鉄拳 カードチャレンジ) is a card-fighting spin-off of Namco's Tekken for the WonderSwan (Bandai, 1998 on the title screen). In Adventure mode you pick a fighter and walk a map, collecting cards and meeting rivals; each meeting is a card duel in which both sides choose cards and the moves play out as a bout. Stage by stage your fighter levels up at the shrines, and defeated rivals can become selectable. The game also has a one-player battle, a two-player battle, a link-cable battle and the fighter bios of 21 fighters. It was released only in Japan. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story intro, the bios of all 21 fighters, the reading and the description of every card (12 per fighter; 547 text strings in all), the effect labels, the special-card text and the menus.\n* **Text drawn as pictures:** 228 distinct card-name pictures (the move names on the cards), the mode menu and its submenus, the link-wait heading, the stage-clear menu and the map-help diagram …"
       },
       "first_seen": "2026-11-24"
+    },
+    {
+      "id": "531f545a3a247c06",
+      "game": "Terrors",
+      "variant": "Terrors.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "EF5B6B82",
+      "target_crc32": "5CC97437",
+      "source_rom": {
+        "crc32": "EF5B6B82",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Terrors (Japan).ws"
+      },
+      "target_rom": {
+        "crc32": "5CC97437",
+        "size": 8388608,
+        "crc32_from": "bps"
+      },
+      "file_name": "Terrors.EN.v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/Terrors_0.9/Terrors.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Terrors_0.9/Terrors.EN.v0.9.bps",
+      "size": 431698,
+      "sha256": "531f545a3a247c068bcb18b308c92505716fab032f8805a4294b60734ea8c71a",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 8388608,
+      "patch_crc32_footer": "7C187A90",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "Terrors_0.9",
+        "release_name": "Terrors - English v0.9",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Terrors_0.9",
+        "published_at": "2026-12-08T01:13:05Z",
+        "prerelease": false,
+        "asset_name": "Terrors.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/Terrors_0.9/Terrors.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:848136043:2026-12-08T01:11:41Z:431698",
+        "release_notes": "Terrors (テラーズ) is Bandai's 1999 horror sound novel for the WonderSwan, released only in Japan. Six short horror stories are read as text, with live-action pictures, sound and voice, and the reader's choices lead to different branches and endings: *The Cursed Inn*, *Dear Friend*, *The Little Haunted House*, *The Creaking*, *Mother Table* and the *Last Scenario*, where a nameless \"I\" is lost in a mansion whose master writes everyone's fate in a book.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Terrors.EN.v0.9.bps` to *Terrors (Japan).ws* (4 MB, CRC32 EF5B6B82) with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB (the original game is kept in its upper half); keep the .ws extension. Patched ROM CRC32 5CC97437.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Terrors.EN.v0.9.bps\" \"Terrors (Japan).ws\" \"Terrors (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* All six stories: about 3,900 unique texts, every branch, choice and …"
+      },
+      "first_seen": "2026-12-08"
     },
     {
       "id": "fd43eaf7508cf75e",
