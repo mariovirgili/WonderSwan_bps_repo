@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-08T12:18:15+00:00",
+  "generated_at": "2026-12-08T12:27:16+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 392,
+  "count": 393,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -15030,7 +15030,7 @@
       "version": "0.9.8",
       "language": "en",
       "platform": "wonderswan_color",
-      "latest": true,
+      "latest": false,
       "superseded": false,
       "duplicate_of": null,
       "requires_patched_rom": false,
@@ -15084,7 +15084,7 @@
       "version": "0.9.8",
       "language": "en",
       "platform": "wonderswan_color",
-      "latest": true,
+      "latest": false,
       "superseded": false,
       "duplicate_of": null,
       "requires_patched_rom": false,
@@ -15138,7 +15138,7 @@
       "version": "0.9.8",
       "language": "en",
       "platform": "wonderswan_color",
-      "latest": true,
+      "latest": false,
       "superseded": false,
       "duplicate_of": null,
       "requires_patched_rom": false,
@@ -15184,6 +15184,60 @@
         "release_notes": "**Saint Seiya: Ougon Densetsu Hen Perfect Edition** is a 2003 WonderSwan Color game by Bandai. It remakes the 1987 Famicom game *Saint Seiya: Ougon Densetsu* and was released only in Japan. Seiya comes back from Greece with the Pegasus Cloth. He fights in the Galaxian Wars and against the Black Saints and the Silver Saints, then climbs the Twelve Temples of the Sanctuary to save Athena. The game mixes side-scrolling exploration with command battles powered by your Cosmo.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Another translation already exists**\n\nAn earlier English translation of this game, made with Codex by Retroviews (v1.0, October 2026), is available on RetroGameTalk: https://retrogametalk.com/threads/saint-seiya-ougon-densetsuhen-perfect-edition-ai-assisted-translation.71478/\n\nThis translation was made by mistake: that one was not listed in the Translations section or on The Repo, so it was not found before the work started.\n\n**Differences between the two versions**\n\nThe two were compared line by line, and in an emulator with the same inputs.\n\n* *Script:* about 2,040 lines are translated in both, and 623 of them match apart from punctuation. The others say the same things in different words, with the same …"
       },
       "first_seen": "2026-11-25"
+    },
+    {
+      "id": "340dcf1f14d68d58",
+      "game": "Saint Seiya - Ougon Densetsu Hen - Perfect Edition",
+      "variant": "Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.1.debug.no.LIFE.loss",
+      "version": "0.9.8.1",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "6E8A792D",
+      "target_crc32": "63DD664F",
+      "source_rom": {
+        "crc32": "6E8A792D",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Saint Seiya - Ougon Densetsu Hen - Perfect Edition (Japan).wsc"
+      },
+      "target_rom": {
+        "crc32": "63DD664F",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.1.debug.no.LIFE.loss.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/SaintSeiya_0.9/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.1.debug.no.LIFE.loss.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SaintSeiya_0.9/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.1.debug.no.LIFE.loss.bps",
+      "size": 84557,
+      "sha256": "340dcf1f14d68d5817ca9d312b23163427ef069d93894801b5184adda9acfefe",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "2BB7D981",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "SaintSeiya_0.9",
+        "release_name": "[Release] Saint Seiya - Ougon Densetsu Hen - Perfect Edition (WonderSwan Color) - English v0.9.8 (debug v0.9.8.1)",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_0.9",
+        "published_at": "2026-11-11T19:50:38Z",
+        "prerelease": false,
+        "asset_name": "Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.1.debug.no.LIFE.loss.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/SaintSeiya_0.9/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.1.debug.no.LIFE.loss.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:850353823:2026-12-08T12:25:39Z:84557",
+        "release_notes": "**Saint Seiya: Ougon Densetsu Hen Perfect Edition** is a 2003 WonderSwan Color game by Bandai. It remakes the 1987 Famicom game *Saint Seiya: Ougon Densetsu* and was released only in Japan. Seiya comes back from Greece with the Pegasus Cloth. He fights in the Galaxian Wars and against the Black Saints and the Silver Saints, then climbs the Twelve Temples of the Sanctuary to save Athena. The game mixes side-scrolling exploration with command battles powered by your Cosmo.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Another translation already exists**\n\nAn earlier English translation of this game, made with Codex by Retroviews (v1.0, October 2026), is available on RetroGameTalk: https://retrogametalk.com/threads/saint-seiya-ougon-densetsuhen-perfect-edition-ai-assisted-translation.71478/\n\nThis translation was made by mistake: that one was not listed in the Translations section or on The Repo, so it was not found before the work started.\n\n**Differences between the two versions**\n\nThe two were compared line by line, and in an emulator with the same inputs.\n\n* *Script:* about 2,040 lines are translated in both, and 623 of them match apart from punctuation. The others say the same things in different words, with the same …"
+      },
+      "first_seen": "2026-12-08"
     },
     {
       "id": "68e1ec81e34ec9c0",
