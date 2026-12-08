@@ -7468,6 +7468,34 @@
     }
    ]
   },
+  "5904F8F7": {
+   "crc32": "5904F8F7",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d1f21a75a59f5a8e",
+     "game": "Saint Seiya - Ougon Densetsu Hen - Perfect Edition",
+     "variant": "Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.2.debug.no.LIFE.loss",
+     "version": "0.9.8.2",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6E8A792D",
+     "target_crc32": "5904F8F7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SaintSeiya_0.9/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.2.debug.no.LIFE.loss.bps",
+     "sha256": "d1f21a75a59f5a8e9f0fd35b52e522db3312c7b69c3975336222da15538c9730",
+     "size": 84557,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_0.9",
+     "notes": "**Saint Seiya: Ougon Densetsu Hen Perfect Edition** is a 2003 WonderSwan Color game by Bandai. It remakes the 1987 Famicom game *Saint Seiya: Ougon Densetsu* and was released only in Japan. Seiya comes back from Greece with the Pegasus Cloth. He fights in the Galaxian Wars and against the Black Saints and the Silver Saints, then climbs the Twelve Temples of the Sanctuary to save Athena. The game mixes side-scrolling exploration with command battles powered by your Cosmo.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Another translation already exists**\n\nAn earlier English translation of this game, made with Codex by Retroviews (v1.0, October 2026), is available on RetroGameTalk: https://retrogametalk.com/threads/saint-seiya-ougon-densetsuhen-perfect-edition-ai-assisted-translation.71478/\n\nThis translation was made by mistake: that one was not listed in the Translations section or on The Repo, so it was not found before the work started.\n\n**Differences between the two versions**\n\nThe two were compared line by line, and in an emulator with the same inputs.\n\n* *Script:* about 2,040 lines are translated in both, and 623 of them match apart from punctuation. The others say the same things in different words, with the same …"
+    }
+   ]
+  },
   "59351D40": {
    "crc32": "59351D40",
    "size": 8388608,
@@ -8408,7 +8436,7 @@
      "version": "0.9.8.1",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "6E8A792D",
@@ -8809,20 +8837,20 @@
    ],
    "patches": [
     {
-     "id": "340dcf1f14d68d58",
+     "id": "d1f21a75a59f5a8e",
      "game": "Saint Seiya - Ougon Densetsu Hen - Perfect Edition",
-     "variant": "Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.1.debug.no.LIFE.loss",
-     "version": "0.9.8.1",
+     "variant": "Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.2.debug.no.LIFE.loss",
+     "version": "0.9.8.2",
      "language": "en",
      "platform": "wonderswan_color",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "6E8A792D",
-     "target_crc32": "63DD664F",
+     "target_crc32": "5904F8F7",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SaintSeiya_0.9/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.1.debug.no.LIFE.loss.bps",
-     "sha256": "340dcf1f14d68d5817ca9d312b23163427ef069d93894801b5184adda9acfefe",
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SaintSeiya_0.9/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.2.debug.no.LIFE.loss.bps",
+     "sha256": "d1f21a75a59f5a8e9f0fd35b52e522db3312c7b69c3975336222da15538c9730",
      "size": 84557,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_0.9",
@@ -8883,6 +8911,26 @@
      "target_size": 2097152,
      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SaintSeiya_0.9/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.debug.no.LIFE.loss.bps",
      "sha256": "4d93453517e295ae506980a717212bb4a56f614c55bd23a1e31b3c89b0127766",
+     "size": 84557,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_0.9",
+     "notes": "**Saint Seiya: Ougon Densetsu Hen Perfect Edition** is a 2003 WonderSwan Color game by Bandai. It remakes the 1987 Famicom game *Saint Seiya: Ougon Densetsu* and was released only in Japan. Seiya comes back from Greece with the Pegasus Cloth. He fights in the Galaxian Wars and against the Black Saints and the Silver Saints, then climbs the Twelve Temples of the Sanctuary to save Athena. The game mixes side-scrolling exploration with command battles powered by your Cosmo.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Another translation already exists**\n\nAn earlier English translation of this game, made with Codex by Retroviews (v1.0, October 2026), is available on RetroGameTalk: https://retrogametalk.com/threads/saint-seiya-ougon-densetsuhen-perfect-edition-ai-assisted-translation.71478/\n\nThis translation was made by mistake: that one was not listed in the Translations section or on The Repo, so it was not found before the work started.\n\n**Differences between the two versions**\n\nThe two were compared line by line, and in an emulator with the same inputs.\n\n* *Script:* about 2,040 lines are translated in both, and 623 of them match apart from punctuation. The others say the same things in different words, with the same …"
+    },
+    {
+     "id": "340dcf1f14d68d58",
+     "game": "Saint Seiya - Ougon Densetsu Hen - Perfect Edition",
+     "variant": "Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.1.debug.no.LIFE.loss",
+     "version": "0.9.8.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "6E8A792D",
+     "target_crc32": "63DD664F",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SaintSeiya_0.9/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.1.debug.no.LIFE.loss.bps",
+     "sha256": "340dcf1f14d68d5817ca9d312b23163427ef069d93894801b5184adda9acfefe",
      "size": 84557,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_0.9",
@@ -11394,6 +11442,38 @@
      "notes": "**SD Gundam G Generation: Gather Beat 2** (SDガンダム Gジェネレーション ギャザービート2) is Bandai's 2001 G Generation strategy game for the WonderSwan Color, released only in Japan. You command a mixed force of mobile suits and ships from across the Gundam series on grid maps, replaying battles from Mobile Suit Gundam, The 08th MS Team, 0083, Zeta, ZZ, Char's Counterattack, Victory, G Gundam, Gundam Wing, Gundam X, Turn A and more. Pilots fire ID commands (special abilities with their own speech), between stages you manage the Backstage (buying, developing and modifying units, assigning pilots), and the game adds an encyclopedia of characters and mobile suits, adventure scenes, two endings and unit trading over the link cable. This patch translates it into English. (The first Gather Beat has its own patch and release.)\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* All story, map and battle dialogue, ID and battle speech, the adventure scenes, menus and names, the encyclopedia (684 entries), and the narration of both endings.\n* Link cable: the Unit Trade screens and messages.\n* WonderGate: the shop …"
     }
    ]
+  },
+  "8D83014F": {
+   "crc32": "8D83014F",
+   "size": 1048576,
+   "md5": "5558b39b21cc90b0b2f0a4358c043eec",
+   "sha1": "54dd6e3fe81a8a384a0ffdd7a39211a5de9174c7",
+   "names": [
+    "Space Invaders (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "09ed9967ef6e256e",
+     "game": "Space Invaders",
+     "variant": "space-invaders-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8D83014F",
+     "target_crc32": "FD211F68",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/space-invaders-v1.0/space-invaders-en-1.0.bps",
+     "sha256": "09ed9967ef6e256ec460861766b666ef322926bb28f6f544bc9c0f94f5ba7931",
+     "size": 24641,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/space-invaders-v1.0",
+     "notes": "**Space Invaders** (スペースインベーダー) is Sunsoft's 1999 WonderSwan version of Taito's 1978 arcade game, licensed by Bandai. It has the original arcade game for one player and a two-player battle mode over the link cable. It was released only in Japan. The game itself plays in English already (SCORE, ROUND, GAME OVER, WIN!, LOSE!), but every menu, the option and two-player screens, the link screens and the intro caption are Japanese pictures. This patch redraws all of them in English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Every Japanese picture in the game:** Game Select (ORIGINAL MODE, 2P BATTLE MODE, OPTION SETTINGS), the Options screen, the two-player match select and settings box, the link wait screen, the hidden Sound Test, and an unused link-error screen.\n* **The intro caption:** the line that scrolls across the screen after power-on is redrawn as `THE INVADER CRAZE OF 1978 IS HERE!`, at the size of the original's lettering.\n* **Lettering:** the menus use 14-pixel capitals, the same height as the original's kana, in the same boxes and positions.\n* **File size:** the patched …"
+    }
+   ],
+   "produced_by": []
   },
   "8E027330": {
    "crc32": "8E027330",
@@ -19827,6 +19907,34 @@
     }
    ]
   },
+  "FD211F68": {
+   "crc32": "FD211F68",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "09ed9967ef6e256e",
+     "game": "Space Invaders",
+     "variant": "space-invaders-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8D83014F",
+     "target_crc32": "FD211F68",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/space-invaders-v1.0/space-invaders-en-1.0.bps",
+     "sha256": "09ed9967ef6e256ec460861766b666ef322926bb28f6f544bc9c0f94f5ba7931",
+     "size": 24641,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/space-invaders-v1.0",
+     "notes": "**Space Invaders** (スペースインベーダー) is Sunsoft's 1999 WonderSwan version of Taito's 1978 arcade game, licensed by Bandai. It has the original arcade game for one player and a two-player battle mode over the link cable. It was released only in Japan. The game itself plays in English already (SCORE, ROUND, GAME OVER, WIN!, LOSE!), but every menu, the option and two-player screens, the link screens and the intro caption are Japanese pictures. This patch redraws all of them in English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Every Japanese picture in the game:** Game Select (ORIGINAL MODE, 2P BATTLE MODE, OPTION SETTINGS), the Options screen, the two-player match select and settings box, the link wait screen, the hidden Sound Test, and an unused link-error screen.\n* **The intro caption:** the line that scrolls across the screen after power-on is redrawn as `THE INVADER CRAZE OF 1978 IS HERE!`, at the size of the original's lettering.\n* **Lettering:** the menus use 14-pixel capitals, the same height as the original's kana, in the same boxes and positions.\n* **File size:** the patched …"
+    }
+   ]
+  },
   "FD75CE60": {
    "crc32": "FD75CE60",
    "size": 4194304,
@@ -20046,6 +20154,7 @@
   "50afa9b3099b822b0f01e32fbecff9bf": "DE2208AB",
   "5432d188664bc4e5dae0fc859580cda1": "56E2C069",
   "547501367ccf6262a70d0030e68cc75e": "427056C4",
+  "5558b39b21cc90b0b2f0a4358c043eec": "8D83014F",
   "55c9cc830000f0aaf721eac69d1703cc": "BC944A98",
   "56c33436c90f652e02092d064287b5ce": "23BC0309",
   "5883b9d0f63fe8daa9c1a2259c154466": "F1F4D41F",
@@ -20203,6 +20312,7 @@
   "509e5748e5efdfb56093c78ae886153dd1838215": "12FB8B28",
   "5384f9974c66e5e26129a4709976de0bb1ae1f17": "067238D1",
   "544e76133fa53fc0ae5e00e3465b9cf634f14fd0": "324622C9",
+  "54dd6e3fe81a8a384a0ffdd7a39211a5de9174c7": "8D83014F",
   "55088795164170c24b243a1b572506f123064c0f": "3DF3E34C",
   "55b54944efd6e277fa7140925ed2457a8cfb40b8": "12F10B27",
   "57338999b949589c36ce116a30f433e9618685e4": "2B61BB2B",

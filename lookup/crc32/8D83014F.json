@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "8D83014F"
+ },
+ "crc32": "8D83014F",
+ "size": 1048576,
+ "md5": "5558b39b21cc90b0b2f0a4358c043eec",
+ "sha1": "54dd6e3fe81a8a384a0ffdd7a39211a5de9174c7",
+ "names": [
+  "Space Invaders (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "09ed9967ef6e256e",
+   "game": "Space Invaders",
+   "variant": "space-invaders-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8D83014F",
+   "target_crc32": "FD211F68",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/space-invaders-v1.0/space-invaders-en-1.0.bps",
+   "sha256": "09ed9967ef6e256ec460861766b666ef322926bb28f6f544bc9c0f94f5ba7931",
+   "size": 24641,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/space-invaders-v1.0",
+   "notes": "**Space Invaders** (スペースインベーダー) is Sunsoft's 1999 WonderSwan version of Taito's 1978 arcade game, licensed by Bandai. It has the original arcade game for one player and a two-player battle mode over the link cable. It was released only in Japan. The game itself plays in English already (SCORE, ROUND, GAME OVER, WIN!, LOSE!), but every menu, the option and two-player screens, the link screens and the intro caption are Japanese pictures. This patch redraws all of them in English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Every Japanese picture in the game:** Game Select (ORIGINAL MODE, 2P BATTLE MODE, OPTION SETTINGS), the Options screen, the two-player match select and settings box, the link wait screen, the hidden Sound Test, and an unused link-error screen.\n* **The intro caption:** the line that scrolls across the screen after power-on is redrawn as `THE INVADER CRAZE OF 1978 IS HERE!`, at the size of the original's lettering.\n* **Lettering:** the menus use 14-pixel capitals, the same height as the original's kana, in the same boxes and positions.\n* **File size:** the patched …"
+  }
+ ],
+ "produced_by": []
+}

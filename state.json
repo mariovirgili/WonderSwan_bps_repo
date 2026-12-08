@@ -1219,6 +1219,14 @@
     "fb5d5444a0dd76aa5f410e951a3bae58d53466618b7a02b13c659aca9511d2a4"
    ]
   },
+  "asset:PokemonGoDB/wonderswan-english-patches:851895173:2026-12-08T19:12:25Z:99169": {
+   "entries": []
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:851895174:2026-12-08T19:12:26Z:24641": {
+   "entries": [
+    "09ed9967ef6e256ec460861766b666ef322926bb28f6f544bc9c0f94f5ba7931"
+   ]
+  },
   "asset:mariovirgili/WonderSwanColor-AI_Translation:598779217:2026-09-29T17:21:38Z:176856": {
    "entries": [
     "7052719ae50c224335854e0bbefb3d52c4e9e30686ad86e8126504014a44281f"
@@ -2238,6 +2246,11 @@
   "asset:mariovirgili/WonderSwanColor-AI_Translation:850353823:2026-12-08T12:25:39Z:84557": {
    "entries": [
     "340dcf1f14d68d5817ca9d312b23163427ef069d93894801b5184adda9acfefe"
+   ]
+  },
+  "asset:mariovirgili/WonderSwanColor-AI_Translation:852765140:2026-12-08T23:23:58Z:84557": {
+   "entries": [
+    "d1f21a75a59f5a8e9f0fd35b52e522db3312c7b69c3975336222da15538c9730"
    ]
   },
   "blob:Gand46/BlueWingBlitz-Wonderswan-English-Translation-AI_GPT:1ba4d77bf8f71be12be042beec307d9d1103b015:patch/Blue_Wing_Blitz_EN_Phase50_v5.0.0-test.1.bps": {

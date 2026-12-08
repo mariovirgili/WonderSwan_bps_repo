@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-08T12:27:16+00:00",
+  "generated_at": "2026-12-08T23:25:28+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 393,
+  "count": 395,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -15192,7 +15192,7 @@
       "version": "0.9.8.1",
       "language": "en",
       "platform": "wonderswan_color",
-      "latest": true,
+      "latest": false,
       "superseded": false,
       "duplicate_of": null,
       "requires_patched_rom": false,
@@ -15235,6 +15235,60 @@
         "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/SaintSeiya_0.9/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.1.debug.no.LIFE.loss.bps",
         "archive_member": null,
         "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:850353823:2026-12-08T12:25:39Z:84557",
+        "release_notes": "**Saint Seiya: Ougon Densetsu Hen Perfect Edition** is a 2003 WonderSwan Color game by Bandai. It remakes the 1987 Famicom game *Saint Seiya: Ougon Densetsu* and was released only in Japan. Seiya comes back from Greece with the Pegasus Cloth. He fights in the Galaxian Wars and against the Black Saints and the Silver Saints, then climbs the Twelve Temples of the Sanctuary to save Athena. The game mixes side-scrolling exploration with command battles powered by your Cosmo.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Another translation already exists**\n\nAn earlier English translation of this game, made with Codex by Retroviews (v1.0, October 2026), is available on RetroGameTalk: https://retrogametalk.com/threads/saint-seiya-ougon-densetsuhen-perfect-edition-ai-assisted-translation.71478/\n\nThis translation was made by mistake: that one was not listed in the Translations section or on The Repo, so it was not found before the work started.\n\n**Differences between the two versions**\n\nThe two were compared line by line, and in an emulator with the same inputs.\n\n* *Script:* about 2,040 lines are translated in both, and 623 of them match apart from punctuation. The others say the same things in different words, with the same …"
+      },
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "d1f21a75a59f5a8e",
+      "game": "Saint Seiya - Ougon Densetsu Hen - Perfect Edition",
+      "variant": "Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.2.debug.no.LIFE.loss",
+      "version": "0.9.8.2",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "6E8A792D",
+      "target_crc32": "5904F8F7",
+      "source_rom": {
+        "crc32": "6E8A792D",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Saint Seiya - Ougon Densetsu Hen - Perfect Edition (Japan).wsc"
+      },
+      "target_rom": {
+        "crc32": "5904F8F7",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.2.debug.no.LIFE.loss.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/SaintSeiya_0.9/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.2.debug.no.LIFE.loss.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SaintSeiya_0.9/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.2.debug.no.LIFE.loss.bps",
+      "size": 84557,
+      "sha256": "d1f21a75a59f5a8e9f0fd35b52e522db3312c7b69c3975336222da15538c9730",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "7A5E4617",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "SaintSeiya_0.9",
+        "release_name": "[Release] Saint Seiya - Ougon Densetsu Hen - Perfect Edition (WonderSwan Color) - English v0.9.8 (debug v0.9.8.2)",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_0.9",
+        "published_at": "2026-11-11T19:50:38Z",
+        "prerelease": false,
+        "asset_name": "Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.2.debug.no.LIFE.loss.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/SaintSeiya_0.9/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.EN.v0.9.8.2.debug.no.LIFE.loss.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:852765140:2026-12-08T23:23:58Z:84557",
         "release_notes": "**Saint Seiya: Ougon Densetsu Hen Perfect Edition** is a 2003 WonderSwan Color game by Bandai. It remakes the 1987 Famicom game *Saint Seiya: Ougon Densetsu* and was released only in Japan. Seiya comes back from Greece with the Pegasus Cloth. He fights in the Galaxian Wars and against the Black Saints and the Silver Saints, then climbs the Twelve Temples of the Sanctuary to save Athena. The game mixes side-scrolling exploration with command battles powered by your Cosmo.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**Another translation already exists**\n\nAn earlier English translation of this game, made with Codex by Retroviews (v1.0, October 2026), is available on RetroGameTalk: https://retrogametalk.com/threads/saint-seiya-ougon-densetsuhen-perfect-edition-ai-assisted-translation.71478/\n\nThis translation was made by mistake: that one was not listed in the Translations section or on The Repo, so it was not found before the work started.\n\n**Differences between the two versions**\n\nThe two were compared line by line, and in an emulator with the same inputs.\n\n* *Script:* about 2,040 lines are translated in both, and 623 of them match apart from punctuation. The others say the same things in different words, with the same …"
       },
       "first_seen": "2026-12-08"
@@ -17295,6 +17349,60 @@
         "release_notes": "**Sotsugyou for WonderSwan** (卒業 for WonderSwan, \"Graduation for WonderSwan\") is a school-teacher simulation for the monochrome WonderSwan, published by Bandai Visual (developed by Image Works) in 1999. It is a port of the PC series *Sotsugyou* (\"Graduation\"). You are a new male teacher who takes over class 3-B of Seika Girls' High School, with five problem seniors (Takagi, Arai, Shimura, Kato and Nakamoto) who have no plans for after school. Over one school year you plan their weeks (classes, discipline, rest), run Sunday activities, sit through exams and a quiz, handle random events, and at graduation each girl gets one of 24 endings. The tone is comedy with a lot of risqué material. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering. It comes as two editions: the standard one, and an Ending Viewer edition that shows endings the developers cut.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**Content note (both editions):** the game is a comedy about a teacher and five high-school seniors, and the base game includes adult material. In its …"
       },
       "first_seen": "2026-11-29"
+    },
+    {
+      "id": "09ed9967ef6e256e",
+      "game": "Space Invaders",
+      "variant": "space-invaders-en-1.0",
+      "version": "1.0",
+      "language": "en",
+      "platform": "wonderswan",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "8D83014F",
+      "target_crc32": "FD211F68",
+      "source_rom": {
+        "crc32": "8D83014F",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Space Invaders (Japan).ws"
+      },
+      "target_rom": {
+        "crc32": "FD211F68",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "space-invaders-en-1.0.bps",
+      "path": "patches/PokemonGoDB/wonderswan-english-patches/space-invaders-v1.0/space-invaders-en-1.0.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/space-invaders-v1.0/space-invaders-en-1.0.bps",
+      "size": 24641,
+      "sha256": "09ed9967ef6e256ec460861766b666ef322926bb28f6f544bc9c0f94f5ba7931",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "19A199D7",
+      "patch_checksum_ok": true,
+      "bps_metadata": "Star Hearts: Hoshi to Daichi no Shisha - English translation",
+      "origin": {
+        "source": "PokemonGoDB/wonderswan-english-patches",
+        "source_url": "https://github.com/PokemonGoDB/wonderswan-english-patches",
+        "kind": "release_asset",
+        "release_tag": "space-invaders-v1.0",
+        "release_name": "[Release] Space Invaders (WonderSwan) - AI English translation patch v1.0",
+        "release_url": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/space-invaders-v1.0",
+        "published_at": "2026-12-08T19:12:27Z",
+        "prerelease": false,
+        "asset_name": "space-invaders-en-1.0.bps",
+        "download_url": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/download/space-invaders-v1.0/space-invaders-en-1.0.bps",
+        "archive_member": null,
+        "key": "asset:PokemonGoDB/wonderswan-english-patches:851895174:2026-12-08T19:12:26Z:24641",
+        "release_notes": "**Space Invaders** (スペースインベーダー) is Sunsoft's 1999 WonderSwan version of Taito's 1978 arcade game, licensed by Bandai. It has the original arcade game for one player and a two-player battle mode over the link cable. It was released only in Japan. The game itself plays in English already (SCORE, ROUND, GAME OVER, WIN!, LOSE!), but every menu, the option and two-player screens, the link screens and the intro caption are Japanese pictures. This patch redraws all of them in English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Every Japanese picture in the game:** Game Select (ORIGINAL MODE, 2P BATTLE MODE, OPTION SETTINGS), the Options screen, the two-player match select and settings box, the link wait screen, the hidden Sound Test, and an unused link-error screen.\n* **The intro caption:** the line that scrolls across the screen after power-on is redrawn as `THE INVADER CRAZE OF 1978 IS HERE!`, at the size of the original's lettering.\n* **Lettering:** the menus use 14-pixel capitals, the same height as the original's kana, in the same boxes and positions.\n* **File size:** the patched …"
+      },
+      "first_seen": "2026-12-08"
     },
     {
       "id": "a4ad6ed74ab407d4",
