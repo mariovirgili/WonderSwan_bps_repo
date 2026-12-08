@@ -5,11 +5,11 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | WonderSwan | 219 | 71 (+7 ⚠️ another dump) |
-| WonderSwan Color | 229 | 73 (+1 ⚠️ another dump) |
+| WonderSwan Color | 229 | 74 (+1 ⚠️ another dump) |
 
 Last change to the patch catalog: 2026-12-08.
 
-## Titles with translation patches (152)
+## Titles with translation patches (153)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -152,6 +152,7 @@ Last change to the patch catalog: 2026-12-08.
 | ✅ | Tare Panda no GunPey (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tare-panda-gunpey-v1.0) |
 | ✅ | Tekken Card Challenge (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tekken-card-challenge-v1.0) |
 | ✅ | Terrors (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Terrors_0.9) |
+| ✅ | Terrors 2 (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Terrors2_0.9) |
 | ✅ | Tetsujin 28 Gou (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Tetsujin28_0.9) |
 | ✅ | Time Bokan Series - Bokan Densetsu - Buta mo Odaterya Doronboo (Japan) | WonderSwan | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BokanDensetsu_0.9) |
 | ✅ | Tokyo Majin Gakuen - Fuju Houroku (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tokyo-majin-gakuen-v1.1) |
@@ -598,7 +599,7 @@ Last change to the patch catalog: 2026-12-08.
 |  | Tank Island (World) (WonderWitch) | `A2E09CCC` | — |
 |  | Tank Move Color (World) (WonderWitch) | `EC2E8B11` | — |
 |  | TankQ! (World) (Proto) (WonderWitch) | `2E7C2BFA` | — |
-|  | Terrors 2 (Japan) (WS Compatible) | `9BD8F08C` | — |
+| ✅ | **Terrors 2 (Japan) (WS Compatible)** | `9BD8F08C` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Terrors2_0.9) |
 |  | Tetris (Japan) (En) (WS Compatible) | `7B0CAEA9` | — |
 |  | Tonde Stone (World) (WonderWitch) | `BEA730C6` | — |
 |  | Tonpuusou (Japan) (WS Compatible) | `47659B2C` | — |

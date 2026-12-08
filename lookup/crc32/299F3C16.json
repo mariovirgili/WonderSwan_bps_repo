@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "299F3C16"
+ },
+ "crc32": "299F3C16",
+ "size": 8388608,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "afbff15063d11006",
+   "game": "Terrors 2",
+   "variant": "Terrors2.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9BD8F08C",
+   "target_crc32": "299F3C16",
+   "target_size": 8388608,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Terrors2_0.9/Terrors2.EN.v0.9.bps",
+   "sha256": "afbff15063d110062879b1dc9b4ad8707f45b48605e4ad803b053275ab5766df",
+   "size": 472236,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Terrors2_0.9",
+   "notes": "Terrors 2 (テラーズ2) is Bandai's 2000 horror sound novel for the WonderSwan Color, released only in Japan. Its stories are read as text over live-action pictures, and the reader's choices lead to different branches and endings: *Village of Vengeful Spirits*, where a snowbound mountain village still fears an ogre from fifty years ago; *Black Shadow*, where a teenage idol trio is hunted by a stalker; *Dark Night*, a grandfather's tale of a strange disease in a Kyushu village; and *X Night*, a Christmas Eve test of courage in a school dorm.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Terrors2.EN.v0.9.bps` to *Terrors 2 (Japan).wsc* (4 MB, CRC32 9BD8F08C) with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB (the original game is kept in its upper half); keep the .wsc extension. Patched ROM CRC32 299F3C16.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Terrors2.EN.v0.9.bps\" \"Terrors 2 (Japan).wsc\" \"Terrors 2 (EN v0.9).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is …"
+  }
+ ]
+}
