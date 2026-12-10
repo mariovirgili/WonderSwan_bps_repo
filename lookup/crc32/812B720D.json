@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "812B720D"
+ },
+ "crc32": "812B720D",
+ "size": 524288,
+ "names": [
+  "Sangokushi II for WonderSwan (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "44b5195e3956d70d",
+   "game": "Sangokushi II for WonderSwan",
+   "variant": "sangokushi-2-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "812B720D",
+   "target_crc32": "E5CB6F78",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/sangokushi-2-v1.0/sangokushi-2-en-1.0.bps",
+   "sha256": "44b5195e3956d70daa30fb5e48c5ccd57a6163c40a29efb53d8759ff9e233ad0",
+   "size": 106888,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sangokushi-2-v1.0",
+   "notes": "**Sangokushi II for WonderSwan** (三國志II for WonderSwan, English title on the new logo: *Romance of the Three Kingdoms II*) is Koei's 2000 WonderSwan version of its 1989 Three Kingdoms strategy game, produced by Kou Shibusawa and released only in Japan. You play one of the warlords of the late Han dynasty and try to unite China's 41 provinces. There are six starting scenarios (189 to 220), about 350 historical officers with Sangokushi V portraits, diplomacy, stratagems, hex-map battles with duels, and a biography mode that lists each officer's profile. It is for one player, and progress is kept in the cartridge's battery-backed memory. This patch translates the whole game into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** 939 messages (menus, orders, diplomacy, war, duels, results), 136 event lines (the strategist's proposals, disasters, governor events, the ending text) and the six scenario titles.\n* **All 352 officers:** names, years of life and biographies. Names are in Koei's Pinyin spelling, family name first (Zhuge Liang, Xiahou Dun), and where the …"
+  }
+ ],
+ "produced_by": []
+}

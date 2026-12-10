@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "4b33b1f24f05300c1504f1d9b92d4361"
+ },
+ "crc32": "B5DBCF12",
+ "size": 1048576,
+ "md5": "4b33b1f24f05300c1504f1d9b92d4361",
+ "sha1": "6a479ee45e69cd3d6cc6cdda5a60eff3077953b0",
+ "names": [
+  "Nice On (Japan) (Rev 1).ws",
+  "Nice On (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "70efdf82712acec3",
+   "game": "Nice On",
+   "variant": "nice-on-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B5DBCF12",
+   "target_crc32": "19CB8669",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/nice-on-v1.0/nice-on-en-1.0.bps",
+   "sha256": "70efdf82712acec35ea6e90b0068f56dedd7517f26e288d2e6078fb6bf0827ae",
+   "size": 162770,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nice-on-v1.0",
+   "notes": "**Nice On** (ナイスオン) is Sammy's 1999 golf game for the WonderSwan, released only in Japan. It has 18 holes and five ways to play them. Besides ordinary stroke and match play, there is Client Play, where you entertain an important client who keeps ordering you to play badly; Penalty Play, where the winner of a contest takes something away from the loser; Team Play; and Ghost Play, where you play against your own saved holes. This patch translates the whole game into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything, and all of it is pictures.** The game has no text or font of its own: every Japanese word is drawn as art, so every English word is redrawn to match.\n* **Menus and screens:** all the menus, the player and team screens, the hole information, the scorecards, the caddy's boxes, the link screens and the Ghost Play save question.\n* **Client Play:** the client's lines, all 20 orders and the order results.\n* **The title logo**, redrawn as NICE ON in the same bouncing brush style.\n* The shot results (such as BIRDIE), the number displays and the staff roll were …"
+  }
+ ],
+ "produced_by": []
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "5db558122eabe25b930d57c8e5fb05d8"
+ },
+ "crc32": "2AB9852D",
+ "size": 1048576,
+ "md5": "5db558122eabe25b930d57c8e5fb05d8",
+ "sha1": "70d65a936ee1dfc2b89c543312c205285d955efb",
+ "names": [
+  "WonderSwan Handy Sonar (Japan) (Rev 1).ws",
+  "WonderSwan Handy Sonar (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "d9fca06164cd8b82",
+   "game": "WonderSwan Handy Sonar",
+   "variant": "handy-sonar-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "2AB9852D",
+   "target_crc32": "EC6DAC77",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/handy-sonar-v1.0/handy-sonar-en-1.0.bps",
+   "sha256": "d9fca06164cd8b825790128911a915990cf077ed8195bcefc8d1da722c668e9d",
+   "size": 121436,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/handy-sonar-v1.0",
+   "notes": "**WonderSwan Handy Sonar** (ワンダースワンハンディーソナー) is Bandai's 1999 cartridge for a pocket fishing sonar, released only in Japan. With the sonar unit attached, the WonderSwan becomes a fish finder that shows depth, the bottom and fish echoes, in landscape or held upright. The cartridge also holds a fish guide with 120 fish pages, searchable by name, by water or by silhouette, and a tide table for ports all around Japan. This patch translates the whole cartridge into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the 120 fish pages (name, season, fishing spots and the body text), name search, water search (sea and fresh water, with the place lists), silhouette search, the tide table (regions, ports, the warning screen, date entry and the High/Low results) and the menus.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title line and banner, the main menu (Fish Finder, Fish Guide, Tide Table), the region and port headings and names, and the sonar button bar (DPTH, AU/TO, MAG, STOP, SPD, BED, FISH MARK, EXIT) in both the landscape and the …"
+  }
+ ],
+ "produced_by": []
+}

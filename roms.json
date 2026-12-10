@@ -1308,6 +1308,34 @@
    ],
    "produced_by": []
   },
+  "132D6A94": {
+   "crc32": "132D6A94",
+   "size": 8388608,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "e5a67f029bea4d17",
+     "game": "Star Hearts: Hoshi to Daichi no Shisha - Taikenban",
+     "variant": "star-hearts-taikenban-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9874E9A2",
+     "target_crc32": "132D6A94",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/star-hearts-taikenban-v1.0/star-hearts-taikenban-en-1.0.bps",
+     "sha256": "e5a67f029bea4d17649e7f115bf18da1dda8cf1245a7ee3e42ea89111710cb12",
+     "size": 759305,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-taikenban-v1.0",
+     "notes": "**Star Hearts: Hoshi to Daichi no Shisha - Taikenban** (スターハーツ ～星と大地の使者～ 体験版) is the trial version of Bandai's 2001 action RPG for the WonderSwan Color. It was never sold: copies were given away in a prize draw run by the magazine Famitsu. You play the opening of Star Hearts as the child of Inde Village's chief, on the day of your coming-of-age trial, and the trial ends with a scene made just for it. This patch translates it into English, using our translation of the full game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the story and dialogue**, including the lines written only for the trial.\n* **All the menus**, with the names and descriptions of the weapons, armor, items, magic and Arts.\n* **Everything drawn as a picture:** the title logo with its TRIAL badge, the new-game screens, the menu headings, the world map and the \"To Be Continued\" screen.\n* **Left in Japanese:** three developer test rooms and a developer sound list that can't be reached by playing.\n* **File size:** the ROM grows from 4 to 8 MiB to hold the English.\n\n**How the trial differs from the full game**\n\n* …"
+    }
+   ]
+  },
   "137B085D": {
    "crc32": "137B085D",
    "size": 2097152,
@@ -1365,23 +1393,23 @@
      "page": "https://github.com/Gand46/StarHearts-Wonderswan-English-Translation-AI_GPT/blob/main/patches/F37/StarHearts_EN_phase13BG_F37_CUMULATIVE_FROM_JP.bps"
     },
     {
-     "id": "856424586b0baa84",
+     "id": "24b2e5d349b1ebd5",
      "game": "Star Hearts: Hoshi to Daichi no Shisha",
-     "variant": "star-hearts-en-1.3",
-     "version": "1.3",
+     "variant": "star-hearts-en-1.4",
+     "version": "1.4",
      "language": "en",
      "platform": "wonderswan_color",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "138D1018",
-     "target_crc32": "7B9CBF96",
+     "target_crc32": "C5636D5E",
      "target_size": 8388608,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/star-hearts-v1.3/star-hearts-en-1.3.bps",
-     "sha256": "856424586b0baa84a5a986283cad9114886ab2d35c7e4757702d14c8ebdfb54e",
-     "size": 1054384,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/star-hearts-v1.4/star-hearts-en-1.4.bps",
+     "sha256": "24b2e5d349b1ebd503cd91bafb4441e1866140944e881b8f6edc242036e87e57",
+     "size": 1055288,
      "source": "PokemonGoDB/wonderswan-english-patches",
-     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.3",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.4",
      "notes": "**Star Hearts: Hoshi to Daichi no Shisha** (スターハーツ ～星と大地の使者～, \"Star Hearts: Messenger of the Stars and the Earth\") is Bandai's 2001 action RPG for the WonderSwan Color, released only in Japan. You play the child of Inde Village's chief, sent out on the day you come of age to free the land's spirits and fairies from the Evil Emperor Zorg. It is a top-down adventure with magic, animal abilities, weapon \"Arts\", charms you fit to your gear, a pet that hatches from a meteorite egg and fights other players' pets over the link cable, and an online bazaar on Bandai's WonderGate service.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* The whole script: every story event, the fairy and creature scenes, the narrated prologue and the ending.\n* Every menu: magic, animal abilities, weapons and armor with their charms, Talismans, Amulets, equipment items, key items, events, status, the fairy list, the Arts list, options and the e-Pet screen; item, spell and Arts names and descriptions; shops and the smith.\n* Everything drawn as a picture: the title, the …"
     },
     {
@@ -1437,6 +1465,26 @@
      "size": 649180,
      "source": "Gand46/StarHearts-Wonderswan-English-Translation-AI_GPT",
      "page": "https://github.com/Gand46/StarHearts-Wonderswan-English-Translation-AI_GPT/blob/main/qa/history/F36/reference_patch/StarHearts_EN_phase13BG_F36_CUMULATIVE_FROM_JP.bps"
+    },
+    {
+     "id": "856424586b0baa84",
+     "game": "Star Hearts: Hoshi to Daichi no Shisha",
+     "variant": "star-hearts-en-1.3",
+     "version": "1.3",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "138D1018",
+     "target_crc32": "7B9CBF96",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/star-hearts-v1.3/star-hearts-en-1.3.bps",
+     "sha256": "856424586b0baa84a5a986283cad9114886ab2d35c7e4757702d14c8ebdfb54e",
+     "size": 1054384,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.3",
+     "notes": "**Star Hearts: Hoshi to Daichi no Shisha** (スターハーツ ～星と大地の使者～, \"Star Hearts: Messenger of the Stars and the Earth\") is Bandai's 2001 action RPG for the WonderSwan Color, released only in Japan. You play the child of Inde Village's chief, sent out on the day you come of age to free the land's spirits and fairies from the Evil Emperor Zorg. It is a top-down adventure with magic, animal abilities, weapon \"Arts\", charms you fit to your gear, a pet that hatches from a meteorite egg and fights other players' pets over the link cable, and an online bazaar on Bandai's WonderGate service.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* The whole script: every story event, the fairy and creature scenes, the narrated prologue and the ending.\n* Every menu: magic, animal abilities, weapons and armor with their charms, Talismans, Amulets, equipment items, key items, events, status, the fairy list, the Arts list, options and the e-Pet screen; item, spell and Arts names and descriptions; shops and the smith.\n* Everything drawn as a picture: the title, the …"
     },
     {
      "id": "308fda32e60d4f2b",
@@ -2351,6 +2399,34 @@
     }
    ]
   },
+  "19CB8669": {
+   "crc32": "19CB8669",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "70efdf82712acec3",
+     "game": "Nice On",
+     "variant": "nice-on-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B5DBCF12",
+     "target_crc32": "19CB8669",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/nice-on-v1.0/nice-on-en-1.0.bps",
+     "sha256": "70efdf82712acec35ea6e90b0068f56dedd7517f26e288d2e6078fb6bf0827ae",
+     "size": 162770,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nice-on-v1.0",
+     "notes": "**Nice On** (ナイスオン) is Sammy's 1999 golf game for the WonderSwan, released only in Japan. It has 18 holes and five ways to play them. Besides ordinary stroke and match play, there is Client Play, where you entertain an important client who keeps ordering you to play badly; Penalty Play, where the winner of a contest takes something away from the loser; Team Play; and Ghost Play, where you play against your own saved holes. This patch translates the whole game into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything, and all of it is pictures.** The game has no text or font of its own: every Japanese word is drawn as art, so every English word is redrawn to match.\n* **Menus and screens:** all the menus, the player and team screens, the hole information, the scorecards, the caddy's boxes, the link screens and the Ghost Play save question.\n* **Client Play:** the client's lines, all 20 orders and the order results.\n* **The title logo**, redrawn as NICE ON in the same bouncing brush style.\n* The shot results (such as BIRDIE), the number displays and the staff roll were …"
+    }
+   ]
+  },
   "1A2F155F": {
    "crc32": "1A2F155F",
    "size": 2097152,
@@ -3216,6 +3292,34 @@
     }
    ]
   },
+  "267BB8D9": {
+   "crc32": "267BB8D9",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "70ab3c16170b9462",
+     "game": "Nazo Ou Pocket",
+     "variant": "nazo-ou-pocket-en-corrected-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4ED8820C",
+     "target_crc32": "267BB8D9",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/nazo-ou-pocket-v1.0/nazo-ou-pocket-en-corrected-1.0.bps",
+     "sha256": "70ab3c16170b946213539ab74221ae15e03eaa0897d3520677e255f4220af640",
+     "size": 679090,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.0",
+     "notes": "**Nazo Ou Pocket** (謎王 pocket, the logo keeps its original lettering) is Bandai Visual's 1999 quiz game for the monochrome WonderSwan, released only in Japan. It has two modes. The story mode (王国侵入, Kingdom Invasion on the English menu) is a quiz adventure in the Riddle Kingdom: you walk the map, meet sages and gate guards, and fight quiz bouts at the gates, collecting items such as the life item, the Proof and the Seal. The quiz-only mode (クイズ独房) is called Quiz Cell here. The game holds 5,000 questions in 15 pools and six question types. This patch translates the whole game into English, in two editions (see below).\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the 5,000 questions and their 14,700 answer choices, every story line (the sages, guards and the Riddle King), the menus, rules cards, status pages and the staff credits.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title menu, the quiz header (Q1 to Q20), the WIN and LOSE cards, the HIT, MISS and ANS marks, the EXILED banner, the gate words FIRST, SECOND and THIRD, the item …"
+    }
+   ]
+  },
   "274719F5": {
    "crc32": "274719F5",
    "size": 2097152,
@@ -3405,6 +3509,39 @@
     }
    ]
   },
+  "2AB9852D": {
+   "crc32": "2AB9852D",
+   "size": 1048576,
+   "md5": "5db558122eabe25b930d57c8e5fb05d8",
+   "sha1": "70d65a936ee1dfc2b89c543312c205285d955efb",
+   "names": [
+    "WonderSwan Handy Sonar (Japan) (Rev 1).ws",
+    "WonderSwan Handy Sonar (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "d9fca06164cd8b82",
+     "game": "WonderSwan Handy Sonar",
+     "variant": "handy-sonar-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2AB9852D",
+     "target_crc32": "EC6DAC77",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/handy-sonar-v1.0/handy-sonar-en-1.0.bps",
+     "sha256": "d9fca06164cd8b825790128911a915990cf077ed8195bcefc8d1da722c668e9d",
+     "size": 121436,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/handy-sonar-v1.0",
+     "notes": "**WonderSwan Handy Sonar** (ワンダースワンハンディーソナー) is Bandai's 1999 cartridge for a pocket fishing sonar, released only in Japan. With the sonar unit attached, the WonderSwan becomes a fish finder that shows depth, the bottom and fish echoes, in landscape or held upright. The cartridge also holds a fish guide with 120 fish pages, searchable by name, by water or by silhouette, and a tide table for ports all around Japan. This patch translates the whole cartridge into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the 120 fish pages (name, season, fishing spots and the body text), name search, water search (sea and fresh water, with the place lists), silhouette search, the tide table (regions, ports, the warning screen, date entry and the High/Low results) and the menus.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title line and banner, the main menu (Fish Finder, Fish Guide, Tide Table), the region and port headings and names, and the sonar button bar (DPTH, AU/TO, MAG, STOP, SPD, BED, FISH MARK, EXIT) in both the landscape and the …"
+    }
+   ],
+   "produced_by": []
+  },
   "2B40745D": {
    "crc32": "2B40745D",
    "size": 1048576,
@@ -3592,6 +3729,34 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/CCS_ES",
      "notes": "**Cardcaptor Sakura - Sakura to Fushigi na Clow Card** (\"Sakura and the Mysterious Clow Cards\") is Bandai's 1999 Cardcaptor Sakura game for the WonderSwan, released only in Japan. It follows the first season of the anime: Sakura Kinomoto opens a strange book in her father's study, the Clow Cards scatter all over Tomoeda, and Kero, the Beast of the Seal, makes her a Cardcaptor. Week after week you plan Sakura's days, spend Sundays with her friends and family, and capture the Clow Cards in battles where the cards themselves are your weapons.\n\nHere is the game in **Spanish from Spain**, in two versions with the same text: black and white (WonderSwan and WonderSwan Color) and Color (in colour on the WonderSwan Color). English version will be done by Hilltop Works.\n\n> **Please read:** this translation was made **only with AI**, as a personal project. I'm sharing it as it is for personal use, but it must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and it doesn't belong there.\n\n****Download:** HERE**\n\n**How it was made (double AI check)**\n\n1. Claude translated the whole game from the Japanese.\n2. ChatGPT reviewed all 9,042 lines against the Japanese and flagged doubtful lines and open choices.\n3. Claude checked ChatGPT's review again line by line before applying it (some proposals were rewritten or shortened to fit the screen), and the open choices (terms and names) were decided by me, waiting for a …"
+    }
+   ]
+  },
+  "2DA7AA33": {
+   "crc32": "2DA7AA33",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0eb32ade487ad28c",
+     "game": "Shin Nihon Pro Wrestling - Toukon Retsuden",
+     "variant": "shin-nihon-pro-wrestling-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5B76F901",
+     "target_crc32": "2DA7AA33",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/shin-nihon-pro-wrestling-v1.0/shin-nihon-pro-wrestling-en-1.0.bps",
+     "sha256": "0eb32ade487ad28cec610a0e714d33f95ac9fe9e701ef1efb2eb99330b07e526",
+     "size": 33001,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shin-nihon-pro-wrestling-v1.0",
+     "notes": "**Shin Nihon Pro Wrestling - Toukon Retsuden** (新日本プロレスリング 闘魂烈伝) is Tomy's 1999 WonderSwan game of the New Japan Pro-Wrestling league, released only in Japan. Six of its stars are in the ring: Hashimoto, Chono, Mutoh, Sasaki, Tenzan and Liger. You can chase the IWGP heavyweight title, enter the G1 Climax round-robin, race the clock in Time Attack, or practise in Training. This patch puts the whole game into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\nThe game holds no text at all: every word is a picture. So everything below was redrawn by hand, in the style and at the size of the original lettering.\n\n* **The title screen:** the TOUKON RETSUDEN brush logo and the NEW JAPAN / PRO-WRESTLING wordmark.\n* **The intro story** and the main menu.\n* **The wrestlers' names:** on the wrestler select screens, the bars under the ring, the match cards, the G1 table and standings, and the Time Attack ranking.\n* **Match cards and results:** match numbers, the title match and its defenses, the match time, and all 16 ways a match can finish (PINFALL, FIGURE-FOUR LEGLOCK, SCORPION DEATHLOCK …"
     }
    ]
   },
@@ -6513,6 +6678,58 @@
     }
    ]
   },
+  "4ED8820C": {
+   "crc32": "4ED8820C",
+   "size": 1048576,
+   "md5": "5e06ad2f0c65d68a124542ddfffdff37",
+   "sha1": "b358c65bae818c4b3de6bf668d16c311534036c2",
+   "names": [
+    "Nazo Ou Pocket (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "18d01b2079569353",
+     "game": "Nazo Ou Pocket",
+     "variant": "nazo-ou-pocket-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4ED8820C",
+     "target_crc32": "C514E701",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/nazo-ou-pocket-v1.0/nazo-ou-pocket-en-1.0.bps",
+     "sha256": "18d01b2079569353427a036165cbb6a15c439f1f8d055923a996684e1ea5946a",
+     "size": 678961,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.0",
+     "notes": "**Nazo Ou Pocket** (謎王 pocket, the logo keeps its original lettering) is Bandai Visual's 1999 quiz game for the monochrome WonderSwan, released only in Japan. It has two modes. The story mode (王国侵入, Kingdom Invasion on the English menu) is a quiz adventure in the Riddle Kingdom: you walk the map, meet sages and gate guards, and fight quiz bouts at the gates, collecting items such as the life item, the Proof and the Seal. The quiz-only mode (クイズ独房) is called Quiz Cell here. The game holds 5,000 questions in 15 pools and six question types. This patch translates the whole game into English, in two editions (see below).\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the 5,000 questions and their 14,700 answer choices, every story line (the sages, guards and the Riddle King), the menus, rules cards, status pages and the staff credits.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title menu, the quiz header (Q1 to Q20), the WIN and LOSE cards, the HIT, MISS and ANS marks, the EXILED banner, the gate words FIRST, SECOND and THIRD, the item …"
+    },
+    {
+     "id": "70ab3c16170b9462",
+     "game": "Nazo Ou Pocket",
+     "variant": "nazo-ou-pocket-en-corrected-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4ED8820C",
+     "target_crc32": "267BB8D9",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/nazo-ou-pocket-v1.0/nazo-ou-pocket-en-corrected-1.0.bps",
+     "sha256": "70ab3c16170b946213539ab74221ae15e03eaa0897d3520677e255f4220af640",
+     "size": 679090,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.0",
+     "notes": "**Nazo Ou Pocket** (謎王 pocket, the logo keeps its original lettering) is Bandai Visual's 1999 quiz game for the monochrome WonderSwan, released only in Japan. It has two modes. The story mode (王国侵入, Kingdom Invasion on the English menu) is a quiz adventure in the Riddle Kingdom: you walk the map, meet sages and gate guards, and fight quiz bouts at the gates, collecting items such as the life item, the Proof and the Seal. The quiz-only mode (クイズ独房) is called Quiz Cell here. The game holds 5,000 questions in 15 pools and six question types. This patch translates the whole game into English, in two editions (see below).\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the 5,000 questions and their 14,700 answer choices, every story line (the sages, guards and the Riddle King), the menus, rules cards, status pages and the staff credits.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title menu, the quiz header (Q1 to Q20), the WIN and LOSE cards, the HIT, MISS and ANS marks, the EXILED banner, the gate words FIRST, SECOND and THIRD, the item …"
+    }
+   ],
+   "produced_by": []
+  },
   "4F014CD8": {
    "crc32": "4F014CD8",
    "size": 4194304,
@@ -7781,6 +7998,39 @@
      "notes": "**Ganso Jajamaru-kun** (元祖じゃじゃ丸くん, \"the original Jajamaru-kun\") is Jaleco's 1999 remake of the 1985 Famicom game Ninja JaJaMaru-kun, for the original (monochrome) WonderSwan, released only in Japan. The ninja JaJaMaru sets out to rescue Princess Sakura from Namazu Dayu across 25 scenes in five chapters, each with four stages of yokai to defeat with your shuriken and then a boss. Each stage holds one of Princess Sakura's cherry-blossom petals; only with all four of a chapter's petals does the map let you face its boss. The giant frog Gama Pakkun is on the title screen and in the ending.\n\nThe game has no text engine: every Japanese word is a picture. This patch redraws all of them in English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Title logo:** GANSO in a tilted black badge (as 元祖 is), JAJAMARU in the original's bubble lettering, and a small KUN.\n* **Chapter scrolls** on the map: HILL VILLAGE, GRAVEYARD, CASTLE TOWN, GIANT SHIP, ANCIENT TOMB.\n* **Enemy introductions** before every stage (20) and **boss introductions** (5): the name and 登場 become, for example, \"OYUKI / …"
     }
    ]
+  },
+  "5B76F901": {
+   "crc32": "5B76F901",
+   "size": 1048576,
+   "md5": "91896b3ee0975f58a8cf322a59da85f2",
+   "sha1": "7324c5939b8b64858c96bd9726f5b5c483a11e22",
+   "names": [
+    "Shin Nihon Pro Wrestling - Toukon Retsuden (Japan) (Rev 1).ws",
+    "Shin Nihon Pro Wrestling - Toukon Retsuden (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "0eb32ade487ad28c",
+     "game": "Shin Nihon Pro Wrestling - Toukon Retsuden",
+     "variant": "shin-nihon-pro-wrestling-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "5B76F901",
+     "target_crc32": "2DA7AA33",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/shin-nihon-pro-wrestling-v1.0/shin-nihon-pro-wrestling-en-1.0.bps",
+     "sha256": "0eb32ade487ad28cec610a0e714d33f95ac9fe9e701ef1efb2eb99330b07e526",
+     "size": 33001,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shin-nihon-pro-wrestling-v1.0",
+     "notes": "**Shin Nihon Pro Wrestling - Toukon Retsuden** (新日本プロレスリング 闘魂烈伝) is Tomy's 1999 WonderSwan game of the New Japan Pro-Wrestling league, released only in Japan. Six of its stars are in the ring: Hashimoto, Chono, Mutoh, Sasaki, Tenzan and Liger. You can chase the IWGP heavyweight title, enter the G1 Climax round-robin, race the clock in Time Attack, or practise in Training. This patch puts the whole game into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\nThe game holds no text at all: every word is a picture. So everything below was redrawn by hand, in the style and at the size of the original lettering.\n\n* **The title screen:** the TOUKON RETSUDEN brush logo and the NEW JAPAN / PRO-WRESTLING wordmark.\n* **The intro story** and the main menu.\n* **The wrestlers' names:** on the wrestler select screens, the bars under the ring, the match cards, the G1 table and standings, and the Time Attack ranking.\n* **Match cards and results:** match numbers, the title match and its defenses, the match time, and all 16 ways a match can finish (PINFALL, FIGURE-FOUR LEGLOCK, SCORPION DEATHLOCK …"
+    }
+   ],
+   "produced_by": []
   },
   "5BA8B8C5": {
    "crc32": "5BA8B8C5",
@@ -9909,7 +10159,7 @@
      "version": "1.3",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "138D1018",
@@ -10432,6 +10682,36 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/uzumaki-denshi-kaiki-hen-v1.0",
      "notes": "**Uzumaki: Denshi Kaiki Hen** (うずまき 〜電視怪奇篇〜) is a WonderSwan branching picture novel (a text adventure) made by Omega Micott in 2000 from Junji Ito's horror manga *Uzumaki*. You read the story of Kirie Goshima and her town, Kurouzu-cho, which is cursed with spirals, and at 35 points you choose what Kirie does. Three routes I played all end at a Bad End. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The story:** all 135 scripts, 3,825 text runs, 35 choices and 35 speaker labels. Names and terms follow the VIZ English edition of the manga (Kirie Goshima, Shuichi Saito, Azami Kurotani, Kurouzu-cho and so on); honorifics are dropped.\n* **Menus and system text:** the title menu, settings, in-game menu, power-off and data-wipe prompts, the attract-mode intro (Kirie's narration) and the credits.\n* **The Uzumaki quiz:** all 50 questions with their answers, the headers and the retry prompt. A few questions depend on Japanese wordplay and were adapted (for example a megabit question, which gives the ROM size, and a …"
+    }
+   ],
+   "produced_by": []
+  },
+  "812B720D": {
+   "crc32": "812B720D",
+   "size": 524288,
+   "names": [
+    "Sangokushi II for WonderSwan (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "44b5195e3956d70d",
+     "game": "Sangokushi II for WonderSwan",
+     "variant": "sangokushi-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "812B720D",
+     "target_crc32": "E5CB6F78",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/sangokushi-2-v1.0/sangokushi-2-en-1.0.bps",
+     "sha256": "44b5195e3956d70daa30fb5e48c5ccd57a6163c40a29efb53d8759ff9e233ad0",
+     "size": 106888,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sangokushi-2-v1.0",
+     "notes": "**Sangokushi II for WonderSwan** (三國志II for WonderSwan, English title on the new logo: *Romance of the Three Kingdoms II*) is Koei's 2000 WonderSwan version of its 1989 Three Kingdoms strategy game, produced by Kou Shibusawa and released only in Japan. You play one of the warlords of the late Han dynasty and try to unite China's 41 provinces. There are six starting scenarios (189 to 220), about 350 historical officers with Sangokushi V portraits, diplomacy, stratagems, hex-map battles with duels, and a biography mode that lists each officer's profile. It is for one player, and progress is kept in the cartridge's battery-backed memory. This patch translates the whole game into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** 939 messages (menus, orders, diplomacy, war, duels, results), 136 event lines (the strategist's proposals, disasters, governor events, the ending text) and the six scenario titles.\n* **All 352 officers:** names, years of life and biographies. Names are in Koei's Pinyin spelling, family name first (Zhuge Liang, Xiahou Dun), and where the …"
     }
    ],
    "produced_by": []
@@ -12021,6 +12301,39 @@
     }
    ]
   },
+  "93E19F13": {
+   "crc32": "93E19F13",
+   "size": 2097152,
+   "md5": "9ca8890339c62cc782b1a61c81e055ef",
+   "sha1": "66b4bd15ef67dc324736a1cc78d6aca335f03389",
+   "names": [
+    "Dokodemo Hamster 3 - Odekake Saffron (Japan) (Rev 2) (WS Compatible).wsc",
+    "Dokodemo Hamster 3 - Odekake Saffron (Japan).wsc"
+   ],
+   "patches": [
+    {
+     "id": "289df857c8eff11b",
+     "game": "Dokodemo Hamster 3 - Odekake Saffron",
+     "variant": "dokodemo-hamster-3-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "93E19F13",
+     "target_crc32": "E8E7E7C8",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/dokodemo-hamster-3-v1.0/dokodemo-hamster-3-en-1.0.bps",
+     "sha256": "289df857c8eff11b737ffab000564f5f1b7cca5372117aafdc2575f721c0e61f",
+     "size": 167739,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-3-v1.0",
+     "notes": "**Dokodemo Hamster 3: Odekake Saffron** (どこでもハムスター3 おでかけサフラン) is Bec's December 2000 virtual pet for the WonderSwan Color, released only in Japan. A baby hamster lives with you in real time. You name it, feed it, teach it words, draw pictures and decorate its room, and this time you can take it out to the forests to meet its friends. There are three mini-games and a hamster shrine that tells your fortune. This patch translates the whole game into English. For the first WonderSwan game, see the Dokodemo Hamster page.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** everything your hamster and its friends say, the menus, the dictionary of words your hamster knows, the fortunes, the three mini-games, the drawing program, the link cable messages and the closing credits.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title logo, the banners (GAME START!, CLEAR!, TIME UP! and so on), the shrine, the map and race signs, and the fortune labels.\n* **Names and taught words up to 12 letters:** you type them on an English letter grid, with capitals, …"
+    }
+   ],
+   "produced_by": []
+  },
   "9402BCA9": {
    "crc32": "9402BCA9",
    "size": 4194304,
@@ -12252,6 +12565,39 @@
      "notes": "**Umizuri ni Ikou!** (海釣りに行こう!, \"Let's Go Sea Fishing!\") is a fishing game for the monochrome WonderSwan, made by Coconuts Japan Entertainment and licensed by Bandai (1999). A boy goes fishing for a day at four spots (a breakwater, a sandy beach, a rocky shore and the open sea) and has to catch a set number of kinds of fish at each one, choosing bait and tackle and reading the hints he gets. After the four stages a special stage on a boat has eight cartoon \"monster fish\". There is no save RAM: progress is a password, and fish and items can be given or swapped with another WonderSwan over the link cable. It was released only in Japan. The English version is a patch with two editions: the standard one, and a Debug edition that opens the developers' hidden scene selector and sound test.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text the game draws:** 111 strings: the dialogue (stage intros by weather, catch and miss comments, goal counts), the fishing tips and hints, the item descriptions, the menus and the data-exchange (link) messages. The game's own font has capitals …"
     }
    ]
+  },
+  "9874E9A2": {
+   "crc32": "9874E9A2",
+   "size": 4194304,
+   "md5": "624cc1e06ade72315784b82f30f7f83f",
+   "sha1": "44940ae0140df1bd91d742a166c459df1b6c2339",
+   "names": [
+    "Star Hearts - Hoshi to Daichi no Shisha - Taikenban (Japan) (Not For Sale).wsc",
+    "Star Hearts - Hoshi to Daichi no Shisha - Taikenban (Japan).wsc"
+   ],
+   "patches": [
+    {
+     "id": "e5a67f029bea4d17",
+     "game": "Star Hearts: Hoshi to Daichi no Shisha - Taikenban",
+     "variant": "star-hearts-taikenban-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "9874E9A2",
+     "target_crc32": "132D6A94",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/star-hearts-taikenban-v1.0/star-hearts-taikenban-en-1.0.bps",
+     "sha256": "e5a67f029bea4d17649e7f115bf18da1dda8cf1245a7ee3e42ea89111710cb12",
+     "size": 759305,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-taikenban-v1.0",
+     "notes": "**Star Hearts: Hoshi to Daichi no Shisha - Taikenban** (スターハーツ ～星と大地の使者～ 体験版) is the trial version of Bandai's 2001 action RPG for the WonderSwan Color. It was never sold: copies were given away in a prize draw run by the magazine Famitsu. You play the opening of Star Hearts as the child of Inde Village's chief, on the day of your coming-of-age trial, and the trial ends with a scene made just for it. This patch translates it into English, using our translation of the full game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the story and dialogue**, including the lines written only for the trial.\n* **All the menus**, with the names and descriptions of the weapons, armor, items, magic and Arts.\n* **Everything drawn as a picture:** the title logo with its TRIAL badge, the new-game screens, the menu headings, the world map and the \"To Be Continued\" screen.\n* **Left in Japanese:** three developer test rooms and a developer sound list that can't be reached by playing.\n* **File size:** the ROM grows from 4 to 8 MiB to hold the English.\n\n**How the trial differs from the full game**\n\n* …"
+    }
+   ],
+   "produced_by": []
   },
   "99027238": {
    "crc32": "99027238",
@@ -14556,6 +14902,39 @@
     }
    ]
   },
+  "B5DBCF12": {
+   "crc32": "B5DBCF12",
+   "size": 1048576,
+   "md5": "4b33b1f24f05300c1504f1d9b92d4361",
+   "sha1": "6a479ee45e69cd3d6cc6cdda5a60eff3077953b0",
+   "names": [
+    "Nice On (Japan) (Rev 1).ws",
+    "Nice On (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "70efdf82712acec3",
+     "game": "Nice On",
+     "variant": "nice-on-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B5DBCF12",
+     "target_crc32": "19CB8669",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/nice-on-v1.0/nice-on-en-1.0.bps",
+     "sha256": "70efdf82712acec35ea6e90b0068f56dedd7517f26e288d2e6078fb6bf0827ae",
+     "size": 162770,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nice-on-v1.0",
+     "notes": "**Nice On** (ナイスオン) is Sammy's 1999 golf game for the WonderSwan, released only in Japan. It has 18 holes and five ways to play them. Besides ordinary stroke and match play, there is Client Play, where you entertain an important client who keeps ordering you to play badly; Penalty Play, where the winner of a contest takes something away from the loser; Team Play; and Ghost Play, where you play against your own saved holes. This patch translates the whole game into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything, and all of it is pictures.** The game has no text or font of its own: every Japanese word is drawn as art, so every English word is redrawn to match.\n* **Menus and screens:** all the menus, the player and team screens, the hole information, the scorecards, the caddy's boxes, the link screens and the Ghost Play save question.\n* **Client Play:** the client's lines, all 20 orders and the order results.\n* **The title logo**, redrawn as NICE ON in the same bouncing brush style.\n* The shot results (such as BIRDIE), the number displays and the staff roll were …"
+    }
+   ],
+   "produced_by": []
+  },
   "B5E675AE": {
    "crc32": "B5E675AE",
    "size": 2097152,
@@ -15511,6 +15890,63 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part2-v1.1",
      "notes": "**Super Robot Taisen Compact 2 Part 2: Space Quake** (スーパーロボット大戦コンパクト2 第2部 宇宙激震篇) is the second of three cartridges that tell one story: Banpresto's tactical-RPG crossover of the Super Robot Wars series for the monochrome WonderSwan (2001-02). You move your robots on a map, fight with spirit commands and weapons, and read the story between stages. This cartridge's story is set in: Earth orbit, the Moon, the colonies and the approach of Dirad. It was released only in Japan. This patch translates all the text the game shows into English. The other two parts are separate patches.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story scenes, the battle quotes, every menu, list and status page, the name-entry screen, the staff roll and the epilogue (18,908 text units in all, 13,638 of them drawn and checked in their real boxes).\n* **Text drawn as pictures:** the episode cards, menu words, credit cards and the like were redrawn in English in the original's style.\n* **Title screen:** the original art is kept untouched; an English line \"PART 2: SPACE …"
+    }
+   ]
+  },
+  "C514E701": {
+   "crc32": "C514E701",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "18d01b2079569353",
+     "game": "Nazo Ou Pocket",
+     "variant": "nazo-ou-pocket-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4ED8820C",
+     "target_crc32": "C514E701",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/nazo-ou-pocket-v1.0/nazo-ou-pocket-en-1.0.bps",
+     "sha256": "18d01b2079569353427a036165cbb6a15c439f1f8d055923a996684e1ea5946a",
+     "size": 678961,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.0",
+     "notes": "**Nazo Ou Pocket** (謎王 pocket, the logo keeps its original lettering) is Bandai Visual's 1999 quiz game for the monochrome WonderSwan, released only in Japan. It has two modes. The story mode (王国侵入, Kingdom Invasion on the English menu) is a quiz adventure in the Riddle Kingdom: you walk the map, meet sages and gate guards, and fight quiz bouts at the gates, collecting items such as the life item, the Proof and the Seal. The quiz-only mode (クイズ独房) is called Quiz Cell here. The game holds 5,000 questions in 15 pools and six question types. This patch translates the whole game into English, in two editions (see below).\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the 5,000 questions and their 14,700 answer choices, every story line (the sages, guards and the Riddle King), the menus, rules cards, status pages and the staff credits.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title menu, the quiz header (Q1 to Q20), the WIN and LOSE cards, the HIT, MISS and ANS marks, the EXILED banner, the gate words FIRST, SECOND and THIRD, the item …"
+    }
+   ]
+  },
+  "C5636D5E": {
+   "crc32": "C5636D5E",
+   "size": 8388608,
+   "sha1": "535dbdc9481fd8cce04dc6d4ecea49ba06762f19",
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "24b2e5d349b1ebd5",
+     "game": "Star Hearts: Hoshi to Daichi no Shisha",
+     "variant": "star-hearts-en-1.4",
+     "version": "1.4",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "138D1018",
+     "target_crc32": "C5636D5E",
+     "target_size": 8388608,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/star-hearts-v1.4/star-hearts-en-1.4.bps",
+     "sha256": "24b2e5d349b1ebd503cd91bafb4441e1866140944e881b8f6edc242036e87e57",
+     "size": 1055288,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.4",
+     "notes": "**Star Hearts: Hoshi to Daichi no Shisha** (スターハーツ ～星と大地の使者～, \"Star Hearts: Messenger of the Stars and the Earth\") is Bandai's 2001 action RPG for the WonderSwan Color, released only in Japan. You play the child of Inde Village's chief, sent out on the day you come of age to free the land's spirits and fairies from the Evil Emperor Zorg. It is a top-down adventure with magic, animal abilities, weapon \"Arts\", charms you fit to your gear, a pet that hatches from a meteorite egg and fights other players' pets over the link cable, and an online bazaar on Bandai's WonderGate service.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* The whole script: every story event, the fairy and creature scenes, the narrated prologue and the ending.\n* Every menu: magic, animal abilities, weapons and armor with their charms, Talismans, Amulets, equipment items, key items, events, status, the fairy list, the Arts list, options and the e-Pet screen; item, spell and Arts names and descriptions; shops and the smith.\n* Everything drawn as a picture: the title, the …"
     }
    ]
   },
@@ -16514,6 +16950,34 @@
     }
    ],
    "produced_by": []
+  },
+  "D0F25F6D": {
+   "crc32": "D0F25F6D",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "57d1a21d25cf2141",
+     "game": "Sangokushi for WonderSwan",
+     "variant": "sangokushi-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E385EE88",
+     "target_crc32": "D0F25F6D",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/sangokushi-v1.0/sangokushi-en-1.0.bps",
+     "sha256": "57d1a21d25cf214114f5596aee197a993b91c83c2a8034d3a4abb1fabe9a0436",
+     "size": 25633,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sangokushi-v1.0",
+     "notes": "**Sangokushi for WonderSwan** (三國志 for WonderSwan, English title on the new logo: *Romance of the Three Kingdoms*) is Koei's 1999 WonderSwan version of its Three Kingdoms strategy game, released only in Japan. You play one of the warlords of the late Han dynasty and try to unite China. There are two scenarios (Dong Zhuo's Tyranny, 190, and Liu Bei Bides His Time, 200), provinces, officers, diplomacy and envoys, hex-map battles, and a link mode for two players. This patch translates the whole game into English. For the sequel, see the Sangokushi II page.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the menus, command bar, province, officer, ruler and item names, every event, battle and prisoner message, the scenario list, the endings and the game-over screens, and the intro.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title logo (ROMANCE OF THE / THREE / KINGDOMS) and plate, the end-of-play picture, the Save/Load/Speed menu, the Envoy icon and the five boxed status marks (ruler, governor, free officer, envoy, ally).\n* **Names:** 198 …"
+    }
+   ]
   },
   "D15DEBCE": {
    "crc32": "D15DEBCE",
@@ -17585,6 +18049,38 @@
     }
    ]
   },
+  "E385EE88": {
+   "crc32": "E385EE88",
+   "size": 524288,
+   "md5": "9434714e17547ebf3a67baf63c8a6d04",
+   "sha1": "d064b94f31b15564c9a3dbd3a68690244ea043ac",
+   "names": [
+    "Sangokushi for WonderSwan (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "57d1a21d25cf2141",
+     "game": "Sangokushi for WonderSwan",
+     "variant": "sangokushi-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E385EE88",
+     "target_crc32": "D0F25F6D",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/sangokushi-v1.0/sangokushi-en-1.0.bps",
+     "sha256": "57d1a21d25cf214114f5596aee197a993b91c83c2a8034d3a4abb1fabe9a0436",
+     "size": 25633,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sangokushi-v1.0",
+     "notes": "**Sangokushi for WonderSwan** (三國志 for WonderSwan, English title on the new logo: *Romance of the Three Kingdoms*) is Koei's 1999 WonderSwan version of its Three Kingdoms strategy game, released only in Japan. You play one of the warlords of the late Han dynasty and try to unite China. There are two scenarios (Dong Zhuo's Tyranny, 190, and Liu Bei Bides His Time, 200), provinces, officers, diplomacy and envoys, hex-map battles, and a link mode for two players. This patch translates the whole game into English. For the sequel, see the Sangokushi II page.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the menus, command bar, province, officer, ruler and item names, every event, battle and prisoner message, the scenario list, the endings and the game-over screens, and the intro.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title logo (ROMANCE OF THE / THREE / KINGDOMS) and plate, the end-of-play picture, the Save/Load/Speed menu, the Envoy icon and the five boxed status marks (ruler, governor, free officer, envoy, ally).\n* **Names:** 198 …"
+    }
+   ],
+   "produced_by": []
+  },
   "E3DE2601": {
    "crc32": "E3DE2601",
    "size": 1048576,
@@ -17985,6 +18481,34 @@
    ],
    "produced_by": []
   },
+  "E5CB6F78": {
+   "crc32": "E5CB6F78",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "44b5195e3956d70d",
+     "game": "Sangokushi II for WonderSwan",
+     "variant": "sangokushi-2-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "812B720D",
+     "target_crc32": "E5CB6F78",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/sangokushi-2-v1.0/sangokushi-2-en-1.0.bps",
+     "sha256": "44b5195e3956d70daa30fb5e48c5ccd57a6163c40a29efb53d8759ff9e233ad0",
+     "size": 106888,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sangokushi-2-v1.0",
+     "notes": "**Sangokushi II for WonderSwan** (三國志II for WonderSwan, English title on the new logo: *Romance of the Three Kingdoms II*) is Koei's 2000 WonderSwan version of its 1989 Three Kingdoms strategy game, produced by Kou Shibusawa and released only in Japan. You play one of the warlords of the late Han dynasty and try to unite China's 41 provinces. There are six starting scenarios (189 to 220), about 350 historical officers with Sangokushi V portraits, diplomacy, stratagems, hex-map battles with duels, and a biography mode that lists each officer's profile. It is for one player, and progress is kept in the cartridge's battery-backed memory. This patch translates the whole game into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** 939 messages (menus, orders, diplomacy, war, duels, results), 136 event lines (the strategist's proposals, disasters, governor events, the ending text) and the six scenario titles.\n* **All 352 officers:** names, years of life and biographies. Names are in Koei's Pinyin spelling, family name first (Zhuge Liang, Xiahou Dun), and where the …"
+    }
+   ]
+  },
   "E70D0887": {
    "crc32": "E70D0887",
    "size": 8388608,
@@ -18215,6 +18739,34 @@
     }
    ]
   },
+  "E8E7E7C8": {
+   "crc32": "E8E7E7C8",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "289df857c8eff11b",
+     "game": "Dokodemo Hamster 3 - Odekake Saffron",
+     "variant": "dokodemo-hamster-3-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "93E19F13",
+     "target_crc32": "E8E7E7C8",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/dokodemo-hamster-3-v1.0/dokodemo-hamster-3-en-1.0.bps",
+     "sha256": "289df857c8eff11b737ffab000564f5f1b7cca5372117aafdc2575f721c0e61f",
+     "size": 167739,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-3-v1.0",
+     "notes": "**Dokodemo Hamster 3: Odekake Saffron** (どこでもハムスター3 おでかけサフラン) is Bec's December 2000 virtual pet for the WonderSwan Color, released only in Japan. A baby hamster lives with you in real time. You name it, feed it, teach it words, draw pictures and decorate its room, and this time you can take it out to the forests to meet its friends. There are three mini-games and a hamster shrine that tells your fortune. This patch translates the whole game into English. For the first WonderSwan game, see the Dokodemo Hamster page.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** everything your hamster and its friends say, the menus, the dictionary of words your hamster knows, the fortunes, the three mini-games, the drawing program, the link cable messages and the closing credits.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title logo, the banners (GAME START!, CLEAR!, TIME UP! and so on), the shrine, the map and race signs, and the fortune labels.\n* **Names and taught words up to 12 letters:** you type them on an English letter grid, with capitals, …"
+    }
+   ]
+  },
   "E8F0A291": {
    "crc32": "E8F0A291",
    "size": 8388608,
@@ -18296,6 +18848,34 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gather-beat-2-v1.2",
      "notes": "**SD Gundam G Generation: Gather Beat 2** (SDガンダム Gジェネレーション ギャザービート2) is Bandai's 2001 G Generation strategy game for the WonderSwan Color, released only in Japan. You command a mixed force of mobile suits and ships from across the Gundam series on grid maps, replaying battles from Mobile Suit Gundam, The 08th MS Team, 0083, Zeta, ZZ, Char's Counterattack, Victory, G Gundam, Gundam Wing, Gundam X, Turn A and more. Pilots fire ID commands (special abilities with their own speech), between stages you manage the Backstage (buying, developing and modifying units, assigning pilots), and the game adds an encyclopedia of characters and mobile suits, adventure scenes, two endings and unit trading over the link cable. This patch translates it into English. (The first Gather Beat has its own patch and release.)\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* All story, map and battle dialogue, ID and battle speech, the adventure scenes, menus and names, the encyclopedia (684 entries), and the narration of both endings.\n* Link cable: the Unit Trade screens and messages.\n* WonderGate: the shop …"
+    }
+   ]
+  },
+  "EC6DAC77": {
+   "crc32": "EC6DAC77",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d9fca06164cd8b82",
+     "game": "WonderSwan Handy Sonar",
+     "variant": "handy-sonar-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2AB9852D",
+     "target_crc32": "EC6DAC77",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/handy-sonar-v1.0/handy-sonar-en-1.0.bps",
+     "sha256": "d9fca06164cd8b825790128911a915990cf077ed8195bcefc8d1da722c668e9d",
+     "size": 121436,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/handy-sonar-v1.0",
+     "notes": "**WonderSwan Handy Sonar** (ワンダースワンハンディーソナー) is Bandai's 1999 cartridge for a pocket fishing sonar, released only in Japan. With the sonar unit attached, the WonderSwan becomes a fish finder that shows depth, the bottom and fish echoes, in landscape or held upright. The cartridge also holds a fish guide with 120 fish pages, searchable by name, by water or by silhouette, and a tide table for ports all around Japan. This patch translates the whole cartridge into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the 120 fish pages (name, season, fishing spots and the body text), name search, water search (sea and fresh water, with the place lists), silhouette search, the tide table (regions, ports, the warning screen, date entry and the High/Low results) and the menus.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title line and banner, the main menu (Fish Finder, Fish Guide, Tide Table), the region and port headings and names, and the sonar button bar (DPTH, AU/TO, MAG, STOP, SPD, BED, FISH MARK, EXIT) in both the landscape and the …"
     }
    ]
   },
@@ -20150,6 +20730,7 @@
   "47d83279cbdbd91c51cb7b0063d5d3e5": "F699D6D1",
   "496100bcd73fbfa39e473c6ddee190b2": "8655269E",
   "49a2932821583fa7d3ed07312b47ab32": "8FC9E145",
+  "4b33b1f24f05300c1504f1d9b92d4361": "B5DBCF12",
   "50a6fd0e2a65487b5ea2672d2b93a862": "12F10B27",
   "50afa9b3099b822b0f01e32fbecff9bf": "DE2208AB",
   "5432d188664bc4e5dae0fc859580cda1": "56E2C069",
@@ -20161,11 +20742,14 @@
   "5898c0dfee65ff9b47ce6ec1be2014d5": "15C4552E",
   "59c20a67961e60791360d8d29d937ef0": "16E0D929",
   "5a571edf5e34793c68a69bdc9dd328e5": "E357D462",
+  "5db558122eabe25b930d57c8e5fb05d8": "2AB9852D",
+  "5e06ad2f0c65d68a124542ddfffdff37": "4ED8820C",
   "5e907dd88b3cfb2855a18fb1bf689860": "80C6EF12",
   "5e92e316ce0998edbec00b31a6f2e112": "631BD97A",
   "5ee55daa90d63f97a01a569ef5023431": "DA4479BF",
   "5f742027ef79b71b0007ff5654e9565f": "71556E6A",
   "611d42816a979ece34dd8221d3023c9c": "3B4C60C6",
+  "624cc1e06ade72315784b82f30f7f83f": "9874E9A2",
   "6620592b79b06d1857b449508fe1d557": "AE83F873",
   "694042e6f8eaa2423693c0a9bba8aef0": "62D419CD",
   "6c1949e0201437ed16d9182956b67b0e": "4D21A347",
@@ -20187,12 +20771,15 @@
   "8b8ea655dbea4a3152b300126556404c": "6F304DCA",
   "8be5abfaef7ad77d14f92f10b2460098": "4D103236",
   "8e7aabf85435384bd5e80a1eb6e6409a": "BCE15137",
+  "91896b3ee0975f58a8cf322a59da85f2": "5B76F901",
+  "9434714e17547ebf3a67baf63c8a6d04": "E385EE88",
   "9450a7cf7d4adea3aa9a97529bcd5b4b": "274719F5",
   "95b2632395ce85fc5f0cdb762e665136": "39A1391A",
   "98e88544d8b7df359e37bf2c17dd0641": "92FBF7FB",
   "9a41ed23b82a090ec4508d3725e19f9b": "7DA6ACB9",
   "9b15b2236cae605f7bc3bea3859fdd36": "B25A0635",
   "9bfcf86bf65c9fdae4a0f88fadafd0d8": "2F9E2560",
+  "9ca8890339c62cc782b1a61c81e055ef": "93E19F13",
   "9d600bfe28196609fbe4fb5b89486cbc": "5555D95C",
   "9f612c697b72b2d5e87776edd95de077": "5793BDDA",
   "a002e1af08611506555e9a2fe559eddc": "91117D1B",
@@ -20304,12 +20891,14 @@
   "3c752694ab651f9a00ccd39c334a2e3ff78f5cb2": "2F9E2560",
   "3d5a1ed77e721908eb1145aaedef17c0ee6355ae": "89E7D950",
   "3f295f1396d7157db783dae90c35fd3f4b9ddfec": "1209B679",
+  "44940ae0140df1bd91d742a166c459df1b6c2339": "9874E9A2",
   "473195666a633573c777d3be98d7e8f46569c84b": "34908CB4",
   "4a756dab81e0101475dc2e5494270f3df7dac1e6": "8655269E",
   "4c3f092b095bdb0afdaf8d32d4c54b4d6c209c96": "B07E6A56",
   "4c8166e0632bdb8c098d586a7b1522ed7b63b5f7": "812020EF",
   "4f739292d11a45490851eaf40c0a7081824ad75a": "86B56511",
   "509e5748e5efdfb56093c78ae886153dd1838215": "12FB8B28",
+  "535dbdc9481fd8cce04dc6d4ecea49ba06762f19": "C5636D5E",
   "5384f9974c66e5e26129a4709976de0bb1ae1f17": "067238D1",
   "544e76133fa53fc0ae5e00e3465b9cf634f14fd0": "324622C9",
   "54dd6e3fe81a8a384a0ffdd7a39211a5de9174c7": "8D83014F",
@@ -20323,13 +20912,17 @@
   "5f3b81c2f7459b602fecb621d288cf4ddf5e640f": "19AC67B5",
   "6014ac0b8978e710f26c9cc41180cdf788584743": "ECBB46DE",
   "65c4c6aaa36328bba5d56419af59af5d3420ed78": "6F304DCA",
+  "66b4bd15ef67dc324736a1cc78d6aca335f03389": "93E19F13",
   "68981c05d8118d4189100eed462ee6639328dc59": "E2317345",
+  "6a479ee45e69cd3d6cc6cdda5a60eff3077953b0": "B5DBCF12",
   "6b3146e8c5b5ea51a7bed47d8afbc607d6f91051": "E245AF80",
   "6c5a2dc7e231ebd278fe22bb7f01b1a7cc3785d6": "84A46949",
   "6d707e88c85d1b5ef708631e709668006a9ee244": "F699D6D1",
   "6d8f8fd330f32374b55cf6b998196a7db2131073": "9750BC2A",
   "708288e70b3186f6c0ef07acaef1b50fe6b7ab22": "301436AC",
+  "70d65a936ee1dfc2b89c543312c205285d955efb": "2AB9852D",
   "7148d750f12b5da9a0efd99f5a5a7ccadecbdf60": "EF5B6B82",
+  "7324c5939b8b64858c96bd9726f5b5c483a11e22": "5B76F901",
   "79bf466b7653dbb9c3322af4da3364bd312dde27": "7B9CBF96",
   "81dd3124cce8a1aafd423bfe0814187fb7c646cb": "462F9275",
   "821bb81917445b63ac663c706ab4ce27de28543f": "392DD813",
@@ -20368,6 +20961,7 @@
   "af3fe9da3f5ee0f5a7b06b0440223db88fcb3bf2": "00137E86",
   "b019f41207e396d9fe3509dccdbe1cc6e7ac46bb": "DA4479BF",
   "b156084890146912700f81e44642f27607f7583d": "B25E410B",
+  "b358c65bae818c4b3de6bf668d16c311534036c2": "4ED8820C",
   "b40fbc7b72921c9ac31330831c0f77e4133ec7d6": "4D103236",
   "b4fbea1a2c50d8566685f72820b360af4b54f82f": "0C23D551",
   "b7775e8f60fd62dc07f2865f8fad29a11e12dbb5": "0D1048F0",
@@ -20386,6 +20980,7 @@
   "cbf6455e89b20a000b6121e5c485be1a20d1f726": "A193458C",
   "cfb877f0988920c8fe4da5cdd7583197799df621": "8FC9E145",
   "cfcb14be6d2f1dbffdfcefb8c8d83b4f39bc102b": "CE2F1A1D",
+  "d064b94f31b15564c9a3dbd3a68690244ea043ac": "E385EE88",
   "d24d8cea57c5c487e877eaa523eefb0dd184556d": "0B0F8981",
   "d3da0ae529c6f78162682141154a95879f288ca7": "B62E5DD0",
   "d524da01f2bfad92c2fa080950229955a3030ef2": "CCCAF8A1",

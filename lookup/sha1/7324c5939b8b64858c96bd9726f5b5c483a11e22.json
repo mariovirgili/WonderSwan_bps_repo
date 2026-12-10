@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "7324c5939b8b64858c96bd9726f5b5c483a11e22"
+ },
+ "crc32": "5B76F901",
+ "size": 1048576,
+ "md5": "91896b3ee0975f58a8cf322a59da85f2",
+ "sha1": "7324c5939b8b64858c96bd9726f5b5c483a11e22",
+ "names": [
+  "Shin Nihon Pro Wrestling - Toukon Retsuden (Japan) (Rev 1).ws",
+  "Shin Nihon Pro Wrestling - Toukon Retsuden (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "0eb32ade487ad28c",
+   "game": "Shin Nihon Pro Wrestling - Toukon Retsuden",
+   "variant": "shin-nihon-pro-wrestling-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "5B76F901",
+   "target_crc32": "2DA7AA33",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/shin-nihon-pro-wrestling-v1.0/shin-nihon-pro-wrestling-en-1.0.bps",
+   "sha256": "0eb32ade487ad28cec610a0e714d33f95ac9fe9e701ef1efb2eb99330b07e526",
+   "size": 33001,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shin-nihon-pro-wrestling-v1.0",
+   "notes": "**Shin Nihon Pro Wrestling - Toukon Retsuden** (新日本プロレスリング 闘魂烈伝) is Tomy's 1999 WonderSwan game of the New Japan Pro-Wrestling league, released only in Japan. Six of its stars are in the ring: Hashimoto, Chono, Mutoh, Sasaki, Tenzan and Liger. You can chase the IWGP heavyweight title, enter the G1 Climax round-robin, race the clock in Time Attack, or practise in Training. This patch puts the whole game into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\nThe game holds no text at all: every word is a picture. So everything below was redrawn by hand, in the style and at the size of the original lettering.\n\n* **The title screen:** the TOUKON RETSUDEN brush logo and the NEW JAPAN / PRO-WRESTLING wordmark.\n* **The intro story** and the main menu.\n* **The wrestlers' names:** on the wrestler select screens, the bars under the ring, the match cards, the G1 table and standings, and the Time Attack ranking.\n* **Match cards and results:** match numbers, the title match and its defenses, the match time, and all 16 ways a match can finish (PINFALL, FIGURE-FOUR LEGLOCK, SCORPION DEATHLOCK …"
+  }
+ ],
+ "produced_by": []
+}

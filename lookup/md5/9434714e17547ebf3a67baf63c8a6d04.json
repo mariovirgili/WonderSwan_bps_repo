@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "9434714e17547ebf3a67baf63c8a6d04"
+ },
+ "crc32": "E385EE88",
+ "size": 524288,
+ "md5": "9434714e17547ebf3a67baf63c8a6d04",
+ "sha1": "d064b94f31b15564c9a3dbd3a68690244ea043ac",
+ "names": [
+  "Sangokushi for WonderSwan (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "57d1a21d25cf2141",
+   "game": "Sangokushi for WonderSwan",
+   "variant": "sangokushi-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E385EE88",
+   "target_crc32": "D0F25F6D",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/sangokushi-v1.0/sangokushi-en-1.0.bps",
+   "sha256": "57d1a21d25cf214114f5596aee197a993b91c83c2a8034d3a4abb1fabe9a0436",
+   "size": 25633,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sangokushi-v1.0",
+   "notes": "**Sangokushi for WonderSwan** (三國志 for WonderSwan, English title on the new logo: *Romance of the Three Kingdoms*) is Koei's 1999 WonderSwan version of its Three Kingdoms strategy game, released only in Japan. You play one of the warlords of the late Han dynasty and try to unite China. There are two scenarios (Dong Zhuo's Tyranny, 190, and Liu Bei Bides His Time, 200), provinces, officers, diplomacy and envoys, hex-map battles, and a link mode for two players. This patch translates the whole game into English. For the sequel, see the Sangokushi II page.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the menus, command bar, province, officer, ruler and item names, every event, battle and prisoner message, the scenario list, the endings and the game-over screens, and the intro.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title logo (ROMANCE OF THE / THREE / KINGDOMS) and plate, the end-of-play picture, the Save/Load/Speed menu, the Envoy icon and the five boxed status marks (ruler, governor, free officer, envoy, ally).\n* **Names:** 198 …"
+  }
+ ],
+ "produced_by": []
+}

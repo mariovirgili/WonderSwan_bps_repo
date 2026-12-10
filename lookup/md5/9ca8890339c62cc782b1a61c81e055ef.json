@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "9ca8890339c62cc782b1a61c81e055ef"
+ },
+ "crc32": "93E19F13",
+ "size": 2097152,
+ "md5": "9ca8890339c62cc782b1a61c81e055ef",
+ "sha1": "66b4bd15ef67dc324736a1cc78d6aca335f03389",
+ "names": [
+  "Dokodemo Hamster 3 - Odekake Saffron (Japan) (Rev 2) (WS Compatible).wsc",
+  "Dokodemo Hamster 3 - Odekake Saffron (Japan).wsc"
+ ],
+ "patches": [
+  {
+   "id": "289df857c8eff11b",
+   "game": "Dokodemo Hamster 3 - Odekake Saffron",
+   "variant": "dokodemo-hamster-3-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "93E19F13",
+   "target_crc32": "E8E7E7C8",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/dokodemo-hamster-3-v1.0/dokodemo-hamster-3-en-1.0.bps",
+   "sha256": "289df857c8eff11b737ffab000564f5f1b7cca5372117aafdc2575f721c0e61f",
+   "size": 167739,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-3-v1.0",
+   "notes": "**Dokodemo Hamster 3: Odekake Saffron** (どこでもハムスター3 おでかけサフラン) is Bec's December 2000 virtual pet for the WonderSwan Color, released only in Japan. A baby hamster lives with you in real time. You name it, feed it, teach it words, draw pictures and decorate its room, and this time you can take it out to the forests to meet its friends. There are three mini-games and a hamster shrine that tells your fortune. This patch translates the whole game into English. For the first WonderSwan game, see the Dokodemo Hamster page.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** everything your hamster and its friends say, the menus, the dictionary of words your hamster knows, the fortunes, the three mini-games, the drawing program, the link cable messages and the closing credits.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title logo, the banners (GAME START!, CLEAR!, TIME UP! and so on), the shrine, the map and race signs, and the fortune labels.\n* **Names and taught words up to 12 letters:** you type them on an English letter grid, with capitals, …"
+  }
+ ],
+ "produced_by": []
+}

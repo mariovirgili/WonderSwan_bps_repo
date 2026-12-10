@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "132D6A94"
+ },
+ "crc32": "132D6A94",
+ "size": 8388608,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "e5a67f029bea4d17",
+   "game": "Star Hearts: Hoshi to Daichi no Shisha - Taikenban",
+   "variant": "star-hearts-taikenban-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9874E9A2",
+   "target_crc32": "132D6A94",
+   "target_size": 8388608,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/star-hearts-taikenban-v1.0/star-hearts-taikenban-en-1.0.bps",
+   "sha256": "e5a67f029bea4d17649e7f115bf18da1dda8cf1245a7ee3e42ea89111710cb12",
+   "size": 759305,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-taikenban-v1.0",
+   "notes": "**Star Hearts: Hoshi to Daichi no Shisha - Taikenban** (スターハーツ ～星と大地の使者～ 体験版) is the trial version of Bandai's 2001 action RPG for the WonderSwan Color. It was never sold: copies were given away in a prize draw run by the magazine Famitsu. You play the opening of Star Hearts as the child of Inde Village's chief, on the day of your coming-of-age trial, and the trial ends with a scene made just for it. This patch translates it into English, using our translation of the full game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the story and dialogue**, including the lines written only for the trial.\n* **All the menus**, with the names and descriptions of the weapons, armor, items, magic and Arts.\n* **Everything drawn as a picture:** the title logo with its TRIAL badge, the new-game screens, the menu headings, the world map and the \"To Be Continued\" screen.\n* **Left in Japanese:** three developer test rooms and a developer sound list that can't be reached by playing.\n* **File size:** the ROM grows from 4 to 8 MiB to hold the English.\n\n**How the trial differs from the full game**\n\n* …"
+  }
+ ]
+}
