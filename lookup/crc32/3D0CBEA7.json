@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "3D0CBEA7"
+ },
+ "crc32": "3D0CBEA7",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "b2a14d1d1502186f",
+   "game": "Nazo Ou Pocket",
+   "variant": "nazo-ou-pocket-en-corrected-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "4ED8820C",
+   "target_crc32": "3D0CBEA7",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/nazo-ou-pocket-v1.1/nazo-ou-pocket-en-corrected-1.1.bps",
+   "sha256": "b2a14d1d1502186fc6548b3d2e1a1d678d83be038bcf9475f652f089347eaaa0",
+   "size": 679096,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.1",
+   "notes": "**Nazo Ou Pocket** (謎王 pocket) is Bandai Visual's 1999 quiz game for the monochrome WonderSwan, released only in Japan. It has two modes. The story mode (王国侵入, Kingdom Invasion on the English menu) is a quiz adventure in the Riddle Kingdom: you walk the map, meet sages and gate guards, and fight quiz bouts at the gates, collecting items such as the life item, the Proof and the Seal. The quiz-only mode (クイズ独房) is called Quiz Cell here. The game holds 5,000 questions in 15 pools and six question types. This patch translates the whole game into English, in two editions (see below).\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the 5,000 questions and their 14,700 answer choices, every story line (the sages, guards and the Riddle King), the menus, rules cards, status pages and the staff credits.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title menu, the quiz header (Q1 to Q20), the WIN and LOSE cards, the HIT, MISS and ANS marks, the EXILED banner, the gate words FIRST, SECOND and THIRD, the item prompt, the item boxes on the floor, the …"
+  }
+ ]
+}

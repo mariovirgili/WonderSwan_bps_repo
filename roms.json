@@ -3292,6 +3292,38 @@
     }
    ]
   },
+  "25E2BA75": {
+   "crc32": "25E2BA75",
+   "size": 2097152,
+   "md5": "3c5e5826998dcf3ee18b9396c860df6f",
+   "sha1": "97c29917a78918a6905fd61a1466971cfd2a33c6",
+   "names": [
+    "XI Little (Japan).wsc"
+   ],
+   "patches": [
+    {
+     "id": "d1b36059a1411920",
+     "game": "XI Little",
+     "variant": "xi-little-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "25E2BA75",
+     "target_crc32": "C17A19ED",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/xi-little-v1.0/xi-little-en-1.0.bps",
+     "sha256": "d1b36059a141192013cb84f71e1245bfca10d086e47e41aedd7fff55f20ab2f2",
+     "size": 88352,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/xi-little-v1.0",
+     "notes": "**XI Little** (XI[sai]リトル) is a 2001 dice puzzle for the WonderSwan Color from Sony Computer Entertainment and Bandai, released only in Japan. It is the handheld entry in the series sold in English as Devil Dice (PlayStation): a small devil walks on and rolls large dice, groups of matching dice sink and vanish, and adding to a sinking group makes a chain. The modes are Trial, Battle, Dance and Puzzle, and there is no story. Most of the game was already in English. This patch translates what was left: the whole in-game manual, the 1 or 2 player choice, the colour names, the battery warning, and the password keyboard.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The in-game manual:** every page, covering the rules, the game modes, the techniques, the guide to the dice (normal, wood, ice, stone and iron) and the guide to the buttons.\n* **Menus and prompts:** the 1 Player / 2 Players choice, the five player colour names with their OK and Cancel labels, the Cancel label while waiting for a link partner, and the low-battery warning.\n* **The password keyboard:** the 46 hiragana keys now …"
+    }
+   ],
+   "produced_by": []
+  },
   "267BB8D9": {
    "crc32": "267BB8D9",
    "size": 2097152,
@@ -3305,7 +3337,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "4ED8820C",
@@ -5031,6 +5063,34 @@
     }
    ]
   },
+  "3AF86DD8": {
+   "crc32": "3AF86DD8",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "fed0a05c5d1bc867",
+     "game": "Nazo Ou Pocket",
+     "variant": "nazo-ou-pocket-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4ED8820C",
+     "target_crc32": "3AF86DD8",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/nazo-ou-pocket-v1.1/nazo-ou-pocket-en-1.1.bps",
+     "sha256": "fed0a05c5d1bc86727db8542999ea4a04c8cab405e3482002cd48e094571eba5",
+     "size": 678966,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.1",
+     "notes": "**Nazo Ou Pocket** (謎王 pocket) is Bandai Visual's 1999 quiz game for the monochrome WonderSwan, released only in Japan. It has two modes. The story mode (王国侵入, Kingdom Invasion on the English menu) is a quiz adventure in the Riddle Kingdom: you walk the map, meet sages and gate guards, and fight quiz bouts at the gates, collecting items such as the life item, the Proof and the Seal. The quiz-only mode (クイズ独房) is called Quiz Cell here. The game holds 5,000 questions in 15 pools and six question types. This patch translates the whole game into English, in two editions (see below).\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the 5,000 questions and their 14,700 answer choices, every story line (the sages, guards and the Riddle King), the menus, rules cards, status pages and the staff credits.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title menu, the quiz header (Q1 to Q20), the WIN and LOSE cards, the HIT, MISS and ANS marks, the EXILED banner, the gate words FIRST, SECOND and THIRD, the item prompt, the item boxes on the floor, the …"
+    }
+   ]
+  },
   "3B4C60C6": {
    "crc32": "3B4C60C6",
    "size": 2097152,
@@ -5257,6 +5317,34 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dicing-knight-v1.1",
      "notes": "**Dicing Knight.** (賽目騎士遊戯) is an action roguelike by Platine Dispositif. It began as a winner of the WonderWitch programming contest and was released on cartridge in Japan in 2002 for the WonderSwan Color. You guide a hungry knight through randomly built dungeon floors, rolling dice to attack and watching your food.\n\nNearly all of the game is already in English: the menus, the item names and the messages. What is Japanese is four captions drawn as pictures. This patch puts those into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The intro caption:** \"This is the story of a hungry knight and an endless dream.\"\n* **The party-join message** when Princess R'lyeh gets up and looks at you. The original parodies a famous RPG recruitment line, and the English follows that formula: \"She looks at you as if she wants to join you!\"\n* **The bonus-dungeon ending caption** (\"Good work! (lol)\").\n* **The lockout screen** a black-and-white WonderSwan shows: \"This is only for WonderSwan Color or SwanCrystal!\"\n* **One fix to the game's own English:** DEFFENCE UP is now DEFENSE UP.\n* **File …"
+    }
+   ]
+  },
+  "3D0CBEA7": {
+   "crc32": "3D0CBEA7",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b2a14d1d1502186f",
+     "game": "Nazo Ou Pocket",
+     "variant": "nazo-ou-pocket-en-corrected-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4ED8820C",
+     "target_crc32": "3D0CBEA7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/nazo-ou-pocket-v1.1/nazo-ou-pocket-en-corrected-1.1.bps",
+     "sha256": "b2a14d1d1502186fc6548b3d2e1a1d678d83be038bcf9475f652f089347eaaa0",
+     "size": 679096,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.1",
+     "notes": "**Nazo Ou Pocket** (謎王 pocket) is Bandai Visual's 1999 quiz game for the monochrome WonderSwan, released only in Japan. It has two modes. The story mode (王国侵入, Kingdom Invasion on the English menu) is a quiz adventure in the Riddle Kingdom: you walk the map, meet sages and gate guards, and fight quiz bouts at the gates, collecting items such as the life item, the Proof and the Seal. The quiz-only mode (クイズ独房) is called Quiz Cell here. The game holds 5,000 questions in 15 pools and six question types. This patch translates the whole game into English, in two editions (see below).\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the 5,000 questions and their 14,700 answer choices, every story line (the sages, guards and the Riddle King), the menus, rules cards, status pages and the staff credits.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title menu, the quiz header (Q1 to Q20), the WIN and LOSE cards, the HIT, MISS and ANS marks, the EXILED banner, the gate words FIRST, SECOND and THIRD, the item prompt, the item boxes on the floor, the …"
     }
    ]
   },
@@ -5853,24 +5941,24 @@
    ],
    "patches": [
     {
-     "id": "ef4d042050394736",
+     "id": "97fd3920835f96b6",
      "game": "Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Game Boy Color)",
-     "variant": "Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.4",
-     "version": "0.9.4",
+     "variant": "Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.5",
+     "version": "0.9.5",
      "language": "en",
      "platform": "wonderswan",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "459A126B",
-     "target_crc32": "9E69EA0B",
+     "target_crc32": "F44599E3",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/BistroRecipeGBC_0.9/Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.4.bps",
-     "sha256": "ef4d0420503947361eeaf7b48e4bf507006681be1a41bf942ccbe48be4157a1e",
-     "size": 81165,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/BistroRecipeGBC_0.9/Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.5.bps",
+     "sha256": "97fd3920835f96b6cd113f4da416ba2d14219cb3b419a0ef99b80d4ca6f4c072",
+     "size": 81563,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipeGBC_0.9",
-     "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. Young Zen and his little sister Karin set out to find their father Tsukiji, a Bistra who vanished in a tournament set up by Don Cook and his Bishokker Corps. Cook dishes, turn them into fighting Foodons with Recipe Cards, battle rival Bistras, learn their recipes and free the four continents on the way to Bistgarm. It is the first Game Boy Color game in this repository.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 459A126B) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 9E69EA0B. Keep the .gbc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+     "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. Young Zen and his little sister Karin set out to find their father Tsukiji, a Bistra who vanished in a tournament set up by Don Cook and his Bishokker Corps. Cook dishes, turn them into fighting Foodons with Recipe Cards, battle rival Bistras, learn their recipes and free the four continents on the way to Bistgarm. It is the first Game Boy Color game in this repository.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 459A126B) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 F44599E3. Keep the .gbc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
     }
    ],
    "produced_by": []
@@ -6688,13 +6776,53 @@
    ],
    "patches": [
     {
+     "id": "fed0a05c5d1bc867",
+     "game": "Nazo Ou Pocket",
+     "variant": "nazo-ou-pocket-en-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4ED8820C",
+     "target_crc32": "3AF86DD8",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/nazo-ou-pocket-v1.1/nazo-ou-pocket-en-1.1.bps",
+     "sha256": "fed0a05c5d1bc86727db8542999ea4a04c8cab405e3482002cd48e094571eba5",
+     "size": 678966,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.1",
+     "notes": "**Nazo Ou Pocket** (謎王 pocket) is Bandai Visual's 1999 quiz game for the monochrome WonderSwan, released only in Japan. It has two modes. The story mode (王国侵入, Kingdom Invasion on the English menu) is a quiz adventure in the Riddle Kingdom: you walk the map, meet sages and gate guards, and fight quiz bouts at the gates, collecting items such as the life item, the Proof and the Seal. The quiz-only mode (クイズ独房) is called Quiz Cell here. The game holds 5,000 questions in 15 pools and six question types. This patch translates the whole game into English, in two editions (see below).\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the 5,000 questions and their 14,700 answer choices, every story line (the sages, guards and the Riddle King), the menus, rules cards, status pages and the staff credits.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title menu, the quiz header (Q1 to Q20), the WIN and LOSE cards, the HIT, MISS and ANS marks, the EXILED banner, the gate words FIRST, SECOND and THIRD, the item prompt, the item boxes on the floor, the …"
+    },
+    {
+     "id": "b2a14d1d1502186f",
+     "game": "Nazo Ou Pocket",
+     "variant": "nazo-ou-pocket-en-corrected-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4ED8820C",
+     "target_crc32": "3D0CBEA7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/nazo-ou-pocket-v1.1/nazo-ou-pocket-en-corrected-1.1.bps",
+     "sha256": "b2a14d1d1502186fc6548b3d2e1a1d678d83be038bcf9475f652f089347eaaa0",
+     "size": 679096,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.1",
+     "notes": "**Nazo Ou Pocket** (謎王 pocket) is Bandai Visual's 1999 quiz game for the monochrome WonderSwan, released only in Japan. It has two modes. The story mode (王国侵入, Kingdom Invasion on the English menu) is a quiz adventure in the Riddle Kingdom: you walk the map, meet sages and gate guards, and fight quiz bouts at the gates, collecting items such as the life item, the Proof and the Seal. The quiz-only mode (クイズ独房) is called Quiz Cell here. The game holds 5,000 questions in 15 pools and six question types. This patch translates the whole game into English, in two editions (see below).\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the 5,000 questions and their 14,700 answer choices, every story line (the sages, guards and the Riddle King), the menus, rules cards, status pages and the staff credits.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title menu, the quiz header (Q1 to Q20), the WIN and LOSE cards, the HIT, MISS and ANS marks, the EXILED banner, the gate words FIRST, SECOND and THIRD, the item prompt, the item boxes on the floor, the …"
+    },
+    {
      "id": "18d01b2079569353",
      "game": "Nazo Ou Pocket",
      "variant": "nazo-ou-pocket-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "4ED8820C",
@@ -6714,7 +6842,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "4ED8820C",
@@ -13098,34 +13226,6 @@
    ],
    "produced_by": []
   },
-  "9E69EA0B": {
-   "crc32": "9E69EA0B",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "ef4d042050394736",
-     "game": "Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Game Boy Color)",
-     "variant": "Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.4",
-     "version": "0.9.4",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "459A126B",
-     "target_crc32": "9E69EA0B",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/BistroRecipeGBC_0.9/Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.4.bps",
-     "sha256": "ef4d0420503947361eeaf7b48e4bf507006681be1a41bf942ccbe48be4157a1e",
-     "size": 81165,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipeGBC_0.9",
-     "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. Young Zen and his little sister Karin set out to find their father Tsukiji, a Bistra who vanished in a tournament set up by Don Cook and his Bishokker Corps. Cook dishes, turn them into fighting Foodons with Recipe Cards, battle rival Bistras, learn their recipes and free the four continents on the way to Bistgarm. It is the first Game Boy Color game in this repository.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 459A126B) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 9E69EA0B. Keep the .gbc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
-    }
-   ]
-  },
   "9F35D00F": {
    "crc32": "9F35D00F",
    "size": 4194304,
@@ -15726,6 +15826,34 @@
    ],
    "produced_by": []
   },
+  "C17A19ED": {
+   "crc32": "C17A19ED",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d1b36059a1411920",
+     "game": "XI Little",
+     "variant": "xi-little-en-1.0",
+     "version": "1.0",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "25E2BA75",
+     "target_crc32": "C17A19ED",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/xi-little-v1.0/xi-little-en-1.0.bps",
+     "sha256": "d1b36059a141192013cb84f71e1245bfca10d086e47e41aedd7fff55f20ab2f2",
+     "size": 88352,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/xi-little-v1.0",
+     "notes": "**XI Little** (XI[sai]リトル) is a 2001 dice puzzle for the WonderSwan Color from Sony Computer Entertainment and Bandai, released only in Japan. It is the handheld entry in the series sold in English as Devil Dice (PlayStation): a small devil walks on and rolls large dice, groups of matching dice sink and vanish, and adding to a sinking group makes a chain. The modes are Trial, Battle, Dance and Puzzle, and there is no story. Most of the game was already in English. This patch translates what was left: the whole in-game manual, the 1 or 2 player choice, the colour names, the battery warning, and the password keyboard.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The in-game manual:** every page, covering the rules, the game modes, the techniques, the guide to the dice (normal, wood, ice, stone and iron) and the guide to the buttons.\n* **Menus and prompts:** the 1 Player / 2 Players choice, the five player colour names with their OK and Cancel labels, the Cancel label while waiting for a link partner, and the low-battery warning.\n* **The password keyboard:** the 46 hiragana keys now …"
+    }
+   ]
+  },
   "C18E3896": {
    "crc32": "C18E3896",
    "size": 2097152,
@@ -15906,7 +16034,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "4ED8820C",
@@ -19852,6 +19980,34 @@
     }
    ]
   },
+  "F44599E3": {
+   "crc32": "F44599E3",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "97fd3920835f96b6",
+     "game": "Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Game Boy Color)",
+     "variant": "Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.5",
+     "version": "0.9.5",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "459A126B",
+     "target_crc32": "F44599E3",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/BistroRecipeGBC_0.9/Bistro.Recipe.Foodon.Battle.GBC.EN.v0.9.5.bps",
+     "sha256": "97fd3920835f96b6cd113f4da416ba2d14219cb3b419a0ef99b80d4ca6f4c072",
+     "size": 81563,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipeGBC_0.9",
+     "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. Young Zen and his little sister Karin set out to find their father Tsukiji, a Bistra who vanished in a tournament set up by Don Cook and his Bishokker Corps. Cook dishes, turn them into fighting Foodons with Recipe Cards, battle rival Bistras, learn their recipes and free the four continents on the way to Bistgarm. It is the first Game Boy Color game in this repository.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 459A126B) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 F44599E3. Keep the .gbc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
   "F4D16E0E": {
    "crc32": "F4D16E0E",
    "size": 2097152,
@@ -20720,6 +20876,7 @@
   "399e48a3347c378554de65848f1f496c": "D4061551",
   "39a4626ba187933297b3155180147778": "E4EB3AB1",
   "3ad90f3b8fdb3f2f5a7769e42ebc0792": "53B9FEF8",
+  "3c5e5826998dcf3ee18b9396c860df6f": "25E2BA75",
   "3d41e27fb5cc7eee9187ef275acb86b9": "462F9275",
   "3da84c8d458cb9ef07b923dadb209990": "D9401F0A",
   "3e62a6b6af656fcac225cd02446acb9d": "2460B45A",
@@ -20940,6 +21097,7 @@
   "9622c65c939f05a9dfae288919ec5bd15c348f14": "A5643AA3",
   "96a9ce5e56dc0c9648027ad4454e6f35e88d9a07": "E7C608E5",
   "977d5830e45c78b9020e9d06a63a9ad6bc623745": "FE4FF701",
+  "97c29917a78918a6905fd61a1466971cfd2a33c6": "25E2BA75",
   "983582fe8d18839df30b6d29fb75780a9e32f4ec": "0E467D97",
   "9896d93c97381dc06b6f044de6c9bd112ca0c94b": "14ADBD4B",
   "9942d1b7d1c00126b9891e560e6a3e264f8fdc2e": "274719F5",

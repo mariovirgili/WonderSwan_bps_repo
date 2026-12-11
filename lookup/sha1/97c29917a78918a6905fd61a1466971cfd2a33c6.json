@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "97c29917a78918a6905fd61a1466971cfd2a33c6"
+ },
+ "crc32": "25E2BA75",
+ "size": 2097152,
+ "md5": "3c5e5826998dcf3ee18b9396c860df6f",
+ "sha1": "97c29917a78918a6905fd61a1466971cfd2a33c6",
+ "names": [
+  "XI Little (Japan).wsc"
+ ],
+ "patches": [
+  {
+   "id": "d1b36059a1411920",
+   "game": "XI Little",
+   "variant": "xi-little-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "25E2BA75",
+   "target_crc32": "C17A19ED",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/xi-little-v1.0/xi-little-en-1.0.bps",
+   "sha256": "d1b36059a141192013cb84f71e1245bfca10d086e47e41aedd7fff55f20ab2f2",
+   "size": 88352,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/xi-little-v1.0",
+   "notes": "**XI Little** (XI[sai]リトル) is a 2001 dice puzzle for the WonderSwan Color from Sony Computer Entertainment and Bandai, released only in Japan. It is the handheld entry in the series sold in English as Devil Dice (PlayStation): a small devil walks on and rolls large dice, groups of matching dice sink and vanish, and adding to a sinking group makes a chain. The modes are Trial, Battle, Dance and Puzzle, and there is no story. Most of the game was already in English. This patch translates what was left: the whole in-game manual, the 1 or 2 player choice, the colour names, the battery warning, and the password keyboard.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The in-game manual:** every page, covering the rules, the game modes, the techniques, the guide to the dice (normal, wood, ice, stone and iron) and the guide to the buttons.\n* **Menus and prompts:** the 1 Player / 2 Players choice, the five player colour names with their OK and Cancel labels, the Cancel label while waiting for a link partner, and the low-battery warning.\n* **The password keyboard:** the 46 hiragana keys now …"
+  }
+ ],
+ "produced_by": []
+}

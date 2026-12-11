@@ -5,11 +5,11 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | WonderSwan | 219 | 77 (+8 ⚠️ another dump) |
-| WonderSwan Color | 229 | 76 (+1 ⚠️ another dump) |
+| WonderSwan Color | 229 | 77 (+1 ⚠️ another dump) |
 
-Last change to the patch catalog: 2026-12-10.
+Last change to the patch catalog: 2026-12-11.
 
-## Titles with translation patches (162)
+## Titles with translation patches (163)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -111,7 +111,7 @@ Last change to the patch catalog: 2026-12-10.
 | ✅ | Mr. Driller (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MrDriller_0.9) |
 | ✅ | Namco Super Wars (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/NamcoSuperWars_0.9.1) |
 | ✅ | Naruto - Konoha Ninpouchou (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/naruto-konoha-ninpouchou-v1.0) |
-| ✅ | Nazo Ou Pocket (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.0) |
+| ✅ | Nazo Ou Pocket (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.1) |
 | ✅ | Neon Genesis Evangelion - Shito Ikusei (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Evangelion_ShitoIkusei_0.9.1) |
 | ✅ | Nice On (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nice-on-v1.0) |
 | ⚠️ | Nobunaga no Yabou for WonderSwan (Japan) | WonderSwan | ⚠️ for another dump of this title (ROM CRC32 `C1734309`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nobunaga-no-yabou-v1.0) |
@@ -175,6 +175,7 @@ Last change to the patch catalog: 2026-12-10.
 | ✅ | Wonder Stadium (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium_0.9) |
 | ✅ | WonderSwan Handy Sonar (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/handy-sonar-v1.0) |
 | ✅ | X - Card of Fate (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/X-Card_0.9) |
+| ✅ | XI Little (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/xi-little-v1.0) |
 
 ## WonderSwan (219 titles)
 
@@ -296,7 +297,7 @@ Last change to the patch catalog: 2026-12-10.
 |  | Mogura Tatake (World) (Ja) (WonderWitch) | `1454110B` | — |
 |  | Morita Shougi for WonderSwan (Japan) | `D675C265` | — |
 |  | Mr. Oha no Ko Bouken - Sai Shuushou Saraba Aishi no Shooting (World) (Ja) (WonderWitch) | `EF104E2F` | — |
-| ✅ | **Nazo Ou Pocket (Japan)** | `4ED8820C` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.0) |
+| ✅ | **Nazo Ou Pocket (Japan)** | `4ED8820C` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.1) |
 | ✅ | **Neon Genesis Evangelion - Shito Ikusei (Japan)** | `BF8D9212` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Evangelion_ShitoIkusei_0.9.1) |
 | ✅ | **Nice On (Japan) (Rev 1)** | `B5DBCF12` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nice-on-v1.0) |
 |  | Nigero! (World) (WonderWitch) | `CBD54885` | — |
@@ -628,7 +629,7 @@ Last change to the patch catalog: 2026-12-10.
 |  | WonderCell (World) (v0.2) | `49B527E4` | — |
 |  | WonderCell (World) (v0.2) (WonderWitch) | `222710FF` | — |
 | ✅ | **X - Card of Fate (Japan)** | `66B617D5` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/X-Card_0.9) |
-|  | XI Little (Japan) | `25E2BA75` | — |
+| ✅ | **XI Little (Japan)** | `25E2BA75` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/xi-little-v1.0) |
 |  | Yokeru Kamo (World) (v1.1) (WonderWitch) | `48F14C43` | — |
 |  | Yokeru Kamo (World) (WonderWitch) (WWGP2002) | `857C1F7A` | — |
 |  | Yuuki Paint (World) (v1.01) (WonderWitch) (WWGP2001) | `B560F389` | — |
@@ -644,7 +645,7 @@ Patches made for a ROM that is not in the lists above (another dump, revision or
 | Densha de Go 2 | `06D88203` | **English**: [Gand46 v0.4.17](https://github.com/Gand46/Densha-de-Go-2-Wonderswan-English-Translation-AI_GPT/blob/main/densha/patches/Densha_de_Go_2_EN_v0.4.17_from_v0.4.16_INCREMENTAL.bps) |
 | Front Mission | `A6C6E19B` | **English**: [Gand46 v033](https://github.com/Gand46/Front-Mission-Wonderswan-English-Translation-AI_GPT/blob/main/history/v034/history/v033/patches/v033_TEST_from_v032.bps) |
 | GnG Trainer | `EE8B3230` | **English**: [mariovirgili](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Test) |
-| Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Game Boy Color) | `459A126B` | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipeGBC_0.9) |
+| Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Game Boy Color) | `459A126B` | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipeGBC_0.9) |
 | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen (Game Boy Color) | `4FBEC464` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
 | Memories Off Pure (Neo Geo Pocket Color) | `7F919DDE` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MemoriesOffPure_0.9) |
 | Taikyoku Igo: Heisei Kiin | `9597F37F` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/taikyoku-igo-heisei-kiin-v1.0) |
