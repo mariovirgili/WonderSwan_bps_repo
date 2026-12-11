@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "6D57346C"
+ },
+ "crc32": "6D57346C",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "aeef0d2e10d4395e",
+   "game": "Trump Collection",
+   "variant": "trump-collection-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "07A3B862",
+   "target_crc32": "6D57346C",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/trump-collection-v1.0/trump-collection-en-1.0.bps",
+   "sha256": "aeef0d2e10d4395ec0d30a26628459388c46d0994b779b1c07dd9119b57633bc",
+   "size": 45473,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/trump-collection-v1.0",
+   "notes": "**Trump Collection** (トランプコレクション ボトムアップ的トランプ生活) is Bottom Up's first set of card games for the WonderSwan, released only in Japan in 1999. \"Trump\" is the Japanese word for playing cards. You've just bought your dream house and there's nothing in it, so you enter a card tournament and win the furniture: Daifugo, Page One, poker and blackjack against more than twenty opponents, for 53 prizes. This patch translates the whole game into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the opening story, the menus, the tournament chairman's lines, the names of all 53 prizes, the opponents' names, the endings and the credits.\n* **Pictures with Japanese lettering, redrawn:** almost everything in this game is a picture, so that means the title logo, the tournament sign, the menus, the rule screens, the control help, the Daifugo rank plates and the words that pop up in play (START!, REVOLUTION, LUCKY!).\n* **Lettering:** the game's own letters had no lowercase, so I added a set for the story, the chairman and the prize names. The patched ROM is the same size as the …"
+  }
+ ]
+}

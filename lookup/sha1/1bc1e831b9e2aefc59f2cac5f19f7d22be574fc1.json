@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "1bc1e831b9e2aefc59f2cac5f19f7d22be574fc1"
+ },
+ "crc32": "8A8B827C",
+ "size": 4194304,
+ "md5": "497bc31e5e84ade37a809aeb90208943",
+ "sha1": "1bc1e831b9e2aefc59f2cac5f19f7d22be574fc1",
+ "names": [
+  "Gekitou! Crash Gear Turbo - Gear Champion League (Japan).wsc"
+ ],
+ "patches": [
+  {
+   "id": "2e209c1c931b24ac",
+   "game": "Gekitou! Crash Gear Turbo - Gear Champion League",
+   "variant": "crash-gear-turbo-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8A8B827C",
+   "target_crc32": "A55C4E7A",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/crash-gear-turbo-v1.0/crash-gear-turbo-en-1.0.bps",
+   "sha256": "2e209c1c931b24acdcdb6d3a77d6c98afc78cf5b8507c313183b1f486a05220c",
+   "size": 348238,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/crash-gear-turbo-v1.0",
+   "notes": "**Gekitou! Crash Gear Turbo - Gear Champion League** (激闘!クラッシュギアTURBO ギアチャンピオンリーグ) is a WonderSwan Color game from Wiz, licensed by Bandai, released in August 2002 only in Japan. It is based on the anime Gekitou! Crush Gear Turbo (2001-03), in which kids build and race customised fighting gears. You run a gear team through a monthly cycle: you check the schedule, train, customise your gear, buy parts, and enter tournaments (G3, G2, G1 and the World Cup), with story scenes between the matches. The battles are shown with live commentary, and you call special moves from a command strip. There are also link battles, extra and dream battles, and a trophy room. This patch translates the whole game into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The story:** every scene, the tutorial, and the talk before and after each tournament match. Dialogue is written \"Name: text\".\n* **Menus and lists:** the monthly hub, the schedule and calendar, training, customise, the Parts Shop (buy, sell and tune), options, save and link messages, gear naming, the trophy room and the strategy hint …"
+  },
+  {
+   "id": "25aa3169fef8ca37",
+   "game": "Gekitou! Crash Gear Turbo - Gear Champion League",
+   "variant": "crash-gear-turbo-en-special-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8A8B827C",
+   "target_crc32": "C31CC3D3",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/crash-gear-turbo-v1.0/crash-gear-turbo-en-special-1.0.bps",
+   "sha256": "25aa3169fef8ca376f989079f59e00a7f306e920295cda56da99bb3c28346ec6",
+   "size": 349029,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/crash-gear-turbo-v1.0",
+   "notes": "**Gekitou! Crash Gear Turbo - Gear Champion League** (激闘!クラッシュギアTURBO ギアチャンピオンリーグ) is a WonderSwan Color game from Wiz, licensed by Bandai, released in August 2002 only in Japan. It is based on the anime Gekitou! Crush Gear Turbo (2001-03), in which kids build and race customised fighting gears. You run a gear team through a monthly cycle: you check the schedule, train, customise your gear, buy parts, and enter tournaments (G3, G2, G1 and the World Cup), with story scenes between the matches. The battles are shown with live commentary, and you call special moves from a command strip. There are also link battles, extra and dream battles, and a trophy room. This patch translates the whole game into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The story:** every scene, the tutorial, and the talk before and after each tournament match. Dialogue is written \"Name: text\".\n* **Menus and lists:** the monthly hub, the schedule and calendar, training, customise, the Parts Shop (buy, sell and tune), options, save and link messages, gear naming, the trophy room and the strategy hint …"
+  }
+ ],
+ "produced_by": []
+}

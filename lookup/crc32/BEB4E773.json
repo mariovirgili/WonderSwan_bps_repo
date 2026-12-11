@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "BEB4E773"
+ },
+ "crc32": "BEB4E773",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "575d50c859a52b2e",
+   "game": "Digimon Adventure: Campaign Limited Version",
+   "variant": "digimon-adventure-campaign-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "7E03E8DA",
+   "target_crc32": "BEB4E773",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/digimon-adventure-campaign-v1.0/digimon-adventure-campaign-en-1.0.bps",
+   "sha256": "575d50c859a52b2ec85d77981394658f86cad4ba08539a6508c5013c07f03098",
+   "size": 128660,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/digimon-adventure-campaign-v1.0",
+   "notes": "**Digimon Adventure: Campaign Limited Version** (デジモンアドベンチャー カソードテイマー キャンペーンげんていばん) is a Bandai WonderSwan game that was never sold in shops: it is a prize cartridge from the \"Digimon Adventure 2000\" campaign. It is the Cathode Tamer game (January 2000, the Digimon Adventure partner-raising RPG for the monochrome WonderSwan: you start in Gennai's house, raise a partner such as Agumon, fight on grids and collect Digimon and Variables) with a few changes: a new game starts with every Digimon and Variable already marked as obtained, three small program fixes from Anode Tamer, and one changed rumour line. This patch translates the whole cartridge into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**Credit: this patch is built on Gio's work.** The English text, the proportional-letter display code and the menu pictures start from **Gio (mariovirgili)'s Cathode Tamer English patch v0.9.4** (https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonCathodeTamer_0.9), used with his permission. This patch ports his work to the Campaign Limited Version, checks every one of its 1,997 …"
+  }
+ ]
+}

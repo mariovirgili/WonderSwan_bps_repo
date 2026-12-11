@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "442e0025aeda0ad8df502696aa97c499"
+ },
+ "crc32": "ECFBCB1D",
+ "size": 1048576,
+ "md5": "442e0025aeda0ad8df502696aa97c499",
+ "sha1": "a309a430fbbed6c42f41d8ccaf4aba82e96d6a7b",
+ "names": [
+  "Kyousouba Ikusei Simulation - Keiba (Japan) (Rev 1).ws",
+  "Kyousouba Ikusei Simulation - Keiba (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "b8cecef49d1391f3",
+   "game": "Kyousouba Ikusei Simulation: Keiba",
+   "variant": "kyousouba-keiba-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "ECFBCB1D",
+   "target_crc32": "34E425AD",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/kyousouba-keiba-v1.0/kyousouba-keiba-en-1.0.bps",
+   "sha256": "b8cecef49d1391f3c0ee3230a6f603d80e45bd09f4c1478bb645c92e95594e15",
+   "size": 85775,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kyousouba-keiba-v1.0",
+   "notes": "**Kyousouba Ikusei Simulation: Keiba** (競走馬育成シミュレーション KEIBA) is BEC's 1999 racehorse game for the WonderSwan, released only in Japan. You run a small ranch with one horse. You train it, choose its races and jockeys, climb Japan's race classes to the G1s, then retire it and breed the next one, until you have a horse good enough for the Prix de l'Arc de Triomphe in Paris. This patch translates the whole game into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the advice, the race commentary, every menu and message, the link screens and the credits, about 3,000 pieces of text in all.\n* **All the names:** 574 race titles, the racecourses, 42 jockeys, the stallions and broodmares, and more than 1,300 ancestors in the pedigrees. Races, courses and well-known horses use their English names.\n* **Name entry:** horse and ranch names are typed on an A to Z grid, because the original's grid had only katakana.\n* **Pictures with Japanese lettering, redrawn:** the title's subtitle, the menu plates, the race calendar, the jockey and course plates, and the 21 G1 banners.\n* …"
+  }
+ ],
+ "produced_by": []
+}

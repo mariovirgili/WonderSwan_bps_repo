@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "a9c86af9db3743595186274b65c93f90"
+ },
+ "crc32": "A3EAD689",
+ "size": 2097152,
+ "md5": "a9c86af9db3743595186274b65c93f90",
+ "sha1": "dc94e17a942acfdc1eb0c38d91bf72460a4bb8f9",
+ "names": [
+  "Metakomi Theraphy - Nee Kiite! (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "85c0cef13f098a3d",
+   "game": "Metakomi Therapy: Hey, Listen!",
+   "variant": "metakomi-theraphy-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A3EAD689",
+   "target_crc32": "464B7A29",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/metakomi-theraphy-v1.0/metakomi-theraphy-en-1.0.bps",
+   "sha256": "85c0cef13f098a3db83cdf4ea1ee591203dfccc559c2db9c4d33b598d3c502d4",
+   "size": 350536,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/metakomi-theraphy-v1.0",
+   "notes": "**Metakomi Therapy: Hey, Listen!** (メタコミセラピー ねぇ聞いて！) is a chat program for the WonderSwan by Media Entertainment, released only in Japan in 2000. Yuyu, a wobbly hand-drawn creature, lives in your console and wants to hear about the people in your life: who likes whom, who is related to whom, who did what. It remembers, gossips, tells fortunes, sets psychological tests and puzzles, and trades rumors with other players' Yuyus over the link cable. This patch translates the whole game into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the conversation:** about 7,300 speech bubbles and 770 answers, with the 247 chit-chat topics, the fortunes, the compatibility readings, the dream readings and the psychological tests.\n* **Typing:** the on-screen keyboard has the Latin alphabet instead of kana. The words Yuyu listens for when you type an answer are now the English words you would type.\n* **The menus and lists,** Yuyu's profile and the staff roll.\n* **Pictures with Japanese lettering, redrawn:** the title logo and the 24 labels on the Relation Puzzle's board, such as COUPLE, …"
+  }
+ ],
+ "produced_by": []
+}

@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A18AA7AF"
+ },
+ "crc32": "A18AA7AF",
+ "size": 524288,
+ "names": [
+  "Trump Collection 2 - Bottom-Up Teki Sekaiisshuu no Tabi (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "6346134fff5a434a",
+   "game": "Trump Collection 2",
+   "variant": "trump-collection-2-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A18AA7AF",
+   "target_crc32": "80D16744",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/trump-collection-2-v1.0/trump-collection-2-en-1.0.bps",
+   "sha256": "6346134fff5a434a5b9b8849751cbd3f6075e49d73d94f33409191fbf2eb1911",
+   "size": 34292,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/trump-collection-2-v1.0",
+   "notes": "**Trump Collection 2** (トランプコレクション2 ボトムアップ的世界一周の旅) is Bottom Up's second set of card games for the WonderSwan, released only in Japan in 2000. \"Trump\" is the Japanese word for playing cards. Camlin enters a card tournament and travels through ten countries, playing Dobon, Sevens, Memory and Speed and collecting 50 souvenirs on the way. This patch translates the whole game into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the opening story, the menus and speech bubbles, the prize dialogue, the opponents' names and the credits.\n* **The item guide:** the names and descriptions of all 50 souvenirs.\n* **Pictures with Japanese lettering, redrawn:** the title logo, the tournament poster, the menus, the rule options, the control help for Speed, and the words that fly across the table in play (PASS!, REVERSE, 1 LEFT!!).\n* **Lettering:** the guide and the bubbles fit their original boxes. The patched ROM is the same size as the original, 512 KiB.\n\n**My choices, in short** (I answered all 3 decision items on 2026-12-10; the full list is in the project's DECISIONS …"
+  }
+ ],
+ "produced_by": []
+}

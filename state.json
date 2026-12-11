@@ -1243,9 +1243,6 @@
     "57d1a21d25cf214114f5596aee197a993b91c83c2a8034d3a4abb1fabe9a0436"
    ]
   },
-  "asset:PokemonGoDB/wonderswan-english-patches:858248510:2026-12-10T02:13:05Z:63368": {
-   "entries": []
-  },
   "asset:PokemonGoDB/wonderswan-english-patches:858248512:2026-12-10T02:13:05Z:33001": {
    "entries": [
     "0eb32ade487ad28cec610a0e714d33f95ac9fe9e701ef1efb2eb99330b07e526"
@@ -1323,6 +1320,103 @@
    ]
   },
   "asset:PokemonGoDB/wonderswan-english-patches:862381032:2026-12-10T21:20:30Z:56877": {
+   "entries": []
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:863180822:2026-12-11T01:32:08Z:85775": {
+   "entries": [
+    "b8cecef49d1391f3c0ee3230a6f603d80e45bd09f4c1478bb645c92e95594e15"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:863180824:2026-12-11T01:32:08Z:118048": {
+   "entries": []
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:863324585:2026-12-11T02:22:10Z:34292": {
+   "entries": [
+    "6346134fff5a434a5b9b8849751cbd3f6075e49d73d94f33409191fbf2eb1911"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:863324589:2026-12-11T02:22:10Z:116286": {
+   "entries": []
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:863899672:2026-12-11T05:37:14Z:109657": {
+   "entries": []
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:863899674:2026-12-11T05:37:14Z:333727": {
+   "entries": [
+    "5deb2b93fb110ee27462a0fd65e768dabcfab8492ec71b98407b5ba6de1b4d9a"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:863899679:2026-12-11T05:37:14Z:333701": {
+   "entries": [
+    "0ab0c6937a2a2aad6dcea30004fbc581076b2f657bae532293d331e5d2b98565"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:863899681:2026-12-11T05:37:15Z:334188": {
+   "entries": [
+    "376071739355d10be67b3e2f0936a19ca057b60b9ed3040e8c3e5f106254976d"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:863899682:2026-12-11T05:37:14Z:334214": {
+   "entries": [
+    "ecfa367a640e73405855a5a1fea13ba46fe4ecb5dda4b2b855e79ec15a889f16"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:863952376:2026-12-11T05:55:43Z:350536": {
+   "entries": [
+    "85c0cef13f098a3db83cdf4ea1ee591203dfccc559c2db9c4d33b598d3c502d4"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:863952377:2026-12-11T05:55:43Z:83143": {
+   "entries": []
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:865162742:2026-12-11T11:48:29Z:45473": {
+   "entries": [
+    "aeef0d2e10d4395ec0d30a26628459388c46d0994b779b1c07dd9119b57633bc"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:865162745:2026-12-11T11:48:29Z:116430": {
+   "entries": []
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:865416732:2026-12-11T13:00:32Z:53300": {
+   "entries": []
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:865416734:2026-12-11T13:00:32Z:128660": {
+   "entries": [
+    "575d50c859a52b2ec85d77981394658f86cad4ba08539a6508c5013c07f03098"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:865426951:2026-12-11T13:03:36Z:157523": {
+   "entries": []
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:865426954:2026-12-11T13:03:36Z:348238": {
+   "entries": [
+    "2e209c1c931b24acdcdb6d3a77d6c98afc78cf5b8507c313183b1f486a05220c"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:865426956:2026-12-11T13:03:36Z:349029": {
+   "entries": [
+    "25aa3169fef8ca376f989079f59e00a7f306e920295cda56da99bb3c28346ec6"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:865460986:2026-12-11T13:12:38Z:90237": {
+   "entries": []
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:865460993:2026-12-11T13:12:38Z:312822": {
+   "entries": [
+    "a6b5decbf7582aa25b0b50fd3b685eb0983b208fd924269e58bc272dc41c954c"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:865460998:2026-12-11T13:12:38Z:294942": {
+   "entries": [
+    "cea7836f774a325cb8dc26507449c0ae018228fefbc43055f80386af845a8a4c"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:866873664:2026-12-11T19:21:00Z:33084": {
+   "entries": [
+    "2af0f63c136cb8ca31c44c629bc49c2086f63329edc79c70bedb35badd3f55d1"
+   ]
+  },
+  "asset:PokemonGoDB/wonderswan-english-patches:866873690:2026-12-11T19:21:00Z:69032": {
    "entries": []
   },
   "asset:mariovirgili/WonderSwanColor-AI_Translation:598779217:2026-09-29T17:21:38Z:176856": {

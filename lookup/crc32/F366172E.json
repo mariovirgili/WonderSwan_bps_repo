@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F366172E"
+ },
+ "crc32": "F366172E",
+ "size": 1048576,
+ "names": [
+  "mama Mitte (Japan) (Program).wsc"
+ ],
+ "patches": [
+  {
+   "id": "376071739355d10b",
+   "game": "mama Mitte",
+   "variant": "mama-mitte-console-check-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F366172E",
+   "target_crc32": "2D1450CD",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/mama-mitte-v1.0/mama-mitte-console-check-en-1.0.bps",
+   "sha256": "376071739355d10be67b3e2f0936a19ca057b60b9ed3040e8c3e5f106254976d",
+   "size": 334188,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mama-mitte-v1.0",
+   "notes": "**mama Mitte** (ママミッテ) is a WonderSwan Color health and baby-care program from Tanita, licensed by Bandai, released only in Japan. It was sold as a set with a Tanita body-fat scale and a special SwanCrystal: you hold the console over the scale and your weight and body fat are sent to it by infrared. The program is meant for a woman before, during and after pregnancy, and for her family. It has a weighing mode, a birth and childcare encyclopedia of 459 articles, measurement data with graphs, exercises, a calendar of family events and customs, user settings, mini-games, and a toy box room that you fill with points from daily weighing. There is no story. This patch translates the whole program into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything with text:** all menus, the encyclopedia, tips, exercises, messages, the calendar, the graphs and the picture labels.\n* **Pictures with text:** the banners, buttons, guide legends, name-entry grids, fetal-size glyphs, the start-up screen and the name on the Oshichiya naming paper (ゆか is now \"Yuka\"). All are redrawn in the …"
+  },
+  {
+   "id": "ecfa367a640e7340",
+   "game": "mama Mitte",
+   "variant": "mama-mitte-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F366172E",
+   "target_crc32": "A0BB601D",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/mama-mitte-v1.0/mama-mitte-en-1.0.bps",
+   "sha256": "ecfa367a640e73405855a5a1fea13ba46fe4ecb5dda4b2b855e79ec15a889f16",
+   "size": 334214,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mama-mitte-v1.0",
+   "notes": "**mama Mitte** (ママミッテ) is a WonderSwan Color health and baby-care program from Tanita, licensed by Bandai, released only in Japan. It was sold as a set with a Tanita body-fat scale and a special SwanCrystal: you hold the console over the scale and your weight and body fat are sent to it by infrared. The program is meant for a woman before, during and after pregnancy, and for her family. It has a weighing mode, a birth and childcare encyclopedia of 459 articles, measurement data with graphs, exercises, a calendar of family events and customs, user settings, mini-games, and a toy box room that you fill with points from daily weighing. There is no story. This patch translates the whole program into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything with text:** all menus, the encyclopedia, tips, exercises, messages, the calendar, the graphs and the picture labels.\n* **Pictures with text:** the banners, buttons, guide legends, name-entry grids, fetal-size glyphs, the start-up screen and the name on the Oshichiya naming paper (ゆか is now \"Yuka\"). All are redrawn in the …"
+  }
+ ],
+ "produced_by": []
+}

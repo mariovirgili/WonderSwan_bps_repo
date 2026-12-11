@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "2B7AFCBE"
+ },
+ "crc32": "2B7AFCBE",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "0ab0c6937a2a2aad",
+   "game": "mama Mitte",
+   "variant": "mama-mitte-rev-d-console-check-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "867A8A3F",
+   "target_crc32": "2B7AFCBE",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/mama-mitte-v1.0/mama-mitte-rev-d-console-check-en-1.0.bps",
+   "sha256": "0ab0c6937a2a2aad6dcea30004fbc581076b2f657bae532293d331e5d2b98565",
+   "size": 333701,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mama-mitte-v1.0",
+   "notes": "**mama Mitte** (ママミッテ) is a WonderSwan Color health and baby-care program from Tanita, licensed by Bandai, released only in Japan. It was sold as a set with a Tanita body-fat scale and a special SwanCrystal: you hold the console over the scale and your weight and body fat are sent to it by infrared. The program is meant for a woman before, during and after pregnancy, and for her family. It has a weighing mode, a birth and childcare encyclopedia of 459 articles, measurement data with graphs, exercises, a calendar of family events and customs, user settings, mini-games, and a toy box room that you fill with points from daily weighing. There is no story. This patch translates the whole program into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything with text:** all menus, the encyclopedia, tips, exercises, messages, the calendar, the graphs and the picture labels.\n* **Pictures with text:** the banners, buttons, guide legends, name-entry grids, fetal-size glyphs, the start-up screen and the name on the Oshichiya naming paper (ゆか is now \"Yuka\"). All are redrawn in the …"
+  }
+ ]
+}

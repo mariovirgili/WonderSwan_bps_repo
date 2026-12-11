@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "1B68FDCF"
+ },
+ "crc32": "1B68FDCF",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "cea7836f774a325c",
+   "game": "Keiba Yosou Shien Soft - Yosou Shinkaron",
+   "variant": "keiba-yosou-shinkaron-512k-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "945FC213",
+   "target_crc32": "1B68FDCF",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/keiba-yosou-shinkaron-v1.0/keiba-yosou-shinkaron-512k-en-1.0.bps",
+   "sha256": "cea7836f774a325cb8dc26507449c0ae018228fefbc43055f80386af845a8a4c",
+   "size": 294942,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/keiba-yosou-shinkaron-v1.0",
+   "notes": "**Keiba Yosou Shien Soft - Yosou Shinkaron** (競馬予想支援ソフト 予想進化論) is a horse-race forecasting program from Media Entertainment, released in Japan in 1999 for the original (monochrome) WonderSwan, held upright. You keep race cards with each runner's last three races, and build a \"prediction logic\" (a small program made of picture blocks) that rates every horse. The cartridge has 3,618 real racehorses of the 1990s built in. There is no story and no ending. This patch puts the whole program into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to use it. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* Menus, the welcome message, the race list and race card, the race, horse and past-run forms, the logic editor and its help pages, the logic error messages, the confirmation boxes, the sample lists and the title logo.\n* All 3,618 horse names built into the program.\n* Short words are used where a box cannot be made wider (for example Course, Surf, Field, Weight, Body, Run1 to Run3, and Dist, Fin, Marg in the editor).\n* Race classes keep the 1999 system (500, 900, 1600 and so on).\n* **Lettering:** capitals and digits are the same height as the …"
+  },
+  {
+   "id": "a6b5decbf7582aa2",
+   "game": "Keiba Yosou Shien Soft - Yosou Shinkaron",
+   "variant": "keiba-yosou-shinkaron-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "517F962E",
+   "target_crc32": "1B68FDCF",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/keiba-yosou-shinkaron-v1.0/keiba-yosou-shinkaron-en-1.0.bps",
+   "sha256": "a6b5decbf7582aa25b0b50fd3b685eb0983b208fd924269e58bc272dc41c954c",
+   "size": 312822,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/keiba-yosou-shinkaron-v1.0",
+   "notes": "**Keiba Yosou Shien Soft - Yosou Shinkaron** (競馬予想支援ソフト 予想進化論) is a horse-race forecasting program from Media Entertainment, released in Japan in 1999 for the original (monochrome) WonderSwan, held upright. You keep race cards with each runner's last three races, and build a \"prediction logic\" (a small program made of picture blocks) that rates every horse. The cartridge has 3,618 real racehorses of the 1990s built in. There is no story and no ending. This patch puts the whole program into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to use it. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* Menus, the welcome message, the race list and race card, the race, horse and past-run forms, the logic editor and its help pages, the logic error messages, the confirmation boxes, the sample lists and the title logo.\n* All 3,618 horse names built into the program.\n* Short words are used where a box cannot be made wider (for example Course, Surf, Field, Weight, Body, Run1 to Run3, and Dist, Fin, Marg in the editor).\n* Race classes keep the 1999 system (500, 900, 1600 and so on).\n* **Lettering:** capitals and digits are the same height as the …"
+  }
+ ]
+}
