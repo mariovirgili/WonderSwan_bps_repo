@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "8EB57F49"
+ },
+ "crc32": "8EB57F49",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "e3d63211fbe3ef00",
+   "game": "Soccer Yarou! - Challenge the World",
+   "variant": "soccer-yarou-1mb-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1263DA65",
+   "target_crc32": "8EB57F49",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/soccer-yarou-v1.0/soccer-yarou-1mb-en-1.0.bps",
+   "sha256": "e3d63211fbe3ef00b55ea84314ab6429e1998f51b3e263a69b755fd20e680d1e",
+   "size": 23832,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/soccer-yarou-v1.0",
+   "notes": "**Soccer Yarou! - Challenge the World** (サッカーやろう! Challenge the World, \"Let's Play Soccer!\") is a football game for the original monochrome WonderSwan, made by Coconuts Japan Entertainment and licensed by Bandai in 1999. It was released only in Japan. You pick one of 32 national teams and play friendly matches (Exhibition), the World League (a group stage and then knockout rounds, with a password to continue), or PK Battle, a penalty-shootout streak where you set your kicking order and try to win as many in a row as you can. Every team has 16 players, 512 in all, each with a name and four rating boxes. I could find no other English translation of it.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Menus and prompts:** the game select, the World League and PK Battle menus, team select and its stat labels, the coin toss, the pause menu, the formation and substitution screens, the match result and replay prompts, the knockout save prompt, the password screens and the game over screen.\n* **Names:** all 32 team names and all 512 player names, spelled the way the katakana reads (they are …"
+  },
+  {
+   "id": "a11b993e0545f586",
+   "game": "Soccer Yarou! - Challenge the World",
+   "variant": "soccer-yarou-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D7438E58",
+   "target_crc32": "8EB57F49",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/soccer-yarou-v1.0/soccer-yarou-en-1.0.bps",
+   "sha256": "a11b993e0545f586220ebfaf2770f34126e92a25e7578ac6b3055fba1e7d66a3",
+   "size": 23173,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/soccer-yarou-v1.0",
+   "notes": "**Soccer Yarou! - Challenge the World** (サッカーやろう! Challenge the World, \"Let's Play Soccer!\") is a football game for the original monochrome WonderSwan, made by Coconuts Japan Entertainment and licensed by Bandai in 1999. It was released only in Japan. You pick one of 32 national teams and play friendly matches (Exhibition), the World League (a group stage and then knockout rounds, with a password to continue), or PK Battle, a penalty-shootout streak where you set your kicking order and try to win as many in a row as you can. Every team has 16 players, 512 in all, each with a name and four rating boxes. I could find no other English translation of it.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Menus and prompts:** the game select, the World League and PK Battle menus, team select and its stat labels, the coin toss, the pause menu, the formation and substitution screens, the match result and replay prompts, the knockout save prompt, the password screens and the game over screen.\n* **Names:** all 32 team names and all 512 player names, spelled the way the katakana reads (they are …"
+  }
+ ]
+}

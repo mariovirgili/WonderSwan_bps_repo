@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "5973306a864c3804ee10b209e45067807d39a4de"
+ },
+ "crc32": "60706555",
+ "size": 4194304,
+ "md5": "04237a449794b5a7a8e4a3572707befc",
+ "sha1": "5973306a864c3804ee10b209e45067807d39a4de",
+ "names": [
+  "Rhyme Rider Kerorican (Japan).wsc"
+ ],
+ "patches": [
+  {
+   "id": "6c0e7852a538ea75",
+   "game": "Rhyme Rider Kerorican",
+   "variant": "rhyme-rider-kerorican-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "60706555",
+   "target_crc32": "87CAC977",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/rhyme-rider-kerorican-v1.0/rhyme-rider-kerorican-en-1.0.bps",
+   "sha256": "6c0e7852a538ea75e4c03972b7fff32c26d9d9496777bdf11c5c9eaddfd07a09",
+   "size": 232432,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/rhyme-rider-kerorican-v1.0",
+   "notes": "**Rhyme Rider Kerorican** (ライムライダー ケロリカン) is a rhythm action game for the WonderSwan Color, made by NanaOn-Sha and published by Bandai in 2000. It was released only in Japan. You play Kerorican, a frog girl who skates down a sloping course and beats the Bad Groove Army by pressing the buttons in time with the music, turning their Bad Groove into Good Groove. There are four stages (the fourth stays hidden until you have cleared the first three), a speech-bubble intro and clear scene for each stage, a high-score table, and two endings that follow a staff roll. I could not find a released English patch of it.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the game says.** The game has no text engine: every word is a small picture, so the whole translation is pictures redrawn in English, in the original hand-drawn lettering style (tilted along the course's slope, blue with a white outline).\n* **Menus:** the title screen (Start / How to Play), the main menu, stage select, high score, options with Clear Data and Key Config, the confirmation screen and the pause screen.\n* **How …"
+  }
+ ],
+ "produced_by": []
+}

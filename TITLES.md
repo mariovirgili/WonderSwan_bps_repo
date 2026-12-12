@@ -4,12 +4,12 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| WonderSwan | 219 | 81 (+8 ⚠️ another dump) |
-| WonderSwan Color | 229 | 78 (+1 ⚠️ another dump) |
+| WonderSwan | 219 | 84 (+8 ⚠️ another dump) |
+| WonderSwan Color | 229 | 79 (+1 ⚠️ another dump) |
 
-Last change to the patch catalog: 2026-12-11.
+Last change to the patch catalog: 2026-12-12.
 
-## Titles with translation patches (168)
+## Titles with translation patches (172)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -126,6 +126,7 @@ Last change to the patch catalog: 2026-12-11.
 | ✅ | Puyo Puyo Tsuu (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PuyoPuyoTsuu_0.9) |
 | ✅ | Puzzle Bobble (Japan) | WonderSwan | **English**: [mariovirgili v0.9.5.16](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PuzzleBobble_0.9.5) |
 | ✅ | Raku Jongg (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/raku-jongg-v1.0) |
+| ✅ | Rhyme Rider Kerorican (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/rhyme-rider-kerorican-v1.0) |
 | ✅ | Ring Infinity (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/RingInfinity) · [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/ring-infinity-v1.1) |
 | ✅ | Riviera - Yakusoku no Chi Riviera (Japan) | WonderSwan Color | **English**: [Gand46 v0110](https://github.com/Gand46/Riviera-Wonderswan-English-Translation-AI_GPT/blob/main/sources/Riviera_S457_FULL_SOURCE/patches/Riviera_CLEAN_JP_to_v0110_S457_cumulative.bps) |
 | ✅ | Riviera - Yakusoku no Chi Riviera (Japan) (Rev 1) | WonderSwan Color | **English**: [mariovirgili v0.9.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Riviera_0.9) |
@@ -147,9 +148,12 @@ Last change to the patch catalog: 2026-12-11.
 | ✅ | Senkaiden Ni - TV Animation Senkaiden Houshin Engi Yori (Japan) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-ni-v1.1) |
 | ✅ | Sennou Millennium (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sennou-millennium-v1.0) |
 | ✅ | Shaman King - Asu e no Ishi (Japan) (Rev 1) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shaman-king-asu-e-no-ishi-v1.0) |
+| ✅ | Shanghai Pocket (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shanghai-pocket-v1.0) |
 | ✅ | Shin Nihon Pro Wrestling - Toukon Retsuden (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shin-nihon-pro-wrestling-v1.0) |
+| ✅ | Shougi Touryuumon (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shougi-touryuumon-v1.0)<br>⚠️ for another dump of this title (ROM CRC32 `FFF1C0D6`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shougi-touryuumon-v1.0) |
 | ✅ | Side Pocket for WonderSwan (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SidePocket_0.9.1) |
 | ⚠️ | Slither Link (Japan) | WonderSwan | ⚠️ for another dump of this title (ROM CRC32 `F00A0330`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/slither-link-v1.0) |
+| ✅ | Soccer Yarou! - Challenge the World (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/soccer-yarou-v1.0)<br>⚠️ for another dump of this title (ROM CRC32 `D7438E58`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/soccer-yarou-v1.0) |
 | ✅ | Sorobang (Japan) (Rev 1) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sorobang-v1.0) |
 | ✅ | Sotsugyou for WonderSwan (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sotsugyou-v1.0) |
 | ✅ | Space Invaders (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/space-invaders-v1.0) |
@@ -347,15 +351,15 @@ Last change to the patch catalog: 2026-12-11.
 |  | Senbetsu (World) (Ja) (WonderWitch) | `A2AEEA26` | — |
 | ✅ | **Senkaiden - TV Animation Senkaiden Houshin Engi Yori (Japan)** | `07A3DD46` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-v1.0) |
 | ✅ | **Sennou Millennium (Japan)** | `301436AC` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sennou-millennium-v1.0) |
-|  | Shanghai Pocket (Japan) | `1C489351` | — |
+| ✅ | **Shanghai Pocket (Japan)** | `1C489351` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shanghai-pocket-v1.0) |
 | ✅ | **Shin Nihon Pro Wrestling - Toukon Retsuden (Japan) (Rev 1)** | `5B76F901` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shin-nihon-pro-wrestling-v1.0) |
-|  | Shougi Touryuumon (Japan) | `3AD194EB` | — |
+| ✅ | **Shougi Touryuumon (Japan)** | `3AD194EB` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shougi-touryuumon-v1.0)<br>⚠️ for another dump of this title (ROM CRC32 `FFF1C0D6`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shougi-touryuumon-v1.0) |
 | ✅ | **Side Pocket for WonderSwan (Japan)** | `8655269E` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SidePocket_0.9.1) |
 |  | Slipull (World) (WonderWitch) | `2B122933` | — |
 |  | Slipull Lite (World) (Proto) (WonderWitch) | `EDBDAED6` | — |
 | ⚠️ | **Slither Link (Japan)** | `352A570D` | ⚠️ for another dump of this title (ROM CRC32 `F00A0330`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/slither-link-v1.0) |
 |  | Snake for WonderWitch (World) (WonderWitch) | `4B8E9EF6` | — |
-|  | Soccer Yarou! - Challenge the World (Japan) | `1263DA65` | — |
+| ✅ | **Soccer Yarou! - Challenge the World (Japan)** | `1263DA65` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/soccer-yarou-v1.0)<br>⚠️ for another dump of this title (ROM CRC32 `D7438E58`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/soccer-yarou-v1.0) |
 | ✅ | **Sotsugyou for WonderSwan (Japan) (Rev 1)** | `F016DFE1` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sotsugyou-v1.0) |
 | ✅ | **Space Invaders (Japan)** | `8D83014F` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/space-invaders-v1.0) |
 |  | Super Robot Taisen Compact (Japan) | `8A8C5AA8` | — |
@@ -577,7 +581,7 @@ Last change to the patch catalog: 2026-12-11.
 |  | Real Cheese (World) (Ja) (WonderWitch) | `0BEA50DA` | — |
 |  | Rect for WonderSwan (World) (WonderWitch) | `322B2DF1` | — |
 |  | Reversi (World) (Ja) (WonderWitch) | `525E367B` | — |
-|  | Rhyme Rider Kerorican (Japan) | `60706555` | — |
+| ✅ | **Rhyme Rider Kerorican (Japan)** | `60706555` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/rhyme-rider-kerorican-v1.0) |
 |  | Rhythmin (World) (Ja) (WonderWitch) | `78A07676` | — |
 | ✅ | **Riviera - Yakusoku no Chi Riviera (Japan)** | `2460B45A` | **English**: [Gand46 v0110](https://github.com/Gand46/Riviera-Wonderswan-English-Translation-AI_GPT/blob/main/sources/Riviera_S457_FULL_SOURCE/patches/Riviera_CLEAN_JP_to_v0110_S457_cumulative.bps) |
 | ✅ | **Riviera - Yakusoku no Chi Riviera (Japan) (Rev 1)** | `62CB398B` | **English**: [mariovirgili v0.9.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Riviera_0.9) |

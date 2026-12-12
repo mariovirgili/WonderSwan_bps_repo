@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "0bc88b0affa97225e22c531306e9930ddb8f8905"
+ },
+ "crc32": "3AD194EB",
+ "size": 1048576,
+ "md5": "f95259c0c48527db0f8a63cb3e9b0527",
+ "sha1": "0bc88b0affa97225e22c531306e9930ddb8f8905",
+ "names": [
+  "Shougi Touryuumon (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "7ab3aebefbd174d5",
+   "game": "Shougi Touryuumon",
+   "variant": "shougi-touryuumon-1mb-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "3AD194EB",
+   "target_crc32": "95AA1027",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/shougi-touryuumon-v1.0/shougi-touryuumon-1mb-en-1.0.bps",
+   "sha256": "7ab3aebefbd174d5ba338399fd6f54a3703c7797bd59d8063d8f499c90b47b3f",
+   "size": 104233,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shougi-touryuumon-v1.0",
+   "notes": "**Shougi Touryuumon** (将棋登龍門, \"Shogi Dragon Gate\") is a shogi (Japanese chess) game for the original monochrome WonderSwan, published by Sammy in 1999. It plays full shogi against the computer with levels, handicaps, take-backs, save slots and link play, has a Hasami Shogi mini-game, a tournament mode, and an **Opening Study** mode that teaches 18 standard openings with move-by-move commentary. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** the 91 pages of lesson commentary (19 messages), the 18 opening explanation pages and their headings, menus and sub-menus, game and result dialogs (resign, draw, time out, repetition, promotion), the tournament screens, the endings and the staff credits (names romanised).\n* **Pictures redrawn in English** in the original style: the `SHOGI TORYUMON` title logo (hand-drawn brush lettering), menu scrolls and buttons, the opening names, the `Tournament` card and `Won` stamp, and the staff-roll pictures.\n* …"
+  },
+  {
+   "id": "914fa5c983e17168",
+   "game": "Shougi Touryuumon",
+   "variant": "shougi-touryuumon-1mb-en-debug-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "3AD194EB",
+   "target_crc32": "A5670BD8",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/shougi-touryuumon-v1.0/shougi-touryuumon-1mb-en-debug-1.0.bps",
+   "sha256": "914fa5c983e171684031fc41707df15bb0e720e4919e26812a665995962f9cd8",
+   "size": 104239,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shougi-touryuumon-v1.0",
+   "notes": "**Shougi Touryuumon** (将棋登龍門, \"Shogi Dragon Gate\") is a shogi (Japanese chess) game for the original monochrome WonderSwan, published by Sammy in 1999. It plays full shogi against the computer with levels, handicaps, take-backs, save slots and link play, has a Hasami Shogi mini-game, a tournament mode, and an **Opening Study** mode that teaches 18 standard openings with move-by-move commentary. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** the 91 pages of lesson commentary (19 messages), the 18 opening explanation pages and their headings, menus and sub-menus, game and result dialogs (resign, draw, time out, repetition, promotion), the tournament screens, the endings and the staff credits (names romanised).\n* **Pictures redrawn in English** in the original style: the `SHOGI TORYUMON` title logo (hand-drawn brush lettering), menu scrolls and buttons, the opening names, the `Tournament` card and `Won` stamp, and the staff-roll pictures.\n* …"
+  },
+  {
+   "id": "ce40d22fbf54cf20",
+   "game": "Shougi Touryuumon",
+   "variant": "shougi-touryuumon-1mb-en-kanji-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "3AD194EB",
+   "target_crc32": "3B1BF908",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/shougi-touryuumon-v1.0/shougi-touryuumon-1mb-en-kanji-1.0.bps",
+   "sha256": "ce40d22fbf54cf20c6cb4c0e0c1969662b2dea0731ebbae059bb3b2446e66f34",
+   "size": 104345,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shougi-touryuumon-v1.0",
+   "notes": "**Shougi Touryuumon** (将棋登龍門, \"Shogi Dragon Gate\") is a shogi (Japanese chess) game for the original monochrome WonderSwan, published by Sammy in 1999. It plays full shogi against the computer with levels, handicaps, take-backs, save slots and link play, has a Hasami Shogi mini-game, a tournament mode, and an **Opening Study** mode that teaches 18 standard openings with move-by-move commentary. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** the 91 pages of lesson commentary (19 messages), the 18 opening explanation pages and their headings, menus and sub-menus, game and result dialogs (resign, draw, time out, repetition, promotion), the tournament screens, the endings and the staff credits (names romanised).\n* **Pictures redrawn in English** in the original style: the `SHOGI TORYUMON` title logo (hand-drawn brush lettering), menu scrolls and buttons, the opening names, the `Tournament` card and `Won` stamp, and the staff-roll pictures.\n* …"
+  }
+ ],
+ "produced_by": []
+}
