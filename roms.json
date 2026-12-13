@@ -4639,7 +4639,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D9401F0A",
@@ -4732,6 +4732,34 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/anchorz-field-v1.0",
      "notes": "**Anchorz Field** (アンカーズフィールド) is Sammy's 1999 turn-based territory game for the original (monochrome) WonderSwan, released only in Japan. Each side fires anchors from its Anchor Machine; an anchor drags a line behind it, and if the third shot of your turn lands back in your own territory, everything the lines enclose becomes yours. The first side to hold the target share of the field (usually 40% or 50%) wins. You're the newest member of Sharvan's national Anchorz team, coached by a soldier adviser and a gruff commanding officer, taking on rival nations one field at a time, and eventually a mysterious enemy from a new continent.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* All 843 of the game's text strings: the campaign, the adviser's and commander's battle dialogue, every rival crew, the rules and tutorials, menus, lists, anchor and machine descriptions, results and options.\n* The five illustrated intro story pages, re-set in English.\n* Graphics: the list screen's Sort button and the FIRE!! sound effect in the intro are redrawn.\n* Left as in the original: the katakana above the …"
+    }
+   ]
+  },
+  "34DE192B": {
+   "crc32": "34DE192B",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9026ebb32f4538ee",
+     "game": "Wild Card",
+     "variant": "wild-card-nb-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "34DE192B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-nb-1.1.bps",
+     "sha256": "9026ebb32f4538eeeafcb346a4ca233cbce8c2e72926b9cf552a5ec789446008",
+     "size": 131027,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
     }
    ]
   },
@@ -6469,6 +6497,34 @@
     }
    ]
   },
+  "460F1076": {
+   "crc32": "460F1076",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "14243ba51a279167",
+     "game": "Wild Card",
+     "variant": "wild-card-it-1.1",
+     "version": "1.1",
+     "language": "it",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "460F1076",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-it-1.1.bps",
+     "sha256": "14243ba51a2791670918ae5432d76847f194df4a7e6b1b1359e0c749ff446817",
+     "size": 136736,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    }
+   ]
+  },
   "462F9275": {
    "crc32": "462F9275",
    "size": 2097152,
@@ -7619,6 +7675,34 @@
    ],
    "produced_by": []
   },
+  "50F0DF01": {
+   "crc32": "50F0DF01",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "fbe6823f563a27d5",
+     "game": "Wild Card",
+     "variant": "wild-card-da-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "50F0DF01",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-da-1.1.bps",
+     "sha256": "fbe6823f563a27d5d5ea123a3008d8f2061d443b47bb4072d369c04b5617ec76",
+     "size": 132118,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    }
+   ]
+  },
   "513EE998": {
    "crc32": "513EE998",
    "size": 16777216,
@@ -8715,6 +8799,34 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonCathodeTamer_0.9",
      "notes": "Digimon Adventure: Cathode Tamer is a Bandai strategy RPG for the WonderSwan, released only in Japan in 2000. Ryo is pulled into the Digital World and raises his Digimon through grid battles, Digivolutions and Variable attacks.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Digimon Adventure - Cathode Tamer (Japan).ws* (2 MB, CRC32 42AD238B) with Floating IPS, beat or ROM Patcher JS. The size does not change; keep the .ws extension.\n\n* Normal: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.4.bps`, patched ROM CRC32 5BA8B8C5.\n* ALL CAPS: `Digimon.Adventure.Cathode.Tamer.EN.v0.9.4.ALL.CAPS.bps`, patched ROM CRC32 1AE9A829.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.4.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.4).ws\"\n\n    flips --apply \"Digimon.Adventure.Cathode.Tamer.EN.v0.9.4.ALL.CAPS.bps\" \"Digimon Adventure - Cathode Tamer (Japan).ws\" \"Digimon Adventure - Cathode Tamer (EN v0.9.4 ALL …"
+    }
+   ]
+  },
+  "5CA122DC": {
+   "crc32": "5CA122DC",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4ed9fbb3733d7f22",
+     "game": "Wild Card",
+     "variant": "wild-card-fr-1.1",
+     "version": "1.1",
+     "language": "fr",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "5CA122DC",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-fr-1.1.bps",
+     "sha256": "4ed9fbb3733d7f22dfc0189b80143204463f25e181fbf76b1c85b8857e5dffa6",
+     "size": 137339,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
     }
    ]
   },
@@ -12549,6 +12661,34 @@
     }
    ],
    "produced_by": []
+  },
+  "8C488177": {
+   "crc32": "8C488177",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "0bf5c403f5f53c6a",
+     "game": "Wild Card",
+     "variant": "wild-card-de-1.1",
+     "version": "1.1",
+     "language": "de",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "8C488177",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-de-1.1.bps",
+     "sha256": "0bf5c403f5f53c6a78ca7860163ac37a44a1683a05f6f07cc7771c55de306d90",
+     "size": 135875,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    }
+   ]
   },
   "8C660676": {
    "crc32": "8C660676",
@@ -16431,6 +16571,34 @@
     }
    ]
   },
+  "B7DDBADA": {
+   "crc32": "B7DDBADA",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "65423dc17216ae82",
+     "game": "Wild Card",
+     "variant": "wild-card-sv-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "B7DDBADA",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-sv-1.1.bps",
+     "sha256": "65423dc17216ae8275f7e0b33dbf99e013c86d6f2f29c1165142fbae21582aca",
+     "size": 131614,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    }
+   ]
+  },
   "B93750A3": {
    "crc32": "B93750A3",
    "size": 2097152,
@@ -18819,13 +18987,233 @@
    ],
    "patches": [
     {
+     "id": "fbe6823f563a27d5",
+     "game": "Wild Card",
+     "variant": "wild-card-da-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "50F0DF01",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-da-1.1.bps",
+     "sha256": "fbe6823f563a27d5d5ea123a3008d8f2061d443b47bb4072d369c04b5617ec76",
+     "size": 132118,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    },
+    {
+     "id": "0bf5c403f5f53c6a",
+     "game": "Wild Card",
+     "variant": "wild-card-de-1.1",
+     "version": "1.1",
+     "language": "de",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "8C488177",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-de-1.1.bps",
+     "sha256": "0bf5c403f5f53c6a78ca7860163ac37a44a1683a05f6f07cc7771c55de306d90",
+     "size": 135875,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    },
+    {
+     "id": "1b7eb016c6872639",
+     "game": "Wild Card",
+     "variant": "wild-card-es-1.1",
+     "version": "1.1",
+     "language": "es",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "FD0FDD0B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-es-1.1.bps",
+     "sha256": "1b7eb016c6872639e843911d9f90cfc02a96cda502384a0fb75ed78d871dfcbd",
+     "size": 135844,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    },
+    {
+     "id": "5d5fd065730f0b6c",
+     "game": "Wild Card",
+     "variant": "wild-card-fi-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "DBEFD1B7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-fi-1.1.bps",
+     "sha256": "5d5fd065730f0b6c5874973524ca051d63fd618d705b983fb70d22d6bdf8d2dd",
+     "size": 130584,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    },
+    {
+     "id": "4ed9fbb3733d7f22",
+     "game": "Wild Card",
+     "variant": "wild-card-fr-1.1",
+     "version": "1.1",
+     "language": "fr",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "5CA122DC",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-fr-1.1.bps",
+     "sha256": "4ed9fbb3733d7f22dfc0189b80143204463f25e181fbf76b1c85b8857e5dffa6",
+     "size": 137339,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    },
+    {
+     "id": "14243ba51a279167",
+     "game": "Wild Card",
+     "variant": "wild-card-it-1.1",
+     "version": "1.1",
+     "language": "it",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "460F1076",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-it-1.1.bps",
+     "sha256": "14243ba51a2791670918ae5432d76847f194df4a7e6b1b1359e0c749ff446817",
+     "size": 136736,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    },
+    {
+     "id": "9026ebb32f4538ee",
+     "game": "Wild Card",
+     "variant": "wild-card-nb-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "34DE192B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-nb-1.1.bps",
+     "sha256": "9026ebb32f4538eeeafcb346a4ca233cbce8c2e72926b9cf552a5ec789446008",
+     "size": 131027,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    },
+    {
+     "id": "c3db76021281666e",
+     "game": "Wild Card",
+     "variant": "wild-card-nl-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "E187CB97",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-nl-1.1.bps",
+     "sha256": "c3db76021281666eb29cac5f8ae29af0b5961526e3ffb3e12a900ea953812935",
+     "size": 132940,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    },
+    {
+     "id": "f0316c925b30115d",
+     "game": "Wild Card",
+     "variant": "wild-card-pt-BR-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "F4B10763",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-pt-BR-1.1.bps",
+     "sha256": "f0316c925b30115d3d0d77a041aa4daf282888db39b17fd62d1171b2bb4116bc",
+     "size": 137314,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    },
+    {
+     "id": "65423dc17216ae82",
+     "game": "Wild Card",
+     "variant": "wild-card-sv-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "B7DDBADA",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-sv-1.1.bps",
+     "sha256": "65423dc17216ae8275f7e0b33dbf99e013c86d6f2f29c1165142fbae21582aca",
+     "size": 131614,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    },
+    {
+     "id": "ace4f581308b4227",
+     "game": "Wild Card",
+     "variant": "wild-card-zh-Hans-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "F331EFC0",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-zh-Hans-1.1.bps",
+     "sha256": "ace4f581308b4227462e192baba8029e2b95ad577e168878dbe88882cb90afb5",
+     "size": 189098,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    },
+    {
      "id": "e855855628568c68",
      "game": "Wild Card",
      "variant": "wild-card-en-1.0",
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D9401F0A",
@@ -18845,7 +19233,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D9401F0A",
@@ -18977,6 +19365,34 @@
     }
    ]
   },
+  "DBEFD1B7": {
+   "crc32": "DBEFD1B7",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5d5fd065730f0b6c",
+     "game": "Wild Card",
+     "variant": "wild-card-fi-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "DBEFD1B7",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-fi-1.1.bps",
+     "sha256": "5d5fd065730f0b6c5874973524ca051d63fd618d705b983fb70d22d6bdf8d2dd",
+     "size": 130584,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    }
+   ]
+  },
   "DCAAFE90": {
    "crc32": "DCAAFE90",
    "size": 8388608,
@@ -19047,7 +19463,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "D9401F0A",
@@ -19202,6 +19618,34 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/HxH_GreedIsland_0.9",
      "notes": "**Hunter X Hunter - Greed Island** is Bandai's 2003 WonderSwan Color RPG based on the Greed Island arc of Yoshihiro Togashi's *Hunter x Hunter*, released only in Japan. Gon and Killua enter Greed Island, the game made by Ging, train with Bisky, hunt for the 100 Specified Slot cards and run into Razor, the Bomber and the Phantom Troupe along the way. Battles are fought on a grid with Nen techniques and spell cards.\n\nCharacters use the **English dub / Viz names** (Gon, Killua, Bisky, Kurapika, Hisoka, Chrollo, Phinks, Feitan, Razor, Tsezguerra, Genthru, Binolt...), and cards use the official English names where they exist (Patch of Forest, Patch of Shore, Breath of Archangel, Risky Dice, Blue Planet...).\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the .bps patches to *Hunter X Hunter - Greed Island (Japan) (Rev 1).wsc* (No-Intro, 8 MB, CRC32 130AF567) with Floating IPS, beat or ROM Patcher JS. Keep the .wsc extension.\n\n* Normal: `Hunter X Hunter - Greed Island (EN v0.9).bps`, result CRC32 CA91BA94.\n* ALL CAPS: `Hunter X Hunter - Greed Island (EN v0.9, ALL CAPS).bps`, result CRC32 E08BCD72.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hunter X Hunter - Greed Island (EN …"
+    }
+   ]
+  },
+  "E187CB97": {
+   "crc32": "E187CB97",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c3db76021281666e",
+     "game": "Wild Card",
+     "variant": "wild-card-nl-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "E187CB97",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-nl-1.1.bps",
+     "sha256": "c3db76021281666eb29cac5f8ae29af0b5961526e3ffb3e12a900ea953812935",
+     "size": 132940,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
     }
    ]
   },
@@ -21217,6 +21661,34 @@
    ],
    "produced_by": []
   },
+  "F331EFC0": {
+   "crc32": "F331EFC0",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "ace4f581308b4227",
+     "game": "Wild Card",
+     "variant": "wild-card-zh-Hans-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "F331EFC0",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-zh-Hans-1.1.bps",
+     "sha256": "ace4f581308b4227462e192baba8029e2b95ad577e168878dbe88882cb90afb5",
+     "size": 189098,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+    }
+   ]
+  },
   "F366172E": {
    "crc32": "F366172E",
    "size": 1048576,
@@ -21320,6 +21792,34 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipeGBC_0.9",
      "notes": "**Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen** is Banpresto's 1999 Game Boy Color game (also playable on the original Game Boy) based on the anime *Kakutou Ryouri Densetsu Bistro Recipe*, released only in Japan. Young Zen and his little sister Karin set out to find their father Tsukiji, a Bistra who vanished in a tournament set up by Don Cook and his Bishokker Corps. Cook dishes, turn them into fighting Foodons with Recipe Cards, battle rival Bistras, learn their recipes and free the four continents on the way to Bistgarm. It is the first Game Boy Color game in this repository.\n\nThis translation keeps the **original Japanese names** (Zen, Karin, Pitan, Haoji, Tsukiji, Bishokker, Foodon names romanized from the Japanese puns), not the names of the US dub *Fighting Foodons*.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply the .bps patch to *Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Japan) (SGB Enhanced) (GB Compatible).gbc* (No-Intro, 1 MB, CRC32 459A126B) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 F44599E3. Keep the .gbc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
+  "F4B10763": {
+   "crc32": "F4B10763",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "f0316c925b30115d",
+     "game": "Wild Card",
+     "variant": "wild-card-pt-BR-1.1",
+     "version": "1.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "F4B10763",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-pt-BR-1.1.bps",
+     "sha256": "f0316c925b30115d3d0d77a041aa4daf282888db39b17fd62d1171b2bb4116bc",
+     "size": 137314,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
     }
    ]
   },
@@ -21955,6 +22455,34 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/last-stand-v1.0",
      "notes": "# Last Stand (WonderSwan) - AI English translation patch v1.0\n\n**Last Stand** (ラストスタンド) is a strategy RPG for the mono WonderSwan, published by Bandai in Japan in 1999. A prince, a princess and their old butler Oblight have not aged in hundreds of years, until the demi-beasts of the world turn violent and the old protection of the land, Kruse's Protection, begins to fail. You name your heroes, form them into teams led by Masters, and each month deploy teams on the map to march on a country; the side-view battles then play out on their own, and between battles you train, scout and tutor your heroes and read what became of them. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The story:** the opening, the campfire scenes, the hall dialogue where the heroes join, the captions and every scene that follows. The test run drew all 2,606 story boxes of the script on screen and found no problem. The English needs more boxes than the Japanese in places (432 extra boxes), and the ending has 77 pages against 67 in Japanese.\n* …"
+    }
+   ]
+  },
+  "FD0FDD0B": {
+   "crc32": "FD0FDD0B",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1b7eb016c6872639",
+     "game": "Wild Card",
+     "variant": "wild-card-es-1.1",
+     "version": "1.1",
+     "language": "es",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "D9401F0A",
+     "target_crc32": "FD0FDD0B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-es-1.1.bps",
+     "sha256": "1b7eb016c6872639e843911d9f90cfc02a96cda502384a0fb75ed78d871dfcbd",
+     "size": 135844,
+     "source": "PokemonGoDB/wonderswan-english-patches",
+     "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+     "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
     }
    ]
   },

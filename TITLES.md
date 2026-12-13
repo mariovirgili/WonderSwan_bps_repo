@@ -7,7 +7,7 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 | WonderSwan | 219 | 84 (+8 ⚠️ another dump) |
 | WonderSwan Color | 229 | 79 (+1 ⚠️ another dump) |
 
-Last change to the patch catalog: 2026-12-12.
+Last change to the patch catalog: 2026-12-13.
 
 ## Titles with translation patches (172)
 
@@ -178,7 +178,7 @@ Last change to the patch catalog: 2026-12-12.
 | ✅ | Umizuri ni Ikou! (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/umizuri-ni-ikou-v1.0) |
 | ✅ | Uzumaki - Denshi Kaiki Hen (Japan) (Rev 4) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/uzumaki-denshi-kaiki-hen-v1.0) |
 | ✅ | Vaitz Blade (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/vaitz-blade-v1.0) |
-| ✅ | Wild Card (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-v1.0) |
+| ✅ | Wild Card (Japan) | WonderSwan Color | **German**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**Spanish**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**French**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**Italian**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1) |
 | ✅ | Wonder Classic (Japan) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wonder-classic-v1.0) |
 | ✅ | Wonder Stadium '99 (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium99_0.9) |
 | ✅ | Wonder Stadium (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium_0.9) |
@@ -628,7 +628,7 @@ Last change to the patch catalog: 2026-12-12.
 |  | UnderBabel (Supporting Data) (World) (Ja) (WonderWitch) | `F0B5886C` | — |
 |  | War Cup (World) (Ja) (Proto) (WonderWitch) | `BD2A1D58` | — |
 |  | Well-being (World) (WonderWitch) | `FD6767C9` | — |
-| ✅ | **Wild Card (Japan)** | `D9401F0A` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-v1.0) |
+| ✅ | **Wild Card (Japan)** | `D9401F0A` | **German**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**Spanish**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**French**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**Italian**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1) |
 |  | Witch Typing (World) (Ja) (WonderWitch) | `4180AB58` | — |
 |  | Witches! (World) (WonderWitch) | `8B743ABD` | — |
 |  | With You - Mitsumete Itai (Japan) | `E14E9D36` | — |

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "50F0DF01"
+ },
+ "crc32": "50F0DF01",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "fbe6823f563a27d5",
+   "game": "Wild Card",
+   "variant": "wild-card-da-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D9401F0A",
+   "target_crc32": "50F0DF01",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/wild-card-languages-v1.1/wild-card-da-1.1.bps",
+   "sha256": "fbe6823f563a27d5d5ea123a3008d8f2061d443b47bb4072d369c04b5617ec76",
+   "size": 132118,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1",
+   "notes": "**Wild Card** (ワイルドカード, Square, 2001, WonderSwan Color) in eleven more languages: Brazilian Portuguese, Danish, Dutch, Finnish, French, German, Italian, Norwegian Bokmål, Spanish, Swedish and Simplified Chinese. The English patch is on its own release, wild-card-v1.0, and is unchanged.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\nThe same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely …"
+  }
+ ]
+}
