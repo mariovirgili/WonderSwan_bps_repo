@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-14T18:54:16+00:00",
+  "generated_at": "2026-12-14T19:32:27+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 446,
+  "count": 447,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -4199,6 +4199,60 @@
         "release_notes": "**Digital Monster Card Game - Ver. WonderSwan Color** is a 2002 Bandai card battle game for the WonderSwan Color that never left Japan. It's built around the Digimon Card Game of that era, with the Digimon Tamers cast (plus guests from Adventure and 02). You meet Takato, Rika, Henry and the others around town and in the Digital World, battle them in card tournaments, collect 211 cards and build your own decks.\n\nThis patch translates it into English.\n\n**What's translated**\n\n* The whole story mode (about 800 text boxes), with a new variable-width font.\n* Every card: names, attacks, special/support ability texts, option card effects, and the Digimon profiles in the gallery.\n* The tutorial (9 lessons), the in-battle help bar and prompts, and the speech bubbles of all 14 opponents.\n* Battle screens: phase banners, turn order, card panels (level, type, attribute, option category and timing), the info bar, the guard bar and digivolve overlays.\n* All menus: Deck Edit, Auto Edit, Copy/Rename/Delete Deck, Card Gallery, Card Install, Options, and the Network screens (Net Battle, Card Trade, Recipe Trade).\n* Graphics with Japanese text, redrawn by hand: screen headers, the big card name graphics, type/attribute labels, map plates, deck view labels and every popup.\n* The name entry keyboard now opens on the ABC page.\n\nNames follow the English dub (Takato, Rika, Henry, T.K., Davis, Gallantmon, Beelzemon, MegaGargomon, Omnimon...). Attack names come from the dubs, or from official Bandai …"
       },
       "first_seen": "2026-11-02"
+    },
+    {
+      "id": "a2f8567004cb7971",
+      "game": "Digimon Tamers",
+      "variant": "DigimonTamersBattleSpirit15.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "6CAAD4A2",
+      "target_crc32": "CF990F64",
+      "source_rom": {
+        "crc32": "6CAAD4A2",
+        "size": 8388608,
+        "crc32_from": "bps",
+        "name": "Digimon Tamers - Battle Spirit Ver. 1.5 (Japan).wsc"
+      },
+      "target_rom": {
+        "crc32": "CF990F64",
+        "size": 8388608,
+        "crc32_from": "bps"
+      },
+      "file_name": "DigimonTamersBattleSpirit15.EN.v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonTamersBattleSpirit15_0.9/DigimonTamersBattleSpirit15.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonTamersBattleSpirit15_0.9/DigimonTamersBattleSpirit15.EN.v0.9.bps",
+      "size": 5518,
+      "sha256": "a2f8567004cb79718b7cb5a1343ebe5313e29423c39758908c0820dd8ca8413a",
+      "patch_crc32": "2144DF1C",
+      "source_size": 8388608,
+      "target_size": 8388608,
+      "patch_crc32_footer": "B679B4AB",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "DigimonTamersBattleSpirit15_0.9",
+        "release_name": "Digimon Tamers - Battle Spirit Ver. 1.5 (WSC) EN v0.9",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonTamersBattleSpirit15_0.9",
+        "published_at": "2026-12-14T19:30:50Z",
+        "prerelease": false,
+        "asset_name": "DigimonTamersBattleSpirit15.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/DigimonTamersBattleSpirit15_0.9/DigimonTamersBattleSpirit15.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:881366100:2026-12-14T19:29:54Z:5518",
+        "release_notes": "Digimon Tamers: Battle Spirit Ver. 1.5 (デジモンテイマーズ バトルスピリット Ver.1.5) is Bandai and Dimps' 2002 fighting game for the WonderSwan Color, released only in Japan. It is the expanded edition of Digimon Battle Spirit: new playable Digimon (Lopmon, Gabumon, Impmon, Patamon and more), three new stages, the D-Ark link mode and Millenniummon as the final boss. Fighters collect the D-Spirits that fly out of their opponents; whoever holds more when time runs out wins.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `DigimonTamersBattleSpirit15.EN.v0.9.bps` to *Digimon Tamers - Battle Spirit Ver. 1.5 (Japan).wsc* (8 MB, CRC32 6CAAD4A2) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 CF990F64.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DigimonTamersBattleSpirit15.EN.v0.9.bps\" \"Digimon Tamers - Battle Spirit Ver. 1.5 (Japan).wsc\" \"Digimon Tamers - Battle Spirit Ver. 1.5 (EN v0.9).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\nBandai left the complete …"
+      },
+      "first_seen": "2026-12-14"
     },
     {
       "id": "9e0af6abc106f540",

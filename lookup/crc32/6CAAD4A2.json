@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "6CAAD4A2"
+ },
+ "crc32": "6CAAD4A2",
+ "size": 8388608,
+ "md5": "7e1be9ec064d8e1e92f26668c8a74326",
+ "sha1": "3f39ff494a3d8dd9d55a2e7cf86b47f1c8e8a156",
+ "names": [
+  "Digimon Tamers - Battle Spirit Ver. 1.5 (Japan).wsc"
+ ],
+ "patches": [
+  {
+   "id": "a2f8567004cb7971",
+   "game": "Digimon Tamers",
+   "variant": "DigimonTamersBattleSpirit15.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "6CAAD4A2",
+   "target_crc32": "CF990F64",
+   "target_size": 8388608,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonTamersBattleSpirit15_0.9/DigimonTamersBattleSpirit15.EN.v0.9.bps",
+   "sha256": "a2f8567004cb79718b7cb5a1343ebe5313e29423c39758908c0820dd8ca8413a",
+   "size": 5518,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonTamersBattleSpirit15_0.9",
+   "notes": "Digimon Tamers: Battle Spirit Ver. 1.5 (デジモンテイマーズ バトルスピリット Ver.1.5) is Bandai and Dimps' 2002 fighting game for the WonderSwan Color, released only in Japan. It is the expanded edition of Digimon Battle Spirit: new playable Digimon (Lopmon, Gabumon, Impmon, Patamon and more), three new stages, the D-Ark link mode and Millenniummon as the final boss. Fighters collect the D-Spirits that fly out of their opponents; whoever holds more when time runs out wins.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `DigimonTamersBattleSpirit15.EN.v0.9.bps` to *Digimon Tamers - Battle Spirit Ver. 1.5 (Japan).wsc* (8 MB, CRC32 6CAAD4A2) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 CF990F64.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"DigimonTamersBattleSpirit15.EN.v0.9.bps\" \"Digimon Tamers - Battle Spirit Ver. 1.5 (Japan).wsc\" \"Digimon Tamers - Battle Spirit Ver. 1.5 (EN v0.9).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\nBandai left the complete …"
+  }
+ ],
+ "produced_by": []
+}

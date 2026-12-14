@@ -5,11 +5,11 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | WonderSwan | 219 | 84 (+8 ⚠️ another dump) |
-| WonderSwan Color | 229 | 80 (+1 ⚠️ another dump) |
+| WonderSwan Color | 229 | 81 (+1 ⚠️ another dump) |
 
 Last change to the patch catalog: 2026-12-14.
 
-## Titles with translation patches (173)
+## Titles with translation patches (174)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -36,6 +36,7 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | Digimon Adventure - Anode Tamer (Japan) (Rev 1) | WonderSwan | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonAnodeTamer_0.9) |
 | ✅ | Digimon Adventure - Cathode Tamer (Japan) | WonderSwan | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonCathodeTamer_0.9) |
 | ✅ | Digimon Adventure Campaign (Japan) (Limited Version) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/digimon-adventure-campaign-v1.0) |
+| ✅ | Digimon Tamers - Battle Spirit Ver. 1.5 (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonTamersBattleSpirit15_0.9) |
 | ✅ | Digimon Tamers - Brave Tamer (Japan) (Rev 1) | WonderSwan Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Digimon-tamers_v0.9) |
 | ✅ | Digimon Tamers - Digimon Medley (Japan) (Rev 1) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonMedley_0.9.2) |
 | ✅ | Digital Monster - D-Project (Japan) (Rev 2) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/D-Project_v0.9) |
@@ -455,7 +456,7 @@ Last change to the patch catalog: 2026-12-14.
 |  | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1) (WS Compatible) | `62F4E4B4` | — |
 |  | Digimon Adventure 02 - D1 Tamers (Japan) (WS Compatible) | `4D28637E` | — |
 |  | Digimon Tamers - Battle Spirit (Japan, Korea) (En,Ja) | `C927BFCB` | — |
-|  | Digimon Tamers - Battle Spirit Ver. 1.5 (Japan) | `6CAAD4A2` | — |
+| ✅ | **Digimon Tamers - Battle Spirit Ver. 1.5 (Japan)** | `6CAAD4A2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonTamersBattleSpirit15_0.9) |
 | ✅ | **Digimon Tamers - Brave Tamer (Japan) (Rev 1)** | `F1F4D41F` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Digimon-tamers_v0.9) |
 | ✅ | **Digimon Tamers - Digimon Medley (Japan) (Rev 1) (WS Compatible)** | `84A46949` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonMedley_0.9.2) |
 |  | Digimon Tamers - Digimon Medley (Japan) (WS Compatible) | `FA92418D` | — |
