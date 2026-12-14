@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "506E2215"
+ },
+ "crc32": "506E2215",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "b197311c6af1adfa",
+   "game": "Mahjong Touryuumon (WS/WSC) EN",
+   "variant": "MahjongTouryuumon.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E7E7FD4C",
+   "target_crc32": "506E2215",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MahjongTouryuumon_0.9/MahjongTouryuumon.EN.v0.9.bps",
+   "sha256": "b197311c6af1adfaed4bee71ab6ab62c3b3917679831cba7ac1588cced8a2174",
+   "size": 112994,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MahjongTouryuumon_0.9",
+   "notes": "Mahjong Touryuumon (麻雀登龍門) is Sammy's 1999 four-player riichi mahjong game for the WonderSwan, released only in Japan (AI engine by Chat Noir). It has free play against 25 opponents with their own playing styles, six tournaments with entry fees and prize money, detailed records, a score calculator, link play and a full set of house rules.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `MahjongTouryuumon.EN.v0.9.bps` to *Mahjong Touryuumon (Japan) (Rev 3).ws* (1 MB, CRC32 E7E7FD4C) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 506E2215.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MahjongTouryuumon.EN.v0.9.bps\" \"Mahjong Touryuumon (Japan) (Rev 3).ws\" \"Mahjong Touryuumon (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* Save slots, name entry (with an English prompt; the Japanese kana keyboards are kept, the ABC page works for English names), Game Mode menu, Options.\n* Rules screen: all house rules (Kuitan, Sanrenkou, Tsumo …"
+  }
+ ]
+}

@@ -7675,6 +7675,34 @@
    ],
    "produced_by": []
   },
+  "506E2215": {
+   "crc32": "506E2215",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b197311c6af1adfa",
+     "game": "Mahjong Touryuumon (WS/WSC) EN",
+     "variant": "MahjongTouryuumon.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E7E7FD4C",
+     "target_crc32": "506E2215",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MahjongTouryuumon_0.9/MahjongTouryuumon.EN.v0.9.bps",
+     "sha256": "b197311c6af1adfaed4bee71ab6ab62c3b3917679831cba7ac1588cced8a2174",
+     "size": 112994,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MahjongTouryuumon_0.9",
+     "notes": "Mahjong Touryuumon (麻雀登龍門) is Sammy's 1999 four-player riichi mahjong game for the WonderSwan, released only in Japan (AI engine by Chat Noir). It has free play against 25 opponents with their own playing styles, six tournaments with entry fees and prize money, detailed records, a score calculator, link play and a full set of house rules.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `MahjongTouryuumon.EN.v0.9.bps` to *Mahjong Touryuumon (Japan) (Rev 3).ws* (1 MB, CRC32 E7E7FD4C) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 506E2215.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MahjongTouryuumon.EN.v0.9.bps\" \"Mahjong Touryuumon (Japan) (Rev 3).ws\" \"Mahjong Touryuumon (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* Save slots, name entry (with an English prompt; the Japanese kana keyboards are kept, the ABC page works for English names), Game Mode menu, Options.\n* Rules screen: all house rules (Kuitan, Sanrenkou, Tsumo …"
+    }
+   ]
+  },
   "50F0DF01": {
    "crc32": "50F0DF01",
    "size": 2097152,
@@ -20521,6 +20549,38 @@
     }
    ]
   },
+  "E7E7FD4C": {
+   "crc32": "E7E7FD4C",
+   "size": 1048576,
+   "md5": "7edd59281ec08fdb2daaf45e58085e7e",
+   "sha1": "281079b22cb213ee4dda5c304b5b5be028130929",
+   "names": [
+    "Mahjong Touryuumon (Japan) (Rev 3).ws"
+   ],
+   "patches": [
+    {
+     "id": "b197311c6af1adfa",
+     "game": "Mahjong Touryuumon (WS/WSC) EN",
+     "variant": "MahjongTouryuumon.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "E7E7FD4C",
+     "target_crc32": "506E2215",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MahjongTouryuumon_0.9/MahjongTouryuumon.EN.v0.9.bps",
+     "sha256": "b197311c6af1adfaed4bee71ab6ab62c3b3917679831cba7ac1588cced8a2174",
+     "size": 112994,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MahjongTouryuumon_0.9",
+     "notes": "Mahjong Touryuumon (麻雀登龍門) is Sammy's 1999 four-player riichi mahjong game for the WonderSwan, released only in Japan (AI engine by Chat Noir). It has free play against 25 opponents with their own playing styles, six tournaments with entry fees and prize money, detailed records, a score calculator, link play and a full set of house rules.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `MahjongTouryuumon.EN.v0.9.bps` to *Mahjong Touryuumon (Japan) (Rev 3).ws* (1 MB, CRC32 E7E7FD4C) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 506E2215.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MahjongTouryuumon.EN.v0.9.bps\" \"Mahjong Touryuumon (Japan) (Rev 3).ws\" \"Mahjong Touryuumon (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* Save slots, name entry (with an English prompt; the Japanese kana keyboards are kept, the ABC page works for English names), Game Mode menu, Options.\n* Rules screen: all house rules (Kuitan, Sanrenkou, Tsumo …"
+    }
+   ],
+   "produced_by": []
+  },
   "E8DAEE38": {
    "crc32": "E8DAEE38",
    "size": 8388608,
@@ -22961,6 +23021,7 @@
   "7a1023850bddb3b9547a9be8075da01d": "E2317345",
   "7b2180e38b4720ce711768a73c33c9df": "B62E5DD0",
   "7e1be9ec064d8e1e92f26668c8a74326": "6CAAD4A2",
+  "7edd59281ec08fdb2daaf45e58085e7e": "E7E7FD4C",
   "7fa6a3034b8c03fca0b756fb5526ce62": "F8A1DD2B",
   "840be356bd48676bd4e39f1e3d54c3b3": "517F962E",
   "852740c38184f0dbb27ee2bdf670869a": "0D1048F0",
@@ -23077,6 +23138,7 @@
   "2410690ad46667c52b63402df9e95fc8a75cee62": "427056C4",
   "26628eb76c16880b6faf2e706778d91a60144078": "B7243E88",
   "2688ca67ac31ce3d5c3523b0e11cad55e70fa257": "53B9FEF8",
+  "281079b22cb213ee4dda5c304b5b5be028130929": "E7E7FD4C",
   "29e72e7f96f145a0ff56e447f577310df2ec463b": "08C0247B",
   "2b2c2a0566646156bcdde2a00b728c5b8218aa23": "138D1018",
   "2da2a9bcff4813abcb5b2c88095258d89a575378": "D0B20C5A",

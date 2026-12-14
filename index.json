@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-14T19:32:27+00:00",
+  "generated_at": "2026-12-14T20:44:59+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 447,
+  "count": 448,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -11377,6 +11377,60 @@
         "release_notes": "**Magical Drop for WonderSwan** is the 1999 WonderSwan version of Data East's falling-ball puzzle game, published by Bandai and released only in Japan. Grab the coloured drops at the bottom of the field and throw them back up to clear three or more of a colour; chains send drops to the opponent. The cast are the Magical Drop tarot characters (Justice, Star, Moon, Devil, Empress, Chariot, Fool...). Besides Story, Endless and the link-cable Versus mode, this version has a whole tarot fortune-telling mode.\n\nThe translation comes in two versions with the same English text:\n\n* **Black and white:** the game as it was made, a black-and-white WonderSwan game with its original graphics and shades.\n* **Colour** (new): the game turned into a WonderSwan Color game. Every object keeps its original four shades and gets its own four colours: the drops are red, blue, green and yellow as in the arcade games, each of the ten characters has its own portrait colours in matches and in the story dialogues, and the title, the menus, the player select, the story scenes, the playfield, the endless rank screen and every screen of the fortune mode are coloured. It needs a WonderSwan Color or SwanCrystal, or an emulator.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like). It isn't up to the standard of a real fan translation and …"
       },
       "first_seen": "2026-11-14"
+    },
+    {
+      "id": "b197311c6af1adfa",
+      "game": "Mahjong Touryuumon (WS/WSC) EN",
+      "variant": "MahjongTouryuumon.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "E7E7FD4C",
+      "target_crc32": "506E2215",
+      "source_rom": {
+        "crc32": "E7E7FD4C",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Mahjong Touryuumon (Japan) (Rev 3).ws"
+      },
+      "target_rom": {
+        "crc32": "506E2215",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "MahjongTouryuumon.EN.v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/MahjongTouryuumon_0.9/MahjongTouryuumon.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MahjongTouryuumon_0.9/MahjongTouryuumon.EN.v0.9.bps",
+      "size": 112994,
+      "sha256": "b197311c6af1adfaed4bee71ab6ab62c3b3917679831cba7ac1588cced8a2174",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "CE8B4E7C",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "MahjongTouryuumon_0.9",
+        "release_name": "Mahjong Touryuumon (WS/WSC) EN v0.9",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MahjongTouryuumon_0.9",
+        "published_at": "2026-12-14T20:43:40Z",
+        "prerelease": false,
+        "asset_name": "MahjongTouryuumon.EN.v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/MahjongTouryuumon_0.9/MahjongTouryuumon.EN.v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:881652490:2026-12-14T20:42:57Z:112994",
+        "release_notes": "Mahjong Touryuumon (麻雀登龍門) is Sammy's 1999 four-player riichi mahjong game for the WonderSwan, released only in Japan (AI engine by Chat Noir). It has free play against 25 opponents with their own playing styles, six tournaments with entry fees and prize money, detailed records, a score calculator, link play and a full set of house rules.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `MahjongTouryuumon.EN.v0.9.bps` to *Mahjong Touryuumon (Japan) (Rev 3).ws* (1 MB, CRC32 E7E7FD4C) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 506E2215.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MahjongTouryuumon.EN.v0.9.bps\" \"Mahjong Touryuumon (Japan) (Rev 3).ws\" \"Mahjong Touryuumon (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* Save slots, name entry (with an English prompt; the Japanese kana keyboards are kept, the ABC page works for English names), Game Mode menu, Options.\n* Rules screen: all house rules (Kuitan, Sanrenkou, Tsumo …"
+      },
+      "first_seen": "2026-12-14"
     },
     {
       "id": "3fc350fd39cd1c15",
