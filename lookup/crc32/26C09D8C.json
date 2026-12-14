@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "26C09D8C"
+ },
+ "crc32": "26C09D8C",
+ "size": 4194304,
+ "sha1": "20241632d63a4179c664c12842532df48be5b77f",
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "21486f5f6eda2376",
+   "game": "Kidou Senshi Gundam Vol. 1: Side 7",
+   "variant": "gundam-vol1-side7-en-1.2",
+   "version": "1.2",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "08C0247B",
+   "target_crc32": "26C09D8C",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/gundam-vol1-side7-v1.2/gundam-vol1-side7-en-1.2.bps",
+   "sha256": "21486f5f6eda2376af46f2270398a59ea17ec8d56532847f7dc00066b3207ae2",
+   "size": 154716,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol1-side7-v1.2",
+   "notes": "**Kidou Senshi Gundam Vol. 1: Side 7** (機動戦士ガンダム Vol.1 〜SIDE7〜, \"Mobile Suit Gundam Vol. 1: Side 7\") is Bandai's 2001 game for the WonderSwan Color, released only in Japan, and the first of three cartridges that retell the 1979 anime *Mobile Suit Gundam*. This one covers episodes 1-12: Zeon's raid on Side 7, Amuro Ray climbing into the Gundam, the White Base's flight to Earth and the fight with Garma Zabi. Each episode is told in story scenes, with mobile-suit battles in between, and the crew's trust in Amuro rises and falls with how he fights.\n\nThis patch translates it into English. Vol. 1, Vol. 2 and Vol. 3 each have their own patch and their own page.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* The whole script: every story scene and narration, the prologue, the battle chatter and the mission briefings, the ending and the staff credits.\n* Every menu and prompt: the episode select and its maps, weapon help, saving and continuing.\n* Everything drawn as a picture: the title logo (MOBILE SUIT GUNDAM), the 12 episode title cards, the battle labels (commands, weapons and Amuro's …"
+  }
+ ]
+}
