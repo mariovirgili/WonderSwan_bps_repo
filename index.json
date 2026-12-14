@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-14T20:44:59+00:00",
+  "generated_at": "2026-12-14T20:51:40+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -3931,10 +3931,10 @@
       "first_seen": "2026-12-03"
     },
     {
-      "id": "4e76db3575adf186",
+      "id": "8369f28a1830e3db",
       "game": "Digimon Battle Spirit: Digimon Frontier",
-      "variant": "BattleSpiritFrontier.EN.v0.9",
-      "version": "0.9",
+      "variant": "BattleSpiritFrontier.EN.v0.9.1",
+      "version": "0.9.1",
       "language": "en",
       "platform": "wonderswan",
       "latest": true,
@@ -3944,7 +3944,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "8BA49DAB",
-      "target_crc32": "7E9DD50E",
+      "target_crc32": "67C9F8D3",
       "source_rom": {
         "crc32": "8BA49DAB",
         "size": 4194304,
@@ -3952,19 +3952,19 @@
         "name": "Battle Spirit - Digimon Frontier (Japan) (Rev 1).wsc"
       },
       "target_rom": {
-        "crc32": "7E9DD50E",
+        "crc32": "67C9F8D3",
         "size": 4194304,
         "crc32_from": "bps"
       },
-      "file_name": "BattleSpiritFrontier.EN.v0.9.bps",
-      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/BattleSpiritFrontier_0.9/BattleSpiritFrontier.EN.v0.9.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/BattleSpiritFrontier_0.9/BattleSpiritFrontier.EN.v0.9.bps",
-      "size": 52163,
-      "sha256": "4e76db3575adf186b892ec753d57ad3751f1f57e0969ef3613d420c56fe4c84b",
+      "file_name": "BattleSpiritFrontier.EN.v0.9.1.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/BattleSpiritFrontier_0.9/BattleSpiritFrontier.EN.v0.9.1.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/BattleSpiritFrontier_0.9/BattleSpiritFrontier.EN.v0.9.1.bps",
+      "size": 52057,
+      "sha256": "8369f28a1830e3db8612ba8a0199926c78dc658a9ec1e4b3a9d7fdda23a49a61",
       "patch_crc32": "2144DF1C",
       "source_size": 4194304,
       "target_size": 4194304,
-      "patch_crc32_footer": "0CDF6CA4",
+      "patch_crc32_footer": "AFEB3989",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -3972,15 +3972,15 @@
         "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
         "kind": "release_asset",
         "release_tag": "BattleSpiritFrontier_0.9",
-        "release_name": "Digimon Battle Spirit: Digimon Frontier - English v0.9",
+        "release_name": "Digimon Battle Spirit: Digimon Frontier - English v0.9.1",
         "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BattleSpiritFrontier_0.9",
         "published_at": "2026-12-14T18:52:48Z",
         "prerelease": false,
-        "asset_name": "BattleSpiritFrontier.EN.v0.9.bps",
-        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/BattleSpiritFrontier_0.9/BattleSpiritFrontier.EN.v0.9.bps",
+        "asset_name": "BattleSpiritFrontier.EN.v0.9.1.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/BattleSpiritFrontier_0.9/BattleSpiritFrontier.EN.v0.9.1.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:881212120:2026-12-14T18:52:08Z:52163",
-        "release_notes": "Digimon Battle Spirit: Digimon Frontier (バトルスピリット デジモンフロンティア) is Bandai and Dimps' 2002 fighting game for the WonderSwan Color, released only in Japan. Agunimon, Lobomon, Kumamon, Kazemon and Beetlemon fight on multi-level stages collecting the D-Spirits that fly out of their opponents; whoever holds more when time runs out wins, up to the final battle with Cherubimon.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `BattleSpiritFrontier.EN.v0.9.bps` to *Battle Spirit - Digimon Frontier (Japan) (Rev 1).wsc* (4 MB, CRC32 8BA49DAB) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 7E9DD50E.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BattleSpiritFrontier.EN.v0.9.bps\" \"Battle Spirit - Digimon Frontier (Japan) (Rev 1).wsc\" \"Battle Spirit - Digimon Frontier (EN v0.9).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* Title screen (PRESS START and the copyright line) and the main menu buttons (1P Battle, 2P Battle, Options, Pendulum, Collection, …"
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:881680610:2026-12-14T20:49:52Z:52057",
+        "release_notes": "Digimon Battle Spirit: Digimon Frontier (バトルスピリット デジモンフロンティア) is Bandai and Dimps' 2002 fighting game for the WonderSwan Color, released only in Japan. Agunimon, Wolfmon, Chakmon, Fairymon and Blitzmon fight on multi-level stages collecting the D-Spirits that fly out of their opponents; whoever holds more when time runs out wins, up to the final battle with Cherubimon.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `BattleSpiritFrontier.EN.v0.9.1.bps` to *Battle Spirit - Digimon Frontier (Japan) (Rev 1).wsc* (4 MB, CRC32 8BA49DAB) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 67C9F8D3.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"BattleSpiritFrontier.EN.v0.9.1.bps\" \"Battle Spirit - Digimon Frontier (Japan) (Rev 1).wsc\" \"Battle Spirit - Digimon Frontier (EN v0.9.1).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* Title screen (PRESS START and the copyright line) and the main menu buttons (1P Battle, 2P Battle, Options, Pendulum, …"
       },
       "first_seen": "2026-12-14"
     },

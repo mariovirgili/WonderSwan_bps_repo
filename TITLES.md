@@ -19,7 +19,7 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | Arc the Lad - Kishin Fukkatsu (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/ArcTheLad_0.9) |
 | ⚠️ | Armored Unit (Japan) | WonderSwan | ⚠️ for another dump of this title (ROM CRC32 `C11639AF`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/armored-unit-v1.0) |
 | ✅ | Bakusou Dekotora Densetsu for WonderSwan (Japan) | WonderSwan | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dekotora-v1.2) |
-| ✅ | Battle Spirit - Digimon Frontier (Japan) (Rev 1) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BattleSpiritFrontier_0.9) |
+| ✅ | Battle Spirit - Digimon Frontier (Japan) (Rev 1) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BattleSpiritFrontier_0.9) |
 | ✅ | beatmania for WonderSwan (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/beatmania-v1.0) |
 | ✅ | Blue Wing Blitz (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BlueWing_0.9.1) · [Gand46 v5.0.0](https://github.com/Gand46/BlueWingBlitz-Wonderswan-English-Translation-AI_GPT/blob/main/patch/Blue_Wing_Blitz_EN_Phase50_v5.0.0-test.1.bps) |
 | ✅ | Buffers Evolution (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/buffers-evolution-v1.0) |
@@ -428,7 +428,7 @@ Last change to the patch catalog: 2026-12-14.
 |  | Atchi Muite Hoitsu! (World) (Ja) (WonderWitch) | `C1CE966F` | — |
 |  | Atop the Witch's Tower (World) (v1.1) | `23E814CC` | — |
 |  | Battle Spirit - Digimon Frontier (Japan) | `A28D3DC5` | — |
-| ✅ | **Battle Spirit - Digimon Frontier (Japan) (Rev 1)** | `8BA49DAB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BattleSpiritFrontier_0.9) |
+| ✅ | **Battle Spirit - Digimon Frontier (Japan) (Rev 1)** | `8BA49DAB` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BattleSpiritFrontier_0.9) |
 |  | Bio Worms (World) (WonderWitch) | `60C6B1A6` | — |
 |  | BloodStorm (World) (WonderWitch) | `3DB4BAB8` | — |
 | ✅ | **Blue Wing Blitz (Japan) (WS Compatible)** | `99027238` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BlueWing_0.9.1) · [Gand46 v5.0.0](https://github.com/Gand46/BlueWingBlitz-Wonderswan-English-Translation-AI_GPT/blob/main/patch/Blue_Wing_Blitz_EN_Phase50_v5.0.0-test.1.bps) |
