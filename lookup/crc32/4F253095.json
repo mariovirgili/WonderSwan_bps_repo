@@ -16,7 +16,7 @@
    "version": "1.0",
    "language": "en",
    "platform": "wonderswan",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "3B4C60C6",

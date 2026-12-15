@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F7E561B2"
+ },
+ "crc32": "F7E561B2",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "d9a07ed5cef8a3eb",
+   "game": "Dokodemo Hamster",
+   "variant": "dokodemo-hamster-en-long-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "89E7D950",
+   "target_crc32": "F7E561B2",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/dokodemo-hamster-v1.1/dokodemo-hamster-en-long-1.1.bps",
+   "sha256": "d9a07ed5cef8a3eb359346a385d8da5ab296271dd2d061852df1db6cdc7fb302",
+   "size": 85401,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-v1.1",
+   "notes": "**Dokodemo Hamster** (どこでもハムスター) is BEC's 1999 virtual pet for the original (monochrome) WonderSwan, released only in Japan. A little hamster arrives from faraway Hamster Village to live with you. You feed it, play with it and teach it words, and it writes you letters, learns tricks and chatters at you in baby talk, chu.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* All of the hamster's talk and letters (about 1,100 messages), the intro, menus and screen labels (Talk, Food, Mail, Status, Trick List, Remodel, Save...), items, foods, and all 20 tricks (Ninja Vanishing, Moonsault Flip, Parasol Spinning, Juggling...).\n* The words your hamster already knows: 55 built-in English words, in the same categories as the Japanese.\n* Name entry with an English letter grid (capitals, lowercase and symbols), and \"Day N\" / \"Letter N\" counters in place of the Japanese ones.\n* Graphics: the title logo is redrawn as DOKODEMO HAMSTER in the original's bouncy style.\n\nThe hamster's baby talk (でちゅ) becomes a cute \"chu\" (\"Ham-ham~ Nice to meet you, chu!\"). Every sentence that inserts a word you taught was …"
+  }
+ ]
+}

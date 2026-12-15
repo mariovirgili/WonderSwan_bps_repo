@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "FAD93D11"
+ },
+ "crc32": "FAD93D11",
+ "size": 2097152,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "199b070a08a26c77",
+   "game": "mama Mitte",
+   "variant": "mama-mitte-rev-d-emulator-en-1.1",
+   "version": "1.1",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "867A8A3F",
+   "target_crc32": "FAD93D11",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/mama-mitte-v1.1/mama-mitte-rev-d-emulator-en-1.1.bps",
+   "sha256": "199b070a08a26c77928e15bba61823ffe89b9c8365d5fabec106a7be6391ab10",
+   "size": 333878,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mama-mitte-v1.1",
+   "notes": "**mama Mitte** (ママミッテ) is a WonderSwan Color health and baby-care program from Tanita, licensed by Bandai, released only in Japan. It was sold as a set with a Tanita body-fat scale and a special SwanCrystal: you hold the console over the scale and your weight and body fat are sent to it by infrared. The program is meant for a woman before, during and after pregnancy, and for her family. It has a weighing mode, a birth and childcare encyclopedia of 459 articles, measurement data with graphs, exercises, a calendar of family events and customs, user settings, mini-games, and a toy box room that you fill with points from daily weighing. There is no story. This patch translates the whole program into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n## mama Mitte Emulator edition\n\nChoose the Emulator patch that matches your Japanese program revision (A or D). Apply it directly to that clean program. Use a WonderSwan Color or SwanCrystal emulator with 32 KiB SRAM and a cartridge clock. Start a fresh save for this edition, keep its SRAM and clock files together, and check the date on first use. The test build …"
+  }
+ ]
+}

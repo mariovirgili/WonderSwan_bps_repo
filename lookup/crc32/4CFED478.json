@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "4CFED478"
+ },
+ "crc32": "4CFED478",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "54ed7dc0fc44ca1a",
+   "game": "Morita Shougi (WS/WSC) EN",
+   "variant": "MoritaShougi.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D675C265",
+   "target_crc32": "4CFED478",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MoritaShougi_0.9/MoritaShougi.EN.v0.9.bps",
+   "sha256": "54ed7dc0fc44ca1ad1ca00fa6da9a3e1ca77182c5c7b73678c87bd118dfd7874",
+   "size": 5615,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MoritaShougi_0.9",
+   "notes": "Morita Shougi for WonderSwan (森田将棋) is Yuki Enterprise's 1999 shogi game for the WonderSwan, released only in Japan. It is built on Kazuro Morita's shogi engine: you play against the computer at three strength levels, choose to move first or second, and can play even games or any of the classic handicaps (Lance, Bishop, Rook, Rook+Lance, 2, 4 and 6 pieces). It also has undo, a review mode after the game, and a vertical play mode.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `MoritaShougi.EN.v0.9.bps` to *Morita Shougi for WonderSwan (Japan).ws* (1 MB, CRC32 D675C265) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 4CFED478.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MoritaShougi.EN.v0.9.bps\" \"Morita Shougi for WonderSwan (Japan).ws\" \"Morita Shougi (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\n## What is translated\n\n* The game settings box: Side (Black / White), Handicap (Even, Lance, Bishop, Rook, Rook+Lance, 2, 4 and 6 Pieces) and Level (Easy, Normal, Hard), Start.\n* The side panel messages: Your turn, Thinking, …"
+  }
+ ]
+}

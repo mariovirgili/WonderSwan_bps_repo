@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "E41EB07F"
+ },
+ "crc32": "E41EB07F",
+ "size": 8388608,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "25f243d82aa22dcc",
+   "game": "Ring Infinity",
+   "variant": "ring-infinity-en-1.2",
+   "version": "1.2",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "14ADBD4B",
+   "target_crc32": "E41EB07F",
+   "target_size": 8388608,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/ring-infinity-v1.2/ring-infinity-en-1.2.bps",
+   "sha256": "25f243d82aa22dcc3d30d4afc54de868e6cd8de223390c5665bcf4944d2bdc75",
+   "size": 541046,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/ring-infinity-v1.2",
+   "notes": "**Ring Infinity** (リング∞) is a horror sound novel for the WonderSwan, made by MeGAS and released by Bandai with Kadokawa Shoten in Japan in 2000. It continues Koji Suzuki's *Ring*: in the year 2000, Sadako Yamamura's curse spreads again through a videotape passed around a high school, a cursed web page born when that tape reached the Internet, and a nightmare that spreads by being told. Each page shows a photograph above a few lines of prose; read, make the choices (some of them against the clock), and follow three linked stories to their endings, then around the loop that gives the game its ∞. This patch translates it into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* The whole script: every page of narration and dialogue (over 4,200 pages) and every choice of the three stories (the main story, Arisawa's story and the Oshima story), with all their endings.\n* Nishio's additional scenario and the 31 mails from a fellow player, both delivered over WonderGate in 2000 but stored on the cartridge.\n* The title menu, the Yes/No prompts, the save and erase screens, the settings and …"
+  }
+ ]
+}

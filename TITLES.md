@@ -4,12 +4,12 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| WonderSwan | 219 | 85 (+8 ⚠️ another dump) |
+| WonderSwan | 219 | 88 (+8 ⚠️ another dump) |
 | WonderSwan Color | 229 | 81 (+1 ⚠️ another dump) |
 
-Last change to the patch catalog: 2026-12-14.
+Last change to the patch catalog: 2026-12-15.
 
-## Titles with translation patches (175)
+## Titles with translation patches (178)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -32,7 +32,7 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | Dark Eyes - Battle Gate (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DarkEyes_0.9) |
 | ✅ | Densha de Go! (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/densha-de-go-v1.0) |
 | ✅ | Densha de Go! 2 (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DenshaDeGo2_0.9.1) · [Gand46 v0.4.20](https://github.com/Gand46/Densha-de-Go-2-Wonderswan-English-Translation-AI_GPT/blob/main/patches/Densha_de_Go_2_EN_v0.4.20_OPTIONS_FONT_CUMULATIVE.bps) |
-| ⚠️ | Dicing Knight. (Japan) | WonderSwan Color | ⚠️ for another dump of this title (ROM CRC32 `D28DC930`): **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dicing-knight-v1.1) |
+| ⚠️ | Dicing Knight. (Japan) | WonderSwan Color | ⚠️ for another dump of this title (ROM CRC32 `D28DC930`): **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dicing-knight-v1.2) |
 | ✅ | Digimon Adventure - Anode Tamer (Japan) (Rev 1) | WonderSwan | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonAnodeTamer_0.9) |
 | ✅ | Digimon Adventure - Cathode Tamer (Japan) | WonderSwan | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonCathodeTamer_0.9) |
 | ✅ | Digimon Adventure Campaign (Japan) (Limited Version) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/digimon-adventure-campaign-v1.0) |
@@ -43,33 +43,33 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | Digital Monster - Ver. WonderSwan (Japan) (Rev 1) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigitalMonsterWS_0.9) |
 | ✅ | Digital Monster Card Game - Ver. WonderSwan Color (Japan) (Rev 2) | WonderSwan Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/v0.9) |
 | ✅ | Digital Partner (Japan) | WonderSwan | **English**: [PokemonGoDB v1.8](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/digital-partner-v1.8) |
-| ✅ | Dokodemo Hamster (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-v1.0) |
+| ✅ | Dokodemo Hamster (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-v1.1) |
 | ✅ | Dokodemo Hamster 3 - Odekake Saffron (Japan) (Rev 2) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-3-v1.0) |
 | ✅ | Dragon Ball (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DragonBall_0.9) |
-| ✅ | Engacho! for WonderSwan (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/engacho-v1.0) |
+| ✅ | Engacho! for WonderSwan (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/engacho-v1.1) |
 | ✅ | Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FeverSankyo_0.9) |
 | ✅ | Final Fantasy (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FFI_v0.9) |
 | ✅ | Final Fantasy II (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FFII_0.9.2) |
 | ✅ | Final Fantasy IV (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FFIV) |
 | ✅ | Final Lap 2000 (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/final-lap-2000-v1.0) |
 | ✅ | Final Lap Special - GT & Formula Machine (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FinalLapSpecial_0.9.1) |
-| ✅ | Fire Pro Wrestling for WonderSwan (Japan) (Rev 5) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/fire-pro-v1.0) |
+| ✅ | Fire Pro Wrestling for WonderSwan (Japan) (Rev 5) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/fire-pro-v1.1) |
 | ✅ | Fishing Freaks - Bass Rise for WonderSwan (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/fishing-freaks-v1.1) |
 | ✅ | Flash Koibito-kun (Japan) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/flash-koibito-kun-v1.0) |
 | ✅ | From TV Animation One Piece - Chopper no Daibouken (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/OnePiece_0.9) |
-| ✅ | From TV Animation One Piece - Grand Battle Swan Colosseum (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.4](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/grand-battle-v1.4) |
+| ✅ | From TV Animation One Piece - Grand Battle Swan Colosseum (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.5](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/grand-battle-v1.5) |
 | ✅ | From TV Animation One Piece - Mezase Kaizoku Ou! (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kaizoku-ou-v1.0) |
 | ✅ | From TV Animation One Piece - Niji no Shima Densetsu (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/one-piece-niji-v1.1) |
 | ✅ | From TV Animation One Piece - Treasure Wars (Japan) (Rev 1) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/OnePieceTreasureWars_0.9) |
 | ✅ | From TV Animation One Piece - Treasure Wars 2 - Buggy Land e Youkoso (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/OnePieceTreasureWars2_0.9) |
 | ✅ | Front Mission (Japan) | WonderSwan Color | **English**: [Gand46 v035](https://github.com/Gand46/Front-Mission-Wonderswan-English-Translation-AI_GPT/blob/main/patches/v035_TEST_from_clean.bps) |
-| ✅ | Ganso Jajamaru-kun (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/jajamaru-v1.0) |
-| ✅ | Gekitou! Crash Gear Turbo - Gear Champion League (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/crash-gear-turbo-v1.1) |
+| ✅ | Ganso Jajamaru-kun (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/jajamaru-v1.1) |
+| ✅ | Gekitou! Crash Gear Turbo - Gear Champion League (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/crash-gear-turbo-v1.2) |
 | ✅ | Gensou Maden Saiyuuki Retribution - Hi no Ataru Basho de (Japan) (Rev 2) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GensouMaden_0.9) |
 | ⚠️ | Glocal Hexcite (Japan) | WonderSwan | ⚠️ for another dump of this title (ROM CRC32 `8FCD6D2C`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/glocal-hexcite-v1.0) |
 | ✅ | Golden Axe (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GoldenAxe_0.9) |
 | ⚠️ | Gomoku Narabe & Reversi - Touryuumon (Japan) | WonderSwan | ⚠️ for another dump of this title (ROM CRC32 `6CD1411E`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gomoku-reversi-v1.0) |
-| ✅ | Goraku Ou Tango! (Japan) (Rev 2) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/goraku-ou-tango-v1.0) |
+| ✅ | Goraku Ou Tango! (Japan) (Rev 2) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/goraku-ou-tango-v1.1) |
 | ✅ | Guilty Gear Petit (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Petit_0.9) |
 | ✅ | Guilty Gear Petit 2 (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Petit2_v0.9) |
 | ✅ | GunPey EX (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gunpey-ex-v1.0) |
@@ -81,13 +81,13 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | Hunter X Hunter - Ishi o Tsugu Mono (Japan) (Rev 2) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/hxh-ishi-v1.1) |
 | ✅ | Hunter X Hunter - Michibikareshi Mono (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/hxh-michibikareshi-mono-v1.1) |
 | ✅ | Hunter X Hunter - Sorezore no Ketsui (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/HxH_SorezoreNoKetsui_0.9) |
-| ✅ | Inuyasha - Fuuun Emaki (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-fuuun-emaki-v1.1) |
-| ✅ | Inuyasha - Kagome no Sengoku Nikki (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-kagome-no-sengoku-nikki-v1.0) |
+| ✅ | Inuyasha - Fuuun Emaki (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-fuuun-emaki-v1.2) |
+| ✅ | Inuyasha - Kagome no Sengoku Nikki (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-kagome-no-sengoku-nikki-v1.1) |
 | ✅ | Inuyasha - Kagome no Yume Nikki (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-kagome-no-yume-nikki-v1.1) |
 | ✅ | Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21) | WonderSwan Color | **English**: [mariovirgili v2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/JSS_Arrange_2.7) |
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Wonder Battle Hen (Japan) | WonderSwan | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipe_0.9) |
 | ✅ | Kaze no Klonoa - Moonlight Museum (Japan) | WonderSwan | **English**: [mariovirgili v39.4M](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Klonoa_MM_0.9) |
-| ✅ | Keiba Yosou Shien Soft - Yosou Shinkaron (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/keiba-yosou-shinkaron-v1.0) |
+| ✅ | Keiba Yosou Shien Soft - Yosou Shinkaron (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/keiba-yosou-shinkaron-v1.1) |
 | ✅ | Kidou Senshi Gundam - Giren no Yabou - Tokubetsu Hen - Aoki Hoshi no Hasha (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Giren_0.9) |
 | ✅ | Kidou Senshi Gundam SEED (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-seed-v1.1) |
 | ✅ | Kidou Senshi Gundam Vol. 1 - Side 7 (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol1-side7-v1.2) |
@@ -95,12 +95,12 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | Kidou Senshi Gundam Vol. 3 - A Baoa Qu (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol3-a-baoa-qu-v1.2) |
 | ✅ | Kinnikuman II-Sei - Choujin Seisenshi (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KinnikumanCS_0.9) |
 | ✅ | Kinnikuman II-Sei - Dream Tag Match (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kinnikuman_0.9) |
-| ✅ | Kiss Yori... - Seaside Serenade (Japan) (Rev 2) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kiss-yori-seaside-serenade-v1.0) |
+| ✅ | Kiss Yori... - Seaside Serenade (Japan) (Rev 2) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kiss-yori-seaside-serenade-v1.1) |
 | ✅ | Kurupara! (Japan) (Rev 1) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kurupara_0.9) |
 | ✅ | Kyousouba Ikusei Simulation - Keiba (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kyousouba-keiba-v1.0) |
 | ✅ | Langrisser Millennium WS - The Last Century (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/langrisser-millennium-v1.0) |
-| ✅ | Last Alive (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/last-alive-v1.1) |
-| ✅ | Last Stand (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/last-stand-v1.0) |
+| ✅ | Last Alive (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/last-alive-v1.2) |
+| ✅ | Last Stand (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/last-stand-v1.1) |
 | ⚠️ | Lode Runner for WonderSwan (Japan) | WonderSwan | ⚠️ for another dump of this title (ROM CRC32 `E407CABF`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/lode-runner-v1.0)<br>**Japanese**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/lode-runner-v1.0) |
 | ✅ | Macross - True Love Song (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MacrossTLS_0.9) |
 | ✅ | Magical Drop for WonderSwan (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MagicalDrop_0.9) |
@@ -116,28 +116,31 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | Mikeneko Holmes - Ghost Panic (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mikeneko-holmes-ghost-panic-v1.1) |
 | ✅ | Mobile Suit Gundam MSVS (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-msvs-v1.0) |
 | ✅ | MobileWonderGate (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mobile-wondergate-v1.0) |
+| ✅ | Moero!! Pro Yakyuu Rookies (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MoeroProYakyuuRookies_0.9) |
+| ✅ | Morita Shougi for WonderSwan (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MoritaShougi_0.9) |
 | ✅ | Mr. Driller (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MrDriller_0.9) |
 | ✅ | Namco Super Wars (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/NamcoSuperWars_0.9.1) |
 | ✅ | Naruto - Konoha Ninpouchou (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/naruto-konoha-ninpouchou-v1.1) |
 | ✅ | Nazo Ou Pocket (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.1) |
 | ✅ | Neon Genesis Evangelion - Shito Ikusei (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Evangelion_ShitoIkusei_0.9.1) |
 | ✅ | Nice On (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nice-on-v1.0) |
-| ⚠️ | Nobunaga no Yabou for WonderSwan (Japan) | WonderSwan | ⚠️ for another dump of this title (ROM CRC32 `C1734309`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nobunaga-no-yabou-v1.0) |
+| ✅ | Nihon Pro Mahjong Renmei Kounin - Tetsuman (Japan) (Rev 2) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Tetsuman_0.9) |
+| ⚠️ | Nobunaga no Yabou for WonderSwan (Japan) | WonderSwan | ⚠️ for another dump of this title (ROM CRC32 `C1734309`): **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nobunaga-no-yabou-v1.1) |
 | ✅ | Ou-chan no Oekaki Logic (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Ouchan_0.9) |
-| ✅ | Pocket Fighter (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/pocket-fighter-v1.0) |
+| ✅ | Pocket Fighter (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/pocket-fighter-v1.1) |
 | ✅ | Pocket no Naka no Doraemon (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PocketDoraemon_0.9) |
 | ✅ | Puyo Puyo Tsuu (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PuyoPuyoTsuu_0.9) |
 | ✅ | Puzzle Bobble (Japan) | WonderSwan | **English**: [mariovirgili v0.9.5.16](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PuzzleBobble_0.9.5) |
 | ✅ | Raku Jongg (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/raku-jongg-v1.1) |
 | ✅ | Rhyme Rider Kerorican (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/rhyme-rider-kerorican-v1.1) |
-| ✅ | Ring Infinity (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/RingInfinity) · [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/ring-infinity-v1.1) |
+| ✅ | Ring Infinity (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/RingInfinity) · [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/ring-infinity-v1.2) |
 | ✅ | Riviera - Yakusoku no Chi Riviera (Japan) | WonderSwan Color | **English**: [Gand46 v0110](https://github.com/Gand46/Riviera-Wonderswan-English-Translation-AI_GPT/blob/main/sources/Riviera_S457_FULL_SOURCE/patches/Riviera_CLEAN_JP_to_v0110_S457_cumulative.bps) |
 | ✅ | Riviera - Yakusoku no Chi Riviera (Japan) (Rev 1) | WonderSwan Color | **English**: [mariovirgili v0.9.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Riviera_0.9) |
 | ✅ | Rockman EXE - N1 Battle (Japan) (Rev 1) | WonderSwan Color | **English**: [Gand46](https://github.com/Gand46/Rockman-EXE-N1-Battle-ChipControl-Wonderswan-English-Translation-AI_GPT/blob/main/patches/qa09/Rockman_N1_English_QA09_MANT05.bps) |
 | ✅ | Romancing Sa-Ga (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Petit1_v0.9) |
-| ✅ | RUN=DIM - Return to Earth (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/run-dim-v1.1) |
+| ✅ | RUN=DIM - Return to Earth (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/run-dim-v1.2) |
 | ✅ | Saint Seiya - Ougon Densetsu Hen - Perfect Edition (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.8.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_0.9)<br>**Portuguese**: [mariovirgili v0.1.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_PT-BR_0.1) |
-| ✅ | Sangokushi for WonderSwan (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sangokushi-v1.0) |
+| ✅ | Sangokushi for WonderSwan (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sangokushi-v1.1) |
 | ⚠️ | Sangokushi II for WonderSwan (Japan) | WonderSwan | ⚠️ for another dump of this title (ROM CRC32 `812B720D`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sangokushi-2-v1.0) |
 | ✅ | SD Gundam - Emotional Jam (Japan) (Rev 3) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sd-gundam-emotional-jam-v1.0) |
 | ✅ | SD Gundam - Operation U.C. (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/v0.9.1) |
@@ -147,7 +150,7 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | SD Gundam G Generation - Gather Beat 2 (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.6](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gather-beat-2-v1.6) |
 | ✅ | SD Gundam G Generation - Mono-Eye Gundams (Japan) (Rev 2) | WonderSwan Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MonoEyeGundams_0.9.1) |
 | ✅ | SD Gundam Gashapon Senki - Episode 1 (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sd-gundam-gashapon-senki-v1.0) |
-| ✅ | Senkaiden - TV Animation Senkaiden Houshin Engi Yori (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-v1.0) |
+| ✅ | Senkaiden - TV Animation Senkaiden Houshin Engi Yori (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-v1.1) |
 | ✅ | Senkaiden Ni - TV Animation Senkaiden Houshin Engi Yori (Japan) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-ni-v1.1) |
 | ✅ | Sennou Millennium (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sennou-millennium-v1.0) |
 | ✅ | Shaman King - Asu e no Ishi (Japan) (Rev 1) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shaman-king-asu-e-no-ishi-v1.1) |
@@ -166,7 +169,7 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | Super Robot Taisen Compact 2 - Dai-1-bu - Chijou Gekidou Hen (Japan) | WonderSwan | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part1-v1.2) |
 | ✅ | Super Robot Taisen Compact 2 - Dai-2-bu - Uchuu Gekishin Hen (Japan) (Rev 4) | WonderSwan | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part2-v1.2) |
 | ✅ | Super Robot Taisen Compact 2 - Dai-3-bu - Ginga Kessen Hen (Japan) (Rev 2) | WonderSwan | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part3-v1.2) |
-| ✅ | Super Robot Taisen Compact 3 (Japan) (Rev 6) | WonderSwan Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.3) |
+| ✅ | Super Robot Taisen Compact 3 (Japan) (Rev 6) | WonderSwan Color | **English**: [PokemonGoDB v1.4](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.4) |
 | ✅ | Super Robot Taisen Compact for WonderSwan Color (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.3) |
 | ✅ | Tanjou Debut for WonderSwan (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tanjou-debut-v1.0) |
 | ✅ | Tare Panda no GunPey (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tare-panda-gunpey-v1.0) |
@@ -175,13 +178,13 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | Terrors 2 (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Terrors2_0.9) |
 | ✅ | Tetsujin 28 Gou (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Tetsujin28_0.9) |
 | ✅ | Time Bokan Series - Bokan Densetsu - Buta mo Odaterya Doronboo (Japan) | WonderSwan | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BokanDensetsu_0.9) |
-| ✅ | Tokyo Majin Gakuen - Fuju Houroku (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tokyo-majin-gakuen-v1.1) |
+| ✅ | Tokyo Majin Gakuen - Fuju Houroku (Japan) | WonderSwan | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tokyo-majin-gakuen-v1.2) |
 | ✅ | Uchuu Senkan Yamato (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/UchuuSenkanYamato_0.9) |
 | ✅ | Ultraman - Hikari no Kuni no Shisha (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Ultraman_0.9) |
 | ✅ | Umizuri ni Ikou! (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/umizuri-ni-ikou-v1.0) |
 | ✅ | Uzumaki - Denshi Kaiki Hen (Japan) (Rev 4) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/uzumaki-denshi-kaiki-hen-v1.0) |
-| ✅ | Vaitz Blade (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/vaitz-blade-v1.0) |
-| ✅ | Wild Card (Japan) | WonderSwan Color | **German**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**Spanish**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**French**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**Italian**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1) |
+| ✅ | Vaitz Blade (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/vaitz-blade-v1.1) |
+| ✅ | Wild Card (Japan) | WonderSwan Color | **German**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.2)<br>**Spanish**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**French**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**Italian**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1) |
 | ✅ | Wonder Classic (Japan) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wonder-classic-v1.0) |
 | ✅ | Wonder Stadium '99 (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium99_0.9) |
 | ✅ | Wonder Stadium (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/WonderStadium_0.9) |
@@ -244,23 +247,23 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | **Digital Monster - Ver. WonderSwan (Japan) (Rev 1)** | `AB59DE2E` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigitalMonsterWS_0.9) |
 | ✅ | **Digital Partner (Japan)** | `B5E675AE` | **English**: [PokemonGoDB v1.8](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/digital-partner-v1.8) |
 |  | Disc Upper (World) (WonderWitch) | `3FFF34BA` | — |
-| ✅ | **Dokodemo Hamster (Japan)** | `89E7D950` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-v1.0) |
+| ✅ | **Dokodemo Hamster (Japan)** | `89E7D950` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-v1.1) |
 |  | Dolls (World) (Ja) (WonderWitch) | `C3E6DEFE` | — |
 |  | EF-Cribbage (World) (Ja) (v0.28) (Proto) (WonderWitch) | `A1722E79` | — |
-| ✅ | **Engacho! for WonderSwan (Japan)** | `4E467626` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/engacho-v1.0) |
+| ✅ | **Engacho! for WonderSwan (Japan)** | `4E467626` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/engacho-v1.1) |
 |  | Features (World) (v2.001) (WonderWitch) | `F6569CC8` | — |
 | ✅ | **Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan)** | `8922DD0B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FeverSankyo_0.9) |
 | ✅ | **Final Lap 2000 (Japan)** | `CE2F1A1D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/final-lap-2000-v1.0) |
-| ✅ | **Fire Pro Wrestling for WonderSwan (Japan) (Rev 5)** | `F246A68E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/fire-pro-v1.0) |
+| ✅ | **Fire Pro Wrestling for WonderSwan (Japan) (Rev 5)** | `F246A68E` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/fire-pro-v1.1) |
 | ✅ | **Fishing Freaks - Bass Rise for WonderSwan (Japan)** | `A1FB16FC` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/fishing-freaks-v1.1) |
 | ✅ | **From TV Animation One Piece - Mezase Kaizoku Ou! (Japan)** | `F2E362B8` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kaizoku-ou-v1.0) |
 |  | Frontier (World) (Ja) (WonderWitch) | `774E1875` | — |
 |  | Gachagacha Nyouryoku (World) (Ja) (WonderWitch) | `7B1CC2AB` | — |
-| ✅ | **Ganso Jajamaru-kun (Japan)** | `A193458C` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/jajamaru-v1.0) |
+| ✅ | **Ganso Jajamaru-kun (Japan)** | `A193458C` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/jajamaru-v1.1) |
 |  | GB Yu-Gi-Oh Database (World) (Ja) (WonderWitch) | `BB90306F` | — |
 | ⚠️ | **Glocal Hexcite (Japan)** | `4AED3911` | ⚠️ for another dump of this title (ROM CRC32 `8FCD6D2C`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/glocal-hexcite-v1.0) |
 | ⚠️ | **Gomoku Narabe & Reversi - Touryuumon (Japan)** | `A9F11523` | ⚠️ for another dump of this title (ROM CRC32 `6CD1411E`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gomoku-reversi-v1.0) |
-| ✅ | **Goraku Ou Tango! (Japan) (Rev 2)** | `00137E86` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/goraku-ou-tango-v1.0) |
+| ✅ | **Goraku Ou Tango! (Japan) (Rev 2)** | `00137E86` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/goraku-ou-tango-v1.1) |
 |  | GunPey (Japan) | `A1656BBB` | — |
 | ⚠️ | **Hanafuda Shiyouyo (Japan)** | `4B22270D` | ⚠️ for another dump of this title (ROM CRC32 `8E027330`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/hanafuda-shiyouyo-v1.0) |
 | ✅ | **Harobots (Japan)** | `AA525C04` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/harobots-v1.0) |
@@ -279,14 +282,14 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | **Kakutou Ryouri Densetsu Bistro Recipe - Wonder Battle Hen (Japan)** | `4D103236` | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipe_0.9) |
 |  | Kana (World) (Ja) (WonderWitch) | `B048E00B` | — |
 | ✅ | **Kaze no Klonoa - Moonlight Museum (Japan)** | `80C6EF12` | **English**: [mariovirgili v39.4M](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Klonoa_MM_0.9) |
-| ✅ | **Keiba Yosou Shien Soft - Yosou Shinkaron (Japan)** | `517F962E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/keiba-yosou-shinkaron-v1.0) |
+| ✅ | **Keiba Yosou Shien Soft - Yosou Shinkaron (Japan)** | `517F962E` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/keiba-yosou-shinkaron-v1.1) |
 |  | Kirin Editor + Kuro Pad (World) (Ja) (WonderWitch) | `0B006D79` | — |
 |  | Kiss Communication (World) (Ja) (WonderWitch) | `ACC09417` | — |
-| ✅ | **Kiss Yori... - Seaside Serenade (Japan) (Rev 2)** | `3B4C60C6` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kiss-yori-seaside-serenade-v1.0) |
+| ✅ | **Kiss Yori... - Seaside Serenade (Japan) (Rev 2)** | `3B4C60C6` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kiss-yori-seaside-serenade-v1.1) |
 |  | Kosodate Quiz - Dokodemo My Angel (Japan) | `4C48624C` | — |
 | ✅ | **Kyousouba Ikusei Simulation - Keiba (Japan) (Rev 1)** | `ECFBCB1D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kyousouba-keiba-v1.0) |
 | ✅ | **Langrisser Millennium WS - The Last Century (Japan) (Rev 1)** | `9E0854E2` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/langrisser-millennium-v1.0) |
-| ✅ | **Last Stand (Japan)** | `CCCAF8A1` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/last-stand-v1.0) |
+| ✅ | **Last Stand (Japan)** | `CCCAF8A1` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/last-stand-v1.1) |
 |  | LifeGame for WonderWitch (World) (WonderWitch) | `D52EE0DB` | — |
 |  | LNPUT (World) (Ja) (WonderWitch) | `17A5DBA3` | — |
 | ⚠️ | **Lode Runner for WonderSwan (Japan)** | `21279E82` | ⚠️ for another dump of this title (ROM CRC32 `E407CABF`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/lode-runner-v1.0)<br>**Japanese**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/lode-runner-v1.0) |
@@ -305,16 +308,16 @@ Last change to the patch catalog: 2026-12-14.
 |  | Mingle Magnet (Japan) (En,Ja) (Rev 1) | `9BAAC7BB` | — |
 | ✅ | **Mobile Suit Gundam MSVS (Japan)** | `53B9FEF8` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-msvs-v1.0) |
 | ✅ | **MobileWonderGate (Japan) (Rev 1)** | `80DE367D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mobile-wondergate-v1.0) |
-|  | Moero!! Pro Yakyuu Rookies (Japan) | `EB995E86` | — |
+| ✅ | **Moero!! Pro Yakyuu Rookies (Japan)** | `EB995E86` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MoeroProYakyuuRookies_0.9) |
 |  | Mogura Tatake (World) (Ja) (WonderWitch) | `1454110B` | — |
-|  | Morita Shougi for WonderSwan (Japan) | `D675C265` | — |
+| ✅ | **Morita Shougi for WonderSwan (Japan)** | `D675C265` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MoritaShougi_0.9) |
 |  | Mr. Oha no Ko Bouken - Sai Shuushou Saraba Aishi no Shooting (World) (Ja) (WonderWitch) | `EF104E2F` | — |
 | ✅ | **Nazo Ou Pocket (Japan)** | `4ED8820C` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.1) |
 | ✅ | **Neon Genesis Evangelion - Shito Ikusei (Japan)** | `BF8D9212` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Evangelion_ShitoIkusei_0.9.1) |
 | ✅ | **Nice On (Japan) (Rev 1)** | `B5DBCF12` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nice-on-v1.0) |
 |  | Nigero! (World) (WonderWitch) | `CBD54885` | — |
-|  | Nihon Pro Mahjong Renmei Kounin - Tetsuman (Japan) (Rev 2) | `44B3E67C` | — |
-| ⚠️ | **Nobunaga no Yabou for WonderSwan (Japan)** | `04531734` | ⚠️ for another dump of this title (ROM CRC32 `C1734309`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nobunaga-no-yabou-v1.0) |
+| ✅ | **Nihon Pro Mahjong Renmei Kounin - Tetsuman (Japan) (Rev 2)** | `44B3E67C` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Tetsuman_0.9) |
+| ⚠️ | **Nobunaga no Yabou for WonderSwan (Japan)** | `04531734` | ⚠️ for another dump of this title (ROM CRC32 `C1734309`): **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nobunaga-no-yabou-v1.1) |
 |  | Noiz (World) (v0.62) (Proto) (WonderWitch) | `0C91CA8A` | — |
 |  | Okiraku Daisakusen (World) (Ja) (WonderWitch) | `B86CABEC` | — |
 |  | Omiyage o Kaou! (World) (Ja) (WonderWitch) | `22020909` | — |
@@ -328,7 +331,7 @@ Last change to the patch catalog: 2026-12-14.
 |  | Pepperas! (World) (v0.20) (Proto) (WonderWitch) | `8DDB764A` | — |
 |  | Ping Pong Spy (World) (Ja) (WonderWitch) | `1F5E55DA` | — |
 |  | Pladel (World) (Ja) (WonderWitch) | `8AFD218B` | — |
-| ✅ | **Pocket Fighter (Japan)** | `35361250` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/pocket-fighter-v1.0) |
+| ✅ | **Pocket Fighter (Japan)** | `35361250` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/pocket-fighter-v1.1) |
 |  | Potential Taper - Rewoke World 03 (World) (En) (WonderWitch) | `CF1C007D` | — |
 |  | Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1) | `90F7E6D6` | — |
 |  | Puchipuchi (World) (WonderWitch) | `79C048F7` | — |
@@ -339,12 +342,12 @@ Last change to the patch catalog: 2026-12-14.
 |  | Rainbow Islands - Putty's Party (Japan) | `8F8608AD` | — |
 |  | Renda Machine (World) (Ja) (WonderWitch) | `7B9A755E` | — |
 |  | ReSiA System (World) (Ja) (v0.10) (Proto) (WonderWitch) | `54F597A5` | — |
-| ✅ | **Ring Infinity (Japan)** | `14ADBD4B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/RingInfinity) · [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/ring-infinity-v1.1) |
+| ✅ | **Ring Infinity (Japan)** | `14ADBD4B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/RingInfinity) · [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/ring-infinity-v1.2) |
 |  | Robot Works (Hong Kong) (En,Ja) (Rev 1) | `BE6BE690` | — |
 |  | Robot Works (Japan) | `6ADF0E32` | — |
 |  | Rockman & Forte - Mirai Kara no Chousensha (Japan) | `CD206A9E` | — |
 |  | Saint Dagrat Monogatari (World) (Ja) (WonderWitch) | `95C903A8` | — |
-| ✅ | **Sangokushi for WonderSwan (Japan)** | `E385EE88` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sangokushi-v1.0) |
+| ✅ | **Sangokushi for WonderSwan (Japan)** | `E385EE88` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sangokushi-v1.1) |
 | ⚠️ | **Sangokushi II for WonderSwan (Japan)** | `440B2630` | ⚠️ for another dump of this title (ROM CRC32 `812B720D`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sangokushi-2-v1.0) |
 |  | SD Gundam - Emotional Jam (Japan) (Rev 2) | `ADFC3048` | — |
 | ✅ | **SD Gundam - Emotional Jam (Japan) (Rev 3)** | `AE83F873` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sd-gundam-emotional-jam-v1.0) |
@@ -352,7 +355,7 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | **SD Gundam Gashapon Senki - Episode 1 (Japan)** | `21EB4C59` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sd-gundam-gashapon-senki-v1.0) |
 |  | SD Gundam Gashapon Senki - Episode 1 (Japan) | `2EC1E9C8` | — |
 |  | Senbetsu (World) (Ja) (WonderWitch) | `A2AEEA26` | — |
-| ✅ | **Senkaiden - TV Animation Senkaiden Houshin Engi Yori (Japan)** | `07A3DD46` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-v1.0) |
+| ✅ | **Senkaiden - TV Animation Senkaiden Houshin Engi Yori (Japan)** | `07A3DD46` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-v1.1) |
 | ✅ | **Sennou Millennium (Japan)** | `301436AC` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sennou-millennium-v1.0) |
 | ✅ | **Shanghai Pocket (Japan)** | `1C489351` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shanghai-pocket-v1.0) |
 | ✅ | **Shin Nihon Pro Wrestling - Toukon Retsuden (Japan) (Rev 1)** | `5B76F901` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shin-nihon-pro-wrestling-v1.0) |
@@ -382,7 +385,7 @@ Last change to the patch catalog: 2026-12-14.
 |  | Testarossa (World) (WonderWitch) | `D291B29B` | — |
 | ✅ | **Tetsujin 28 Gou (Japan)** | `6F304DCA` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Tetsujin28_0.9) |
 | ✅ | **Time Bokan Series - Bokan Densetsu - Buta mo Odaterya Doronboo (Japan)** | `7DA6ACB9` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BokanDensetsu_0.9) |
-| ✅ | **Tokyo Majin Gakuen - Fuju Houroku (Japan)** | `91117D1B` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tokyo-majin-gakuen-v1.1) |
+| ✅ | **Tokyo Majin Gakuen - Fuju Houroku (Japan)** | `91117D1B` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tokyo-majin-gakuen-v1.2) |
 |  | Trap Trap (World) (Ja) (WonderWitch) | `2DF069A1` | — |
 |  | Triangle (World) (WonderWitch) | `8E1EF5C6` | — |
 |  | Truchet (World) (WonderWitch) | `224B58F5` | — |
@@ -396,7 +399,7 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | **Uzumaki - Denshi Kaiki Hen (Japan) (Rev 4)** | `812020EF` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/uzumaki-denshi-kaiki-hen-v1.0) |
 |  | Uzumaki - Noroi Simulation (Japan) | `CA3F0B00` | — |
 |  | V-Attacker (World) (WonderWitch) | `9A521DD8` | — |
-| ✅ | **Vaitz Blade (Japan) (Rev 1)** | `8FC9E145` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/vaitz-blade-v1.0) |
+| ✅ | **Vaitz Blade (Japan) (Rev 1)** | `8FC9E145` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/vaitz-blade-v1.1) |
 |  | Virus (World) (WonderWitch) | `555DD2BE` | — |
 |  | Wago (World) (Ja) (WonderWitch) | `CB4C5BD1` | — |
 |  | Wasabi Produce - Street Dancer (Japan) | `1860B655` | — |
@@ -451,7 +454,7 @@ Last change to the patch catalog: 2026-12-14.
 |  | Darkhero Figment - Doris Edition (World) (Ja) (WonderWitch) | `B518B51C` | — |
 |  | Darkhero Figment 2 (World) (Ja) (WonderWitch) | `3951D2D0` | — |
 |  | Dicing Knight (Japan) (En) | `D451AD81` | — |
-| ⚠️ | **Dicing Knight. (Japan)** | `1887389C` | ⚠️ for another dump of this title (ROM CRC32 `D28DC930`): **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dicing-knight-v1.1) |
+| ⚠️ | **Dicing Knight. (Japan)** | `1887389C` | ⚠️ for another dump of this title (ROM CRC32 `D28DC930`): **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dicing-knight-v1.2) |
 |  | Digimon - Anode Tamer & Cathode Tamer - Veedramon Version (Hong Kong) (En) | `77689273` | — |
 |  | Digimon - Anode Tamer & Cathode Tamer - Veedramon Version (Korea) (En) | `7B2A02E3` | — |
 |  | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1) (WS Compatible) | `62F4E4B4` | — |
@@ -481,7 +484,7 @@ Last change to the patch catalog: 2026-12-14.
 |  | Flash Masta Firmware (World) | `AABCE377` | — |
 |  | Flip (World) (Proto) (WonderWitch) | `8111A9B1` | — |
 | ✅ | **From TV Animation One Piece - Chopper no Daibouken (Japan)** | `8E120B5A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/OnePiece_0.9) |
-| ✅ | **From TV Animation One Piece - Grand Battle Swan Colosseum (Japan)** | `F8A1DD2B` | **English**: [PokemonGoDB v1.4](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/grand-battle-v1.4) |
+| ✅ | **From TV Animation One Piece - Grand Battle Swan Colosseum (Japan)** | `F8A1DD2B` | **English**: [PokemonGoDB v1.5](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/grand-battle-v1.5) |
 |  | From TV Animation One Piece - Grand Battle Swan Colosseum (Japan) (Sample) | `23853305` | — |
 | ✅ | **From TV Animation One Piece - Niji no Shima Densetsu (Japan)** | `427056C4` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/one-piece-niji-v1.1) |
 |  | From TV Animation One Piece - Treasure Wars (Japan) | `205503C3` | — |
@@ -489,7 +492,7 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | **From TV Animation One Piece - Treasure Wars 2 - Buggy Land e Youkoso (Japan)** | `0D1048F0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/OnePieceTreasureWars2_0.9) |
 | ✅ | **Front Mission (Japan)** | `2F9E2560` | **English**: [Gand46 v035](https://github.com/Gand46/Front-Mission-Wonderswan-English-Translation-AI_GPT/blob/main/patches/v035_TEST_from_clean.bps) |
 |  | Gansaku Shuu Watch (World) (Ja) (WonderWitch) | `C9C7BA79` | — |
-| ✅ | **Gekitou! Crash Gear Turbo - Gear Champion League (Japan)** | `8A8B827C` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/crash-gear-turbo-v1.1) |
+| ✅ | **Gekitou! Crash Gear Turbo - Gear Champion League (Japan)** | `8A8B827C` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/crash-gear-turbo-v1.2) |
 | ✅ | **Gensou Maden Saiyuuki Retribution - Hi no Ataru Basho de (Japan) (Rev 2)** | `446E2581` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GensouMaden_0.9) |
 | ✅ | **Golden Axe (Japan)** | `BC944A98` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GoldenAxe_0.9) |
 |  | GPS TOOL for WonderSwan (World) (Ja) (WonderWitch) | `982F57F7` | — |
@@ -516,8 +519,8 @@ Last change to the patch catalog: 2026-12-14.
 |  | Ice Cream Shop (World) (WonderWitch) | `5E383EC0` | — |
 |  | Illusion Garden (World) (Ja) (WonderWitch) | `1FBD22DD` | — |
 |  | Inu Renda 2 (World) (Ja) (WonderWitch) | `CCA71DCE` | — |
-| ✅ | **Inuyasha - Fuuun Emaki (Japan)** | `3FF5791F` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-fuuun-emaki-v1.1) |
-| ✅ | **Inuyasha - Kagome no Sengoku Nikki (Japan)** | `0C23D551` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-kagome-no-sengoku-nikki-v1.0) |
+| ✅ | **Inuyasha - Fuuun Emaki (Japan)** | `3FF5791F` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-fuuun-emaki-v1.2) |
+| ✅ | **Inuyasha - Kagome no Sengoku Nikki (Japan)** | `0C23D551` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-kagome-no-sengoku-nikki-v1.1) |
 | ✅ | **Inuyasha - Kagome no Yume Nikki (Japan)** | `44453234` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-kagome-no-yume-nikki-v1.1) |
 |  | Isomon - Get Oh No!! (World) (Ja) (WonderWitch) | `3884DD9F` | — |
 |  | Judgement Silversword (World) (Ja) (WonderWitch) | `B2DFE2B6` | — |
@@ -536,7 +539,7 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | **Kinnikuman II-Sei - Dream Tag Match (Japan)** | `462F9275` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kinnikuman_0.9) |
 | ✅ | **Kurupara! (Japan) (Rev 1)** | `274719F5` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kurupara_0.9) |
 |  | Kuttsuke Su (World) (Ja) (WonderWitch) | `09A94F00` | — |
-| ✅ | **Last Alive (Japan)** | `DA4479BF` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/last-alive-v1.1) |
+| ✅ | **Last Alive (Japan)** | `DA4479BF` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/last-alive-v1.2) |
 |  | Lolita Queen (World) (WonderWitch) | `A1818B41` | — |
 |  | Magical Harvest (World) (v0.99) (WonderWitch) | `6E1513B4` | — |
 |  | Magical Harvest (World) (v1.00) (WonderWitch) (WWGP2001) | `647F7637` | — |
@@ -591,7 +594,7 @@ Last change to the patch catalog: 2026-12-14.
 | ✅ | **Rockman EXE - N1 Battle (Japan) (Rev 1)** | `1F10CA75` | **English**: [Gand46](https://github.com/Gand46/Rockman-EXE-N1-Battle-ChipControl-Wonderswan-English-Translation-AI_GPT/blob/main/patches/qa09/Rockman_N1_English_QA09_MANT05.bps) |
 |  | Rockman EXE WS (Japan) | `658C4B98` | — |
 | ✅ | **Romancing Sa-Ga (Japan)** | `9C98D97D` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Petit1_v0.9) |
-| ✅ | **RUN=DIM - Return to Earth (Japan)** | `15C4552E` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/run-dim-v1.1) |
+| ✅ | **RUN=DIM - Return to Earth (Japan)** | `15C4552E` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/run-dim-v1.2) |
 | ✅ | **Saint Seiya - Ougon Densetsu Hen - Perfect Edition (Japan)** | `6E8A792D` | **English**: [mariovirgili v0.9.8.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_0.9)<br>**Portuguese**: [mariovirgili v0.1.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_PT-BR_0.1) |
 |  | Samegame for WSC (World) (WonderWitch) | `50DB2635` | — |
 |  | Samoner (World) (Ja) (WonderWitch) | `C59BF216` | — |
@@ -615,7 +618,7 @@ Last change to the patch catalog: 2026-12-14.
 |  | Starlight Waltz (World) (Proto) (WonderWitch) | `B7E179D9` | — |
 |  | Starship (World) (Proto) | `BC2636E8` | — |
 |  | Super Robot Taisen Compact 3 (Japan) (Rev 5) | `6918C824` | — |
-| ✅ | **Super Robot Taisen Compact 3 (Japan) (Rev 6)** | `188CA644` | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.3) |
+| ✅ | **Super Robot Taisen Compact 3 (Japan) (Rev 6)** | `188CA644` | **English**: [PokemonGoDB v1.4](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.4) |
 | ✅ | **Super Robot Taisen Compact for WonderSwan Color (Japan)** | `16E0D929` | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.3) |
 |  | Surround (World) (Proto) (WonderWitch) | `9F98D0C2` | — |
 |  | Tank Island (World) (WonderWitch) | `A2E09CCC` | — |
@@ -631,7 +634,7 @@ Last change to the patch catalog: 2026-12-14.
 |  | UnderBabel (Supporting Data) (World) (Ja) (WonderWitch) | `F0B5886C` | — |
 |  | War Cup (World) (Ja) (Proto) (WonderWitch) | `BD2A1D58` | — |
 |  | Well-being (World) (WonderWitch) | `FD6767C9` | — |
-| ✅ | **Wild Card (Japan)** | `D9401F0A` | **German**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**Spanish**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**French**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**Italian**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1) |
+| ✅ | **Wild Card (Japan)** | `D9401F0A` | **German**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.2)<br>**Spanish**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**French**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1)<br>**Italian**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1) |
 |  | Witch Typing (World) (Ja) (WonderWitch) | `4180AB58` | — |
 |  | Witches! (World) (WonderWitch) | `8B743ABD` | — |
 |  | With You - Mitsumete Itai (Japan) | `E14E9D36` | — |
@@ -659,9 +662,9 @@ Patches made for a ROM that is not in the lists above (another dump, revision or
 | GnG Trainer | `EE8B3230` | **English**: [mariovirgili](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Test) |
 | Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Game Boy Color) | `459A126B` | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipeGBC_0.9) |
 | Kakutou Ryouri Densetsu Bistro Recipe - Kettou Bistgarm Hen (Game Boy Color) | `4FBEC464` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroBistgarmGBC_0.9) |
-| Keiba Yosou Shien Soft - Yosou Shinkaron | `945FC213` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/keiba-yosou-shinkaron-v1.0) |
-| mama Mitte | `F366172E` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mama-mitte-v1.0) |
-| mama Mitte | `867A8A3F` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mama-mitte-v1.0) |
+| Keiba Yosou Shien Soft - Yosou Shinkaron | `945FC213` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/keiba-yosou-shinkaron-v1.1) |
+| mama Mitte | `F366172E` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mama-mitte-v1.1) |
+| mama Mitte | `867A8A3F` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mama-mitte-v1.1) |
 | Memories Off Pure (Neo Geo Pocket Color) | `7F919DDE` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MemoriesOffPure_0.9) |
 | Taikyoku Igo: Heisei Kiin | `9597F37F` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/taikyoku-igo-heisei-kiin-v1.0) |
 | Trump Collection | `07A3B862` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/trump-collection-v1.0) |

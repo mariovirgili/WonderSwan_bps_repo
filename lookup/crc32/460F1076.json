@@ -15,7 +15,7 @@
    "version": "1.1",
    "language": "it",
    "platform": "wonderswan_color",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "D9401F0A",

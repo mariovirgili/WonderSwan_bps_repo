@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "2905DF58"
+ },
+ "crc32": "2905DF58",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "c34411622219f171",
+   "game": "Tetsuman (WS/WSC) EN",
+   "variant": "Tetsuman.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "44B3E67C",
+   "target_crc32": "2905DF58",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Tetsuman_0.9/Tetsuman.EN.v0.9.bps",
+   "sha256": "c34411622219f171ddfa241ad02189b0293dcf7a27b64cc8c311c075005b74fc",
+   "size": 15800,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Tetsuman_0.9",
+   "notes": "Nihon Pro Mahjong Renmei Kounin Tetsuman (日本プロ麻雀連盟公認 徹萬) is naxat's 1999 four-player riichi mahjong game for the WonderSwan, made with Chatnoir and endorsed by the Japan Professional Mahjong League, released only in Japan. You play against real league pros: earn tickets in the league, then challenge the four Masters (Ando, Ara, Kojima, Nada) to conquer them all. It also has free play, link play, detailed records and full house rules.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Tetsuman.EN.v0.9.bps` to *Nihon Pro Mahjong Renmei Kounin - Tetsuman (Japan) (Rev 2).ws* (1 MB, CRC32 44B3E67C) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 2905DF58.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Tetsuman.EN.v0.9.bps\" \"Nihon Pro Mahjong Renmei Kounin - Tetsuman (Japan) (Rev 2).ws\" \"Tetsuman (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\n## What is translated\n\n* Name entry (the kana keyboard is kept for Japanese names, use the ABC page for English ones), the main menu (Master Challenge, Free Play, Link Play, Records, Erase …"
+  }
+ ]
+}

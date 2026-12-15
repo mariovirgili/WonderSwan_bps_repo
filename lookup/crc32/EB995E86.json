@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "EB995E86"
+ },
+ "crc32": "EB995E86",
+ "size": 1048576,
+ "md5": "ff73a924c6e7d5190be8a9c749b4c9fd",
+ "sha1": "e88e659cc04fc08a04b8c881f62fe086c5cdab06",
+ "names": [
+  "Moero!! Pro Yakyuu Rookies (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "7b6c1cc1d66748f6",
+   "game": "Moero!! Pro Yakyuu Rookies (WS/WSC) EN",
+   "variant": "MoeroProYakyuuRookies.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "EB995E86",
+   "target_crc32": "95884A2B",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/MoeroProYakyuuRookies_0.9/MoeroProYakyuuRookies.EN.v0.9.bps",
+   "sha256": "7b6c1cc1d66748f63f3df76323d5cc0afa4a1a0b294a6ee5df2ad141901d1ddc",
+   "size": 772999,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MoeroProYakyuuRookies_0.9",
+   "notes": "Moero!! Pro Yakyuu Rookies (燃えろ!!プロ野球 ルーキーズ) is Jaleco's 2000 baseball game for the WonderSwan, released only in Japan. Besides the Pennant Race and Exhibition games with the twelve Japanese pro teams of the 2000 season, it has \"Rookie of the Year!\", a career mode: you create a rookie pitcher or batter, choose a team, train day by day through the season, take part in games with SUPER VISION missions, read the sports headlines about you and aim for the Rookie of the Year award.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `MoeroProYakyuuRookies.EN.v0.9.bps` to *Moero!! Pro Yakyuu Rookies (Japan).ws* (1 MB, CRC32 EB995E86) with Floating IPS, beat or ROM Patcher JS. The patched ROM is 2 MB, CRC32 95884A2B.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MoeroProYakyuuRookies.EN.v0.9.bps\" \"Moero!! Pro Yakyuu Rookies (Japan).ws\" \"Moero!! Pro Yakyuu Rookies (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\n## What is translated\n\n* Main menu, Load / New Game, team select with the full team names, schedules and calendars, game setup (Away/Home, …"
+  }
+ ],
+ "produced_by": []
+}
