@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-15T09:55:16+00:00",
+  "generated_at": "2026-12-15T12:39:29+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 538,
+  "count": 539,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -16778,6 +16778,60 @@
         "release_notes": "Pocket no Naka no Doraemon (\"Doraemon in Your Pocket\") is a 2001 Epoch life-simulation game for the WonderSwan Color, released only in Japan. Doraemon comes out of the Anywhere Door into your room and leaves you a tiny Mini-Dora to look after. You talk with Doraemon every day, answer with the X1-X4 buttons, teach the Mini-Dora new words and send it shopping, fishing and on trips; its personality (Nobita type, Shizuka type, Gian type, Suneo type...) grows from the way you answer. Dorami also sends you mails.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Pocket no Naka no Doraemon (Japan).wsc* (4 MB, CRC32 2B61BB2B) with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB: the English text is stored in the new upper half. Keep the .wsc extension.\n\n* Normal: `Pocket.no.Naka.no.Doraemon.EN.v0.9.bps`, patched ROM CRC32 24BA1B72.\n* ALL CAPS: `Pocket.no.Naka.no.Doraemon.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 EE47B3F8.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
       },
       "first_seen": "2026-12-02"
+    },
+    {
+      "id": "1bfb9f2628cfe2ef",
+      "game": "Pro Mahjong Kiwame (WS/WSC) EN",
+      "variant": "ProMahjongKiwame.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "90F7E6D6",
+      "target_crc32": "23BA2451",
+      "source_rom": {
+        "crc32": "90F7E6D6",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1).ws"
+      },
+      "target_rom": {
+        "crc32": "23BA2451",
+        "size": 1048576,
+        "crc32_from": "bps"
+      },
+      "file_name": "ProMahjongKiwame.EN.v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/ProMahjongKiwame_0.9/ProMahjongKiwame.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/ProMahjongKiwame_0.9/ProMahjongKiwame.EN.v0.9.bps",
+      "size": 172693,
+      "sha256": "1bfb9f2628cfe2ef20df3c47d2256e5c27d4e50d2a3bf67ab80b298a17f3f099",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 1048576,
+      "patch_crc32_footer": "4E4FE522",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "ProMahjongKiwame_0.9",
+        "release_name": "Pro Mahjong Kiwame (WS/WSC) EN v0.9",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/ProMahjongKiwame_0.9",
+        "published_at": "2026-12-15T12:37:46Z",
+        "prerelease": false,
+        "asset_name": "ProMahjongKiwame_EN_v0.9.zip",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/ProMahjongKiwame_0.9/ProMahjongKiwame_EN_v0.9.zip",
+        "archive_member": "ProMahjongKiwame.EN.v0.9.bps",
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:885053399:2026-12-15T12:37:21Z:124676",
+        "release_notes": "Pro Mahjong Kiwame for WonderSwan (プロ麻雀 極 for WonderSwan) is Athena's 1999 four-player mahjong game, released only in Japan. You play against real Japanese professional players such as Yosuke Ide, Yuichi Baba and Kazuko Urata, each with their own style. It has a LEVEL system that unlocks new features as you win, a Hand Album that saves your best hands with a \"What If\" replay, and a MEMO Book of 100 pages with rules, yaku, strategy and profiles of the pros.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `ProMahjongKiwame.EN.v0.9.bps` to *Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1).ws* (1 MB, CRC32 90F7E6D6) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 23BA2451.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ProMahjongKiwame.EN.v0.9.bps\" \"Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1).ws\" \"Pro Mahjong Kiwame (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\n## What is translated\n\n* The MEMO Book: all 100 titles and pages (rules, the 39 yaku with their han value and an English gloss, strategy, the pros' profiles, …"
+      },
+      "first_seen": "2026-12-15"
     },
     {
       "id": "135ee81f6570ea31",

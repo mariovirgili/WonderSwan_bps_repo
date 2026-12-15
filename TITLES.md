@@ -4,12 +4,12 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| WonderSwan | 219 | 89 (+8 ⚠️ another dump) |
+| WonderSwan | 219 | 90 (+8 ⚠️ another dump) |
 | WonderSwan Color | 229 | 81 (+1 ⚠️ another dump) |
 
 Last change to the patch catalog: 2026-12-15.
 
-## Titles with translation patches (179)
+## Titles with translation patches (180)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -129,6 +129,7 @@ Last change to the patch catalog: 2026-12-15.
 | ✅ | Ou-chan no Oekaki Logic (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Ouchan_0.9) |
 | ✅ | Pocket Fighter (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/pocket-fighter-v1.1) |
 | ✅ | Pocket no Naka no Doraemon (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PocketDoraemon_0.9) |
+| ✅ | Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/ProMahjongKiwame_0.9) |
 | ✅ | Puyo Puyo Tsuu (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PuyoPuyoTsuu_0.9) |
 | ✅ | Puzzle Bobble (Japan) | WonderSwan | **English**: [mariovirgili v0.9.5.16](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PuzzleBobble_0.9.5) |
 | ✅ | Raku Jongg (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/raku-jongg-v1.1) |
@@ -334,7 +335,7 @@ Last change to the patch catalog: 2026-12-15.
 |  | Pladel (World) (Ja) (WonderWitch) | `8AFD218B` | — |
 | ✅ | **Pocket Fighter (Japan)** | `35361250` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/pocket-fighter-v1.1) |
 |  | Potential Taper - Rewoke World 03 (World) (En) (WonderWitch) | `CF1C007D` | — |
-|  | Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1) | `90F7E6D6` | — |
+| ✅ | **Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1)** | `90F7E6D6` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/ProMahjongKiwame_0.9) |
 |  | Puchipuchi (World) (WonderWitch) | `79C048F7` | — |
 |  | Pudding Maker (World) (WonderWitch) | `F3BCB194` | — |
 | ✅ | **Puyo Puyo Tsuu (Japan)** | `5A41A7BA` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PuyoPuyoTsuu_0.9) |
