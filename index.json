@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-15T12:39:29+00:00",
+  "generated_at": "2026-12-15T13:14:25+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 539,
+  "count": 540,
   "entries": [
     {
       "id": "fb49f952cc562ee5",
@@ -12086,6 +12086,60 @@
         "archive_member": null,
         "key": "asset:PokemonGoDB/wonderswan-english-patches:882309165:2026-12-14T23:35:35Z:853821",
         "release_notes": "**Kiss Yori... Seaside Serenade** (KISSより... Seaside Serenade) is a summer dating adventure for the WonderSwan, made by KID under Bandai's licence (1999) from the Saturn original. You play a boy in a seaside town over about 42 summer days: you pick where to go on the town map, take evening shifts at the manager's shop, talk to the four heroines (Chihiro Asaoka, Chieri Sugita, Kanna Yamazaki and Miku Hayasaka), phone them, ask them out on dates and get one of the endings on August 31. It was released only in Japan. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** 12,401 messages: the opening, the part-time job and shop scenes, every place on the map, the Real-Time Talk conversations, phone calls, dates, the endings and the staff roll, and every menu. The SOUND TEST song titles and the ALBUM picture captions are in English too.\n* **Text drawn as pictures:** the title's subtitle, the room menu, the conversation tabs, the name-entry buttons and banners, the date bar (weekday and time of day), …"
+      },
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "c20213c9b66a1ccb",
+      "game": "Kosodate Quiz Dokodemo My Angel (WS/WSC) EN",
+      "variant": "KosodateQuiz.EN.v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "4C48624C",
+      "target_crc32": "DD5B68E7",
+      "source_rom": {
+        "crc32": "4C48624C",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "name": "Kosodate Quiz - Dokodemo My Angel (Japan).ws"
+      },
+      "target_rom": {
+        "crc32": "DD5B68E7",
+        "size": 4194304,
+        "crc32_from": "bps"
+      },
+      "file_name": "KosodateQuiz.EN.v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/KosodateQuiz_0.9/KosodateQuiz.EN.v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/KosodateQuiz_0.9/KosodateQuiz.EN.v0.9.bps",
+      "size": 1724985,
+      "sha256": "c20213c9b66a1ccbefce22d42e8d784739d70651057d91a98174f0a1a9f963f4",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 4194304,
+      "patch_crc32_footer": "5205202F",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "KosodateQuiz_0.9",
+        "release_name": "Kosodate Quiz Dokodemo My Angel (WS/WSC) EN v0.9",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KosodateQuiz_0.9",
+        "published_at": "2026-12-15T13:12:35Z",
+        "prerelease": false,
+        "asset_name": "KosodateQuiz_EN_v0.9.zip",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/KosodateQuiz_0.9/KosodateQuiz_EN_v0.9.zip",
+        "archive_member": "KosodateQuiz.EN.v0.9.bps",
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:885191938:2026-12-15T13:12:16Z:504215",
+        "release_notes": "Kosodate Quiz Dokodemo My Angel (子育てクイズ どこでもマイエンジェル) is Bandai's 1999 WonderSwan entry in Namco's \"My Angel\" child-raising quiz series, released only in Japan. You register a newborn baby and raise the child to adulthood by answering quiz questions: the faster you answer, the more money you earn for the family budget, and the questions you get right shape what kind of person your child grows up to be.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `KosodateQuiz.EN.v0.9.bps` to *Kosodate Quiz - Dokodemo My Angel (Japan).ws* (2 MB, CRC32 4C48624C) with Floating IPS, beat or ROM Patcher JS. The patched ROM is 4 MB, CRC32 DD5B68E7.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KosodateQuiz.EN.v0.9.bps\" \"Kosodate Quiz - Dokodemo My Angel (Japan).ws\" \"Kosodate Quiz - Dokodemo My Angel (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\n## What is translated\n\n* All the quiz text: about 26,000 strings, the questions and their four answers for every age of the child, from baby care to school, health, money and growing up.\n* The story and event …"
       },
       "first_seen": "2026-12-15"
     },

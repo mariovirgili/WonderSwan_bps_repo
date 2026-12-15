@@ -4,12 +4,12 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| WonderSwan | 219 | 90 (+8 ⚠️ another dump) |
+| WonderSwan | 219 | 91 (+8 ⚠️ another dump) |
 | WonderSwan Color | 229 | 81 (+1 ⚠️ another dump) |
 
 Last change to the patch catalog: 2026-12-15.
 
-## Titles with translation patches (180)
+## Titles with translation patches (181)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -96,6 +96,7 @@ Last change to the patch catalog: 2026-12-15.
 | ✅ | Kinnikuman II-Sei - Choujin Seisenshi (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KinnikumanCS_0.9) |
 | ✅ | Kinnikuman II-Sei - Dream Tag Match (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kinnikuman_0.9) |
 | ✅ | Kiss Yori... - Seaside Serenade (Japan) (Rev 2) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kiss-yori-seaside-serenade-v1.1) |
+| ✅ | Kosodate Quiz - Dokodemo My Angel (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KosodateQuiz_0.9) |
 | ✅ | Kurupara! (Japan) (Rev 1) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kurupara_0.9) |
 | ✅ | Kyousouba Ikusei Simulation - Keiba (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kyousouba-keiba-v1.0) |
 | ✅ | Langrisser Millennium WS - The Last Century (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/langrisser-millennium-v1.0) |
@@ -288,7 +289,7 @@ Last change to the patch catalog: 2026-12-15.
 |  | Kirin Editor + Kuro Pad (World) (Ja) (WonderWitch) | `0B006D79` | — |
 |  | Kiss Communication (World) (Ja) (WonderWitch) | `ACC09417` | — |
 | ✅ | **Kiss Yori... - Seaside Serenade (Japan) (Rev 2)** | `3B4C60C6` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kiss-yori-seaside-serenade-v1.1) |
-|  | Kosodate Quiz - Dokodemo My Angel (Japan) | `4C48624C` | — |
+| ✅ | **Kosodate Quiz - Dokodemo My Angel (Japan)** | `4C48624C` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KosodateQuiz_0.9) |
 | ✅ | **Kyousouba Ikusei Simulation - Keiba (Japan) (Rev 1)** | `ECFBCB1D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kyousouba-keiba-v1.0) |
 | ✅ | **Langrisser Millennium WS - The Last Century (Japan) (Rev 1)** | `9E0854E2` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/langrisser-millennium-v1.0) |
 | ✅ | **Last Stand (Japan)** | `CCCAF8A1` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/last-stand-v1.1) |

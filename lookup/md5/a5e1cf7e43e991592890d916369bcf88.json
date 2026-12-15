@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "a5e1cf7e43e991592890d916369bcf88"
+ },
+ "crc32": "4C48624C",
+ "size": 2097152,
+ "md5": "a5e1cf7e43e991592890d916369bcf88",
+ "sha1": "52b154a3e36d01357649a9f7f614139ce6cc46b8",
+ "names": [
+  "Kosodate Quiz - Dokodemo My Angel (Japan).ws"
+ ],
+ "patches": [
+  {
+   "id": "c20213c9b66a1ccb",
+   "game": "Kosodate Quiz Dokodemo My Angel (WS/WSC) EN",
+   "variant": "KosodateQuiz.EN.v0.9",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "4C48624C",
+   "target_crc32": "DD5B68E7",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/KosodateQuiz_0.9/KosodateQuiz.EN.v0.9.bps",
+   "sha256": "c20213c9b66a1ccbefce22d42e8d784739d70651057d91a98174f0a1a9f963f4",
+   "size": 1724985,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KosodateQuiz_0.9",
+   "notes": "Kosodate Quiz Dokodemo My Angel (子育てクイズ どこでもマイエンジェル) is Bandai's 1999 WonderSwan entry in Namco's \"My Angel\" child-raising quiz series, released only in Japan. You register a newborn baby and raise the child to adulthood by answering quiz questions: the faster you answer, the more money you earn for the family budget, and the questions you get right shape what kind of person your child grows up to be.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `KosodateQuiz.EN.v0.9.bps` to *Kosodate Quiz - Dokodemo My Angel (Japan).ws* (2 MB, CRC32 4C48624C) with Floating IPS, beat or ROM Patcher JS. The patched ROM is 4 MB, CRC32 DD5B68E7.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"KosodateQuiz.EN.v0.9.bps\" \"Kosodate Quiz - Dokodemo My Angel (Japan).ws\" \"Kosodate Quiz - Dokodemo My Angel (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\n## What is translated\n\n* All the quiz text: about 26,000 strings, the questions and their four answers for every age of the child, from baby care to school, health, money and growing up.\n* The story and event …"
+  }
+ ],
+ "produced_by": []
+}
