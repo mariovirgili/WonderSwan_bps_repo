@@ -1224,6 +1224,38 @@
    ],
    "produced_by": []
   },
+  "0D5171F0": {
+   "crc32": "0D5171F0",
+   "size": 4194304,
+   "md5": "144b29a9997c016fb4b2bb05e3965cfe",
+   "sha1": "858f1f57b5522a1701cc8a0abae43cec948e26a6",
+   "names": [
+    "Turntablist - DJ Battle (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "4e1299ab095e15c7",
+     "game": "Turntablist",
+     "variant": "Turntablist.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0D5171F0",
+     "target_crc32": "E28A6532",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Turntablist_0.9/Turntablist.EN.v0.9.bps",
+     "sha256": "4e1299ab095e15c718e8b5ad352c908c4df43ec39bb37347e7883afb8118df42",
+     "size": 47193,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Turntablist_0.9",
+     "notes": "Turntablist: DJ Battle (ターンテーブリスト DJバトル) is Bandai's 1999 rhythm game for the WonderSwan, made with the turntable maker Vestax and released only in Japan. You pick a DJ and scratch your way through a tournament against rival turntablists, trading sets in DJ battles. It also has HOWTO lessons with an old master who teaches you the buttons and the timing, and a MAKING mode where you record, replay and free-play your own phrases.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Turntablist.EN.v0.9.bps` to *Turntablist - DJ Battle (Japan).ws* (4 MB, CRC32 0D5171F0) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 E28A6532.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Turntablist.EN.v0.9.bps\" \"Turntablist - DJ Battle (Japan).ws\" \"Turntablist - DJ Battle (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\n## What is translated\n\n* The title logo subtitle (TURNTABLIST / DJ BATTLE), redrawn in the style of the original.\n* The tournament: the city banner (ANNUAL FESTIVAL), the pre-battle and save prompts, the host's dialogue before …"
+    }
+   ],
+   "produced_by": []
+  },
   "0E40829C": {
    "crc32": "0E40829C",
    "size": 4194304,
@@ -23133,6 +23165,34 @@
    ],
    "produced_by": []
   },
+  "E28A6532": {
+   "crc32": "E28A6532",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4e1299ab095e15c7",
+     "game": "Turntablist",
+     "variant": "Turntablist.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "0D5171F0",
+     "target_crc32": "E28A6532",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/Turntablist_0.9/Turntablist.EN.v0.9.bps",
+     "sha256": "4e1299ab095e15c718e8b5ad352c908c4df43ec39bb37347e7883afb8118df42",
+     "size": 47193,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Turntablist_0.9",
+     "notes": "Turntablist: DJ Battle (ターンテーブリスト DJバトル) is Bandai's 1999 rhythm game for the WonderSwan, made with the turntable maker Vestax and released only in Japan. You pick a DJ and scratch your way through a tournament against rival turntablists, trading sets in DJ battles. It also has HOWTO lessons with an old master who teaches you the buttons and the timing, and a MAKING mode where you record, replay and free-play your own phrases.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `Turntablist.EN.v0.9.bps` to *Turntablist - DJ Battle (Japan).ws* (4 MB, CRC32 0D5171F0) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 E28A6532.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Turntablist.EN.v0.9.bps\" \"Turntablist - DJ Battle (Japan).ws\" \"Turntablist - DJ Battle (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\n## What is translated\n\n* The title logo subtitle (TURNTABLIST / DJ BATTLE), redrawn in the style of the original.\n* The tournament: the city banner (ANNUAL FESTIVAL), the pre-battle and save prompts, the host's dialogue before …"
+    }
+   ]
+  },
   "E357D462": {
    "crc32": "E357D462",
    "size": 2097152,
@@ -26489,6 +26549,7 @@
   "10f50d5b44a7b8b1f308c1bea8263823": "42AD238B",
   "12a59977999dcf7baebd79c81ab8f5a7": "D0B20C5A",
   "12c3cca0ef52343509dda1c1fb4c1b65": "F0ACDA5C",
+  "144b29a9997c016fb4b2bb05e3965cfe": "0D5171F0",
   "166946565e646215816123677c7c2108": "3DF3E34C",
   "173e9d76206a88bf05696027b4d55850": "0E40829C",
   "18267bcb9d31ffb6711f5464f6ab8077": "18ECFFB8",
@@ -26747,6 +26808,7 @@
   "826fc99841a0a19d44330c890831916628b84346": "4B4949D0",
   "83e190af2e25fbb3e93b1d5835c52fe6f1d279ce": "B1CAEC06",
   "8542649963efe0976015759382c180b7c056be9a": "6E8A792D",
+  "858f1f57b5522a1701cc8a0abae43cec948e26a6": "0D5171F0",
   "862e59fc9322b1177cfff86d405f288fa904788c": "62CB398B",
   "866c67737a4fbb5f09a0b13bbdb89397bcab1f55": "91117D1B",
   "87661841ca63e99b04c0f6dc4ba3454c897e0c6d": "BC944A98",

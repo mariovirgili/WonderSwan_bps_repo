@@ -4,12 +4,12 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| WonderSwan | 219 | 88 (+8 ⚠️ another dump) |
+| WonderSwan | 219 | 89 (+8 ⚠️ another dump) |
 | WonderSwan Color | 229 | 81 (+1 ⚠️ another dump) |
 
 Last change to the patch catalog: 2026-12-15.
 
-## Titles with translation patches (178)
+## Titles with translation patches (179)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -179,6 +179,7 @@ Last change to the patch catalog: 2026-12-15.
 | ✅ | Tetsujin 28 Gou (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Tetsujin28_0.9) |
 | ✅ | Time Bokan Series - Bokan Densetsu - Buta mo Odaterya Doronboo (Japan) | WonderSwan | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BokanDensetsu_0.9) |
 | ✅ | Tokyo Majin Gakuen - Fuju Houroku (Japan) | WonderSwan | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tokyo-majin-gakuen-v1.2) |
+| ✅ | Turntablist - DJ Battle (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Turntablist_0.9) |
 | ✅ | Uchuu Senkan Yamato (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/UchuuSenkanYamato_0.9) |
 | ✅ | Ultraman - Hikari no Kuni no Shisha (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Ultraman_0.9) |
 | ✅ | Umizuri ni Ikou! (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/umizuri-ni-ikou-v1.0) |
@@ -393,7 +394,7 @@ Last change to the patch catalog: 2026-12-15.
 |  | Trump Collection 2 - Bottom-Up Teki Sekaiisshuu no Tabi (Japan) (Rev 1) | `64AAF392` | — |
 |  | Tsubo Game (World) (Ja) (WonderWitch) | `4BA201F8` | — |
 |  | Tumble (World) (WonderWitch) | `04DDF1C0` | — |
-|  | Turntablist - DJ Battle (Japan) | `0D5171F0` | — |
+| ✅ | **Turntablist - DJ Battle (Japan)** | `0D5171F0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Turntablist_0.9) |
 |  | Umetatte (World) (WonderWitch) | `10818787` | — |
 | ✅ | **Umizuri ni Ikou! (Japan)** | `86B56511` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/umizuri-ni-ikou-v1.0) |
 | ✅ | **Uzumaki - Denshi Kaiki Hen (Japan) (Rev 4)** | `812020EF` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/uzumaki-denshi-kaiki-hen-v1.0) |
