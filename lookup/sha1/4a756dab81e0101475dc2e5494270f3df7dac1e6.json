@@ -13,24 +13,24 @@
  ],
  "patches": [
   {
-   "id": "fa75b0234972c56f",
+   "id": "01afc8699571a8c4",
    "game": "Side Pocket for WonderSwan",
-   "variant": "Side.Pocket.for.WonderSwan.Color.EN.v0.9.1",
-   "version": "0.9.1",
+   "variant": "Side.Pocket.for.WonderSwan.Color.EN.v0.9.2",
+   "version": "0.9.2",
    "language": "en",
    "platform": "wonderswan_color",
    "latest": true,
    "superseded": false,
    "format": "bps",
    "source_crc32": "8655269E",
-   "target_crc32": "B6B60B95",
+   "target_crc32": "2F984519",
    "target_size": 2097152,
-   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SidePocket_0.9.1/Side.Pocket.for.WonderSwan.Color.EN.v0.9.1.bps",
-   "sha256": "fa75b0234972c56f54c613a723a75d6c2de54e5c42977773d84f05730e42db57",
-   "size": 1135869,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SidePocket_0.9.1/Side.Pocket.for.WonderSwan.Color.EN.v0.9.2.bps",
+   "sha256": "01afc8699571a8c4d2676f5759f05d876138d6d67adf3d0141fe8ac903af6702",
+   "size": 1618873,
    "source": "mariovirgili/WonderSwanColor-AI_Translation",
    "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SidePocket_0.9.1",
-   "notes": "**Side Pocket for WonderSwan** is Data East's 1999 pool game for the WonderSwan. It was released only in Japan, and only in black and white. It has three modes:\n\n* **Hustler:** pick one of four players and win a tournament against the others and a pro. Every player has their own lines and ending.\n* **Versus:** nine ball or Pocket Game.\n* **Technique:** shows how spin moves the ball.\n\nThis release has two patches for the same Japanese ROM:\n\n* **English v0.9.1**, black and white like the original. It fixes the menu labels' shadows, which kept the shape of the Japanese words.\n* **English v0.9.1 Color**, a 16-colour version for the WonderSwan Color and SwanCrystal. It colours the green felt and wooden rails, and gives each ball its own colour. The title, menus, character select, every portrait and the dialogue screens are in colour too, as are results and continue, the endings, the technique screen and the table banners. Gameplay is unchanged.\n\n> **Please read:** this translation and the colour version were made **entirely with AI**, as a personal project. They are shared as they are for anyone who wants to play, but they must **never be uploaded to romhacking sites** (romhacking.net and the like). They aren't up to the standard of a real fan translation and don't belong there.\n\n**Images**\n\n**How to patch**\n\nApply a .bps to *Side Pocket for WonderSwan (Japan)* (1 MB, CRC32 8655269E) with Floating IPS, beat or ROM Patcher JS.\n\n* English v0.9.1: the result is CRC32 8C660676. Keep …"
+   "notes": "**Side Pocket for WonderSwan** is Data East's 1999 pool game for the WonderSwan. It was released only in Japan, and only in black and white. It has three modes:\n\n* **Hustler:** pick one of four players and win a tournament against the others and a pro. Every player has their own lines and ending.\n* **Versus:** nine ball or Pocket Game.\n* **Technique:** shows how spin moves the ball.\n\nThis release has two patches for the same Japanese ROM:\n\n* **English v0.9.1**, black and white like the original. It fixes the menu labels' shadows, which kept the shape of the Japanese words.\n* **English v0.9.2 Color**, a 16-colour version for the WonderSwan Color and SwanCrystal. It colours the green felt and wooden rails, and gives each ball its own colour. The title, menus, character select, every portrait and the dialogue screens are in colour too, as are results and continue, the endings, the technique screen and the table banners. Gameplay is unchanged.\n\n**New in v0.9.2 (colour version):** Claude fixed the glitches of the colour engine. There are no more black-and-white flashes and broken tiles when a portrait or a banner loads, no more jerks during the fades, and the VS label of the character select is whole again. Screens also load faster. The black-and-white patch is unchanged (v0.9.1).\n\n> **Please read:** this translation and the colour version were made **entirely with AI**, as a personal project. They are shared as they are for anyone who wants to play, but they must **never be …"
   },
   {
    "id": "8e46872e1f48c3f0",
@@ -39,7 +39,7 @@
    "version": "0.9.1",
    "language": "en",
    "platform": "wonderswan_color",
-   "latest": true,
+   "latest": false,
    "superseded": false,
    "format": "bps",
    "source_crc32": "8655269E",
@@ -50,7 +50,7 @@
    "size": 24296,
    "source": "mariovirgili/WonderSwanColor-AI_Translation",
    "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SidePocket_0.9.1",
-   "notes": "**Side Pocket for WonderSwan** is Data East's 1999 pool game for the WonderSwan. It was released only in Japan, and only in black and white. It has three modes:\n\n* **Hustler:** pick one of four players and win a tournament against the others and a pro. Every player has their own lines and ending.\n* **Versus:** nine ball or Pocket Game.\n* **Technique:** shows how spin moves the ball.\n\nThis release has two patches for the same Japanese ROM:\n\n* **English v0.9.1**, black and white like the original. It fixes the menu labels' shadows, which kept the shape of the Japanese words.\n* **English v0.9.1 Color**, a 16-colour version for the WonderSwan Color and SwanCrystal. It colours the green felt and wooden rails, and gives each ball its own colour. The title, menus, character select, every portrait and the dialogue screens are in colour too, as are results and continue, the endings, the technique screen and the table banners. Gameplay is unchanged.\n\n> **Please read:** this translation and the colour version were made **entirely with AI**, as a personal project. They are shared as they are for anyone who wants to play, but they must **never be uploaded to romhacking sites** (romhacking.net and the like). They aren't up to the standard of a real fan translation and don't belong there.\n\n**Images**\n\n**How to patch**\n\nApply a .bps to *Side Pocket for WonderSwan (Japan)* (1 MB, CRC32 8655269E) with Floating IPS, beat or ROM Patcher JS.\n\n* English v0.9.1: the result is CRC32 8C660676. Keep …"
+   "notes": "**Side Pocket for WonderSwan** is Data East's 1999 pool game for the WonderSwan. It was released only in Japan, and only in black and white. It has three modes:\n\n* **Hustler:** pick one of four players and win a tournament against the others and a pro. Every player has their own lines and ending.\n* **Versus:** nine ball or Pocket Game.\n* **Technique:** shows how spin moves the ball.\n\nThis release has two patches for the same Japanese ROM:\n\n* **English v0.9.1**, black and white like the original. It fixes the menu labels' shadows, which kept the shape of the Japanese words.\n* **English v0.9.2 Color**, a 16-colour version for the WonderSwan Color and SwanCrystal. It colours the green felt and wooden rails, and gives each ball its own colour. The title, menus, character select, every portrait and the dialogue screens are in colour too, as are results and continue, the endings, the technique screen and the table banners. Gameplay is unchanged.\n\n**New in v0.9.2 (colour version):** Claude fixed the glitches of the colour engine. There are no more black-and-white flashes and broken tiles when a portrait or a banner loads, no more jerks during the fades, and the VS label of the character select is whole again. Screens also load faster. The black-and-white patch is unchanged (v0.9.1).\n\n> **Please read:** this translation and the colour version were made **entirely with AI**, as a personal project. They are shared as they are for anyone who wants to play, but they must **never be …"
   }
  ],
  "produced_by": []
