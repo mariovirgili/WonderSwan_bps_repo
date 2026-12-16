@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "774E1875"
+ },
+ "crc32": "774E1875",
+ "size": 524288,
+ "md5": "193f1d409663fb29324947632a697797",
+ "sha1": "6c9f158d07acd310bb993224e904608b97e4c4dd",
+ "names": [
+  "Frontier (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "2526d44ad4c386b5",
+   "game": "Ring Infinity",
+   "variant": "Frontier (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "774E1875",
+   "target_crc32": "2A037D80",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Frontier%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "2526d44ad4c386b5518c20050b2a888df0ac0e9507e88dc70e778dd93a427632",
+   "size": 489,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Frontier%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

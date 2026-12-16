@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C378A512"
+ },
+ "crc32": "C378A512",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "d1c1985f47438d90",
+   "game": "Ring Infinity",
+   "variant": "Castle (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "4AC2E602",
+   "target_crc32": "C378A512",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Castle%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "d1c1985f47438d90d3616b52c79c1f581af65a83366a221c5c9610fb6f8a7a91",
+   "size": 480,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Castle%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

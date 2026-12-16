@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "FFBD4424"
+ },
+ "crc32": "FFBD4424",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "8a2d6d77c5116508",
+   "game": "Ring Infinity",
+   "variant": "Canon Hockey (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "37738113",
+   "target_crc32": "FFBD4424",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Canon%20Hockey%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "8a2d6d77c5116508d160491b91fae42518dd805d62bb08a4045a0d2036dea740",
+   "size": 94,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Canon%20Hockey%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "16566668"
+ },
+ "crc32": "16566668",
+ "size": 524288,
+ "md5": "82858b990480d65bfac3a744974ef35b",
+ "sha1": "6448c0a7b3fc55616ab46114c06b60003def236c",
+ "names": [
+  "Moverang (World) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "1ac604e9fe5ac577",
+   "game": "Ring Infinity",
+   "variant": "Moverang (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "16566668",
+   "target_crc32": "9C90A0E7",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Moverang%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "1ac604e9fe5ac577ccd376b35856f9a5effd3e4d3d378c309a70c5f0af93b749",
+   "size": 378,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Moverang%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

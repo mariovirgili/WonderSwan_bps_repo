@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "15FFE8BD"
+ },
+ "crc32": "15FFE8BD",
+ "size": 524288,
+ "md5": "a749f91fa8264cb71bfb544b30f6c2c0",
+ "sha1": "fd473d823b6c347c1a49cc25b91119138ac9f1e1",
+ "names": [
+  "One Dazen Won! (World) (v0.02) (Proto) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "bfb1a24ff6edf37a",
+   "game": "Ring Infinity",
+   "variant": "One Dazen Won! (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "15FFE8BD",
+   "target_crc32": "BED219D3",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/One%20Dazen%20Won%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "bfb1a24ff6edf37a49bec99673d48b2612115012618bfe08ad30a4ea78911dea",
+   "size": 99,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/One%20Dazen%20Won%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

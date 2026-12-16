@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "1cca54a23aa867905fafd3ba4fdc73a7"
+ },
+ "crc32": "21FA994C",
+ "size": 524288,
+ "md5": "1cca54a23aa867905fafd3ba4fdc73a7",
+ "sha1": "f1d2f1426b731c3420b22d00988842102306a517",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Yuuki Paint (World) (v1.20) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "1ef8865d33b94dc6",
+   "game": "Ring Infinity",
+   "variant": "Yuuki Paint (v1.20) (WonderWitch) (EN v0.9)",
+   "version": "1.20",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "21FA994C",
+   "target_crc32": "0236D35E",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Yuuki%20Paint%20%28v1.20%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "1ef8865d33b94dc66039aa5bd10327b39a12c0cc893e0a9aa06bf312704d278f",
+   "size": 252,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Yuuki%20Paint%20%28v1.20%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

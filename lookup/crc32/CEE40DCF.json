@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "CEE40DCF"
+ },
+ "crc32": "CEE40DCF",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "4a1f9a91bf7a0c65",
+   "game": "Ring Infinity",
+   "variant": "Neojan (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "90B0BFCD",
+   "target_crc32": "CEE40DCF",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Neojan%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "4a1f9a91bf7a0c655f8928833e26a16a51c7db5b4f21868a1de5ba09ef0f3b91",
+   "size": 99,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Neojan%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

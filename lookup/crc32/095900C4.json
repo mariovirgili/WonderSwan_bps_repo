@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "095900C4"
+ },
+ "crc32": "095900C4",
+ "size": 524288,
+ "md5": "8076ca0e14148164ce45e8a4ac330b6e",
+ "sha1": "3a12b097f256590604f633e29ba4ad46573643d8",
+ "names": [
+  "15 Game (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "17f03844aeeb9534",
+   "game": "Ring Infinity",
+   "variant": "15 Game (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "095900C4",
+   "target_crc32": "F12DDA24",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/15%20Game%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "17f03844aeeb9534f8503719f9a6efa9961c28480c20e97fdc0987634c86bb2c",
+   "size": 113,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/15%20Game%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

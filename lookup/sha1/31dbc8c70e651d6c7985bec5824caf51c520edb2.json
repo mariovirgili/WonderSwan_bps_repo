@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "31dbc8c70e651d6c7985bec5824caf51c520edb2"
+ },
+ "crc32": "FA3BE632",
+ "size": 524288,
+ "md5": "29628210239c775c6fe514a1b1ec5722",
+ "sha1": "31dbc8c70e651d6c7985bec5824caf51c520edb2",
+ "names": [
+  "Patto Golf (World) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "e759d363a7f5c069",
+   "game": "Ring Infinity",
+   "variant": "Patto Golf (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "FA3BE632",
+   "target_crc32": "6E51F20A",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Patto%20Golf%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "e759d363a7f5c069715656fc921e2e9b4d5e9e75570690c401459ea828e5b792",
+   "size": 93,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Patto%20Golf%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

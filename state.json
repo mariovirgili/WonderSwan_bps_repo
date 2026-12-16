@@ -3224,6 +3224,9 @@
   "asset:mariovirgili/WonderSwanColor-AI_Translation:885192026:2026-12-15T13:12:16Z:471875": {
    "entries": []
   },
+  "asset:mariovirgili/WonderSwanColor-AI_Translation:886555164:2026-12-15T18:34:08Z:3975180": {
+   "entries": []
+  },
   "blob:Gand46/BlueWingBlitz-Wonderswan-English-Translation-AI_GPT:1ba4d77bf8f71be12be042beec307d9d1103b015:patch/Blue_Wing_Blitz_EN_Phase50_v5.0.0-test.1.bps": {
    "entries": [
     "1e0ffa2a2733f4c28fb15ec829bb5acfd68174b173b5768b6f6cb7c92653bd28"
@@ -3575,8 +3578,398 @@
     "038daaa050834cf5532beaf74f4431f2cfbe60b9d79c481ef8845c6860b0653d"
    ]
   },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:01e9d8fa1c094141bfa52802192f42cdf79bae3d:wonderwitch/patches/Atodashi (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "145aca3eb04e517b08bedcfc0e4e8bc2f8c951d8e3f24d17fb8182fa04e8db94"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:038eb4ad3e5a8b6ec7a3e1a10d3fea58c9b467da:wonderwitch/patches/Disc Upper (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "b4c0fabd7eb707e236ae09002642a85084f335fe2a4b84e67837c9c770876468"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:04e82d5f128537dc4fcf9b0e7a6453c4cfbe5a84:wonderwitch/patches/Samegame for WSC (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "1ae7a726048327194b742a499230f1c3a46b62c732c4476086098df4aa1c6db0"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:0937e37244cee9d01d166f1a8f2dbebaa39e8f14:wonderwitch/patches/Pladel 2 (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "d47aba3325db47ce3665b977cc632c073a65eac635ce16cf72332e583c280783"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:0ee72b630a0f0bea01fdc4ee908665ddb4844f83:wonderwitch/patches/Wonder Recorder (v1.00) (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "f048d6d24ef4646ef9481f4c033fcee22e2bfdf53d111286ff2c2496096a79b3"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:1d2ac6ae2d924a179914308074d6d4ed2dd82bc8:wonderwitch/patches/otto (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "ee49d7dad1d0132fc12db1de3913b58e9d3f2bf44bab49ed6e01eacd0182fba7"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:1df6152a57909f23a177fed61d69b4af2dc1f7a6:wonderwitch/patches/Mahha de Tsuugaku!! (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "9f9efdc7493583a9a25098d8333699c6c1c06d9d966d1ce976c75faf303c629e"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:239f24ec042b2a4c6fd45ae18214780c42e11428:wonderwitch/patches/Wave R (v1.0) (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "60f2413f05b52c814c35388aa9a27a6c9247a1014cbf278b8d567135010e2c20"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:249bb99321f9b91c738feb70746757fc37c3fd85:wonderwitch/patches/Atakshii (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "9f46424bdc5a3b269b31e423689e7b539ed2580edd2edafd27e33d0ebd00b07d"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:27cf8fa6e778672d40e7807f7bc64ec4bd083f8c:wonderwitch/patches/Tonde Stone (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "9368773ad4488892e5a01c7866a0cf04df759d8ddf0a0fe7bfc6da0ebc5165f9"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:2938444302670c2948844dfa94b0325e1afab33d:wonderwitch/patches/Hoippuru for WonderSwan (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "084326dc47e59535902c00156c74396b74ead8c1abb147ef2a71bd1a6eb180d6"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:2c9ce7ab47656c19113f4c9d41372bb015155c56:wonderwitch/patches/Balloon (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "3a92a95ccdb667ea474325ee7b04599378f6910043fef72b01a974819ebaf668"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:2e6e2dff3290222c8e2d45bfd2a9c03fadf8e9c2:wonderwitch/patches/Surround (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "996b0306ac603038df84a17711a6e2b7b84b03e938d03d9b46c19898ed084ac3"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:30bccba66e1461e13df512adf85d631ba0aacd0c:wonderwitch/patches/Nijiiro Dandodan (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "4521e3266dbd79dfd3108dd19c6b1143909ddb1d91ea21c477f9460696d32166"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:31c1ba6fc8398377264f8c91937b0c99178342c4:wonderwitch/patches/collo (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "e7716bd3cc55773c8e8eaf3634e681132ba79747f507e0b5e3a6e1ea49162e94"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:3280439c17ded083859884c1cb11fa256727c645:wonderwitch/patches/Yopparau Game for WonderWitch (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "48f31dee0f5d4ba98b8f42535987f7d04c0c9f88c0d58399a52f8099a7050429"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:3469300b93a6df6e9370732b60f9c173d2fa1a5c:wonderwitch/patches/Evil Dragon (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "e621fd921eca1930476b45b7afe56ad1870c37253f6ca7722ebcd2aea8c460e4"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:3e59d0ad41106b9bd9663d9ac4deb00a903aa07c:wonderwitch/patches/Hima Tsubushi (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "50a3973cd19958a27c5c96156f96dae4f223300565471fd8ed1cc4949649f7cc"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:44484e1f56b6e77f4a9ceb08723dd20069708bc4:wonderwitch/patches/Tsubo Game (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "9b26196ee8c5e62076f2af59f8769c030771ca76fd8f66649e80a33fb85b835d"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:48c2915ea64db3d93907a6d6cd506daf3993ad5f:wonderwitch/patches/Hashire! Taiboku! (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "634d2aad983c9ca9b674d4cb3881d099b4bf7e39ea6ff3fed1370c1987619db4"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:4de080de2954bdfbe368ab230037d80e07a6324c:wonderwitch/patches/Jiban Ryuoki - WonderSwan Edition (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "6b7183ad8827126ff657b60758b28aa24e3237671839aded8dc643ec131cdf3d"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:4ebf0a7c8630dd4b3835f61fb02734f5cb9fd889:wonderwitch/patches/Datchuchu (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "cbbbb2e7d5139a47a4935380f64cb6c27d07b2eed65f8e04b1f1cca7c75fff47"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:563d1399f3e4743919288952adef50567c4d33d6:wonderwitch/patches/Wave Q (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "5f2c037f4c48782a087eabc2e38d379101ef25e0ad0881c8d0396a3ac0fea6a8"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:5a41e9f9e9288c54d7e4697c68d94eb8c563a210:wonderwitch/patches/Mr. Oha no Ko Bouken - Sai Shuushou Saraba Aishi no Shooting (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "6215d9ef9de0c6955d45b4b193ffd6e451182e74134803bd68551e2b17d5109b"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:5d4a4865c4dee9d8ec8fe48e78ad322e057c9a92:wonderwitch/patches/Castle (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "d1c1985f47438d90d3616b52c79c1f581af65a83366a221c5c9610fb6f8a7a91"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:6120e7705c0a6479beb673cc720cf945642f6c75:wonderwitch/patches/Neojan (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "4a1f9a91bf7a0c655f8928833e26a16a51c7db5b4f21868a1de5ba09ef0f3b91"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:61cfe333f32b5387485745fb7ad7a6b66ba69140:wonderwitch/patches/Ore no Kakeibo (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "762219297d2966f27325c295d8b3c3d0291150731e28aed345841cb8c482978b"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:62ea3a433ef9d5aae37fb5ad8a281a8655e38db2:wonderwitch/patches/Denkou Keijiki (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "fd9e298de6f7a2fd93e358e8a3bbc5ca343408496a81acb15b860b263f01947c"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:6727eeea48e4f2f41e2c842297d0933a9e3f1103:wonderwitch/patches/Yuuki Paint (v1.01) (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "b1cb98320599868a22044694916c079d0ee4c275c90eb6e79eb945cdebd87dea"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:688967636307f3e88138951d13f648a322279af5:wonderwitch/patches/Inu Renda 2 (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "11098664e68301306dd5a9c8466137a74953b0caa1df41470fd161e0b65b56fa"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:697bc8c8d918d53eb5a0d5046fd8d34327d26447:wonderwitch/patches/15 Puzzle for WW (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "dc685b0cc71ed2319d4518d1e1d5eb4da4200e0ae2232a5ba2eb6d8b8cf07496"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:698fe8d27dcabd0152092dcf271fe6583e710010:wonderwitch/patches/Star Ochi (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "df109344272e9f6a1139ff3fa762ef0ee7adeaa018816e40b2965fd1a03507f0"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:6b0a60383b854c4aca06331d51ae51d934e49a5a:wonderwitch/patches/Shageki Tantei Oke (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "5a226a9ee7fe30b94ee523b218048d67e059cb1beb24c5d0fffd952a1e8e939c"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:6c93edf921ea6e257b68a5340a67b0f99697558b:wonderwitch/patches/Moverang (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "1ac604e9fe5ac577ccd376b35856f9a5effd3e4d3d378c309a70c5f0af93b749"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:6dc06ac1f059acd19df55ffa805ed0c6beb92887:wonderwitch/patches/Hebi (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "5e21725bcf804290448930732c1797e787fff17588a1102483ba4e22d1a30e84"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:7366b484a46c2fe950bf002a17d312fe73a14468:wonderwitch/patches/Omiyage o Kaou! (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "d423884b7efda87003b9aa1a82348e58ad7b2c71adcf8a780bf53dd15a264bb4"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:7407fb02386cf32dd5736fb2abf8fa00ab0a1d93:wonderwitch/patches/15 Game (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "17f03844aeeb9534f8503719f9a6efa9961c28480c20e97fdc0987634c86bb2c"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:7594566808aed2f3cd42c86ba59f1c5e4163b6e6:wonderwitch/patches/Triangle (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "59766d6da19c8b00d93417543827a1863e85fc0d6e87d29e62952b16af46e10f"
+   ]
+  },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:7f54a9ccdd3dc6b98494765ab5fd7189d772d9ff:wonderwitch/WWGP_Qute_EN_Reader.zip": {
    "entries": []
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:814b47270a0d6890ba68f4879bc0c8ea59ff25f2:wonderwitch/patches/Doukutsu Tantei Oke (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "0ed277faad5e1f007fedd406202e95eaafbdd9f7dd82974a3036dd13989e8525"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:876be723d6abe20f443d83e26f7279f04831f41b:wonderwitch/patches/Poker (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "003397d2b237303c5caa2c3b3e897d9662e9f652f7b8e20f92d5c4c4d307ae19"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:8c57d48c2e21abbdbb92b586c80c4a44e75cf73c:wonderwitch/patches/Bury (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "297ed5fe743de77c5e22702f1a752e670279249a3d8720416cdfe967cccd3595"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:8d24d210a83e35551cb059fbe0572fae9322931e:wonderwitch/patches/Rhythmin (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "89cde38a2c1d530e251da9446ef969d27e36d2d35fadbc0ee9dbf23b1c2177c3"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:8db475fabbaccbd249b47ab034e9127140a93415:wonderwitch/patches/One Dazen Won! (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "bfb1a24ff6edf37a49bec99673d48b2612115012618bfe08ad30a4ea78911dea"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:8fa3c5ba256e82a0c4969004771edd54bdfb2068:wonderwitch/patches/Renda Machine (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "1e028d284eb900d49a720cb5d539bb61ba344a6028ebf9daf371f9d75e64ea05"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:90a282ff0e7be1a6c8b36b0f0542e1de311ef3b5:wonderwitch/patches/Arubi (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "040463d7143501561ba030bb17442323573ca54be8f5ac18b52d840569693739"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:915d4a88928f8c54f03dd73a7147958aba050a53:wonderwitch/patches/Not Found (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "9ce4ba9d5e6f7c3f9611f9f4354fb9dfeba2553495991d7910238ff4ccddaf71"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:92f8fd2fe4a1883c4a06a45c76544cae047e6bef:wonderwitch/patches/Chains (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "d5e2bb4ed3cf04ba5e03cee25854448598359c2ef59b0804c1f56ffac2074204"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:96c7ce09e51679c84c3bb5a43399ed6cfd6efaa8:wonderwitch/patches/Witches! (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "7c7ee6d3548f84d2231852a439dea4235a18ba3519fab7c39504550c86235d83"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:96c89ae45d0caca2af42831cd25e681302cc9996:wonderwitch/patches/Maze Maze (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "68ef161c894929dd857e6b8bcfe4215a4453e9bb05747ebfb651958ec51aec0b"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:9cedd00fa8739afaf7b768f56c0834909f7e8677:wonderwitch/patches/Kaihi Tantei Oke (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "f54441c3056bd5aa612fc2c62163c229e610488ecc0818b579f8c1aead75599d"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:ab4ebfc146a5f5b8c3c5c5930561a35c37197bf5:wonderwitch/patches/Ice Cream Shop (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "aa7f923c184e8f5bea21c4f7d060da7aa9db453e19671b060c4aa9dc02ba7a5e"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:ad1453cde092391e52c3a66503adf7338e6f9184:wonderwitch/patches/Okiraku Daisakusen (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "5aa39a52d0e79841cfaf46f865d84d93ffc30a11b81d0b0f592ecede8984e021"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:ad5c2487bb4250e25867001eeba9cb7dd159ac3e:wonderwitch/patches/Real Cheese (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "3a9a1d24d195dc1806b6155f4f093c986dfebeaa442d99b03dab763cafbf3d7f"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:af874405b9a1ba399d7ed441a3131627dff759c3:wonderwitch/patches/Hirotte, Yokete!! (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "f332c19e9fe382e1c36294458e650ece3c1d0df44d2493a8a6815744d75925f0"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:bc2486267f20a745950ed4dfa9205820da91b8db:wonderwitch/patches/Ping Pong Spy (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "a6d16f1b722edf51d5eefcf7337775e65ca0c60ac59cc6db9b94187074ede711"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:c181d642bb104eaeb28b24111faf203e0e17cc4f:wonderwitch/patches/Bio Worms (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "0358a79ffcd736a55c43fca592591e40a75989bf6af47dc938e1b54bb70fb2e1"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:c1f7b234a306b3f5c48daec96498b2ca18f630ac:wonderwitch/patches/Patto Golf (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "e759d363a7f5c069715656fc921e2e9b4d5e9e75570690c401459ea828e5b792"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:c264d446d290b0c0e75acca5274ebad83718d8a4:wonderwitch/patches/Slipull (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "aafce09fbf41501808147310f4ab24ec8c6b7ba868a1ed70b613f7480ac47f74"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:c59f0822dbcaab371f039e58307290212dfb673d:wonderwitch/patches/Hayauchi! (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "463c1872e37becb93a134910dbd09c4d599818cdb2659d942002d4572a34d775"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:c5ef2147fd859628c52b5f613388282e292570c2:wonderwitch/patches/Monmon Gunner (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "c099146cfeabf91e0066593a059da4a5097b3f5a1034569da770c04999d72cb0"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:c66220540d4e1a1c33009cd262d5e127570d2221:wonderwitch/patches/Frontier (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "2526d44ad4c386b5518c20050b2a888df0ac0e9507e88dc70e778dd93a427632"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:cab7a9b906603a9c618a9b090c2825771000dec8:wonderwitch/patches/Atchi Muite Hoitsu! (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "f15b6420130f807fc5a419c3dca5ec6a3ccbcb3827dcb48ff5971cb7519db5d9"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:cd7799762bbde5fd1f0166bcb41c1595ba25b11d:wonderwitch/patches/50 Oto Nyouryoku (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "da9fd8f1e64e48efc0db41c8a1a8d9ed702d4c94a4ca6d8df39213244f93b0f7"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:cdd8265b7bdb68819cebc4e433ea7af68f2d3582:wonderwitch/patches/SLG Kyara Idou Sanpuru (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "37c8f36b313d3600bf0cea0d56878b423a0712a87e2503f37aa1bf352a80c6d1"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:d0569e901802fdcc93520cae86e3a42c85c4daa1:wonderwitch/patches/Wonder Recorder (v1.01) (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "cbe77f7de1cf63e53716110a51fcb5c254e65eb06971a642cdaca1089c038f3d"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:d0d04b5e2857b3108f0b38943db423e7ca7ffa79:wonderwitch/patches/Trap Trap (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "6c87c52f6113056167d5373c82009b57c6551cecf3b23dc3a290cd5e2cd99168"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:db4f16e5e239e35e1ecbab7e7f09eba012caaeef:wonderwitch/patches/Pladel (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "4209b8e202a329fd43671a4eed3fd56c0c5537e0d1b7f2b2c04f86e10f8d7335"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:dd71e9de447660c6986f7908f90b3543a39521d6:wonderwitch/patches/Senbetsu (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "5ee45a16535a40603658b6ef01f2ce231bdc27d7f25bc993d6677facb6fd793b"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:df5aa9b17468b284f060da921cb355994fec4d97:wonderwitch/patches/Rave Hunter (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "b5adb4d45616365105438ce3096f77f9eefafc25aab81e16859660e3c47ee2b0"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:e14852efbd97e4836f622a310dd40dafb5429325:wonderwitch/patches/Taitoru Moji Koudo-hyo (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "e031ba9ce6dc3741500f29c6909806b51a6b72aa3d42b4570a57659340d7adfc"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:e39ea47971ebab31847463f21de5dbe226235986:wonderwitch/patches/Chikyou o Mamore Ozon-sou (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "84ce9bc5759d080bb67afd4cbf4d3ed1229e05e0c6388348c845ec8403f3daab"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:e697d477eb6e12335e69f64d6717160ea03a5aad:wonderwitch/patches/Canon Hockey (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "8a2d6d77c5116508d160491b91fae42518dd805d62bb08a4045a0d2036dea740"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:e7e9f87be745488311b27bad4289a334433e4252:wonderwitch/patches/Inu Renda (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "16efe272daf39cdacb0baa195f93e3b94997dc8e39d139ae7efe7c3144bf6a27"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:f0439ca50343b761f69efbdc8eda952ab656811d:wonderwitch/patches/Tsunahiki (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "0a4a4a17e350e3f692ca9b5cc7fc2fdb9a15fe489c5ffe4a104a6f0a829d88f4"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:f1b5ec7ba7bb9b829b25d88c111d3e3089487b43:wonderwitch/patches/Mini Tennis (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "20330823d01b47a52735bead02f8c3c8d03378ada9d57f9adb2e07fbca185a17"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:f20d38d090a27cfd91b5d939065e1c3e8eb98093:wonderwitch/patches/Wave R (v1.1) (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "d3395d77d8c8b8cf5d67a41026ed45005640eeb68189fe0981968ba6d24fd875"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:f692fc4854a7908d8421042bb03b162193e7ce97:wonderwitch/patches/Long Vowel, The (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "95481c6f68382dc1a73037946c0d0993600a4e0c2eae8e8dabaa294e41347d0c"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:fcf8821a935ed2de1a5a2851cffff0f2710e4cc9:wonderwitch/patches/Yuuki Paint (v1.20) (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "1ef8865d33b94dc66039aa5bd10327b39a12c0cc893e0a9aa06bf312704d278f"
+   ]
   }
  }
 }

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C153A7D0"
+ },
+ "crc32": "C153A7D0",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "f048d6d24ef4646e",
+   "game": "Ring Infinity",
+   "variant": "Wonder Recorder (v1.00) (WonderWitch) (EN v0.9)",
+   "version": "1.00",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "CEF38366",
+   "target_crc32": "C153A7D0",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Wonder%20Recorder%20%28v1.00%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "f048d6d24ef4646ef9481f4c033fcee22e2bfdf53d111286ff2c2496096a79b3",
+   "size": 88,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Wonder%20Recorder%20%28v1.00%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

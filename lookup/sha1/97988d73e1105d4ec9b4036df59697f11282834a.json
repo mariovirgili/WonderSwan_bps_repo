@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "97988d73e1105d4ec9b4036df59697f11282834a"
+ },
+ "crc32": "727116FC",
+ "size": 524288,
+ "md5": "251489fe328ce50b1780279444c5e1cf",
+ "sha1": "97988d73e1105d4ec9b4036df59697f11282834a",
+ "names": [
+  "Poker (World) (Ja) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "003397d2b237303c",
+   "game": "Ring Infinity",
+   "variant": "Poker (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "727116FC",
+   "target_crc32": "ABD1D8B2",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Poker%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "003397d2b237303c5caa2c3b3e897d9662e9f652f7b8e20f92d5c4c4d307ae19",
+   "size": 1176,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Poker%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

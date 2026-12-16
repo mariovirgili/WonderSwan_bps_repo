@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "3bf1389a7ac38194d603bdf9c43ffe52766fc3ce"
+ },
+ "crc32": "CCA71DCE",
+ "size": 524288,
+ "md5": "e0ebda5ce3b44a9179d109b9cd4d7970",
+ "sha1": "3bf1389a7ac38194d603bdf9c43ffe52766fc3ce",
+ "names": [
+  "Inu Renda 2 (World) (Ja) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "11098664e6830130",
+   "game": "Ring Infinity",
+   "variant": "Inu Renda 2 (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "CCA71DCE",
+   "target_crc32": "C1BC3474",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Inu%20Renda%202%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "11098664e68301306dd5a9c8466137a74953b0caa1df41470fd161e0b65b56fa",
+   "size": 249,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Inu%20Renda%202%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

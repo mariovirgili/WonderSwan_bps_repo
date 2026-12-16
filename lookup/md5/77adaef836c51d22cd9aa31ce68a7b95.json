@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "77adaef836c51d22cd9aa31ce68a7b95"
+ },
+ "crc32": "B86CABEC",
+ "size": 524288,
+ "md5": "77adaef836c51d22cd9aa31ce68a7b95",
+ "sha1": "9d6e03ce1b30ab3803ef257c493bab3bb4406bed",
+ "names": [
+  "Okiraku Daisakusen (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "5aa39a52d0e79841",
+   "game": "Ring Infinity",
+   "variant": "Okiraku Daisakusen (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B86CABEC",
+   "target_crc32": "27E58FAD",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Okiraku%20Daisakusen%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "5aa39a52d0e79841cfaf46f865d84d93ffc30a11b81d0b0f592ecede8984e021",
+   "size": 370,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Okiraku%20Daisakusen%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

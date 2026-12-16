@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "E912A376"
+ },
+ "crc32": "E912A376",
+ "size": 524288,
+ "md5": "2a6b8304e4e2db150a384780436211c0",
+ "sha1": "92031bd07ab453655e5616bad8d7ac59a3b12e33",
+ "names": [
+  "Rave Hunter (World) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "b5adb4d456163651",
+   "game": "Ring Infinity",
+   "variant": "Rave Hunter (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E912A376",
+   "target_crc32": "CF23A222",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Rave%20Hunter%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "b5adb4d45616365105438ce3096f77f9eefafc25aab81e16859660e3c47ee2b0",
+   "size": 87,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Rave%20Hunter%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

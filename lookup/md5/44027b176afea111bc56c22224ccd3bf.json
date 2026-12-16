@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "44027b176afea111bc56c22224ccd3bf"
+ },
+ "crc32": "8FE6EFF8",
+ "size": 524288,
+ "md5": "44027b176afea111bc56c22224ccd3bf",
+ "sha1": "ca1f7273d209cffcfa45ca9d32c90fb68783ff9c",
+ "names": [
+  "Chikyou o Mamore Ozon-sou (World) (Ja) (Proto) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "84ce9bc5759d080b",
+   "game": "Ring Infinity",
+   "variant": "Chikyou o Mamore Ozon-sou (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8FE6EFF8",
+   "target_crc32": "B2F622F1",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Chikyou%20o%20Mamore%20Ozon-sou%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "84ce9bc5759d080bb67afd4cbf4d3ed1229e05e0c6388348c845ec8403f3daab",
+   "size": 147,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Chikyou%20o%20Mamore%20Ozon-sou%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

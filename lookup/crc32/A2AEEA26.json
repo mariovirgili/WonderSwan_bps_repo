@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A2AEEA26"
+ },
+ "crc32": "A2AEEA26",
+ "size": 524288,
+ "md5": "2504444c480404db8e5b256803eccb8c",
+ "sha1": "6bb3355adb2a54b2ea37d3c3c2213a22c339928c",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Senbetsu (World) (Ja) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "5ee45a16535a4060",
+   "game": "Ring Infinity",
+   "variant": "Senbetsu (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A2AEEA26",
+   "target_crc32": "98D22C41",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Senbetsu%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "5ee45a16535a40603658b6ef01f2ce231bdc27d7f25bc993d6677facb6fd793b",
+   "size": 423,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Senbetsu%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

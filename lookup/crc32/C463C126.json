@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "C463C126"
+ },
+ "crc32": "C463C126",
+ "size": 524288,
+ "md5": "dd80eccf5af7b5335e483f4aaf46f7aa",
+ "sha1": "4f833f9cd823b25b12affae9feeeff0e0c0f05a0",
+ "names": [
+  "50 Oto Nyouryoku (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "da9fd8f1e64e48ef",
+   "game": "Ring Infinity",
+   "variant": "50 Oto Nyouryoku (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C463C126",
+   "target_crc32": "3038C2F7",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/50%20Oto%20Nyouryoku%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "da9fd8f1e64e48efc0db41c8a1a8d9ed702d4c94a4ca6d8df39213244f93b0f7",
+   "size": 40,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/50%20Oto%20Nyouryoku%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

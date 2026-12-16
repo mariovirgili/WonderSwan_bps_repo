@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "b8825693d0106b199d78b0bcb72063095f0babca"
+ },
+ "crc32": "D9C701A4",
+ "size": 524288,
+ "md5": "272e5f7eba5a0f9866420d08c5bcd319",
+ "sha1": "b8825693d0106b199d78b0bcb72063095f0babca",
+ "names": [
+  "Hoippuru for WonderSwan (World) (Ja) (v2.00) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "084326dc47e59535",
+   "game": "Ring Infinity",
+   "variant": "Hoippuru for WonderSwan (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D9C701A4",
+   "target_crc32": "B7EDC4DB",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Hoippuru%20for%20WonderSwan%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "084326dc47e59535902c00156c74396b74ead8c1abb147ef2a71bd1a6eb180d6",
+   "size": 87,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Hoippuru%20for%20WonderSwan%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

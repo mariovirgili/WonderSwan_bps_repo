@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "ACEC2B13"
+ },
+ "crc32": "ACEC2B13",
+ "size": 524288,
+ "md5": "7e45fad73f2831e1b85e9d78c35d663d",
+ "sha1": "04be60ac017924eecc3598f84490eb3188bc87a4",
+ "names": [
+  "Monmon Gunner (World) (Ja) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "c099146cfeabf91e",
+   "game": "Ring Infinity",
+   "variant": "Monmon Gunner (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "ACEC2B13",
+   "target_crc32": "B5596335",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Monmon%20Gunner%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "c099146cfeabf91e0066593a059da4a5097b3f5a1034569da770c04999d72cb0",
+   "size": 56,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Monmon%20Gunner%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

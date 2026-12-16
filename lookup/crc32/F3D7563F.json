@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F3D7563F"
+ },
+ "crc32": "F3D7563F",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "cbbbb2e7d5139a47",
+   "game": "Ring Infinity",
+   "variant": "Datchuchu (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "6B73ECED",
+   "target_crc32": "F3D7563F",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Datchuchu%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "cbbbb2e7d5139a47a4935380f64cb6c27d07b2eed65f8e04b1f1cca7c75fff47",
+   "size": 761,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Datchuchu%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

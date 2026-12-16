@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "b766ad187047ded3ef7c81c71e0cfa24"
+ },
+ "crc32": "F0B953D1",
+ "size": 524288,
+ "md5": "b766ad187047ded3ef7c81c71e0cfa24",
+ "sha1": "4f67fdfe7b97bbe76086e57b6ed823a9b1dd6d79",
+ "names": [
+  "Ring Infinity (Japan)",
+  "otto (World) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "ee49d7dad1d0132f",
+   "game": "Ring Infinity",
+   "variant": "otto (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F0B953D1",
+   "target_crc32": "8594ED70",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/otto%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "ee49d7dad1d0132fc12db1de3913b58e9d3f2bf44bab49ed6e01eacd0182fba7",
+   "size": 169,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/otto%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

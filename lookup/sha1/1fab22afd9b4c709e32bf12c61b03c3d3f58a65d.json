@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "1fab22afd9b4c709e32bf12c61b03c3d3f58a65d"
+ },
+ "crc32": "7B9A755E",
+ "size": 524288,
+ "md5": "c8c1f7b00d5f906500691b3a8b34c2ff",
+ "sha1": "1fab22afd9b4c709e32bf12c61b03c3d3f58a65d",
+ "names": [
+  "Renda Machine (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "1e028d284eb900d4",
+   "game": "Ring Infinity",
+   "variant": "Renda Machine (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "7B9A755E",
+   "target_crc32": "4F74894F",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Renda%20Machine%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "1e028d284eb900d49a720cb5d539bb61ba344a6028ebf9daf371f9d75e64ea05",
+   "size": 126,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Renda%20Machine%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

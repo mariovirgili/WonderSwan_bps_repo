@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "d56c8194a12c03d0b41cebb06c86e710"
+ },
+ "crc32": "66DC64AC",
+ "size": 524288,
+ "md5": "d56c8194a12c03d0b41cebb06c86e710",
+ "sha1": "e85abfcd801eb2f9df31f273f94998cdbf63706c",
+ "names": [
+  "Hirotte, Yokete!! (World) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "f332c19e9fe382e1",
+   "game": "Ring Infinity",
+   "variant": "Hirotte, Yokete!! (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "66DC64AC",
+   "target_crc32": "C2FFEDBA",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Hirotte%2C%20Yokete%21%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "f332c19e9fe382e1c36294458e650ece3c1d0df44d2493a8a6815744d75925f0",
+   "size": 80,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Hirotte%2C%20Yokete%21%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

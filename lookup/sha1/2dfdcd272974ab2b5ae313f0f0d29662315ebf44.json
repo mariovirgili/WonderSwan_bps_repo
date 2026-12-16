@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "2dfdcd272974ab2b5ae313f0f0d29662315ebf44"
+ },
+ "crc32": "758299F9",
+ "size": 524288,
+ "md5": "91e0aa40486cabdbe8511e0b4933e859",
+ "sha1": "2dfdcd272974ab2b5ae313f0f0d29662315ebf44",
+ "names": [
+  "Arubi (World) (Ja) (v0.08) (Proto) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "040463d714350156",
+   "game": "Ring Infinity",
+   "variant": "Arubi (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "758299F9",
+   "target_crc32": "93F47FAD",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Arubi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "040463d7143501561ba030bb17442323573ca54be8f5ac18b52d840569693739",
+   "size": 133,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Arubi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

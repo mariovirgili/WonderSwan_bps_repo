@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "78A07676"
+ },
+ "crc32": "78A07676",
+ "size": 524288,
+ "md5": "d2d0e24f66882d1aea764697579044ed",
+ "sha1": "1f344854ffae78e7e6f45c9f74d2324fb6d07973",
+ "names": [
+  "Rhythmin (World) (Ja) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "89cde38a2c1d530e",
+   "game": "Ring Infinity",
+   "variant": "Rhythmin (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "78A07676",
+   "target_crc32": "33643375",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Rhythmin%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "89cde38a2c1d530e251da9446ef969d27e36d2d35fadbc0ee9dbf23b1c2177c3",
+   "size": 297,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Rhythmin%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

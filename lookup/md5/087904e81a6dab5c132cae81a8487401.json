@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "087904e81a6dab5c132cae81a8487401"
+ },
+ "crc32": "ED8A7158",
+ "size": 524288,
+ "md5": "087904e81a6dab5c132cae81a8487401",
+ "sha1": "bb052d6be2796994408265fb6471b36331aa0d98",
+ "names": [
+  "Ore no Kakeibo (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "762219297d2966f2",
+   "game": "Ring Infinity",
+   "variant": "Ore no Kakeibo (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "ED8A7158",
+   "target_crc32": "4A2BFA36",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Ore%20no%20Kakeibo%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "762219297d2966f27325c295d8b3c3d0291150731e28aed345841cb8c482978b",
+   "size": 634,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Ore%20no%20Kakeibo%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

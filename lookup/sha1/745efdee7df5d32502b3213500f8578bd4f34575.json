@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "745efdee7df5d32502b3213500f8578bd4f34575"
+ },
+ "crc32": "8AFD218B",
+ "size": 524288,
+ "md5": "aa31cecfbdf79a662e697d6542910143",
+ "sha1": "745efdee7df5d32502b3213500f8578bd4f34575",
+ "names": [
+  "Pladel (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "4209b8e202a329fd",
+   "game": "Ring Infinity",
+   "variant": "Pladel (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8AFD218B",
+   "target_crc32": "20CAFC4D",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Pladel%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "4209b8e202a329fd43671a4eed3fd56c0c5537e0d1b7f2b2c04f86e10f8d7335",
+   "size": 492,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Pladel%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

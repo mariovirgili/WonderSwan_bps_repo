@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A86880DC"
+ },
+ "crc32": "A86880DC",
+ "size": 524288,
+ "md5": "e08e74129419447e2b1be4a8c183de12",
+ "sha1": "41cb5404a1d1e6d03baeb40afc3a81d0d30fb169",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Yopparau Game for WonderWitch (World) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "48f31dee0f5d4ba9",
+   "game": "Ring Infinity",
+   "variant": "Yopparau Game for WonderWitch (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A86880DC",
+   "target_crc32": "C83C077C",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Yopparau%20Game%20for%20WonderWitch%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "48f31dee0f5d4ba98b8f42535987f7d04c0c9f88c0d58399a52f8099a7050429",
+   "size": 513,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Yopparau%20Game%20for%20WonderWitch%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

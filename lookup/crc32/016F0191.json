@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "016F0191"
+ },
+ "crc32": "016F0191",
+ "size": 524288,
+ "md5": "90fb598b7ea00b22806ce2546977d71c",
+ "sha1": "59ab9b892492968cd95307159e961ba9243a31c0",
+ "names": [
+  "Hayauchi! (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "463c1872e37becb9",
+   "game": "Ring Infinity",
+   "variant": "Hayauchi! (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "016F0191",
+   "target_crc32": "52B4E4F5",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Hayauchi%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "463c1872e37becb93a134910dbd09c4d599818cdb2659d942002d4572a34d775",
+   "size": 109,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Hayauchi%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

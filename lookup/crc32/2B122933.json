@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "2B122933"
+ },
+ "crc32": "2B122933",
+ "size": 524288,
+ "md5": "856a8f0e69b414b5995bd5d0c4c4d07a",
+ "sha1": "a98e383819dfc497fae86e9ae5ab9a36dffe350f",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Slipull (World) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "aafce09fbf415018",
+   "game": "Ring Infinity",
+   "variant": "Slipull (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "2B122933",
+   "target_crc32": "CBE5670F",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Slipull%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "aafce09fbf41501808147310f4ab24ec8c6b7ba868a1ed70b613f7480ac47f74",
+   "size": 246,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Slipull%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

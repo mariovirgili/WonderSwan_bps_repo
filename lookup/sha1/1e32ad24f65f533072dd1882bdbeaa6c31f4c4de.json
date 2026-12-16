@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "1e32ad24f65f533072dd1882bdbeaa6c31f4c4de"
+ },
+ "crc32": "4BA201F8",
+ "size": 524288,
+ "md5": "4b212e1e2287711d0a53e42ac581158b",
+ "sha1": "1e32ad24f65f533072dd1882bdbeaa6c31f4c4de",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Tsubo Game (World) (Ja) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "9b26196ee8c5e620",
+   "game": "Ring Infinity",
+   "variant": "Tsubo Game (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "4BA201F8",
+   "target_crc32": "130CC48E",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Tsubo%20Game%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "9b26196ee8c5e62076f2af59f8769c030771ca76fd8f66649e80a33fb85b835d",
+   "size": 208,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Tsubo%20Game%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

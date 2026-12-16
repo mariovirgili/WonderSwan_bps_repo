@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "260c8f85a9af586d5ebd4df9324eb7e2"
+ },
+ "crc32": "0BEA50DA",
+ "size": 524288,
+ "md5": "260c8f85a9af586d5ebd4df9324eb7e2",
+ "sha1": "8188a1f9f702ff23fb8b1a54527048e3a489a795",
+ "names": [
+  "Real Cheese (World) (Ja) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "3a9a1d24d195dc18",
+   "game": "Ring Infinity",
+   "variant": "Real Cheese (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "0BEA50DA",
+   "target_crc32": "4E153D4B",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Real%20Cheese%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "3a9a1d24d195dc1806b6155f4f093c986dfebeaa442d99b03dab763cafbf3d7f",
+   "size": 467,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Real%20Cheese%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

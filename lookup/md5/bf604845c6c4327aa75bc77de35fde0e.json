@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "bf604845c6c4327aa75bc77de35fde0e"
+ },
+ "crc32": "362F2960",
+ "size": 524288,
+ "md5": "bf604845c6c4327aa75bc77de35fde0e",
+ "sha1": "dbce0d2fbea7e17b5ce87140fd1d6c87cf033c36",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Wonder Recorder (World) (Ja) (v1.01) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "cbe77f7de1cf63e5",
+   "game": "Ring Infinity",
+   "variant": "Wonder Recorder (v1.01) (WonderWitch) (EN v0.9)",
+   "version": "1.01",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "362F2960",
+   "target_crc32": "98ED56FA",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Wonder%20Recorder%20%28v1.01%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "cbe77f7de1cf63e53716110a51fcb5c254e65eb06971a642cdaca1089c038f3d",
+   "size": 88,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Wonder%20Recorder%20%28v1.01%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

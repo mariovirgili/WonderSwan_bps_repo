@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "6bbeca5c01df168baf73588d766fcbabb2ca6088"
+ },
+ "crc32": "9F98D0C2",
+ "size": 524288,
+ "md5": "011b09df2dfcef85559ddfbb63b27351",
+ "sha1": "6bbeca5c01df168baf73588d766fcbabb2ca6088",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Surround (World) (Proto) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "996b0306ac603038",
+   "game": "Ring Infinity",
+   "variant": "Surround (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9F98D0C2",
+   "target_crc32": "BC5FB1F4",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Surround%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "996b0306ac603038df84a17711a6e2b7b84b03e938d03d9b46c19898ed084ac3",
+   "size": 58,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Surround%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

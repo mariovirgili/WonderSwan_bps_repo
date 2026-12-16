@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "0d73d3a3d2be0ba7ad3eee449225092d"
+ },
+ "crc32": "23392AB9",
+ "size": 524288,
+ "md5": "0d73d3a3d2be0ba7ad3eee449225092d",
+ "sha1": "b14df1d9a32af6cf0e548a1b523d5460015634a2",
+ "names": [
+  "Atakshii (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "9f46424bdc5a3b26",
+   "game": "Ring Infinity",
+   "variant": "Atakshii (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "23392AB9",
+   "target_crc32": "E3F8E560",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Atakshii%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "9f46424bdc5a3b269b31e423689e7b539ed2580edd2edafd27e33d0ebd00b07d",
+   "size": 316,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Atakshii%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

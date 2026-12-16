@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "CC709A34"
+ },
+ "crc32": "CC709A34",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "634d2aad983c9ca9",
+   "game": "Ring Infinity",
+   "variant": "Hashire! Taiboku! (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "6498F0B2",
+   "target_crc32": "CC709A34",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Hashire%21%20Taiboku%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "634d2aad983c9ca9b674d4cb3881d099b4bf7e39ea6ff3fed1370c1987619db4",
+   "size": 111,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Hashire%21%20Taiboku%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

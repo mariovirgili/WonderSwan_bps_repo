@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F6D221BE"
+ },
+ "crc32": "F6D221BE",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "37c8f36b313d3600",
+   "game": "Ring Infinity",
+   "variant": "SLG Kyara Idou Sanpuru (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "2AEED79A",
+   "target_crc32": "F6D221BE",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/SLG%20Kyara%20Idou%20Sanpuru%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "37c8f36b313d3600bf0cea0d56878b423a0712a87e2503f37aa1bf352a80c6d1",
+   "size": 58,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/SLG%20Kyara%20Idou%20Sanpuru%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

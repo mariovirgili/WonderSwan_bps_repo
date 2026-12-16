@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "551e5c7a6db406d6c9e854e34e8f252641bf0617"
+ },
+ "crc32": "BDA26417",
+ "size": 524288,
+ "md5": "85fdc8804a7c7b2c8a1604aad15c5149",
+ "sha1": "551e5c7a6db406d6c9e854e34e8f252641bf0617",
+ "names": [
+  "Ring Infinity (Japan)",
+  "collo (World) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "e7716bd3cc55773c",
+   "game": "Ring Infinity",
+   "variant": "collo (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BDA26417",
+   "target_crc32": "B6CDBCCE",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/collo%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "e7716bd3cc55773c8e8eaf3634e681132ba79747f507e0b5e3a6e1ea49162e94",
+   "size": 59,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/collo%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

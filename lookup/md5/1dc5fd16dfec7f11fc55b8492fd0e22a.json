@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "1dc5fd16dfec7f11fc55b8492fd0e22a"
+ },
+ "crc32": "1F5E55DA",
+ "size": 524288,
+ "md5": "1dc5fd16dfec7f11fc55b8492fd0e22a",
+ "sha1": "e96dbba8604f7c823deb08f5f7ef6b64025f338f",
+ "names": [
+  "Ping Pong Spy (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "a6d16f1b722edf51",
+   "game": "Ring Infinity",
+   "variant": "Ping Pong Spy (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1F5E55DA",
+   "target_crc32": "570A4796",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Ping%20Pong%20Spy%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "a6d16f1b722edf51d5eefcf7337775e65ca0c60ac59cc6db9b94187074ede711",
+   "size": 71,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Ping%20Pong%20Spy%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

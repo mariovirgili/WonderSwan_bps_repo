@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "928C6A98"
+ },
+ "crc32": "928C6A98",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "9f9efdc7493583a9",
+   "game": "Ring Infinity",
+   "variant": "Mahha de Tsuugaku!! (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "CE84799E",
+   "target_crc32": "928C6A98",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Mahha%20de%20Tsuugaku%21%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "9f9efdc7493583a9a25098d8333699c6c1c06d9d966d1ce976c75faf303c629e",
+   "size": 55,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Mahha%20de%20Tsuugaku%21%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

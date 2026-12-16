@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "50DB2635"
+ },
+ "crc32": "50DB2635",
+ "size": 524288,
+ "md5": "d2dd96ddcca531153a3be5c43418d2f7",
+ "sha1": "9632b5763a8b5bd4babcd70fb9820cf409e99d22",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Samegame for WSC (World) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "1ae7a72604832719",
+   "game": "Ring Infinity",
+   "variant": "Samegame for WSC (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "50DB2635",
+   "target_crc32": "95D292B3",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Samegame%20for%20WSC%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "1ae7a726048327194b742a499230f1c3a46b62c732c4476086098df4aa1c6db0",
+   "size": 296,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Samegame%20for%20WSC%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

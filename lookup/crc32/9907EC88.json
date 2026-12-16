@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "9907EC88"
+ },
+ "crc32": "9907EC88",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "0a4a4a17e350e3f6",
+   "game": "Ring Infinity",
+   "variant": "Tsunahiki (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BC3E83AB",
+   "target_crc32": "9907EC88",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Tsunahiki%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "0a4a4a17e350e3f692ca9b5cc7fc2fdb9a15fe489c5ffe4a104a6f0a829d88f4",
+   "size": 107,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Tsunahiki%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

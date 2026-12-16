@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "96861AF9"
+ },
+ "crc32": "96861AF9",
+ "size": 524288,
+ "names": [
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "f54441c3056bd5aa",
+   "game": "Ring Infinity",
+   "variant": "Kaihi Tantei Oke (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "96861AF9",
+   "target_crc32": "017429E5",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Kaihi%20Tantei%20Oke%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "f54441c3056bd5aa612fc2c62163c229e610488ecc0818b579f8c1aead75599d",
+   "size": 81,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Kaihi%20Tantei%20Oke%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

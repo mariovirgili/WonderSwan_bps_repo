@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "d10dfdb196e80b856626fa75a973cd64022f24a5"
+ },
+ "crc32": "60C6B1A6",
+ "size": 524288,
+ "md5": "dd54f454914303d9457c32b7a4f29a5d",
+ "sha1": "d10dfdb196e80b856626fa75a973cd64022f24a5",
+ "names": [
+  "Bio Worms (World) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "0358a79ffcd736a5",
+   "game": "Ring Infinity",
+   "variant": "Bio Worms (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "60C6B1A6",
+   "target_crc32": "C1721F80",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Bio%20Worms%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "0358a79ffcd736a55c43fca592591e40a75989bf6af47dc938e1b54bb70fb2e1",
+   "size": 95,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Bio%20Worms%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "78ad9865879200a6682b81d1bd9997b6"
+ },
+ "crc32": "78516E13",
+ "size": 524288,
+ "md5": "78ad9865879200a6682b81d1bd9997b6",
+ "sha1": "e47a0219abdae7251045defbd4dc78715f2e68ad",
+ "names": [
+  "Denkou Keijiki (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "fd9e298de6f7a2fd",
+   "game": "Ring Infinity",
+   "variant": "Denkou Keijiki (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "78516E13",
+   "target_crc32": "8B2B729B",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Denkou%20Keijiki%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "fd9e298de6f7a2fd93e358e8a3bbc5ca343408496a81acb15b860b263f01947c",
+   "size": 45,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Denkou%20Keijiki%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

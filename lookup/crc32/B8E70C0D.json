@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B8E70C0D"
+ },
+ "crc32": "B8E70C0D",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "68ef161c894929dd",
+   "game": "Ring Infinity",
+   "variant": "Maze Maze (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8C0C49D4",
+   "target_crc32": "B8E70C0D",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Maze%20Maze%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "68ef161c894929dd857e6b8bcfe4215a4453e9bb05747ebfb651958ec51aec0b",
+   "size": 167,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Maze%20Maze%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

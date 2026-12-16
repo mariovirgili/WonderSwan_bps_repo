@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "EF104E2F"
+ },
+ "crc32": "EF104E2F",
+ "size": 524288,
+ "md5": "191333fc2d441f624fd18e416f0ba4b8",
+ "sha1": "b8e5bbe511fa341edc94864941668a5cc7f5b6bd",
+ "names": [
+  "Mr. Oha no Ko Bouken - Sai Shuushou Saraba Aishi no Shooting (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "6215d9ef9de0c695",
+   "game": "Ring Infinity",
+   "variant": "Mr. Oha no Ko Bouken - Sai Shuushou Saraba Aishi no Shooting (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "EF104E2F",
+   "target_crc32": "AE4524D6",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Mr.%20Oha%20no%20Ko%20Bouken%20-%20Sai%20Shuushou%20Saraba%20Aishi%20no%20Shooting%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "6215d9ef9de0c6955d45b4b193ffd6e451182e74134803bd68551e2b17d5109b",
+   "size": 75,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Mr.%20Oha%20no%20Ko%20Bouken%20-%20Sai%20Shuushou%20Saraba%20Aishi%20no%20Shooting%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

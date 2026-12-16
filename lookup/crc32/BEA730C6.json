@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "BEA730C6"
+ },
+ "crc32": "BEA730C6",
+ "size": 524288,
+ "md5": "8a60c805059cdc9161aa9859f08cce63",
+ "sha1": "1c4f0145c44650e9e28d7ae8ad3d31bc5447e2bd",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Tonde Stone (World) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "9368773ad4488892",
+   "game": "Ring Infinity",
+   "variant": "Tonde Stone (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BEA730C6",
+   "target_crc32": "79CD2846",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Tonde%20Stone%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "9368773ad4488892e5a01c7866a0cf04df759d8ddf0a0fe7bfc6da0ebc5165f9",
+   "size": 146,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Tonde%20Stone%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

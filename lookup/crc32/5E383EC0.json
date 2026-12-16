@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "5E383EC0"
+ },
+ "crc32": "5E383EC0",
+ "size": 524288,
+ "md5": "b2fb4583e8f1ce4078c87691148a50ad",
+ "sha1": "9a61fe249f8ab9518ebf6702ba728ef4eb20a992",
+ "names": [
+  "Ice Cream Shop (World) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "aa7f923c184e8f5b",
+   "game": "Ring Infinity",
+   "variant": "Ice Cream Shop (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "5E383EC0",
+   "target_crc32": "8414099F",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Ice%20Cream%20Shop%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "aa7f923c184e8f5bea21c4f7d060da7aa9db453e19671b060c4aa9dc02ba7a5e",
+   "size": 111,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Ice%20Cream%20Shop%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

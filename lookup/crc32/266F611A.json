@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "266F611A"
+ },
+ "crc32": "266F611A",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "145aca3eb04e517b",
+   "game": "Ring Infinity",
+   "variant": "Atodashi (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1630D75E",
+   "target_crc32": "266F611A",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Atodashi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "145aca3eb04e517b08bedcfc0e4e8bc2f8c951d8e3f24d17fb8182fa04e8db94",
+   "size": 238,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Atodashi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

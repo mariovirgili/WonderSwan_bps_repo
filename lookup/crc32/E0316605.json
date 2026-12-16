@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "E0316605"
+ },
+ "crc32": "E0316605",
+ "size": 524288,
+ "md5": "ef82747e84da1ff8bce3f60b1dbd05e9",
+ "sha1": "37d595e8da81323ad4846f6a9d85a040c5da2c6e",
+ "names": [
+  "Jiban Ryuoki - WonderSwan Edition (World) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "6b7183ad8827126f",
+   "game": "Ring Infinity",
+   "variant": "Jiban Ryuoki - WonderSwan Edition (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E0316605",
+   "target_crc32": "F2635F46",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Jiban%20Ryuoki%20-%20WonderSwan%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "6b7183ad8827126ff657b60758b28aa24e3237671839aded8dc643ec131cdf3d",
+   "size": 477,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Jiban%20Ryuoki%20-%20WonderSwan%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

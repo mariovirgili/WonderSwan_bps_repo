@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "1346956e01b71c3e31a4bb1df3b090c4a1c0650d"
+ },
+ "crc32": "11A3209E",
+ "size": 524288,
+ "md5": "eb6bb0379bd251ce796039843d7abb37",
+ "sha1": "1346956e01b71c3e31a4bb1df3b090c4a1c0650d",
+ "names": [
+  "Hebi (World) (Ja) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "5e21725bcf804290",
+   "game": "Ring Infinity",
+   "variant": "Hebi (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "11A3209E",
+   "target_crc32": "76E2C9F3",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Hebi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "5e21725bcf804290448930732c1797e787fff17588a1102483ba4e22d1a30e84",
+   "size": 296,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Hebi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

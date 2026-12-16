@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D7AD99DC"
+ },
+ "crc32": "D7AD99DC",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "59766d6da19c8b00",
+   "game": "Ring Infinity",
+   "variant": "Triangle (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8E1EF5C6",
+   "target_crc32": "D7AD99DC",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Triangle%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "59766d6da19c8b00d93417543827a1863e85fc0d6e87d29e62952b16af46e10f",
+   "size": 739,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Triangle%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

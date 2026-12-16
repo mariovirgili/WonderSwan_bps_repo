@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "32f747338ee3752f39fb15d4b67786b5"
+ },
+ "crc32": "2DF069A1",
+ "size": 524288,
+ "md5": "32f747338ee3752f39fb15d4b67786b5",
+ "sha1": "890624d88b338ee383135c10f44fefb0127a3653",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Trap Trap (World) (Ja) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "6c87c52f61130561",
+   "game": "Ring Infinity",
+   "variant": "Trap Trap (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "2DF069A1",
+   "target_crc32": "7295E023",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Trap%20Trap%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "6c87c52f6113056167d5373c82009b57c6551cecf3b23dc3a290cd5e2cd99168",
+   "size": 384,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Trap%20Trap%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

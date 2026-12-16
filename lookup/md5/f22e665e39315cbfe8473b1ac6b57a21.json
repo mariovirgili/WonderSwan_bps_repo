@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "f22e665e39315cbfe8473b1ac6b57a21"
+ },
+ "crc32": "02A13DF7",
+ "size": 524288,
+ "md5": "f22e665e39315cbfe8473b1ac6b57a21",
+ "sha1": "b357268013b1da3f6f4080c99b8cdd946d72c7b4",
+ "names": [
+  "Mini Tennis (World) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "20330823d01b47a5",
+   "game": "Ring Infinity",
+   "variant": "Mini Tennis (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "02A13DF7",
+   "target_crc32": "7C739D16",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Mini%20Tennis%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "20330823d01b47a52735bead02f8c3c8d03378ada9d57f9adb2e07fbca185a17",
+   "size": 166,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Mini%20Tennis%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "3FFF34BA"
+ },
+ "crc32": "3FFF34BA",
+ "size": 524288,
+ "md5": "869b3139a6b39706dffbaf05f9aa00c4",
+ "sha1": "223a4c0078f6bb1a9794d0b3c60a7826aab6ddc6",
+ "names": [
+  "Disc Upper (World) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "b4c0fabd7eb707e2",
+   "game": "Ring Infinity",
+   "variant": "Disc Upper (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "3FFF34BA",
+   "target_crc32": "2AAAFA39",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Disc%20Upper%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "b4c0fabd7eb707e236ae09002642a85084f335fe2a4b84e67837c9c770876468",
+   "size": 85,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Disc%20Upper%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

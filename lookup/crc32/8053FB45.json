@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "8053FB45"
+ },
+ "crc32": "8053FB45",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "50a3973cd19958a2",
+   "game": "Ring Infinity",
+   "variant": "Hima Tsubushi (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A70E38E3",
+   "target_crc32": "8053FB45",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Hima%20Tsubushi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "50a3973cd19958a27c5c96156f96dae4f223300565471fd8ed1cc4949649f7cc",
+   "size": 68,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Hima%20Tsubushi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

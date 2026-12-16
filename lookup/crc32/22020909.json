@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "22020909"
+ },
+ "crc32": "22020909",
+ "size": 524288,
+ "md5": "9bbc6bc373491c428c92b75306dbef47",
+ "sha1": "e5c1c89eebcc365a8a3f3e37f52b6d856d37308f",
+ "names": [
+  "Omiyage o Kaou! (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "d423884b7efda870",
+   "game": "Ring Infinity",
+   "variant": "Omiyage o Kaou! (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "22020909",
+   "target_crc32": "2776E340",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Omiyage%20o%20Kaou%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "d423884b7efda87003b9aa1a82348e58ad7b2c71adcf8a780bf53dd15a264bb4",
+   "size": 1015,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Omiyage%20o%20Kaou%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

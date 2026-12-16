@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "8c22ea3afa5d03671cfe5f6a19d4248fec4e780c"
+ },
+ "crc32": "71A16583",
+ "size": 524288,
+ "md5": "f45c8885d30ef4404d2997165005a648",
+ "sha1": "8c22ea3afa5d03671cfe5f6a19d4248fec4e780c",
+ "names": [
+  "15 Puzzle for WW (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "dc685b0cc71ed231",
+   "game": "Ring Infinity",
+   "variant": "15 Puzzle for WW (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "71A16583",
+   "target_crc32": "2CFB41BA",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/15%20Puzzle%20for%20WW%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "dc685b0cc71ed2319d4518d1e1d5eb4da4200e0ae2232a5ba2eb6d8b8cf07496",
+   "size": 212,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/15%20Puzzle%20for%20WW%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

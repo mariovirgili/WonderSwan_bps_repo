@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "cadd951a2ee49333a645e363f6fe072f8768ab75"
+ },
+ "crc32": "0CE861D4",
+ "size": 524288,
+ "md5": "e87d281ad7a79e3f392d13bd6031c818",
+ "sha1": "cadd951a2ee49333a645e363f6fe072f8768ab75",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Star Ochi (World) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "df109344272e9f6a",
+   "game": "Ring Infinity",
+   "variant": "Star Ochi (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "0CE861D4",
+   "target_crc32": "C0744D7B",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Star%20Ochi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "df109344272e9f6a1139ff3fa762ef0ee7adeaa018816e40b2965fd1a03507f0",
+   "size": 59,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Star%20Ochi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

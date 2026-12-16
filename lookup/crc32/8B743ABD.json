@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "8B743ABD"
+ },
+ "crc32": "8B743ABD",
+ "size": 524288,
+ "md5": "0c980e080a0efee20887d40154fecee8",
+ "sha1": "2cfdb66ea19517de67b2533b4eed7df9d0321577",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Witches! (World) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "7c7ee6d3548f84d2",
+   "game": "Ring Infinity",
+   "variant": "Witches! (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8B743ABD",
+   "target_crc32": "81EBE88A",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Witches%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "7c7ee6d3548f84d2231852a439dea4235a18ba3519fab7c39504550c86235d83",
+   "size": 143,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Witches%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "9d3478f2b17ff086eb1b51eb8f98764f"
+ },
+ "crc32": "06F6914E",
+ "size": 524288,
+ "md5": "9d3478f2b17ff086eb1b51eb8f98764f",
+ "sha1": "044c2452f41c308d15b6aad522f30d37bf7fcd20",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Wave R (World) (v1.0) (WonderWitch) (WWGP2003) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "60f2413f05b52c81",
+   "game": "Ring Infinity",
+   "variant": "Wave R (v1.0) (WonderWitch) (EN v0.9)",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "06F6914E",
+   "target_crc32": "0B57AEA7",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Wave%20R%20%28v1.0%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "60f2413f05b52c814c35388aa9a27a6c9247a1014cbf278b8d567135010e2c20",
+   "size": 709,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Wave%20R%20%28v1.0%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

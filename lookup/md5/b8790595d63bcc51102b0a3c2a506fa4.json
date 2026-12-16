@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "b8790595d63bcc51102b0a3c2a506fa4"
+ },
+ "crc32": "D497C07D",
+ "size": 524288,
+ "md5": "b8790595d63bcc51102b0a3c2a506fa4",
+ "sha1": "74d4ccddd4cdd693062247e5724e028f67f16de9",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Taitoru Moji Koudo-hyo (World) (Ja) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "e031ba9ce6dc3741",
+   "game": "Ring Infinity",
+   "variant": "Taitoru Moji Koudo-hyo (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D497C07D",
+   "target_crc32": "994363E3",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Taitoru%20Moji%20Koudo-hyo%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "e031ba9ce6dc3741500f29c6909806b51a6b72aa3d42b4570a57659340d7adfc",
+   "size": 78,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Taitoru%20Moji%20Koudo-hyo%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}
