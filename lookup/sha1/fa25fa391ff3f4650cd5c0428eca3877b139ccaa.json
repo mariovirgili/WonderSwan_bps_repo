@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "fa25fa391ff3f4650cd5c0428eca3877b139ccaa"
+ },
+ "crc32": "CB4C5BD1",
+ "size": 524288,
+ "md5": "3881098ceecab946e7fa83f5e34e6708",
+ "sha1": "fa25fa391ff3f4650cd5c0428eca3877b139ccaa",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Wago (World) (Ja) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "9276621f1f0c1ec6",
+   "game": "Ring Infinity",
+   "variant": "Wago (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "CB4C5BD1",
+   "target_crc32": "69CC145F",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Wago%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "9276621f1f0c1ec6ce6db5ed2d4a40e2104e4271eb3db3f91ed9209c227936aa",
+   "size": 276,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Wago%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

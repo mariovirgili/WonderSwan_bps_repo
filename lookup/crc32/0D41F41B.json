@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "0D41F41B"
+ },
+ "crc32": "0D41F41B",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "1e95d0293e9d05e3",
+   "game": "Ring Infinity",
+   "variant": "Kiss Communication (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "ACC09417",
+   "target_crc32": "0D41F41B",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Kiss%20Communication%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "1e95d0293e9d05e3c0ed971fbc2ffd04282fab469b52a671e3de37ec29ec4291",
+   "size": 911,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Kiss%20Communication%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

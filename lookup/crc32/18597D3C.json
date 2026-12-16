@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "18597D3C"
+ },
+ "crc32": "18597D3C",
+ "size": 524288,
+ "md5": "839aead167f08e6ffb0501c0abe9128a",
+ "sha1": "cc536eaa48f3f3d35c58d3916ef993da4e3e8498",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Taisen Othello Game (World) (Ja) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "3d9f6bc8dd8b4f67",
+   "game": "Ring Infinity",
+   "variant": "Taisen Othello Game (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "18597D3C",
+   "target_crc32": "DF9FCB3B",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Taisen%20Othello%20Game%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "3d9f6bc8dd8b4f67db447a0517ce30ce82a1ab3603d1a37804e9aaabfc7105e3",
+   "size": 418,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Taisen%20Othello%20Game%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

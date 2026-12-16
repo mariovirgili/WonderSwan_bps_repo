@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "4782ebf16416ddf5de4b5b9d455122f0"
+ },
+ "crc32": "E58EF5CB",
+ "size": 524288,
+ "md5": "4782ebf16416ddf5de4b5b9d455122f0",
+ "sha1": "dae5b4f0aa9b056d5c88251e98a5958b18c60e7d",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Shokaku 80186 (World) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "972ba884faf4b9c7",
+   "game": "Ring Infinity",
+   "variant": "Shokaku 80186 (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E58EF5CB",
+   "target_crc32": "E1CB49A7",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Shokaku%2080186%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "972ba884faf4b9c7e02e83502ee7bf420bf8c46a08c5e540486f01d450716276",
+   "size": 748,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Shokaku%2080186%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

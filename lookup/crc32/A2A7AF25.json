@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A2A7AF25"
+ },
+ "crc32": "A2A7AF25",
+ "size": 524288,
+ "md5": "4866a359c5ec31815d93211ca1cf43a9",
+ "sha1": "77aafdc5b0ad79c148bf287ba0e595b69df5d30a",
+ "names": [
+  "One Kiri (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "bbf865f063715563",
+   "game": "Ring Infinity",
+   "variant": "One Kiri (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A2A7AF25",
+   "target_crc32": "DA3481B3",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/One%20Kiri%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "bbf865f0637155633ceda32493cdbfe0c4d84e648a3e8456fedfc2ba8eb63e78",
+   "size": 644,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/One%20Kiri%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

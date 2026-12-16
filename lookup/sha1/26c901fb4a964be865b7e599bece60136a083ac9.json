@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "26c901fb4a964be865b7e599bece60136a083ac9"
+ },
+ "crc32": "553B1D62",
+ "size": 524288,
+ "md5": "3f94b7aab79988a42e20a084b47c54d2",
+ "sha1": "26c901fb4a964be865b7e599bece60136a083ac9",
+ "names": [
+  "7 Days Left (World) (Ja) (v1.01) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "48b326181e7154da",
+   "game": "Ring Infinity",
+   "variant": "7 Days Left (v1.01) (WonderWitch) (EN v0.9)",
+   "version": "1.01",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "553B1D62",
+   "target_crc32": "150E2218",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/7%20Days%20Left%20%28v1.01%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "48b326181e7154da2ea870e20478814b6f675dd72a836e4da4e1e88b8a828d9d",
+   "size": 8306,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/7%20Days%20Left%20%28v1.01%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "cb88169fda94e025ddfa14ddac9d648e"
+ },
+ "crc32": "8B8CA6EF",
+ "size": 524288,
+ "md5": "cb88169fda94e025ddfa14ddac9d648e",
+ "sha1": "0b335f7f16ce86d1b2e67eff366abf4624a6ed54",
+ "names": [
+  "Ring Infinity (Japan)",
+  "With a Dory (World) (Ja) (Proto) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "816ff5974c16a117",
+   "game": "Ring Infinity",
+   "variant": "With a Dory (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8B8CA6EF",
+   "target_crc32": "302E5D3A",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/With%20a%20Dory%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "816ff5974c16a11725686d0cebe2b8d7a066c777800ca5a58a8b47c39d6d5d36",
+   "size": 2113,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/With%20a%20Dory%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

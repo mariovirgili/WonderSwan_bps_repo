@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B679F8E6"
+ },
+ "crc32": "B679F8E6",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "f01ea2686503b7fa",
+   "game": "Ring Infinity",
+   "variant": "Pastel Fantasy Deluxe (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "0FCA47C9",
+   "target_crc32": "B679F8E6",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Pastel%20Fantasy%20Deluxe%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "f01ea2686503b7fab8eb80ca3c877587e25d370399feedc45152e114777da3b9",
+   "size": 126,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Pastel%20Fantasy%20Deluxe%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

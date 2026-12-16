@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A6A6EC51"
+ },
+ "crc32": "A6A6EC51",
+ "size": 524288,
+ "md5": "7fcfdfc71e481a591bbf389f04f85ede",
+ "sha1": "372e5bf6b77241142b1a914512f9b42d0ba98893",
+ "names": [
+  "3D Othello (World) (Ja) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "40229065abafe0ee",
+   "game": "Ring Infinity",
+   "variant": "3D Othello (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A6A6EC51",
+   "target_crc32": "15A56B58",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/3D%20Othello%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "40229065abafe0eefa095569aabcc66a7f0b1191c23a4cd7bff03d15a8d478c9",
+   "size": 483,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/3D%20Othello%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

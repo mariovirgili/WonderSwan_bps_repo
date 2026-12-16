@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "CE510135"
+ },
+ "crc32": "CE510135",
+ "size": 524288,
+ "md5": "abd5d03033ce6386da751d09027eab9c",
+ "sha1": "a70f8ef4a717d6eafa54e7e019cdf68fe2b552d1",
+ "names": [
+  "Panzer Battle 3 (World) (Ja) (v3.00) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "a1fe6dbcb00b6223",
+   "game": "Ring Infinity",
+   "variant": "Panzer Battle 3 (v3.00) (WonderWitch) (EN v0.9)",
+   "version": "3.00",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "CE510135",
+   "target_crc32": "A6DBDA4F",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Panzer%20Battle%203%20%28v3.00%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "a1fe6dbcb00b62230fcc8c65719dff623f6d29e2d5a8a4efd4291ecc3b3da665",
+   "size": 1242,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Panzer%20Battle%203%20%28v3.00%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

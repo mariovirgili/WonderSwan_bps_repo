@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "b7ac95a8c544ed88182e92fda2f15e2411441fcc"
+ },
+ "crc32": "982F57F7",
+ "size": 524288,
+ "md5": "3235ba3f632d9eecf0b436f833caadaa",
+ "sha1": "b7ac95a8c544ed88182e92fda2f15e2411441fcc",
+ "names": [
+  "GPS TOOL for WonderSwan (World) (Ja) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "fa5004db00aeae4b",
+   "game": "Ring Infinity",
+   "variant": "GPS TOOL for WonderSwan (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "982F57F7",
+   "target_crc32": "2F58B6B7",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/GPS%20TOOL%20for%20WonderSwan%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "fa5004db00aeae4b4b017e121dda6fbc68fdd2511a665b83dc4116965d65bf8e",
+   "size": 339,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/GPS%20TOOL%20for%20WonderSwan%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

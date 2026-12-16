@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "588CB4E5"
+ },
+ "crc32": "588CB4E5",
+ "size": 524288,
+ "md5": "1e5d255cb70cb7818c0a365b1483cd85",
+ "sha1": "9f2fd8e2a53210c771b725e0812bcbf3af7262eb",
+ "names": [
+  "Pink Passer (World) (Ja) (v0.01) (Proto) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "fb2ec4600c5b0dc2",
+   "game": "Ring Infinity",
+   "variant": "Pink Passer (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "588CB4E5",
+   "target_crc32": "43DE30AE",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Pink%20Passer%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "fb2ec4600c5b0dc29f4d0c4aa0207339203c75a689362a53a8afa81cbdfdb45f",
+   "size": 301,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Pink%20Passer%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

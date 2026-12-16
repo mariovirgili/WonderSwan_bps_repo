@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "718F797A"
+ },
+ "crc32": "718F797A",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "903179f6af5ddea2",
+   "game": "Ring Infinity",
+   "variant": "Cardinal Sins - Recycle Edition (v1.01) (WonderWitch) (EN v0.9)",
+   "version": "1.01",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "990E0749",
+   "target_crc32": "718F797A",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Cardinal%20Sins%20-%20Recycle%20Edition%20%28v1.01%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "903179f6af5ddea2f139db18755b12a7d94c3608d02160770008f0172e23481d",
+   "size": 167,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Cardinal%20Sins%20-%20Recycle%20Edition%20%28v1.01%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

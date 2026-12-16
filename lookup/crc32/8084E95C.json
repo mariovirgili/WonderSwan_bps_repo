@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "8084E95C"
+ },
+ "crc32": "8084E95C",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "1c935f2ab168293f",
+   "game": "Ring Infinity",
+   "variant": "4 Koma TV (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B0A64ACE",
+   "target_crc32": "8084E95C",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/4%20Koma%20TV%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "1c935f2ab168293f6497a2fedc915d89eb252a187358214a1588395236a72223",
+   "size": 2382,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/4%20Koma%20TV%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

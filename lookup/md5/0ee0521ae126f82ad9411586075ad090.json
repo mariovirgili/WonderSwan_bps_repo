@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "0ee0521ae126f82ad9411586075ad090"
+ },
+ "crc32": "E2382A31",
+ "size": 524288,
+ "md5": "0ee0521ae126f82ad9411586075ad090",
+ "sha1": "75b8041ed088615c0c1076ae14f803ec0e9d2cde",
+ "names": [
+  "PDA Mini for WonderWitch (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "fdacb32690397751",
+   "game": "Ring Infinity",
+   "variant": "PDA Mini for WonderWitch (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E2382A31",
+   "target_crc32": "A010C994",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/PDA%20Mini%20for%20WonderWitch%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "fdacb3269039775151ce47d268b01fe933e34c86d0758b13d42ea1811d66a3f5",
+   "size": 337,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/PDA%20Mini%20for%20WonderWitch%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

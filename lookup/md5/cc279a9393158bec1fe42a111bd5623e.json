@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "cc279a9393158bec1fe42a111bd5623e"
+ },
+ "crc32": "F1F0A499",
+ "size": 524288,
+ "md5": "cc279a9393158bec1fe42a111bd5623e",
+ "sha1": "b2221603f2ec5d7b74cbb9e4aa46fc6150d2a08f",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Self Produce (World) (Proto) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "e2f07910f223db85",
+   "game": "Ring Infinity",
+   "variant": "Self Produce (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F1F0A499",
+   "target_crc32": "A554DD99",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Self%20Produce%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "e2f07910f223db85c60e6e6604fbeb31f3bb2859ef018d2086512ef9c1e66a2d",
+   "size": 97,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Self%20Produce%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

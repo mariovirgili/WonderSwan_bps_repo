@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A8B42C3A"
+ },
+ "crc32": "A8B42C3A",
+ "size": 524288,
+ "md5": "4df231db0c2155b56b3f5d9a12e967c9",
+ "sha1": "eea884df6486abe65d1580b44224b07c3a6514f9",
+ "names": [
+  "Dai Meikyuu (World) (Ja) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "e3036f9f0db4cb3b",
+   "game": "Ring Infinity",
+   "variant": "Dai Meikyuu (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A8B42C3A",
+   "target_crc32": "2705D992",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Dai%20Meikyuu%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "e3036f9f0db4cb3b78f6b2e0911650420e5d28213d063e767673c580087994a0",
+   "size": 1683,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Dai%20Meikyuu%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

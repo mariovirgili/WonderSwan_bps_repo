@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "95d3f7b07d3b191163b6e49a09f54330307cdff4"
+ },
+ "crc32": "A1722E79",
+ "size": 524288,
+ "md5": "b65a5034f5ddc920f0de1c69b500e2b8",
+ "sha1": "95d3f7b07d3b191163b6e49a09f54330307cdff4",
+ "names": [
+  "EF-Cribbage (World) (Ja) (v0.28) (Proto) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "9c0b2d8c0dcd1904",
+   "game": "Ring Infinity",
+   "variant": "EF-Cribbage (v0.28) (WonderWitch) (EN v0.9)",
+   "version": "0.28",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A1722E79",
+   "target_crc32": "720273F8",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/EF-Cribbage%20%28v0.28%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "9c0b2d8c0dcd1904f37de45fc73332f278f6ad58e14b14d147aff881bfb7511b",
+   "size": 1019,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/EF-Cribbage%20%28v0.28%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

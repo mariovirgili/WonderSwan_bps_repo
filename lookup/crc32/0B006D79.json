@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "0B006D79"
+ },
+ "crc32": "0B006D79",
+ "size": 524288,
+ "md5": "ecec4c9543f677af7d35a8b9dcdbaa7a",
+ "sha1": "7c7378db054f3b47f6ebcc62a050e5528e4963e3",
+ "names": [
+  "Kirin Editor + Kuro Pad (World) (Ja) (WonderWitch) (Unl).ws",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "bae449c9cea7c8c6",
+   "game": "Ring Infinity",
+   "variant": "Kirin Editor + Kuro Pad (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "0B006D79",
+   "target_crc32": "BF2A7CDA",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Kirin%20Editor%20%2B%20Kuro%20Pad%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "bae449c9cea7c8c6de938dd986c5ee0f76370b5fa794201be675a4c9781e2bdf",
+   "size": 859,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Kirin%20Editor%20%2B%20Kuro%20Pad%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}
