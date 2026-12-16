@@ -4600,34 +4600,6 @@
     }
    ]
   },
-  "23BA2451": {
-   "crc32": "23BA2451",
-   "size": 1048576,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "1bfb9f2628cfe2ef",
-     "game": "Pro Mahjong Kiwame (WS/WSC) EN",
-     "variant": "ProMahjongKiwame.EN.v0.9",
-     "version": "0.9",
-     "language": "en",
-     "platform": "wonderswan_color",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "90F7E6D6",
-     "target_crc32": "23BA2451",
-     "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/ProMahjongKiwame_0.9/ProMahjongKiwame.EN.v0.9.bps",
-     "sha256": "1bfb9f2628cfe2ef20df3c47d2256e5c27d4e50d2a3bf67ab80b298a17f3f099",
-     "size": 172693,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/ProMahjongKiwame_0.9",
-     "notes": "Pro Mahjong Kiwame for WonderSwan (プロ麻雀 極 for WonderSwan) is Athena's 1999 four-player mahjong game, released only in Japan. You play against real Japanese professional players such as Yosuke Ide, Yuichi Baba and Kazuko Urata, each with their own style. It has a LEVEL system that unlocks new features as you win, a Hand Album that saves your best hands with a \"What If\" replay, and a MEMO Book of 100 pages with rules, yaku, strategy and profiles of the pros.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `ProMahjongKiwame.EN.v0.9.bps` to *Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1).ws* (1 MB, CRC32 90F7E6D6) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 23BA2451.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ProMahjongKiwame.EN.v0.9.bps\" \"Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1).ws\" \"Pro Mahjong Kiwame (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\n## What is translated\n\n* The MEMO Book: all 100 titles and pages (rules, the 39 yaku with their han value and an English gloss, strategy, the pros' profiles, …"
-    }
-   ]
-  },
   "23BC0309": {
    "crc32": "23BC0309",
    "size": 1048576,
@@ -17683,6 +17655,34 @@
     }
    ]
   },
+  "8D30F592": {
+   "crc32": "8D30F592",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "6a6a161d511cfa0c",
+     "game": "Pro Mahjong Kiwame (WS/WSC) EN",
+     "variant": "ProMahjongKiwame.EN.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "90F7E6D6",
+     "target_crc32": "8D30F592",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/ProMahjongKiwame_0.9/ProMahjongKiwame.EN.v0.9.1.bps",
+     "sha256": "6a6a161d511cfa0c51a8c32fbc3cae9f40fc3b5bfb2f64948d94bcaa886a14f2",
+     "size": 175956,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/ProMahjongKiwame_0.9",
+     "notes": "Pro Mahjong Kiwame for WonderSwan (プロ麻雀 極 for WonderSwan) is Athena's 1999 four-player mahjong game, released only in Japan. You play against real Japanese professional players such as Yosuke Ide, Yuichi Baba and Kazuko Urata, each with their own style. It has a LEVEL system that unlocks new features as you win, a Hand Album that saves your best hands with a \"What If\" replay, and a MEMO Book of 100 pages with rules, yaku, strategy and profiles of the pros.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `ProMahjongKiwame.EN.v0.9.1.bps` to *Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1).ws* (1 MB, CRC32 90F7E6D6) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 8D30F592.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ProMahjongKiwame.EN.v0.9.1.bps\" \"Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1).ws\" \"Pro Mahjong Kiwame (EN v0.9.1).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\n## What is translated\n\n* The MEMO Book: all 100 titles and pages (rules, the 39 yaku with their han value and an English gloss, strategy, the pros' …"
+    }
+   ]
+  },
   "8D83014F": {
    "crc32": "8D83014F",
    "size": 1048576,
@@ -18267,24 +18267,24 @@
    ],
    "patches": [
     {
-     "id": "1bfb9f2628cfe2ef",
+     "id": "6a6a161d511cfa0c",
      "game": "Pro Mahjong Kiwame (WS/WSC) EN",
-     "variant": "ProMahjongKiwame.EN.v0.9",
-     "version": "0.9",
+     "variant": "ProMahjongKiwame.EN.v0.9.1",
+     "version": "0.9.1",
      "language": "en",
      "platform": "wonderswan_color",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "90F7E6D6",
-     "target_crc32": "23BA2451",
+     "target_crc32": "8D30F592",
      "target_size": 1048576,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/ProMahjongKiwame_0.9/ProMahjongKiwame.EN.v0.9.bps",
-     "sha256": "1bfb9f2628cfe2ef20df3c47d2256e5c27d4e50d2a3bf67ab80b298a17f3f099",
-     "size": 172693,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/ProMahjongKiwame_0.9/ProMahjongKiwame.EN.v0.9.1.bps",
+     "sha256": "6a6a161d511cfa0c51a8c32fbc3cae9f40fc3b5bfb2f64948d94bcaa886a14f2",
+     "size": 175956,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/ProMahjongKiwame_0.9",
-     "notes": "Pro Mahjong Kiwame for WonderSwan (プロ麻雀 極 for WonderSwan) is Athena's 1999 four-player mahjong game, released only in Japan. You play against real Japanese professional players such as Yosuke Ide, Yuichi Baba and Kazuko Urata, each with their own style. It has a LEVEL system that unlocks new features as you win, a Hand Album that saves your best hands with a \"What If\" replay, and a MEMO Book of 100 pages with rules, yaku, strategy and profiles of the pros.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `ProMahjongKiwame.EN.v0.9.bps` to *Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1).ws* (1 MB, CRC32 90F7E6D6) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 23BA2451.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ProMahjongKiwame.EN.v0.9.bps\" \"Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1).ws\" \"Pro Mahjong Kiwame (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\n## What is translated\n\n* The MEMO Book: all 100 titles and pages (rules, the 39 yaku with their han value and an English gloss, strategy, the pros' profiles, …"
+     "notes": "Pro Mahjong Kiwame for WonderSwan (プロ麻雀 極 for WonderSwan) is Athena's 1999 four-player mahjong game, released only in Japan. You play against real Japanese professional players such as Yosuke Ide, Yuichi Baba and Kazuko Urata, each with their own style. It has a LEVEL system that unlocks new features as you win, a Hand Album that saves your best hands with a \"What If\" replay, and a MEMO Book of 100 pages with rules, yaku, strategy and profiles of the pros.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `ProMahjongKiwame.EN.v0.9.1.bps` to *Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1).ws* (1 MB, CRC32 90F7E6D6) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 8D30F592.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"ProMahjongKiwame.EN.v0.9.1.bps\" \"Pro Mahjong Kiwame for WonderSwan (Japan) (Rev 1).ws\" \"Pro Mahjong Kiwame (EN v0.9.1).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\n## What is translated\n\n* The MEMO Book: all 100 titles and pages (rules, the 39 yaku with their han value and an English gloss, strategy, the pros' …"
     }
    ],
    "produced_by": []
