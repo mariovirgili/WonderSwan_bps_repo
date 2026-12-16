@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "73AE8016"
+ },
+ "crc32": "73AE8016",
+ "size": 524288,
+ "md5": "8d7fd95f087b3d96d198827eb8928505",
+ "sha1": "223a85dadf9fb46b469bccf4463efa8ca4e877f3",
+ "names": [
+  "House Keeper (World) (Ja) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "8c9f7566fe547f64",
+   "game": "Ring Infinity",
+   "variant": "House Keeper (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "73AE8016",
+   "target_crc32": "4A8BB44F",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/House%20Keeper%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "8c9f7566fe547f646172bfa20ef2ba210468ae1ab25f41b1becb55fde0a0f10f",
+   "size": 64085,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/House%20Keeper%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "dda2b238034e398a354f9c39be4af8f0"
+ },
+ "crc32": "95C903A8",
+ "size": 524288,
+ "md5": "dda2b238034e398a354f9c39be4af8f0",
+ "sha1": "42a73b531bd2db039ad3bde63cabec4026cd550b",
+ "names": [
+  "Ring Infinity (Japan)",
+  "Saint Dagrat Monogatari (World) (Ja) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "1a84297297c3feae",
+   "game": "Ring Infinity",
+   "variant": "Saint Dagrat Monogatari (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "95C903A8",
+   "target_crc32": "1A779AB1",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Saint%20Dagrat%20Monogatari%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "1a84297297c3feaefaa9ad2055c3c5a681bf25a9206ff041e3be27e25bb93d30",
+   "size": 36287,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Saint%20Dagrat%20Monogatari%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

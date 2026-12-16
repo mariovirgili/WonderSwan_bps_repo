@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "9c4e31a57853bdea448c33d8a71bfdb1"
+ },
+ "crc32": "2B2835B3",
+ "size": 524288,
+ "md5": "9c4e31a57853bdea448c33d8a71bfdb1",
+ "sha1": "50f3b20fd7c9f6dea8d439981564e04afcb319f9",
+ "names": [
+  "Es=Loss Zero Side (World) (Ja) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "cfd7ec3946f147f0",
+   "game": "Ring Infinity",
+   "variant": "Es=Loss Zero Side (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "2B2835B3",
+   "target_crc32": "9BE5FBBB",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Es_Loss%20Zero%20Side%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "cfd7ec3946f147f06c4a92bc96f5300d2342ed02aba30e45de895be91c3e614c",
+   "size": 97130,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Es%3DLoss%20Zero%20Side%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

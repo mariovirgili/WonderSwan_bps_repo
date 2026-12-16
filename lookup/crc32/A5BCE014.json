@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "A5BCE014"
+ },
+ "crc32": "A5BCE014",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "09b1eaa9bb4232a7",
+   "game": "Ring Infinity",
+   "variant": "Illusion Garden (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1FBD22DD",
+   "target_crc32": "A5BCE014",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Illusion%20Garden%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "09b1eaa9bb4232a79764a1a52c95611d9ece222434258deeea578f70fa1ab369",
+   "size": 15725,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Illusion%20Garden%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

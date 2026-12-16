@@ -4,12 +4,12 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
-| WonderSwan | 219 | 140 (+8 ⚠️ another dump) |
-| WonderSwan Color | 229 | 131 (+1 ⚠️ another dump) |
+| WonderSwan | 219 | 142 (+8 ⚠️ another dump) |
+| WonderSwan Color | 229 | 139 (+1 ⚠️ another dump) |
 
 Last change to the patch catalog: 2026-12-16.
 
-## Titles with translation patches (280)
+## Titles with translation patches (290)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -35,6 +35,7 @@ Last change to the patch catalog: 2026-12-16.
 | ✅ | beatmania for WonderSwan (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/beatmania-v1.0) |
 | ✅ | Bio Worms (World) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Bio%20Worms%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Blue Wing Blitz (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BlueWing_0.9.1) · [Gand46 v5.0.0](https://github.com/Gand46/BlueWingBlitz-Wonderswan-English-Translation-AI_GPT/blob/main/patch/Blue_Wing_Blitz_EN_Phase50_v5.0.0-test.1.bps) |
+| ✅ | BOM Danna (World) (Ja) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/BOM%20Danna%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Buffers Evolution (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/buffers-evolution-v1.0) |
 | ✅ | Bury (World) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Bury%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Canon Hockey (World) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Canon%20Hockey%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
@@ -54,6 +55,9 @@ Last change to the patch catalog: 2026-12-16.
 | ✅ | D's Garage 21 Koubo Game - Tane o Maku Tori (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tane-o-maku-tori-v1.0) |
 | ✅ | Dai Meikyuu (World) (Ja) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Dai%20Meikyuu%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Dark Eyes - Battle Gate (Japan) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DarkEyes_0.9) |
+| ✅ | Darkhero Figment - Calibur Edition (World) (Ja) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Darkhero%20Figment%20-%20Calibur%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
+| ✅ | Darkhero Figment - Doris Edition (World) (Ja) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Darkhero%20Figment%20-%20Doris%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
+| ✅ | Darkhero Figment 2 (World) (Ja) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Darkhero%20Figment%202%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Dash Straight (World) (Ja) (WonderWitch) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Dash%20Straight%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Datchuchu (World) (Ja) (WonderWitch) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Datchuchu%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Denkou Keijiki (World) (Ja) (WonderWitch) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Denkou%20Keijiki%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
@@ -73,9 +77,11 @@ Last change to the patch catalog: 2026-12-16.
 | ✅ | Disc Upper (World) (WonderWitch) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Disc%20Upper%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Dokodemo Hamster (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-v1.1) |
 | ✅ | Dokodemo Hamster 3 - Odekake Saffron (Japan) (Rev 2) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-3-v1.0) |
+| ✅ | Dolls (World) (Ja) (WonderWitch) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Dolls%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Dragon Ball (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DragonBall_0.9) |
 | ✅ | EF-Cribbage (World) (Ja) (v0.28) (Proto) (WonderWitch) | WonderSwan | **English**: [mariovirgili v0.28](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/EF-Cribbage%20%28v0.28%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Engacho! for WonderSwan (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/engacho-v1.1) |
+| ✅ | Es=Loss Zero Side (World) (Ja) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Es%3DLoss%20Zero%20Side%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Evil Dragon (World) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Evil%20Dragon%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FeverSankyo_0.9) |
 | ✅ | Final Fantasy (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FFI_v0.9) |
@@ -115,11 +121,14 @@ Last change to the patch catalog: 2026-12-16.
 | ✅ | Hima Tsubushi (World) (WonderWitch) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Hima%20Tsubushi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Hirotte, Yokete!! (World) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Hirotte%2C%20Yokete%21%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Hoippuru for WonderSwan (World) (Ja) (v2.00) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Hoippuru%20for%20WonderSwan%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
+| ✅ | House Keeper (World) (Ja) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/House%20Keeper%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
+| ✅ | House Keeper - 1.5 Generation (World) (Ja) (Proto) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/House%20Keeper%20-%201.5%20Generation%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Hunter X Hunter - Greed Island (Japan) (Rev 1) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/HxH_GreedIsland_0.9) |
 | ✅ | Hunter X Hunter - Ishi o Tsugu Mono (Japan) (Rev 2) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/hxh-ishi-v1.1) |
 | ✅ | Hunter X Hunter - Michibikareshi Mono (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/hxh-michibikareshi-mono-v1.1) |
 | ✅ | Hunter X Hunter - Sorezore no Ketsui (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/HxH_SorezoreNoKetsui_0.9) |
 | ✅ | Ice Cream Shop (World) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Ice%20Cream%20Shop%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
+| ✅ | Illusion Garden (World) (Ja) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Illusion%20Garden%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Inu Renda (World) (Ja) (WonderWitch) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Inu%20Renda%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Inu Renda 2 (World) (Ja) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Inu%20Renda%202%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Inuyasha - Fuuun Emaki (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-fuuun-emaki-v1.2) |
@@ -215,6 +224,7 @@ Last change to the patch catalog: 2026-12-16.
 | ✅ | Rockman EXE - N1 Battle (Japan) (Rev 1) | WonderSwan Color | **English**: [Gand46](https://github.com/Gand46/Rockman-EXE-N1-Battle-ChipControl-Wonderswan-English-Translation-AI_GPT/blob/main/patches/qa09/Rockman_N1_English_QA09_MANT05.bps) |
 | ✅ | Romancing Sa-Ga (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Petit1_v0.9) |
 | ✅ | RUN=DIM - Return to Earth (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/run-dim-v1.2) |
+| ✅ | Saint Dagrat Monogatari (World) (Ja) (WonderWitch) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Saint%20Dagrat%20Monogatari%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Saint Seiya - Ougon Densetsu Hen - Perfect Edition (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.8.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_0.9)<br>**Portuguese**: [mariovirgili v0.1.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_PT-BR_0.1) |
 | ✅ | Samegame for WSC (World) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Samegame%20for%20WSC%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Sangokushi for WonderSwan (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sangokushi-v1.1) |
@@ -350,7 +360,7 @@ Last change to the patch catalog: 2026-12-16.
 | ✅ | **Digital Partner (Japan)** | `B5E675AE` | **English**: [PokemonGoDB v1.8](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/digital-partner-v1.8) |
 | ✅ | **Disc Upper (World) (WonderWitch)** | `3FFF34BA` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Disc%20Upper%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **Dokodemo Hamster (Japan)** | `89E7D950` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-v1.1) |
-|  | Dolls (World) (Ja) (WonderWitch) | `C3E6DEFE` | — |
+| ✅ | **Dolls (World) (Ja) (WonderWitch)** | `C3E6DEFE` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Dolls%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **EF-Cribbage (World) (Ja) (v0.28) (Proto) (WonderWitch)** | `A1722E79` | **English**: [mariovirgili v0.28](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/EF-Cribbage%20%28v0.28%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **Engacho! for WonderSwan (Japan)** | `4E467626` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/engacho-v1.1) |
 |  | Features (World) (v2.001) (WonderWitch) | `F6569CC8` | — |
@@ -448,7 +458,7 @@ Last change to the patch catalog: 2026-12-16.
 |  | Robot Works (Hong Kong) (En,Ja) (Rev 1) | `BE6BE690` | — |
 |  | Robot Works (Japan) | `6ADF0E32` | — |
 |  | Rockman & Forte - Mirai Kara no Chousensha (Japan) | `CD206A9E` | — |
-|  | Saint Dagrat Monogatari (World) (Ja) (WonderWitch) | `95C903A8` | — |
+| ✅ | **Saint Dagrat Monogatari (World) (Ja) (WonderWitch)** | `95C903A8` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Saint%20Dagrat%20Monogatari%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **Sangokushi for WonderSwan (Japan)** | `E385EE88` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sangokushi-v1.1) |
 | ⚠️ | **Sangokushi II for WonderSwan (Japan)** | `440B2630` | ⚠️ for another dump of this title (ROM CRC32 `812B720D`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sangokushi-2-v1.0) |
 |  | SD Gundam - Emotional Jam (Japan) (Rev 2) | `ADFC3048` | — |
@@ -537,7 +547,7 @@ Last change to the patch catalog: 2026-12-16.
 | ✅ | **Bio Worms (World) (WonderWitch)** | `60C6B1A6` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Bio%20Worms%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 |  | BloodStorm (World) (WonderWitch) | `3DB4BAB8` | — |
 | ✅ | **Blue Wing Blitz (Japan) (WS Compatible)** | `99027238` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BlueWing_0.9.1) · [Gand46 v5.0.0](https://github.com/Gand46/BlueWingBlitz-Wonderswan-English-Translation-AI_GPT/blob/main/patch/Blue_Wing_Blitz_EN_Phase50_v5.0.0-test.1.bps) |
-|  | BOM Danna (World) (Ja) (WonderWitch) | `930D66AA` | — |
+| ✅ | **BOM Danna (World) (Ja) (WonderWitch)** | `930D66AA` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/BOM%20Danna%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **Bury (World) (WonderWitch)** | `43167BF8` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Bury%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **Canon Hockey (World) (WonderWitch)** | `37738113` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Canon%20Hockey%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **Cardinal Sins - Recycle Edition (World) (Ja) (v1.00) (WonderWitch)** | `4FE0C856` | **English**: [mariovirgili v1.00](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Cardinal%20Sins%20-%20Recycle%20Edition%20%28v1.00%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
@@ -552,9 +562,9 @@ Last change to the patch catalog: 2026-12-16.
 |  | Course Out 3 (World) (Ja) (v0.0.1) (Proto) (WonderWitch) | `1143A561` | — |
 | ✅ | **Dai Meikyuu (World) (Ja) (WonderWitch)** | `A8B42C3A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Dai%20Meikyuu%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **Dark Eyes - Battle Gate (Japan) (WS Compatible)** | `12AE932C` | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DarkEyes_0.9) |
-|  | Darkhero Figment - Calibur Edition (World) (Ja) (WonderWitch) | `1E2B5421` | — |
-|  | Darkhero Figment - Doris Edition (World) (Ja) (WonderWitch) | `B518B51C` | — |
-|  | Darkhero Figment 2 (World) (Ja) (WonderWitch) | `3951D2D0` | — |
+| ✅ | **Darkhero Figment - Calibur Edition (World) (Ja) (WonderWitch)** | `1E2B5421` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Darkhero%20Figment%20-%20Calibur%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
+| ✅ | **Darkhero Figment - Doris Edition (World) (Ja) (WonderWitch)** | `B518B51C` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Darkhero%20Figment%20-%20Doris%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
+| ✅ | **Darkhero Figment 2 (World) (Ja) (WonderWitch)** | `3951D2D0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Darkhero%20Figment%202%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 |  | Dicing Knight (Japan) (En) | `D451AD81` | — |
 | ⚠️ | **Dicing Knight. (Japan)** | `1887389C` | ⚠️ for another dump of this title (ROM CRC32 `D28DC930`): **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dicing-knight-v1.2) |
 |  | Digimon - Anode Tamer & Cathode Tamer - Veedramon Version (Hong Kong) (En) | `77689273` | — |
@@ -574,7 +584,7 @@ Last change to the patch catalog: 2026-12-16.
 | ✅ | **Dokodemo Hamster 3 - Odekake Saffron (Japan) (Rev 2) (WS Compatible)** | `93E19F13` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-3-v1.0) |
 |  | Doukyuu Tantei Oke Solo (World) (Ja) (WonderWitch) | `65334388` | — |
 | ✅ | **Dragon Ball (Japan)** | `067238D1` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DragonBall_0.9) |
-|  | Es=Loss Zero Side (World) (Ja) (WonderWitch) | `2B2835B3` | — |
+| ✅ | **Es=Loss Zero Side (World) (Ja) (WonderWitch)** | `2B2835B3` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Es%3DLoss%20Zero%20Side%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **Evil Dragon (World) (WonderWitch)** | `AE2864D9` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Evil%20Dragon%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 |  | Features (World) (WonderWitch) | `3C995A4B` | — |
 | ✅ | **Final Fantasy (Japan)** | `B7243E88` | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/FFI_v0.9) |
@@ -611,15 +621,15 @@ Last change to the patch catalog: 2026-12-16.
 | ✅ | **Hirotte, Yokete!! (World) (WonderWitch)** | `66DC64AC` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Hirotte%2C%20Yokete%21%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 |  | Hoippuru for WonderSwan (World) (Ja) (v1.00) (WonderWitch) | `5B9D3A42` | — |
 | ✅ | **Hoippuru for WonderSwan (World) (Ja) (v2.00) (WonderWitch)** | `D9C701A4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Hoippuru%20for%20WonderSwan%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
-|  | House Keeper (World) (Ja) (WonderWitch) | `73AE8016` | — |
-|  | House Keeper - 1.5 Generation (World) (Ja) (Proto) (WonderWitch) | `8393480D` | — |
+| ✅ | **House Keeper (World) (Ja) (WonderWitch)** | `73AE8016` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/House%20Keeper%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
+| ✅ | **House Keeper - 1.5 Generation (World) (Ja) (Proto) (WonderWitch)** | `8393480D` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/House%20Keeper%20-%201.5%20Generation%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 |  | Hunter X Hunter - Greed Island (Japan) | `A487B7A8` | — |
 | ✅ | **Hunter X Hunter - Greed Island (Japan) (Rev 1)** | `130AF567` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/HxH_GreedIsland_0.9) |
 | ✅ | **Hunter X Hunter - Michibikareshi Mono (Japan)** | `9402BCA9` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/hxh-michibikareshi-mono-v1.1) |
 | ✅ | **Hunter X Hunter - Sorezore no Ketsui (Japan)** | `D0B20C5A` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/HxH_SorezoreNoKetsui_0.9) |
 |  | Hurry Up! (World) (WonderWitch) | `84CA6856` | — |
 | ✅ | **Ice Cream Shop (World) (WonderWitch)** | `5E383EC0` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Ice%20Cream%20Shop%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
-|  | Illusion Garden (World) (Ja) (WonderWitch) | `1FBD22DD` | — |
+| ✅ | **Illusion Garden (World) (Ja) (WonderWitch)** | `1FBD22DD` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Illusion%20Garden%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **Inu Renda 2 (World) (Ja) (WonderWitch)** | `CCA71DCE` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Inu%20Renda%202%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **Inuyasha - Fuuun Emaki (Japan)** | `3FF5791F` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-fuuun-emaki-v1.2) |
 | ✅ | **Inuyasha - Kagome no Sengoku Nikki (Japan)** | `0C23D551` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-kagome-no-sengoku-nikki-v1.1) |
@@ -752,12 +762,13 @@ Last change to the patch catalog: 2026-12-16.
 | ✅ | **Yuuki Paint (World) (v1.01) (WonderWitch) (WWGP2001)** | `B560F389` | **English**: [mariovirgili v1.01](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Yuuki%20Paint%20%28v1.01%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **Yuuki Paint (World) (v1.20) (WonderWitch)** | `21FA994C` | **English**: [mariovirgili v1.20](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Yuuki%20Paint%20%28v1.20%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 
-## Other ROM versions with patches (13)
+## Other ROM versions with patches (14)
 
 Patches made for a ROM that is not in the lists above (another dump, revision or a modified ROM).
 
 | Game | ROM CRC32 | Patches |
 | --- | --- | --- |
+| Aqutallion (Super Famicom) - Secret of the Stars | `4CA1696F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AqutallionSNES_0.9) |
 | Bishoujo Senshi Sailor Moon S | `FE7374D2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SailorMoonS_GG_0.9) |
 | Densha de Go 2 | `06D88203` | **English**: [Gand46 v0.4.17](https://github.com/Gand46/Densha-de-Go-2-Wonderswan-English-Translation-AI_GPT/blob/main/densha/patches/Densha_de_Go_2_EN_v0.4.17_from_v0.4.16_INCREMENTAL.bps) |
 | Front Mission | `A6C6E19B` | **English**: [Gand46 v033](https://github.com/Gand46/Front-Mission-Wonderswan-English-Translation-AI_GPT/blob/main/history/v034/history/v033/patches/v033_TEST_from_v032.bps) |

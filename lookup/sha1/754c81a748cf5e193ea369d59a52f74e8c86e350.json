@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "754c81a748cf5e193ea369d59a52f74e8c86e350"
+ },
+ "crc32": "8393480D",
+ "size": 524288,
+ "md5": "aed87c8568764cc547409c2ee564411a",
+ "sha1": "754c81a748cf5e193ea369d59a52f74e8c86e350",
+ "names": [
+  "House Keeper - 1.5 Generation (World) (Ja) (Proto) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "18f5988fff89f95b",
+   "game": "Ring Infinity",
+   "variant": "House Keeper - 1.5 Generation (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8393480D",
+   "target_crc32": "D8480D5A",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/House%20Keeper%20-%201.5%20Generation%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "18f5988fff89f95b3214483b722c34bc4e5b87ef65884e407c70c2a54f411767",
+   "size": 63301,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/House%20Keeper%20-%201.5%20Generation%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

@@ -3944,6 +3944,33 @@
     }
    ]
   },
+  "1A779AB1": {
+   "crc32": "1A779AB1",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "1a84297297c3feae",
+     "game": "Ring Infinity",
+     "variant": "Saint Dagrat Monogatari (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "95C903A8",
+     "target_crc32": "1A779AB1",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Saint%20Dagrat%20Monogatari%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "1a84297297c3feaefaa9ad2055c3c5a681bf25a9206ff041e3be27e25bb93d30",
+     "size": 36287,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Saint%20Dagrat%20Monogatari%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ]
+  },
   "1A789D6E": {
    "crc32": "1A789D6E",
    "size": 4194304,
@@ -4183,6 +4210,38 @@
      "notes": "**Senkaiden: TV Animation Senkaiden Houshin Engi Yori** (仙界伝 TVアニメーション 仙界伝封神演義より, \"Senkaiden: from the TV animation Senkaiden Houshin Engi\") is a story RPG for the monochrome WonderSwan, published by Bandai in 1999 and 2000. It is a licensed tie-in to the TV anime of Ryu Fujisaki's manga *Houshin Engi* (*Hoshin Engi* in English), and the first of two Senkaiden games (the second, *Senkaiden Ni*, is already in this collection). You play Sosho, a Doshi of Mount Kongrong who has lost his memory, in an original story told alongside Taikobo's: you walk through field maps, towns and dungeons, talk to people, collect paope blueprints and stones, and fight turn-based battles. The menus keep two running counters, Virtue and Friend, and the game has link battles between two consoles. There is no name entry: the game picks the hero's name from the birth month stored in the console. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\nThe sequel has its own page: Senkaiden Ni: TV Animation Senkaiden Houshin Engi Yori (WonderSwan Color).\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and …"
     }
    ]
+  },
+  "1E2B5421": {
+   "crc32": "1E2B5421",
+   "size": 524288,
+   "md5": "be5e704c5da32526c8ac9de42c10e43c",
+   "sha1": "e868b1495dcb9e64bfc327e029cc651a34f3cf76",
+   "names": [
+    "Darkhero Figment - Calibur Edition (World) (Ja) (WonderWitch) (Unl).wsc",
+    "Ring Infinity (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "52d39fb9e4d71583",
+     "game": "Ring Infinity",
+     "variant": "Darkhero Figment - Calibur Edition (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1E2B5421",
+     "target_crc32": "800B2652",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Darkhero%20Figment%20-%20Calibur%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "52d39fb9e4d7158373337ff3a01b8c056e57afe00b8447894229623fbee58312",
+     "size": 6157,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Darkhero%20Figment%20-%20Calibur%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ],
+   "produced_by": []
   },
   "1E355E65": {
    "crc32": "1E355E65",
@@ -4570,6 +4629,38 @@
      "size": 71,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Ping%20Pong%20Spy%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ],
+   "produced_by": []
+  },
+  "1FBD22DD": {
+   "crc32": "1FBD22DD",
+   "size": 524288,
+   "md5": "e852cad1beef72a3463b1b526c72aa6c",
+   "sha1": "3174693dd4d5c367480880dd967c2252e1ffb7b6",
+   "names": [
+    "Illusion Garden (World) (Ja) (WonderWitch) (Unl).wsc",
+    "Ring Infinity (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "09b1eaa9bb4232a7",
+     "game": "Ring Infinity",
+     "variant": "Illusion Garden (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1FBD22DD",
+     "target_crc32": "A5BCE014",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Illusion%20Garden%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "09b1eaa9bb4232a79764a1a52c95611d9ece222434258deeea578f70fa1ab369",
+     "size": 15725,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Illusion%20Garden%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
    ],
    "produced_by": []
@@ -5733,6 +5824,38 @@
      "size": 246,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Slipull%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ],
+   "produced_by": []
+  },
+  "2B2835B3": {
+   "crc32": "2B2835B3",
+   "size": 524288,
+   "md5": "9c4e31a57853bdea448c33d8a71bfdb1",
+   "sha1": "50f3b20fd7c9f6dea8d439981564e04afcb319f9",
+   "names": [
+    "Es=Loss Zero Side (World) (Ja) (WonderWitch) (Unl).wsc",
+    "Ring Infinity (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "cfd7ec3946f147f0",
+     "game": "Ring Infinity",
+     "variant": "Es=Loss Zero Side (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2B2835B3",
+     "target_crc32": "9BE5FBBB",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Es_Loss%20Zero%20Side%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "cfd7ec3946f147f06c4a92bc96f5300d2342ed02aba30e45de895be91c3e614c",
+     "size": 97130,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Es%3DLoss%20Zero%20Side%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
    ],
    "produced_by": []
@@ -7727,6 +7850,38 @@
    ],
    "produced_by": []
   },
+  "3951D2D0": {
+   "crc32": "3951D2D0",
+   "size": 524288,
+   "md5": "6f698b4125a4338adc0b472a1b8bd046",
+   "sha1": "8ac7f5e8bc7a1df17b851496ca8c143fccde7d9f",
+   "names": [
+    "Darkhero Figment 2 (World) (Ja) (WonderWitch) (Unl).wsc",
+    "Ring Infinity (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "3da7766fb8a54322",
+     "game": "Ring Infinity",
+     "variant": "Darkhero Figment 2 (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3951D2D0",
+     "target_crc32": "D52DD43F",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Darkhero%20Figment%202%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "3da7766fb8a54322bdd0665afe78c1582063c03638338ae29b773fe928b6b6cb",
+     "size": 98234,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Darkhero%20Figment%202%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ],
+   "produced_by": []
+  },
   "39A1391A": {
    "crc32": "39A1391A",
    "size": 8388608,
@@ -8334,6 +8489,33 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.1",
      "notes": "**Nazo Ou Pocket** (謎王 pocket) is Bandai Visual's 1999 quiz game for the monochrome WonderSwan, released only in Japan. It has two modes. The story mode (王国侵入, Kingdom Invasion on the English menu) is a quiz adventure in the Riddle Kingdom: you walk the map, meet sages and gate guards, and fight quiz bouts at the gates, collecting items such as the life item, the Proof and the Seal. The quiz-only mode (クイズ独房) is called Quiz Cell here. The game holds 5,000 questions in 15 pools and six question types. This patch translates the whole game into English, in two editions (see below).\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text:** the 5,000 questions and their 14,700 answer choices, every story line (the sages, guards and the Riddle King), the menus, rules cards, status pages and the staff credits.\n* **Pictures with Japanese lettering, redrawn in the original style:** the title menu, the quiz header (Q1 to Q20), the WIN and LOSE cards, the HIT, MISS and ANS marks, the EXILED banner, the gate words FIRST, SECOND and THIRD, the item prompt, the item boxes on the floor, the …"
+    }
+   ]
+  },
+  "3D7EEF05": {
+   "crc32": "3D7EEF05",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "a0bdd821e72ae356",
+     "game": "Ring Infinity",
+     "variant": "Dolls (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C3E6DEFE",
+     "target_crc32": "3D7EEF05",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Dolls%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "a0bdd821e72ae3562b15b95889a2292bac152b1539df6d4d4d1c09f2d33991fd",
+     "size": 18571,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Dolls%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
    ]
   },
@@ -9775,6 +9957,33 @@
     }
    ]
   },
+  "4A8BB44F": {
+   "crc32": "4A8BB44F",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "8c9f7566fe547f64",
+     "game": "Ring Infinity",
+     "variant": "House Keeper (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "73AE8016",
+     "target_crc32": "4A8BB44F",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/House%20Keeper%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "8c9f7566fe547f646172bfa20ef2ba210468ae1ab25f41b1becb55fde0a0f10f",
+     "size": 64085,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/House%20Keeper%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ]
+  },
   "4AC2E602": {
    "crc32": "4AC2E602",
    "size": 524288,
@@ -10039,6 +10248,36 @@
      "notes": "# Raku Jongg (WonderSwan Color) - AI English translation patch v1.0\n\n**Raku Jongg** (落雀) is a falling-block puzzle played with mahjong tiles, from Enterbrain for the WonderSwan Color (Bandai, 2001). Tiles fall into a well, and you line up three or more of a kind, build sets and finish mahjong hands to score. In Story mode the broke Eggo enters a mahjong tournament for a 10 million yen prize, to buy his girlfriend Juliet a wedding dress, and beats five strange opponents across five acts. The game also has a rank test (Dan), a time attack, a versus mode for two consoles, a classroom that teaches the rules, and a national score ranking over Bandai's Mobile WonderGate. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the 154 text messages of the cartridge (story scenes, menus, prompts, result and ranking screens, the WonderGate messages and error numbers, and all 26 pages of the classroom lesson), plus about 5,000 tile patches that redraw the text drawn as pictures: the title buttons, the …"
     }
    ]
+  },
+  "4CA1696F": {
+   "crc32": "4CA1696F",
+   "size": 1048576,
+   "names": [
+    "Aqutallion (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "5a7cfeca2f31e485",
+     "game": "Aqutallion (Super Famicom) - Secret of the Stars",
+     "variant": "Aqutallion.SNES.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4CA1696F",
+     "target_crc32": "614FEE73",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/AqutallionSNES_0.9/Aqutallion.SNES.EN.v0.9.bps",
+     "sha256": "5a7cfeca2f31e4859126bec893c614048b40549cf4a7f6b56f0c6a38ec0cd42e",
+     "size": 167343,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AqutallionSNES_0.9",
+     "notes": "**A one-off SNES translation**: this repository is about WonderSwan games, but this time Claude translated a Super Famicom game.\n\nAqutallion (アクタリオン) is Tecmo's 1993 Super Famicom RPG, the Japanese original of the game released in North America in 1995 as *Secret of the Stars*. The hero, son of a warrior who vanished, must gather the five Aqutallion, the warriors of the Star of Actos, and the eleven Kustera who help them, build a new town on the island and stop Homunculus and his Four Heavenly Kings.\n\nThis is a brand-new English translation made directly from the **Japanese** script, not from the US release. It keeps the original Japanese names and terms (Reina, Kou, Puchi, Dai, the Aqutallion and the Kustera, the Pennon and Banneret ranks, Dram, Boos, Gala and Godem, Grandpa Save, Gamel, Purun-Purun) instead of the US localization.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply the .bps patch to `Aqutallion (Japan).sfc` (No-Intro, unheadered, 1 MB, CRC32 4CA1696F) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 614FEE73.\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Aqutallion.SNES.EN.v0.9.bps\" \"Aqutallion (Japan).sfc\" \"Aqutallion (Japan) [EN v0.9].sfc\"\n```\n\nYou must …"
+    }
+   ],
+   "produced_by": []
   },
   "4CA9F7B4": {
    "crc32": "4CA9F7B4",
@@ -13003,6 +13242,34 @@
    ],
    "produced_by": []
   },
+  "614FEE73": {
+   "crc32": "614FEE73",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5a7cfeca2f31e485",
+     "game": "Aqutallion (Super Famicom) - Secret of the Stars",
+     "variant": "Aqutallion.SNES.EN.v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4CA1696F",
+     "target_crc32": "614FEE73",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/AqutallionSNES_0.9/Aqutallion.SNES.EN.v0.9.bps",
+     "sha256": "5a7cfeca2f31e4859126bec893c614048b40549cf4a7f6b56f0c6a38ec0cd42e",
+     "size": 167343,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AqutallionSNES_0.9",
+     "notes": "**A one-off SNES translation**: this repository is about WonderSwan games, but this time Claude translated a Super Famicom game.\n\nAqutallion (アクタリオン) is Tecmo's 1993 Super Famicom RPG, the Japanese original of the game released in North America in 1995 as *Secret of the Stars*. The hero, son of a warrior who vanished, must gather the five Aqutallion, the warriors of the Star of Actos, and the eleven Kustera who help them, build a new town on the island and stop Homunculus and his Four Heavenly Kings.\n\nThis is a brand-new English translation made directly from the **Japanese** script, not from the US release. It keeps the original Japanese names and terms (Reina, Kou, Puchi, Dai, the Aqutallion and the Kustera, the Pennon and Banneret ranks, Dram, Boos, Gala and Godem, Grandpa Save, Gamel, Purun-Purun) instead of the US localization.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply the .bps patch to `Aqutallion (Japan).sfc` (No-Intro, unheadered, 1 MB, CRC32 4CA1696F) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 614FEE73.\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Aqutallion.SNES.EN.v0.9.bps\" \"Aqutallion (Japan).sfc\" \"Aqutallion (Japan) [EN v0.9].sfc\"\n```\n\nYou must …"
+    }
+   ]
+  },
   "62240306": {
    "crc32": "62240306",
    "size": 4194304,
@@ -14913,6 +15180,33 @@
     }
    ]
   },
+  "737F487B": {
+   "crc32": "737F487B",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "bd4680ae94eef799",
+     "game": "Ring Infinity",
+     "variant": "Darkhero Figment - Doris Edition (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B518B51C",
+     "target_crc32": "737F487B",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Darkhero%20Figment%20-%20Doris%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "bd4680ae94eef799fae1663768cfb1f17bc1bda029c013800f5c9fc29409c521",
+     "size": 6058,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Darkhero%20Figment%20-%20Doris%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ]
+  },
   "739FF4F7": {
    "crc32": "739FF4F7",
    "size": 4194304,
@@ -14940,6 +15234,38 @@
      "notes": "**Inuyasha: Fuuun Emaki** (犬夜叉 風雲絵巻) is a story-driven action-adventure for the WonderSwan Color, based on Rumiko Takahashi's Inuyasha (Bandai, 2002-07-27). You follow the story chapter by chapter over a map: portrait dialogue scenes, side-scrolling battles against demons, a skill board that grows between fights and save prompts. The title menu also offers a Versus mode and, after you have saved, 100 Fights. It was released only in Japan. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** 3,484 story and interface messages (3,483 translated; one is empty): the dialogue and chapter scenes, skills, battle and board text, save prompts, the Versus mode, 100 Fights and the ending.\n* **Text drawn as pictures:** the title subtitle and the \"Press a button\" prompt, the title menu (Story, Versus, 100 Fights), the battle banners (One Round, Begin!, Decided!, Victory, Defeat), the chapter headings (Chapter 1 to 8), the map plates, the status and rank labels, the Versus buttons and name plaques, the link …"
     }
    ]
+  },
+  "73AE8016": {
+   "crc32": "73AE8016",
+   "size": 524288,
+   "md5": "8d7fd95f087b3d96d198827eb8928505",
+   "sha1": "223a85dadf9fb46b469bccf4463efa8ca4e877f3",
+   "names": [
+    "House Keeper (World) (Ja) (WonderWitch) (Unl).wsc",
+    "Ring Infinity (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "8c9f7566fe547f64",
+     "game": "Ring Infinity",
+     "variant": "House Keeper (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "73AE8016",
+     "target_crc32": "4A8BB44F",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/House%20Keeper%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "8c9f7566fe547f646172bfa20ef2ba210468ae1ab25f41b1becb55fde0a0f10f",
+     "size": 64085,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/House%20Keeper%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ],
+   "produced_by": []
   },
   "73E08AF4": {
    "crc32": "73E08AF4",
@@ -16319,6 +16645,33 @@
    ],
    "produced_by": []
   },
+  "800B2652": {
+   "crc32": "800B2652",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "52d39fb9e4d71583",
+     "game": "Ring Infinity",
+     "variant": "Darkhero Figment - Calibur Edition (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1E2B5421",
+     "target_crc32": "800B2652",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Darkhero%20Figment%20-%20Calibur%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "52d39fb9e4d7158373337ff3a01b8c056e57afe00b8447894229623fbee58312",
+     "size": 6157,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Darkhero%20Figment%20-%20Calibur%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ]
+  },
   "8053FB45": {
    "crc32": "8053FB45",
    "size": 524288,
@@ -16791,6 +17144,38 @@
      "notes": "**Nobunaga no Yabou for WonderSwan** (信長の野望 for WonderSwan) is Koei's historical strategy game for the WonderSwan, released in Japan in 1999 under licence from Bandai. It is the WonderSwan version of *Nobunaga's Ambition*, built on the same simple design as Koei's Game Boy version. You rule one clan in Sengoku-era Japan and, season by season, run your fiefs, raise and train troops, trade rice, deal with rival daimyo and fight battles on a hex map until you unify the country. The WonderSwan version adds family treasures and two dated scenarios. It was released only in Japan. This patch translates the whole game.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** every menu and sub-menu, the command bar, the province and officer cards, the battle screens, the treasure list, the scenario and level screens, and all event, report and result messages. That's 782 text units, with no Japanese left in any of them.\n* **Names and terms from Koei's own English release:** game terms follow Koei's English manual for *Nobunaga's Ambition* on Game Boy (Fief, Samurai, Vassal, …"
     }
    ]
+  },
+  "8393480D": {
+   "crc32": "8393480D",
+   "size": 524288,
+   "md5": "aed87c8568764cc547409c2ee564411a",
+   "sha1": "754c81a748cf5e193ea369d59a52f74e8c86e350",
+   "names": [
+    "House Keeper - 1.5 Generation (World) (Ja) (Proto) (WonderWitch) (Unl).wsc",
+    "Ring Infinity (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "18f5988fff89f95b",
+     "game": "Ring Infinity",
+     "variant": "House Keeper - 1.5 Generation (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8393480D",
+     "target_crc32": "D8480D5A",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/House%20Keeper%20-%201.5%20Generation%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "18f5988fff89f95b3214483b722c34bc4e5b87ef65884e407c70c2a54f411767",
+     "size": 63301,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/House%20Keeper%20-%201.5%20Generation%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ],
+   "produced_by": []
   },
   "8414099F": {
    "crc32": "8414099F",
@@ -19304,6 +19689,38 @@
    ],
    "produced_by": []
   },
+  "930D66AA": {
+   "crc32": "930D66AA",
+   "size": 524288,
+   "md5": "ab31205c92a8094c901e7fa6d74b68e4",
+   "sha1": "fcae21a04b380b61ee7c330c76e56a30840c1d40",
+   "names": [
+    "BOM Danna (World) (Ja) (WonderWitch) (Unl).wsc",
+    "Ring Infinity (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "c6ad032187814c11",
+     "game": "Ring Infinity",
+     "variant": "BOM Danna (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "930D66AA",
+     "target_crc32": "E8E75420",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/BOM%20Danna%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "c6ad032187814c117ab04c8d343add20d8bb4e75e6fcb71d732fe0ea46fbf669",
+     "size": 10573,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/BOM%20Danna%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ],
+   "produced_by": []
+  },
   "93B9E8EC": {
    "crc32": "93B9E8EC",
    "size": 4194304,
@@ -19595,6 +20012,38 @@
      "notes": "**Shougi Touryuumon** (将棋登龍門, \"Shogi Dragon Gate\") is a shogi (Japanese chess) game for the original monochrome WonderSwan, published by Sammy in 1999. It plays full shogi against the computer with levels, handicaps, take-backs, save slots and link play, has a Hasami Shogi mini-game, a tournament mode, and an **Opening Study** mode that teaches 18 standard openings with move-by-move commentary. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** the 91 pages of lesson commentary (19 messages), the 18 opening explanation pages and their headings, menus and sub-menus, game and result dialogs (resign, draw, time out, repetition, promotion), the tournament screens, the endings and the staff credits (names romanised).\n* **Pictures redrawn in English** in the original style: the `SHOGI TORYUMON` title logo (hand-drawn brush lettering), menu scrolls and buttons, the opening names, the `Tournament` card and `Won` stamp, and the staff-roll pictures.\n* …"
     }
    ]
+  },
+  "95C903A8": {
+   "crc32": "95C903A8",
+   "size": 524288,
+   "md5": "dda2b238034e398a354f9c39be4af8f0",
+   "sha1": "42a73b531bd2db039ad3bde63cabec4026cd550b",
+   "names": [
+    "Ring Infinity (Japan)",
+    "Saint Dagrat Monogatari (World) (Ja) (WonderWitch) (Unl).ws"
+   ],
+   "patches": [
+    {
+     "id": "1a84297297c3feae",
+     "game": "Ring Infinity",
+     "variant": "Saint Dagrat Monogatari (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "95C903A8",
+     "target_crc32": "1A779AB1",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Saint%20Dagrat%20Monogatari%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "1a84297297c3feaefaa9ad2055c3c5a681bf25a9206ff041e3be27e25bb93d30",
+     "size": 36287,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Saint%20Dagrat%20Monogatari%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ],
+   "produced_by": []
   },
   "95D292B3": {
    "crc32": "95D292B3",
@@ -20378,6 +20827,33 @@
     }
    ],
    "produced_by": []
+  },
+  "9BE5FBBB": {
+   "crc32": "9BE5FBBB",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "cfd7ec3946f147f0",
+     "game": "Ring Infinity",
+     "variant": "Es=Loss Zero Side (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "2B2835B3",
+     "target_crc32": "9BE5FBBB",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Es_Loss%20Zero%20Side%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "cfd7ec3946f147f06c4a92bc96f5300d2342ed02aba30e45de895be91c3e614c",
+     "size": 97130,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Es%3DLoss%20Zero%20Side%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ]
   },
   "9BEE9428": {
    "crc32": "9BEE9428",
@@ -21777,6 +22253,33 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shougi-touryuumon-v1.0",
      "notes": "**Shougi Touryuumon** (将棋登龍門, \"Shogi Dragon Gate\") is a shogi (Japanese chess) game for the original monochrome WonderSwan, published by Sammy in 1999. It plays full shogi against the computer with levels, handicaps, take-backs, save slots and link play, has a Hasami Shogi mini-game, a tournament mode, and an **Opening Study** mode that teaches 18 standard openings with move-by-move commentary. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the game's text:** the 91 pages of lesson commentary (19 messages), the 18 opening explanation pages and their headings, menus and sub-menus, game and result dialogs (resign, draw, time out, repetition, promotion), the tournament screens, the endings and the staff credits (names romanised).\n* **Pictures redrawn in English** in the original style: the `SHOGI TORYUMON` title logo (hand-drawn brush lettering), menu scrolls and buttons, the opening names, the `Tournament` card and `Won` stamp, and the staff-roll pictures.\n* …"
+    }
+   ]
+  },
+  "A5BCE014": {
+   "crc32": "A5BCE014",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "09b1eaa9bb4232a7",
+     "game": "Ring Infinity",
+     "variant": "Illusion Garden (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1FBD22DD",
+     "target_crc32": "A5BCE014",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Illusion%20Garden%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "09b1eaa9bb4232a79764a1a52c95611d9ece222434258deeea578f70fa1ab369",
+     "size": 15725,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Illusion%20Garden%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
    ]
   },
@@ -23496,6 +23999,38 @@
      "notes": "**Wonder Classic** (ナムコワンダークラシック, \"Namco Wonder Classic\") is a golf game for the WonderSwan Color, made by Namco and published by Bandai on 18 January 2001, played with the console held upright. It has no story. You pick one of 12 golfers and play training, stroke play, match play, mini battles, a mini course or a tour on the Wonder Golf Course, choosing club, ball, glove and shoes, reading the wind and lie and timing a three-stage swing meter. Opponents and caddies comment in short lines in boxes with a portrait, and many of the 124 rival golfers are Namco characters or in-jokes. The game also has Mobile WonderGate online screens (net tour, ranking, downloads), which no longer have a server. It was released only in Japan. The English version is a patch with two editions: the standard one, and a Debug Edition that opens the developers' hidden DEBUG_MENU.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **All the text the game draws:** 490 distinct strings: the menus, the Data and Link menus, the item and profile text, the caddie and rival lines, the scorecards and records, the in-hole …"
     }
    ]
+  },
+  "B518B51C": {
+   "crc32": "B518B51C",
+   "size": 524288,
+   "md5": "f8b294a536ffa279ae23be92dd53cc50",
+   "sha1": "23d88bf908b4fdaeabf4fe4f8531297ccaa6e2cd",
+   "names": [
+    "Darkhero Figment - Doris Edition (World) (Ja) (WonderWitch) (Unl).wsc",
+    "Ring Infinity (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "bd4680ae94eef799",
+     "game": "Ring Infinity",
+     "variant": "Darkhero Figment - Doris Edition (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "B518B51C",
+     "target_crc32": "737F487B",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Darkhero%20Figment%20-%20Doris%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "bd4680ae94eef799fae1663768cfb1f17bc1bda029c013800f5c9fc29409c521",
+     "size": 6058,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Darkhero%20Figment%20-%20Doris%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ],
+   "produced_by": []
   },
   "B52EAA1A": {
    "crc32": "B52EAA1A",
@@ -25409,6 +25944,38 @@
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Castle%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
    ]
+  },
+  "C3E6DEFE": {
+   "crc32": "C3E6DEFE",
+   "size": 524288,
+   "md5": "4f53eeeb5fe3731ddfcca87ef80828c1",
+   "sha1": "83d03d5bfa83072f5f7c5b6a3fa907fc9ae1e38c",
+   "names": [
+    "Dolls (World) (Ja) (WonderWitch) (Unl).ws",
+    "Ring Infinity (Japan)"
+   ],
+   "patches": [
+    {
+     "id": "a0bdd821e72ae356",
+     "game": "Ring Infinity",
+     "variant": "Dolls (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C3E6DEFE",
+     "target_crc32": "3D7EEF05",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Dolls%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "a0bdd821e72ae3562b15b95889a2292bac152b1539df6d4d4d1c09f2d33991fd",
+     "size": 18571,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Dolls%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ],
+   "produced_by": []
   },
   "C463C126": {
    "crc32": "C463C126",
@@ -27392,6 +27959,33 @@
     }
    ]
   },
+  "D52DD43F": {
+   "crc32": "D52DD43F",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3da7766fb8a54322",
+     "game": "Ring Infinity",
+     "variant": "Darkhero Figment 2 (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "3951D2D0",
+     "target_crc32": "D52DD43F",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Darkhero%20Figment%202%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "3da7766fb8a54322bdd0665afe78c1582063c03638338ae29b773fe928b6b6cb",
+     "size": 98234,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Darkhero%20Figment%202%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ]
+  },
   "D58F0E5B": {
    "crc32": "D58F0E5B",
    "size": 4194304,
@@ -27878,6 +28472,33 @@
      "size": 739,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Triangle%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ]
+  },
+  "D8480D5A": {
+   "crc32": "D8480D5A",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "18f5988fff89f95b",
+     "game": "Ring Infinity",
+     "variant": "House Keeper - 1.5 Generation (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8393480D",
+     "target_crc32": "D8480D5A",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/House%20Keeper%20-%201.5%20Generation%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "18f5988fff89f95b3214483b722c34bc4e5b87ef65884e407c70c2a54f411767",
+     "size": 63301,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/House%20Keeper%20-%201.5%20Generation%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
    ]
   },
@@ -29935,6 +30556,33 @@
      "size": 167679,
      "source": "Gand46/Front-Mission-Wonderswan-English-Translation-AI_GPT",
      "page": "https://github.com/Gand46/Front-Mission-Wonderswan-English-Translation-AI_GPT/blob/main/history/v034/history/v033/history/v032/patches/baseline_v031_from_clean.ips"
+    }
+   ]
+  },
+  "E8E75420": {
+   "crc32": "E8E75420",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "c6ad032187814c11",
+     "game": "Ring Infinity",
+     "variant": "BOM Danna (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "930D66AA",
+     "target_crc32": "E8E75420",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/BOM%20Danna%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "c6ad032187814c117ab04c8d343add20d8bb4e75e6fcb71d732fe0ea46fbf669",
+     "size": 10573,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/BOM%20Danna%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
    ]
   },
@@ -32971,6 +33619,7 @@
   "4b212e1e2287711d0a53e42ac581158b": "4BA201F8",
   "4b33b1f24f05300c1504f1d9b92d4361": "B5DBCF12",
   "4df231db0c2155b56b3f5d9a12e967c9": "A8B42C3A",
+  "4f53eeeb5fe3731ddfcca87ef80828c1": "C3E6DEFE",
   "50425331b91ee4273df1d56d7dcd519f": "DEAEC59B",
   "50a6fd0e2a65487b5ea2672d2b93a862": "12F10B27",
   "50afa9b3099b822b0f01e32fbecff9bf": "DE2208AB",
@@ -33006,6 +33655,7 @@
   "6e8c2ed47ce087454574659ae60cb7af": "CE84799E",
   "6ec4fe6789acab4347355fcb53f10146": "9F6E3F8D",
   "6f09fc64352ba0051e724c4ae58402f4": "A193458C",
+  "6f698b4125a4338adc0b472a1b8bd046": "3951D2D0",
   "71578fb7c59a3a3923d03d1d48b5ffd3": "3FF5791F",
   "7209acaa3415a4f179ac17fd574453a6": "067238D1",
   "7528a5de5924896d152920b1eaf8fd5d": "425EB893",
@@ -33037,6 +33687,7 @@
   "8a60c805059cdc9161aa9859f08cce63": "BEA730C6",
   "8b8ea655dbea4a3152b300126556404c": "6F304DCA",
   "8be5abfaef7ad77d14f92f10b2460098": "4D103236",
+  "8d7fd95f087b3d96d198827eb8928505": "73AE8016",
   "8e7aabf85435384bd5e80a1eb6e6409a": "BCE15137",
   "8f94b805c66528ea578053e1f250cd93": "525E367B",
   "90fb598b7ea00b22806ce2546977d71c": "016F0191",
@@ -33054,6 +33705,7 @@
   "9b15b2236cae605f7bc3bea3859fdd36": "B25A0635",
   "9bbc6bc373491c428c92b75306dbef47": "22020909",
   "9bfcf86bf65c9fdae4a0f88fadafd0d8": "2F9E2560",
+  "9c4e31a57853bdea448c33d8a71bfdb1": "2B2835B3",
   "9ca8890339c62cc782b1a61c81e055ef": "93E19F13",
   "9d3478f2b17ff086eb1b51eb8f98764f": "06F6914E",
   "9d600bfe28196609fbe4fb5b89486cbc": "5555D95C",
@@ -33073,9 +33725,11 @@
   "aa31cecfbdf79a662e697d6542910143": "8AFD218B",
   "aa46ad69657bedf13ebd524959b23c86": "1A50FABF",
   "ab08f666eccba3bbd86958691a011af0": "8902B717",
+  "ab31205c92a8094c901e7fa6d74b68e4": "930D66AA",
   "abd5d03033ce6386da751d09027eab9c": "CE510135",
   "ae2e0e9da1f25119cb4ad24a821446ba": "8922DD0B",
   "ae5b4169e563ac716bafe0e3b3eb7420": "4FE0C856",
+  "aed87c8568764cc547409c2ee564411a": "8393480D",
   "af355adec937a9db1d447980bf85aa2e": "782877BC",
   "aff7a473a087e38a1a1a7d5f71ffc426": "21EB4C59",
   "b017d367af1ba43171beba3e184d9ee9": "85C4C9A1",
@@ -33097,6 +33751,7 @@
   "bce82b55b44a7d9b8eeb06cdcc884968": "86B56511",
   "bd6d4cb18dbd098a797d6c09fad23ccd": "7021D54F",
   "be0f50bc4470711a31be0bd33c775ad2": "9750BC2A",
+  "be5e704c5da32526c8ac9de42c10e43c": "1E2B5421",
   "bf604845c6c4327aa75bc77de35fde0e": "362F2960",
   "c17c4de6648c776b246ae83991ac3978": "1E760C41",
   "c1cb619ec3a596366a324da1f8957985": "A3ECC9AC",
@@ -33128,6 +33783,7 @@
   "dd54f454914303d9457c32b7a4f29a5d": "60C6B1A6",
   "dd80eccf5af7b5335e483f4aaf46f7aa": "C463C126",
   "dd9be38cd66ffd3b526d3388c6b99b8e": "F246A68E",
+  "dda2b238034e398a354f9c39be4af8f0": "95C903A8",
   "deb2c37baea996386b2af10bdd0ca3b1": "AB59DE2E",
   "e03e666452651e82eb5734a9d684802a": "F09E752F",
   "e08e74129419447e2b1be4a8c183de12": "A86880DC",
@@ -33140,6 +33796,7 @@
   "e54a236ff923346e1b6eaed84bc8033c": "130AF567",
   "e5bd801f114abb5c3d019e46a6544484": "3F743F54",
   "e79dddc7db77ad96c52b0b7690f8c1b1": "35361250",
+  "e852cad1beef72a3463b1b526c72aa6c": "1FBD22DD",
   "e87d281ad7a79e3f392d13bd6031c818": "0CE861D4",
   "eacb689de3482cf6e6da8befc7da65b2": "812020EF",
   "eb3f161ea3db4ebd759c9b1346032d4f": "A1FB16FC",
@@ -33156,6 +33813,7 @@
   "f2b4d5bbd561bc65a384b2a0b9c8cfde": "ABD2BD16",
   "f45c8885d30ef4404d2997165005a648": "71A16583",
   "f647a51827915109d1bc6a05c076eda4": "27B3CC18",
+  "f8b294a536ffa279ae23be92dd53cc50": "B518B51C",
   "f95259c0c48527db0f8a63cb3e9b0527": "3AD194EB",
   "f98cbebf4a06794aa74636e7a6285ace": "637ADA93",
   "fa596d2ea26361cea8a68abbf8f71134": "CEAEB5D3",
@@ -33207,7 +33865,9 @@
   "211e051db3fd4d7ae1ea143e043f87cfbcec5f1c": "62D419CD",
   "221f48e97ec2c6d0046213956e1f36e923c0dec2": "8E120B5A",
   "223a4c0078f6bb1a9794d0b3c60a7826aab6ddc6": "3FFF34BA",
+  "223a85dadf9fb46b469bccf4463efa8ca4e877f3": "73AE8016",
   "2358701531e8a38419859cd70bf2fbbd967b6745": "D75EFFC2",
+  "23d88bf908b4fdaeabf4fe4f8531297ccaa6e2cd": "B518B51C",
   "2410690ad46667c52b63402df9e95fc8a75cee62": "427056C4",
   "26628eb76c16880b6faf2e706778d91a60144078": "B7243E88",
   "2688ca67ac31ce3d5c3523b0e11cad55e70fa257": "53B9FEF8",
@@ -33224,6 +33884,7 @@
   "2edbc025970f6534f8b42be9c99f5a5347d397fe": "FF07F692",
   "2f35d250b8ddeb98ca3a2704a4ad85713f4c71b0": "8B74F59A",
   "315061e4739e947175d6ad7f006498cd61a33f8c": "2B40745D",
+  "3174693dd4d5c367480880dd967c2252e1ffb7b6": "1FBD22DD",
   "31a718cfbcff2dab56ab9606a0b5b2dfccecbbcb": "F1F4D41F",
   "31dbc8c70e651d6c7985bec5824caf51c520edb2": "FA3BE632",
   "32013a7a745a3aa2fd63cc9427c5e1f2635655ed": "90F7E6D6",
@@ -33249,6 +33910,7 @@
   "412cae042aae9e1609c2164ee802ac4634867f09": "4FE0C856",
   "415b0efb28e3dcca99477cc18ccba838d829fdec": "C1CE966F",
   "41cb5404a1d1e6d03baeb40afc3a81d0d30fb169": "A86880DC",
+  "42a73b531bd2db039ad3bde63cabec4026cd550b": "95C903A8",
   "435f207cce79ad6ac5b564e8a37e0d4395bd3739": "1263DA65",
   "44940ae0140df1bd91d742a166c459df1b6c2339": "9874E9A2",
   "473195666a633573c777d3be98d7e8f46569c84b": "34908CB4",
@@ -33261,6 +33923,7 @@
   "4f739292d11a45490851eaf40c0a7081824ad75a": "86B56511",
   "4f833f9cd823b25b12affae9feeeff0e0c0f05a0": "C463C126",
   "509e5748e5efdfb56093c78ae886153dd1838215": "12FB8B28",
+  "50f3b20fd7c9f6dea8d439981564e04afcb319f9": "2B2835B3",
   "52b154a3e36d01357649a9f7f614139ce6cc46b8": "4C48624C",
   "535dbdc9481fd8cce04dc6d4ecea49ba06762f19": "C5636D5E",
   "5384f9974c66e5e26129a4709976de0bb1ae1f17": "067238D1",
@@ -33300,6 +33963,7 @@
   "7324c5939b8b64858c96bd9726f5b5c483a11e22": "5B76F901",
   "745efdee7df5d32502b3213500f8578bd4f34575": "8AFD218B",
   "74d4ccddd4cdd693062247e5724e028f67f16de9": "D497C07D",
+  "754c81a748cf5e193ea369d59a52f74e8c86e350": "8393480D",
   "75b8041ed088615c0c1076ae14f803ec0e9d2cde": "E2382A31",
   "77aafdc5b0ad79c148bf287ba0e595b69df5d30a": "A2A7AF25",
   "79bf466b7653dbb9c3322af4da3364bd312dde27": "7B9CBF96",
@@ -33310,6 +33974,7 @@
   "81dd3124cce8a1aafd423bfe0814187fb7c646cb": "462F9275",
   "821bb81917445b63ac663c706ab4ce27de28543f": "392DD813",
   "826fc99841a0a19d44330c890831916628b84346": "4B4949D0",
+  "83d03d5bfa83072f5f7c5b6a3fa907fc9ae1e38c": "C3E6DEFE",
   "83e190af2e25fbb3e93b1d5835c52fe6f1d279ce": "B1CAEC06",
   "8542649963efe0976015759382c180b7c056be9a": "6E8A792D",
   "858f1f57b5522a1701cc8a0abae43cec948e26a6": "0D5171F0",
@@ -33320,6 +33985,7 @@
   "87ca35e1cee37b19ffdf41b3685dea4707e6f898": "8C0C49D4",
   "890624d88b338ee383135c10f44fefb0127a3653": "2DF069A1",
   "897ceb34d685fcd501f0c15b9c9ec5dd6c6b88ab": "1A50FABF",
+  "8ac7f5e8bc7a1df17b851496ca8c143fccde7d9f": "3951D2D0",
   "8c22ea3afa5d03671cfe5f6a19d4248fec4e780c": "71A16583",
   "8f3f97be31f3bd0e6922ab7795aa6f04bc5cfe2a": "92FBF7FB",
   "8ff429ca2529a8b22b58ea5987cd54b8e495dcc7": "B9C79859",
@@ -33434,6 +34100,7 @@
   "e6911e5bb0a742ba299e05b20ee81f2faa4854a5": "782877BC",
   "e6a82aee826f99aef14c8a7d4907f7acb5a0c03c": "8E1EF5C6",
   "e85abfcd801eb2f9df31f273f94998cdbf63706c": "66DC64AC",
+  "e868b1495dcb9e64bfc327e029cc651a34f3cf76": "1E2B5421",
   "e88e659cc04fc08a04b8c881f62fe086c5cdab06": "EB995E86",
   "e933ff8eace56a462019ae4654b0bab1b21b1d6c": "BCE15137",
   "e93d58ab5819992e54223f5d1c4d5aeb6983d6a3": "7021D54F",
@@ -33459,6 +34126,7 @@
   "fb8d0f4e58a4192989ec71eb6e392d182aaa3eec": "35361250",
   "fbb745b016cc710ff6f82ec3091a181415d8de61": "F246A68E",
   "fc8b0b9b7efeac54812e7ae54153b7ae0cb9c12f": "07A3DD46",
+  "fcae21a04b380b61ee7c330c76e56a30840c1d40": "930D66AA",
   "fd473d823b6c347c1a49cc25b91119138ac9f1e1": "15FFE8BD",
   "fdb8e9f37a4b097350b7c5b1b8ee381ca51dc0b6": "F504CD84",
   "fffb1aea34e0a96113cd10ba9de515000d27bfe6": "8BA49DAB"

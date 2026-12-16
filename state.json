@@ -3227,6 +3227,17 @@
   "asset:mariovirgili/WonderSwanColor-AI_Translation:889317629:2026-12-16T07:49:12Z:71948": {
    "entries": []
   },
+  "asset:mariovirgili/WonderSwanColor-AI_Translation:892607520:2026-12-16T21:45:49Z:167343": {
+   "entries": [
+    "5a7cfeca2f31e4859126bec893c614048b40549cf4a7f6b56f0c6a38ec0cd42e"
+   ]
+  },
+  "asset:mariovirgili/WonderSwanColor-AI_Translation:892607605:2026-12-16T21:45:50Z:142807": {
+   "entries": []
+  },
+  "asset:mariovirgili/WonderSwanColor-AI_Translation:892607633:2026-12-16T21:45:50Z:25023": {
+   "entries": []
+  },
   "blob:Gand46/BlueWingBlitz-Wonderswan-English-Translation-AI_GPT:1ba4d77bf8f71be12be042beec307d9d1103b015:patch/Blue_Wing_Blitz_EN_Phase50_v5.0.0-test.1.bps": {
    "entries": [
     "1e0ffa2a2733f4c28fb15ec829bb5acfd68174b173b5768b6f6cb7c92653bd28"
@@ -3618,6 +3629,11 @@
     "f048d6d24ef4646ef9481f4c033fcee22e2bfdf53d111286ff2c2496096a79b3"
    ]
   },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:1a4a72804aa238b025bb9a7b2c40eb6b6fe604db:wonderwitch/patches/Dolls (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "a0bdd821e72ae3562b15b95889a2292bac152b1539df6d4d4d1c09f2d33991fd"
+   ]
+  },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:1b02a1d8de35cdfc2a905d9f50a2927560639036:wonderwitch/patches/One Kiri (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "bbf865f0637155633ceda32493cdbfe0c4d84e648a3e8456fedfc2ba8eb63e78"
@@ -3638,6 +3654,11 @@
     "3d9f6bc8dd8b4f67db447a0517ce30ce82a1ab3603d1a37804e9aaabfc7105e3"
    ]
   },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:22a37afca976100872418e5efa0248eee06cbbfc:wonderwitch/patches/Saint Dagrat Monogatari (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "1a84297297c3feaefaa9ad2055c3c5a681bf25a9206ff041e3be27e25bb93d30"
+   ]
+  },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:239f24ec042b2a4c6fd45ae18214780c42e11428:wonderwitch/patches/Wave R (v1.0) (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "60f2413f05b52c814c35388aa9a27a6c9247a1014cbf278b8d567135010e2c20"
@@ -3646,6 +3667,11 @@
   "blob:mariovirgili/WonderSwanColor-AI_Translation:249bb99321f9b91c738feb70746757fc37c3fd85:wonderwitch/patches/Atakshii (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "9f46424bdc5a3b269b31e423689e7b539ed2580edd2edafd27e33d0ebd00b07d"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:25c4d5db5edefcbcdc36bcbf1df62f56da6dac63:wonderwitch/patches/House Keeper - 1.5 Generation (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "18f5988fff89f95b3214483b722c34bc4e5b87ef65884e407c70c2a54f411767"
    ]
   },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:27cf8fa6e778672d40e7807f7bc64ec4bd083f8c:wonderwitch/patches/Tonde Stone (WonderWitch) (EN v0.9).bps": {
@@ -3726,6 +3752,11 @@
   "blob:mariovirgili/WonderSwanColor-AI_Translation:563d1399f3e4743919288952adef50567c4d33d6:wonderwitch/patches/Wave Q (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "5f2c037f4c48782a087eabc2e38d379101ef25e0ad0881c8d0396a3ac0fea6a8"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:58c9fa96fb88405e0711374de28eeae0f83722d4:wonderwitch/patches/House Keeper (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "8c9f7566fe547f646172bfa20ef2ba210468ae1ab25f41b1becb55fde0a0f10f"
    ]
   },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:5a41e9f9e9288c54d7e4697c68d94eb8c563a210:wonderwitch/patches/Mr. Oha no Ko Bouken - Sai Shuushou Saraba Aishi no Shooting (WonderWitch) (EN v0.9).bps": {
@@ -3811,6 +3842,11 @@
   "blob:mariovirgili/WonderSwanColor-AI_Translation:7366b484a46c2fe950bf002a17d312fe73a14468:wonderwitch/patches/Omiyage o Kaou! (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "d423884b7efda87003b9aa1a82348e58ad7b2c71adcf8a780bf53dd15a264bb4"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:7401a747c772795c7d591817c2943b81dda8c503:wonderwitch/patches/Es=Loss Zero Side (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "cfd7ec3946f147f06c4a92bc96f5300d2342ed02aba30e45de895be91c3e614c"
    ]
   },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:7407fb02386cf32dd5736fb2abf8fa00ab0a1d93:wonderwitch/patches/15 Game (WonderWitch) (EN v0.9).bps": {
@@ -3916,6 +3952,11 @@
     "21f158ff205252b7baa65f98ad0544f567f9c5337b5f3ed3c6b8393fcb347b2d"
    ]
   },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:a93cf2b631af73016d32eeff23230348c68c8a44:wonderwitch/patches/Illusion Garden (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "09b1eaa9bb4232a79764a1a52c95611d9ece222434258deeea578f70fa1ab369"
+   ]
+  },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:ab4ebfc146a5f5b8c3c5c5930561a35c37197bf5:wonderwitch/patches/Ice Cream Shop (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "aa7f923c184e8f5bea21c4f7d060da7aa9db453e19671b060c4aa9dc02ba7a5e"
@@ -3939,6 +3980,11 @@
   "blob:mariovirgili/WonderSwanColor-AI_Translation:af874405b9a1ba399d7ed441a3131627dff759c3:wonderwitch/patches/Hirotte, Yokete!! (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "f332c19e9fe382e1c36294458e650ece3c1d0df44d2493a8a6815744d75925f0"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:b42d9bbccc59d592c22736bbdeb3dbe57de3c128:wonderwitch/patches/Darkhero Figment - Calibur Edition (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "52d39fb9e4d7158373337ff3a01b8c056e57afe00b8447894229623fbee58312"
    ]
   },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:b6ac54cef9bf43e403cf44da147d56f8f931060b:wonderwitch/patches/Kiss Communication (WonderWitch) (EN v0.9).bps": {
@@ -3981,6 +4027,11 @@
     "463c1872e37becb93a134910dbd09c4d599818cdb2659d942002d4572a34d775"
    ]
   },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:c5c4d67bdbf59df4de32bf19abf8da1e30b22021:wonderwitch/patches/Darkhero Figment 2 (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "3da7766fb8a54322bdd0665afe78c1582063c03638338ae29b773fe928b6b6cb"
+   ]
+  },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:c5ef2147fd859628c52b5f613388282e292570c2:wonderwitch/patches/Monmon Gunner (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "c099146cfeabf91e0066593a059da4a5097b3f5a1034569da770c04999d72cb0"
@@ -3989,6 +4040,11 @@
   "blob:mariovirgili/WonderSwanColor-AI_Translation:c66220540d4e1a1c33009cd262d5e127570d2221:wonderwitch/patches/Frontier (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "2526d44ad4c386b5518c20050b2a888df0ac0e9507e88dc70e778dd93a427632"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:c718805e2935fddc8a12292c0d608438a2f81392:wonderwitch/patches/BOM Danna (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "c6ad032187814c117ab04c8d343add20d8bb4e75e6fcb71d732fe0ea46fbf669"
    ]
   },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:c7ec2696c43db888e0ecf9de82124aa2f9b36346:wonderwitch/patches/PDA Mini for WonderWitch (WonderWitch) (EN v0.9).bps": {
@@ -4089,6 +4145,11 @@
   "blob:mariovirgili/WonderSwanColor-AI_Translation:f20d38d090a27cfd91b5d939065e1c3e8eb98093:wonderwitch/patches/Wave R (v1.1) (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "d3395d77d8c8b8cf5d67a41026ed45005640eeb68189fe0981968ba6d24fd875"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:f23271de60f4986df6b2d2d30adc1548174b6e37:wonderwitch/patches/Darkhero Figment - Doris Edition (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "bd4680ae94eef799fae1663768cfb1f17bc1bda029c013800f5c9fc29409c521"
    ]
   },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:f692fc4854a7908d8421042bb03b162193e7ce97:wonderwitch/patches/Long Vowel, The (WonderWitch) (EN v0.9).bps": {

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "3D7EEF05"
+ },
+ "crc32": "3D7EEF05",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "a0bdd821e72ae356",
+   "game": "Ring Infinity",
+   "variant": "Dolls (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C3E6DEFE",
+   "target_crc32": "3D7EEF05",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Dolls%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "a0bdd821e72ae3562b15b95889a2292bac152b1539df6d4d4d1c09f2d33991fd",
+   "size": 18571,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Dolls%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

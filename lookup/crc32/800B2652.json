@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "800B2652"
+ },
+ "crc32": "800B2652",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "52d39fb9e4d71583",
+   "game": "Ring Infinity",
+   "variant": "Darkhero Figment - Calibur Edition (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1E2B5421",
+   "target_crc32": "800B2652",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Darkhero%20Figment%20-%20Calibur%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "52d39fb9e4d7158373337ff3a01b8c056e57afe00b8447894229623fbee58312",
+   "size": 6157,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Darkhero%20Figment%20-%20Calibur%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

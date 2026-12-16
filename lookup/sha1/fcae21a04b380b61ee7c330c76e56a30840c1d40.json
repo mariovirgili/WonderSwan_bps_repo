@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "fcae21a04b380b61ee7c330c76e56a30840c1d40"
+ },
+ "crc32": "930D66AA",
+ "size": 524288,
+ "md5": "ab31205c92a8094c901e7fa6d74b68e4",
+ "sha1": "fcae21a04b380b61ee7c330c76e56a30840c1d40",
+ "names": [
+  "BOM Danna (World) (Ja) (WonderWitch) (Unl).wsc",
+  "Ring Infinity (Japan)"
+ ],
+ "patches": [
+  {
+   "id": "c6ad032187814c11",
+   "game": "Ring Infinity",
+   "variant": "BOM Danna (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "930D66AA",
+   "target_crc32": "E8E75420",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/BOM%20Danna%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "c6ad032187814c117ab04c8d343add20d8bb4e75e6fcb71d732fe0ea46fbf669",
+   "size": 10573,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/BOM%20Danna%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}
