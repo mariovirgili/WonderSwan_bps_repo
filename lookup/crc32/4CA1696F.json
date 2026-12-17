@@ -28,6 +28,26 @@
    "source": "mariovirgili/WonderSwanColor-AI_Translation",
    "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AqutallionSNES_0.9",
    "notes": "**A one-off SNES translation**: this repository is about WonderSwan games, but this time Claude translated a Super Famicom game.\n\nAqutallion (アクタリオン) is Tecmo's 1993 Super Famicom RPG, the Japanese original of the game released in North America in 1995 as *Secret of the Stars*. The hero, son of a warrior who vanished, must gather the five Aqutallion, the warriors of the Star of Actos, and the eleven Kustera who help them, build a new town on the island and stop Homunculus and his Four Heavenly Kings.\n\nThis is a brand-new English translation made directly from the **Japanese** script, not from the US release. It keeps the original Japanese names and terms (Reina, Kou, Puchi, Dai, the Aqutallion and the Kustera, the Pennon and Banneret ranks, Dram, Boos, Gala and Godem, Grandpa Save, Gamel, Purun-Purun) instead of the US localization.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply the .bps patch to `Aqutallion (Japan).sfc` (No-Intro, unheadered, 1 MB, CRC32 4CA1696F) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 614FEE73.\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Aqutallion.SNES.EN.v0.9.bps\" \"Aqutallion (Japan).sfc\" \"Aqutallion (Japan) [EN v0.9].sfc\"\n```\n\nYou must …"
+  },
+  {
+   "id": "d62167ec627b6351",
+   "game": "Aqutallion (Super Famicom) - Secret of the Stars",
+   "variant": "Aqutallion.SNES.EN.v0.9.original-title",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "4CA1696F",
+   "target_crc32": "EE6BC6F3",
+   "target_size": 2097152,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/AqutallionSNES_0.9/Aqutallion.SNES.EN.v0.9.original-title.bps",
+   "sha256": "d62167ec627b6351f20866454f7f6858538d196971700ac74f626ed26bc07e61",
+   "size": 159409,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AqutallionSNES_0.9",
+   "notes": "**A one-off SNES translation**: this repository is about WonderSwan games, but this time Claude translated a Super Famicom game.\n\nAqutallion (アクタリオン) is Tecmo's 1993 Super Famicom RPG, the Japanese original of the game released in North America in 1995 as *Secret of the Stars*. The hero, son of a warrior who vanished, must gather the five Aqutallion, the warriors of the Star of Actos, and the eleven Kustera who help them, build a new town on the island and stop Homunculus and his Four Heavenly Kings.\n\nThis is a brand-new English translation made directly from the **Japanese** script, not from the US release. It keeps the original Japanese names and terms (Reina, Kou, Puchi, Dai, the Aqutallion and the Kustera, the Pennon and Banneret ranks, Dram, Boos, Gala and Godem, Grandpa Save, Gamel, Purun-Purun) instead of the US localization.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply the .bps patch to `Aqutallion (Japan).sfc` (No-Intro, unheadered, 1 MB, CRC32 4CA1696F) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 614FEE73.\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Aqutallion.SNES.EN.v0.9.bps\" \"Aqutallion (Japan).sfc\" \"Aqutallion (Japan) [EN v0.9].sfc\"\n```\n\nYou must …"
   }
  ],
  "produced_by": []

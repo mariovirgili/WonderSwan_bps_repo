@@ -5327,6 +5327,34 @@
     }
    ]
   },
+  "26FDBEE4": {
+   "crc32": "26FDBEE4",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "bc0f1c83d2fabfe5",
+     "game": "Side Pocket for WonderSwan",
+     "variant": "Side.Pocket.for.WonderSwan.Color.EN.v0.9.3",
+     "version": "0.9.3",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "8655269E",
+     "target_crc32": "26FDBEE4",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SidePocket_0.9.1/Side.Pocket.for.WonderSwan.Color.EN.v0.9.3.bps",
+     "sha256": "bc0f1c83d2fabfe5b6a1433849672191e50da984226de8f5b322a01d56b802ce",
+     "size": 1618999,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SidePocket_0.9.1",
+     "notes": "**Side Pocket for WonderSwan** is Data East's 1999 pool game for the WonderSwan. It was released only in Japan, and only in black and white. It has three modes:\n\n* **Hustler:** pick one of four players and win a tournament against the others and a pro. Every player has their own lines and ending.\n* **Versus:** nine ball or Pocket Game.\n* **Technique:** shows how spin moves the ball.\n\nThis release has two patches for the same Japanese ROM:\n\n* **English v0.9.1**, black and white like the original. It fixes the menu labels' shadows, which kept the shape of the Japanese words.\n* **English v0.9.3 Color**, a 16-colour version for the WonderSwan Color and SwanCrystal. It colours the green felt and wooden rails, and gives each ball its own colour. The title, menus, character select, every portrait and the dialogue screens are in colour too, as are results and continue, the endings, the technique screen and the table banners. Gameplay is unchanged.\n\n**New in v0.9.2 and v0.9.3 (colour version):** Claude fixed the glitches of the colour engine. There are no more black-and-white flashes and broken tiles when a portrait or a banner loads, no more jerks during the fades, and the VS label of the character select is whole again (v0.9.3: now in yellow, so it stands out on the white band). Screens also load faster. The black-and-white patch is unchanged (v0.9.1).\n\n> **Please read:** this translation and the colour version were made **entirely with AI**, as a personal project. They are shared …"
+    }
+   ]
+  },
   "2705D992": {
    "crc32": "2705D992",
    "size": 524288,
@@ -6273,34 +6301,6 @@
      "size": 339,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/GPS%20TOOL%20for%20WonderSwan%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
-    }
-   ]
-  },
-  "2F984519": {
-   "crc32": "2F984519",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "01afc8699571a8c4",
-     "game": "Side Pocket for WonderSwan",
-     "variant": "Side.Pocket.for.WonderSwan.Color.EN.v0.9.2",
-     "version": "0.9.2",
-     "language": "en",
-     "platform": "wonderswan_color",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "8655269E",
-     "target_crc32": "2F984519",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SidePocket_0.9.1/Side.Pocket.for.WonderSwan.Color.EN.v0.9.2.bps",
-     "sha256": "01afc8699571a8c4d2676f5759f05d876138d6d67adf3d0141fe8ac903af6702",
-     "size": 1618873,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SidePocket_0.9.1",
-     "notes": "**Side Pocket for WonderSwan** is Data East's 1999 pool game for the WonderSwan. It was released only in Japan, and only in black and white. It has three modes:\n\n* **Hustler:** pick one of four players and win a tournament against the others and a pro. Every player has their own lines and ending.\n* **Versus:** nine ball or Pocket Game.\n* **Technique:** shows how spin moves the ball.\n\nThis release has two patches for the same Japanese ROM:\n\n* **English v0.9.1**, black and white like the original. It fixes the menu labels' shadows, which kept the shape of the Japanese words.\n* **English v0.9.2 Color**, a 16-colour version for the WonderSwan Color and SwanCrystal. It colours the green felt and wooden rails, and gives each ball its own colour. The title, menus, character select, every portrait and the dialogue screens are in colour too, as are results and continue, the endings, the technique screen and the table banners. Gameplay is unchanged.\n\n**New in v0.9.2 (colour version):** Claude fixed the glitches of the colour engine. There are no more black-and-white flashes and broken tiles when a portrait or a banner loads, no more jerks during the fades, and the VS label of the character select is whole again. Screens also load faster. The black-and-white patch is unchanged (v0.9.1).\n\n> **Please read:** this translation and the colour version were made **entirely with AI**, as a personal project. They are shared as they are for anyone who wants to play, but they must **never be …"
     }
    ]
   },
@@ -10272,6 +10272,26 @@
      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/AqutallionSNES_0.9/Aqutallion.SNES.EN.v0.9.bps",
      "sha256": "5a7cfeca2f31e4859126bec893c614048b40549cf4a7f6b56f0c6a38ec0cd42e",
      "size": 167343,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AqutallionSNES_0.9",
+     "notes": "**A one-off SNES translation**: this repository is about WonderSwan games, but this time Claude translated a Super Famicom game.\n\nAqutallion (アクタリオン) is Tecmo's 1993 Super Famicom RPG, the Japanese original of the game released in North America in 1995 as *Secret of the Stars*. The hero, son of a warrior who vanished, must gather the five Aqutallion, the warriors of the Star of Actos, and the eleven Kustera who help them, build a new town on the island and stop Homunculus and his Four Heavenly Kings.\n\nThis is a brand-new English translation made directly from the **Japanese** script, not from the US release. It keeps the original Japanese names and terms (Reina, Kou, Puchi, Dai, the Aqutallion and the Kustera, the Pennon and Banneret ranks, Dram, Boos, Gala and Godem, Grandpa Save, Gamel, Purun-Purun) instead of the US localization.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply the .bps patch to `Aqutallion (Japan).sfc` (No-Intro, unheadered, 1 MB, CRC32 4CA1696F) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 614FEE73.\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Aqutallion.SNES.EN.v0.9.bps\" \"Aqutallion (Japan).sfc\" \"Aqutallion (Japan) [EN v0.9].sfc\"\n```\n\nYou must …"
+    },
+    {
+     "id": "d62167ec627b6351",
+     "game": "Aqutallion (Super Famicom) - Secret of the Stars",
+     "variant": "Aqutallion.SNES.EN.v0.9.original-title",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4CA1696F",
+     "target_crc32": "EE6BC6F3",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/AqutallionSNES_0.9/Aqutallion.SNES.EN.v0.9.original-title.bps",
+     "sha256": "d62167ec627b6351f20866454f7f6858538d196971700ac74f626ed26bc07e61",
+     "size": 159409,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AqutallionSNES_0.9",
      "notes": "**A one-off SNES translation**: this repository is about WonderSwan games, but this time Claude translated a Super Famicom game.\n\nAqutallion (アクタリオン) is Tecmo's 1993 Super Famicom RPG, the Japanese original of the game released in North America in 1995 as *Secret of the Stars*. The hero, son of a warrior who vanished, must gather the five Aqutallion, the warriors of the Star of Actos, and the eleven Kustera who help them, build a new town on the island and stop Homunculus and his Four Heavenly Kings.\n\nThis is a brand-new English translation made directly from the **Japanese** script, not from the US release. It keeps the original Japanese names and terms (Reina, Kou, Puchi, Dai, the Aqutallion and the Kustera, the Pennon and Banneret ranks, Dram, Boos, Gala and Godem, Grandpa Save, Gamel, Purun-Purun) instead of the US localization.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply the .bps patch to `Aqutallion (Japan).sfc` (No-Intro, unheadered, 1 MB, CRC32 4CA1696F) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 614FEE73.\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Aqutallion.SNES.EN.v0.9.bps\" \"Aqutallion (Japan).sfc\" \"Aqutallion (Japan) [EN v0.9].sfc\"\n```\n\nYou must …"
@@ -17540,24 +17560,24 @@
    ],
    "patches": [
     {
-     "id": "01afc8699571a8c4",
+     "id": "bc0f1c83d2fabfe5",
      "game": "Side Pocket for WonderSwan",
-     "variant": "Side.Pocket.for.WonderSwan.Color.EN.v0.9.2",
-     "version": "0.9.2",
+     "variant": "Side.Pocket.for.WonderSwan.Color.EN.v0.9.3",
+     "version": "0.9.3",
      "language": "en",
      "platform": "wonderswan_color",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "8655269E",
-     "target_crc32": "2F984519",
+     "target_crc32": "26FDBEE4",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SidePocket_0.9.1/Side.Pocket.for.WonderSwan.Color.EN.v0.9.2.bps",
-     "sha256": "01afc8699571a8c4d2676f5759f05d876138d6d67adf3d0141fe8ac903af6702",
-     "size": 1618873,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SidePocket_0.9.1/Side.Pocket.for.WonderSwan.Color.EN.v0.9.3.bps",
+     "sha256": "bc0f1c83d2fabfe5b6a1433849672191e50da984226de8f5b322a01d56b802ce",
+     "size": 1618999,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SidePocket_0.9.1",
-     "notes": "**Side Pocket for WonderSwan** is Data East's 1999 pool game for the WonderSwan. It was released only in Japan, and only in black and white. It has three modes:\n\n* **Hustler:** pick one of four players and win a tournament against the others and a pro. Every player has their own lines and ending.\n* **Versus:** nine ball or Pocket Game.\n* **Technique:** shows how spin moves the ball.\n\nThis release has two patches for the same Japanese ROM:\n\n* **English v0.9.1**, black and white like the original. It fixes the menu labels' shadows, which kept the shape of the Japanese words.\n* **English v0.9.2 Color**, a 16-colour version for the WonderSwan Color and SwanCrystal. It colours the green felt and wooden rails, and gives each ball its own colour. The title, menus, character select, every portrait and the dialogue screens are in colour too, as are results and continue, the endings, the technique screen and the table banners. Gameplay is unchanged.\n\n**New in v0.9.2 (colour version):** Claude fixed the glitches of the colour engine. There are no more black-and-white flashes and broken tiles when a portrait or a banner loads, no more jerks during the fades, and the VS label of the character select is whole again. Screens also load faster. The black-and-white patch is unchanged (v0.9.1).\n\n> **Please read:** this translation and the colour version were made **entirely with AI**, as a personal project. They are shared as they are for anyone who wants to play, but they must **never be …"
+     "notes": "**Side Pocket for WonderSwan** is Data East's 1999 pool game for the WonderSwan. It was released only in Japan, and only in black and white. It has three modes:\n\n* **Hustler:** pick one of four players and win a tournament against the others and a pro. Every player has their own lines and ending.\n* **Versus:** nine ball or Pocket Game.\n* **Technique:** shows how spin moves the ball.\n\nThis release has two patches for the same Japanese ROM:\n\n* **English v0.9.1**, black and white like the original. It fixes the menu labels' shadows, which kept the shape of the Japanese words.\n* **English v0.9.3 Color**, a 16-colour version for the WonderSwan Color and SwanCrystal. It colours the green felt and wooden rails, and gives each ball its own colour. The title, menus, character select, every portrait and the dialogue screens are in colour too, as are results and continue, the endings, the technique screen and the table banners. Gameplay is unchanged.\n\n**New in v0.9.2 and v0.9.3 (colour version):** Claude fixed the glitches of the colour engine. There are no more black-and-white flashes and broken tiles when a portrait or a banner loads, no more jerks during the fades, and the VS label of the character select is whole again (v0.9.3: now in yellow, so it stands out on the white band). Screens also load faster. The black-and-white patch is unchanged (v0.9.1).\n\n> **Please read:** this translation and the colour version were made **entirely with AI**, as a personal project. They are shared …"
     },
     {
      "id": "8e46872e1f48c3f0",
@@ -17577,7 +17597,7 @@
      "size": 24296,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SidePocket_0.9.1",
-     "notes": "**Side Pocket for WonderSwan** is Data East's 1999 pool game for the WonderSwan. It was released only in Japan, and only in black and white. It has three modes:\n\n* **Hustler:** pick one of four players and win a tournament against the others and a pro. Every player has their own lines and ending.\n* **Versus:** nine ball or Pocket Game.\n* **Technique:** shows how spin moves the ball.\n\nThis release has two patches for the same Japanese ROM:\n\n* **English v0.9.1**, black and white like the original. It fixes the menu labels' shadows, which kept the shape of the Japanese words.\n* **English v0.9.2 Color**, a 16-colour version for the WonderSwan Color and SwanCrystal. It colours the green felt and wooden rails, and gives each ball its own colour. The title, menus, character select, every portrait and the dialogue screens are in colour too, as are results and continue, the endings, the technique screen and the table banners. Gameplay is unchanged.\n\n**New in v0.9.2 (colour version):** Claude fixed the glitches of the colour engine. There are no more black-and-white flashes and broken tiles when a portrait or a banner loads, no more jerks during the fades, and the VS label of the character select is whole again. Screens also load faster. The black-and-white patch is unchanged (v0.9.1).\n\n> **Please read:** this translation and the colour version were made **entirely with AI**, as a personal project. They are shared as they are for anyone who wants to play, but they must **never be …"
+     "notes": "**Side Pocket for WonderSwan** is Data East's 1999 pool game for the WonderSwan. It was released only in Japan, and only in black and white. It has three modes:\n\n* **Hustler:** pick one of four players and win a tournament against the others and a pro. Every player has their own lines and ending.\n* **Versus:** nine ball or Pocket Game.\n* **Technique:** shows how spin moves the ball.\n\nThis release has two patches for the same Japanese ROM:\n\n* **English v0.9.1**, black and white like the original. It fixes the menu labels' shadows, which kept the shape of the Japanese words.\n* **English v0.9.3 Color**, a 16-colour version for the WonderSwan Color and SwanCrystal. It colours the green felt and wooden rails, and gives each ball its own colour. The title, menus, character select, every portrait and the dialogue screens are in colour too, as are results and continue, the endings, the technique screen and the table banners. Gameplay is unchanged.\n\n**New in v0.9.2 and v0.9.3 (colour version):** Claude fixed the glitches of the colour engine. There are no more black-and-white flashes and broken tiles when a portrait or a banner loads, no more jerks during the fades, and the VS label of the character select is whole again (v0.9.3: now in yellow, so it stands out on the white band). Screens also load faster. The black-and-white patch is unchanged (v0.9.1).\n\n> **Please read:** this translation and the colour version were made **entirely with AI**, as a personal project. They are shared …"
     }
    ],
    "produced_by": []
@@ -18704,7 +18724,7 @@
      "size": 24296,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SidePocket_0.9.1",
-     "notes": "**Side Pocket for WonderSwan** is Data East's 1999 pool game for the WonderSwan. It was released only in Japan, and only in black and white. It has three modes:\n\n* **Hustler:** pick one of four players and win a tournament against the others and a pro. Every player has their own lines and ending.\n* **Versus:** nine ball or Pocket Game.\n* **Technique:** shows how spin moves the ball.\n\nThis release has two patches for the same Japanese ROM:\n\n* **English v0.9.1**, black and white like the original. It fixes the menu labels' shadows, which kept the shape of the Japanese words.\n* **English v0.9.2 Color**, a 16-colour version for the WonderSwan Color and SwanCrystal. It colours the green felt and wooden rails, and gives each ball its own colour. The title, menus, character select, every portrait and the dialogue screens are in colour too, as are results and continue, the endings, the technique screen and the table banners. Gameplay is unchanged.\n\n**New in v0.9.2 (colour version):** Claude fixed the glitches of the colour engine. There are no more black-and-white flashes and broken tiles when a portrait or a banner loads, no more jerks during the fades, and the VS label of the character select is whole again. Screens also load faster. The black-and-white patch is unchanged (v0.9.1).\n\n> **Please read:** this translation and the colour version were made **entirely with AI**, as a personal project. They are shared as they are for anyone who wants to play, but they must **never be …"
+     "notes": "**Side Pocket for WonderSwan** is Data East's 1999 pool game for the WonderSwan. It was released only in Japan, and only in black and white. It has three modes:\n\n* **Hustler:** pick one of four players and win a tournament against the others and a pro. Every player has their own lines and ending.\n* **Versus:** nine ball or Pocket Game.\n* **Technique:** shows how spin moves the ball.\n\nThis release has two patches for the same Japanese ROM:\n\n* **English v0.9.1**, black and white like the original. It fixes the menu labels' shadows, which kept the shape of the Japanese words.\n* **English v0.9.3 Color**, a 16-colour version for the WonderSwan Color and SwanCrystal. It colours the green felt and wooden rails, and gives each ball its own colour. The title, menus, character select, every portrait and the dialogue screens are in colour too, as are results and continue, the endings, the technique screen and the table banners. Gameplay is unchanged.\n\n**New in v0.9.2 and v0.9.3 (colour version):** Claude fixed the glitches of the colour engine. There are no more black-and-white flashes and broken tiles when a portrait or a banner loads, no more jerks during the fades, and the VS label of the character select is whole again (v0.9.3: now in yellow, so it stands out on the white band). Screens also load faster. The black-and-white patch is unchanged (v0.9.1).\n\n> **Please read:** this translation and the colour version were made **entirely with AI**, as a personal project. They are shared …"
     }
    ]
   },
@@ -31152,6 +31172,34 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/PocketDoraemon_0.9",
      "notes": "Pocket no Naka no Doraemon (\"Doraemon in Your Pocket\") is a 2001 Epoch life-simulation game for the WonderSwan Color, released only in Japan. Doraemon comes out of the Anywhere Door into your room and leaves you a tiny Mini-Dora to look after. You talk with Doraemon every day, answer with the X1-X4 buttons, teach the Mini-Dora new words and send it shopping, fishing and on trips; its personality (Nobita type, Shizuka type, Gian type, Suneo type...) grows from the way you answer. Dorami also sends you mails.\n\nThe translation comes in two versions with the same English text: normal (upper and lower case) and ALL CAPS. Both are made from the same Japanese ROM; pick the one you prefer.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## Images\n\n## How to patch\n\nApply one of the patches to *Pocket no Naka no Doraemon (Japan).wsc* (4 MB, CRC32 2B61BB2B) with Floating IPS, beat or ROM Patcher JS. The patched ROM is 8 MB: the English text is stored in the new upper half. Keep the .wsc extension.\n\n* Normal: `Pocket.no.Naka.no.Doraemon.EN.v0.9.bps`, patched ROM CRC32 24BA1B72.\n* ALL CAPS: `Pocket.no.Naka.no.Doraemon.EN.v0.9.ALL.CAPS.bps`, patched ROM CRC32 EE47B3F8.\n\nWith Floating IPS on the command line:\n\n    flips --apply …"
+    }
+   ]
+  },
+  "EE6BC6F3": {
+   "crc32": "EE6BC6F3",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "d62167ec627b6351",
+     "game": "Aqutallion (Super Famicom) - Secret of the Stars",
+     "variant": "Aqutallion.SNES.EN.v0.9.original-title",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4CA1696F",
+     "target_crc32": "EE6BC6F3",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/AqutallionSNES_0.9/Aqutallion.SNES.EN.v0.9.original-title.bps",
+     "sha256": "d62167ec627b6351f20866454f7f6858538d196971700ac74f626ed26bc07e61",
+     "size": 159409,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AqutallionSNES_0.9",
+     "notes": "**A one-off SNES translation**: this repository is about WonderSwan games, but this time Claude translated a Super Famicom game.\n\nAqutallion (アクタリオン) is Tecmo's 1993 Super Famicom RPG, the Japanese original of the game released in North America in 1995 as *Secret of the Stars*. The hero, son of a warrior who vanished, must gather the five Aqutallion, the warriors of the Star of Actos, and the eleven Kustera who help them, build a new town on the island and stop Homunculus and his Four Heavenly Kings.\n\nThis is a brand-new English translation made directly from the **Japanese** script, not from the US release. It keeps the original Japanese names and terms (Reina, Kou, Puchi, Dai, the Aqutallion and the Kustera, the Pennon and Banneret ranks, Dram, Boos, Gala and Godem, Grandpa Save, Gamel, Purun-Purun) instead of the US localization.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply the .bps patch to `Aqutallion (Japan).sfc` (No-Intro, unheadered, 1 MB, CRC32 4CA1696F) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 614FEE73.\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Aqutallion.SNES.EN.v0.9.bps\" \"Aqutallion (Japan).sfc\" \"Aqutallion (Japan) [EN v0.9].sfc\"\n```\n\nYou must …"
     }
    ]
   },
