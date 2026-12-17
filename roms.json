@@ -8713,34 +8713,6 @@
    ],
    "produced_by": []
   },
-  "3F8D6964": {
-   "crc32": "3F8D6964",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "9287b9ec7e1ba7a5",
-     "game": "Aqutallion (Super Famicom) - Secret of the Stars",
-     "variant": "Aqutallion.SNES.EN.v0.9.2.original-title",
-     "version": "0.9.2",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "4CA1696F",
-     "target_crc32": "3F8D6964",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/AqutallionSNES_0.9/Aqutallion.SNES.EN.v0.9.2.original-title.bps",
-     "sha256": "9287b9ec7e1ba7a59c49bea578e22ca2ca97c29558c4954a982c921f8f913f70",
-     "size": 159463,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AqutallionSNES_0.9",
-     "notes": "**A one-off SNES translation**: this repository is about WonderSwan games, but this time Claude translated a Super Famicom game.\n\nAqutallion (アクタリオン) is Tecmo's 1993 Super Famicom RPG, the Japanese original of the game released in North America in 1995 as *Secret of the Stars*. The hero, son of a warrior who vanished, must gather the five Aqutallion, the warriors of the Star of Actos, and the eleven Kustera who help them, build a new town on the island and stop Homunculus and his Four Heavenly Kings.\n\nThis is a brand-new English translation made directly from the **Japanese** script, not from the US release. It keeps the original Japanese names and terms (Reina, Kou, Puchi, Dai, the Aqutallion and the Kustera, the Pennon and Banneret ranks, Dram, Boos, Gala and Godem, Grandpa Save, Gamel, Purun-Purun) instead of the US localization.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply the .bps patch to `Aqutallion (Japan).sfc` (No-Intro, unheadered, 1 MB, CRC32 4CA1696F) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 632406DD.\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Aqutallion.SNES.EN.v0.9.2.bps\" \"Aqutallion (Japan).sfc\" \"Aqutallion (Japan) [EN v0.9.2].sfc\"\n```\n\nYou must …"
-    }
-   ]
-  },
   "3FF5791F": {
    "crc32": "3FF5791F",
    "size": 4194304,
@@ -10285,44 +10257,44 @@
    ],
    "patches": [
     {
-     "id": "367c0c6927d279f2",
+     "id": "517cc45c76894599",
      "game": "Aqutallion (Super Famicom) - Secret of the Stars",
-     "variant": "Aqutallion.SNES.EN.v0.9.2",
-     "version": "0.9.2",
+     "variant": "Aqutallion.SNES.EN.v0.9.3",
+     "version": "0.9.3",
      "language": "en",
      "platform": "wonderswan",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "4CA1696F",
-     "target_crc32": "632406DD",
+     "target_crc32": "DBDF29C0",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/AqutallionSNES_0.9/Aqutallion.SNES.EN.v0.9.2.bps",
-     "sha256": "367c0c6927d279f20931b8b4c04f874289468285efa343f4da463b2f4851e457",
-     "size": 167397,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/AqutallionSNES_0.9/Aqutallion.SNES.EN.v0.9.3.bps",
+     "sha256": "517cc45c76894599cd9a7a37b88e30169b0b116a07a3d14060045fcf8bc3c62e",
+     "size": 167265,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AqutallionSNES_0.9",
-     "notes": "**A one-off SNES translation**: this repository is about WonderSwan games, but this time Claude translated a Super Famicom game.\n\nAqutallion (アクタリオン) is Tecmo's 1993 Super Famicom RPG, the Japanese original of the game released in North America in 1995 as *Secret of the Stars*. The hero, son of a warrior who vanished, must gather the five Aqutallion, the warriors of the Star of Actos, and the eleven Kustera who help them, build a new town on the island and stop Homunculus and his Four Heavenly Kings.\n\nThis is a brand-new English translation made directly from the **Japanese** script, not from the US release. It keeps the original Japanese names and terms (Reina, Kou, Puchi, Dai, the Aqutallion and the Kustera, the Pennon and Banneret ranks, Dram, Boos, Gala and Godem, Grandpa Save, Gamel, Purun-Purun) instead of the US localization.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply the .bps patch to `Aqutallion (Japan).sfc` (No-Intro, unheadered, 1 MB, CRC32 4CA1696F) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 632406DD.\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Aqutallion.SNES.EN.v0.9.2.bps\" \"Aqutallion (Japan).sfc\" \"Aqutallion (Japan) [EN v0.9.2].sfc\"\n```\n\nYou must …"
+     "notes": "**A one-off SNES translation**: this repository is about WonderSwan games, but this time Claude translated a Super Famicom game.\n\nAqutallion (アクタリオン) is Tecmo's 1993 Super Famicom RPG, the Japanese original of the game released in North America in 1995 as *Secret of the Stars*. The hero, son of a warrior who vanished, must gather the five Aqutallion, the warriors of the Star of Actos, and the eleven Kustera who help them, build a new town on the island and stop Homunculus and his Four Heavenly Kings.\n\nThis is a brand-new English translation made directly from the **Japanese** script, not from the US release. It keeps the original Japanese names and terms (Reina, Kou, Puchi, Dai, the Aqutallion and the Kustera, the Pennon and Banneret ranks, Dram, Boos, Gala and Godem, Grandpa Save, Gamel, Purun-Purun) instead of the US localization.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply the .bps patch to `Aqutallion (Japan).sfc` (No-Intro, unheadered, 1 MB, CRC32 4CA1696F) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 DBDF29C0.\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Aqutallion.SNES.EN.v0.9.3.bps\" \"Aqutallion (Japan).sfc\" \"Aqutallion (Japan) [EN v0.9.3].sfc\"\n```\n\nYou must …"
     },
     {
-     "id": "9287b9ec7e1ba7a5",
+     "id": "b46bd60c573ddd47",
      "game": "Aqutallion (Super Famicom) - Secret of the Stars",
-     "variant": "Aqutallion.SNES.EN.v0.9.2.original-title",
-     "version": "0.9.2",
+     "variant": "Aqutallion.SNES.EN.v0.9.3.original-title",
+     "version": "0.9.3",
      "language": "en",
      "platform": "wonderswan",
      "latest": true,
      "superseded": false,
      "format": "bps",
      "source_crc32": "4CA1696F",
-     "target_crc32": "3F8D6964",
+     "target_crc32": "D0D01A15",
      "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/AqutallionSNES_0.9/Aqutallion.SNES.EN.v0.9.2.original-title.bps",
-     "sha256": "9287b9ec7e1ba7a59c49bea578e22ca2ca97c29558c4954a982c921f8f913f70",
-     "size": 159463,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/AqutallionSNES_0.9/Aqutallion.SNES.EN.v0.9.3.original-title.bps",
+     "sha256": "b46bd60c573ddd474cf01a1a32dd1b7f9a1e8fda937ec75ebdacc6e541c4f58f",
+     "size": 159331,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AqutallionSNES_0.9",
-     "notes": "**A one-off SNES translation**: this repository is about WonderSwan games, but this time Claude translated a Super Famicom game.\n\nAqutallion (アクタリオン) is Tecmo's 1993 Super Famicom RPG, the Japanese original of the game released in North America in 1995 as *Secret of the Stars*. The hero, son of a warrior who vanished, must gather the five Aqutallion, the warriors of the Star of Actos, and the eleven Kustera who help them, build a new town on the island and stop Homunculus and his Four Heavenly Kings.\n\nThis is a brand-new English translation made directly from the **Japanese** script, not from the US release. It keeps the original Japanese names and terms (Reina, Kou, Puchi, Dai, the Aqutallion and the Kustera, the Pennon and Banneret ranks, Dram, Boos, Gala and Godem, Grandpa Save, Gamel, Purun-Purun) instead of the US localization.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply the .bps patch to `Aqutallion (Japan).sfc` (No-Intro, unheadered, 1 MB, CRC32 4CA1696F) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 632406DD.\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Aqutallion.SNES.EN.v0.9.2.bps\" \"Aqutallion (Japan).sfc\" \"Aqutallion (Japan) [EN v0.9.2].sfc\"\n```\n\nYou must …"
+     "notes": "**A one-off SNES translation**: this repository is about WonderSwan games, but this time Claude translated a Super Famicom game.\n\nAqutallion (アクタリオン) is Tecmo's 1993 Super Famicom RPG, the Japanese original of the game released in North America in 1995 as *Secret of the Stars*. The hero, son of a warrior who vanished, must gather the five Aqutallion, the warriors of the Star of Actos, and the eleven Kustera who help them, build a new town on the island and stop Homunculus and his Four Heavenly Kings.\n\nThis is a brand-new English translation made directly from the **Japanese** script, not from the US release. It keeps the original Japanese names and terms (Reina, Kou, Puchi, Dai, the Aqutallion and the Kustera, the Pennon and Banneret ranks, Dram, Boos, Gala and Godem, Grandpa Save, Gamel, Purun-Purun) instead of the US localization.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply the .bps patch to `Aqutallion (Japan).sfc` (No-Intro, unheadered, 1 MB, CRC32 4CA1696F) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 DBDF29C0.\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Aqutallion.SNES.EN.v0.9.3.bps\" \"Aqutallion (Japan).sfc\" \"Aqutallion (Japan) [EN v0.9.3].sfc\"\n```\n\nYou must …"
     }
    ],
    "produced_by": []
@@ -13658,34 +13630,6 @@
     }
    ],
    "produced_by": []
-  },
-  "632406DD": {
-   "crc32": "632406DD",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "367c0c6927d279f2",
-     "game": "Aqutallion (Super Famicom) - Secret of the Stars",
-     "variant": "Aqutallion.SNES.EN.v0.9.2",
-     "version": "0.9.2",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "4CA1696F",
-     "target_crc32": "632406DD",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/AqutallionSNES_0.9/Aqutallion.SNES.EN.v0.9.2.bps",
-     "sha256": "367c0c6927d279f20931b8b4c04f874289468285efa343f4da463b2f4851e457",
-     "size": 167397,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AqutallionSNES_0.9",
-     "notes": "**A one-off SNES translation**: this repository is about WonderSwan games, but this time Claude translated a Super Famicom game.\n\nAqutallion (アクタリオン) is Tecmo's 1993 Super Famicom RPG, the Japanese original of the game released in North America in 1995 as *Secret of the Stars*. The hero, son of a warrior who vanished, must gather the five Aqutallion, the warriors of the Star of Actos, and the eleven Kustera who help them, build a new town on the island and stop Homunculus and his Four Heavenly Kings.\n\nThis is a brand-new English translation made directly from the **Japanese** script, not from the US release. It keeps the original Japanese names and terms (Reina, Kou, Puchi, Dai, the Aqutallion and the Kustera, the Pennon and Banneret ranks, Dram, Boos, Gala and Godem, Grandpa Save, Gamel, Purun-Purun) instead of the US localization.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply the .bps patch to `Aqutallion (Japan).sfc` (No-Intro, unheadered, 1 MB, CRC32 4CA1696F) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 632406DD.\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Aqutallion.SNES.EN.v0.9.2.bps\" \"Aqutallion (Japan).sfc\" \"Aqutallion (Japan) [EN v0.9.2].sfc\"\n```\n\nYou must …"
-    }
-   ]
   },
   "637ADA93": {
    "crc32": "637ADA93",
@@ -27761,6 +27705,34 @@
    ],
    "produced_by": []
   },
+  "D0D01A15": {
+   "crc32": "D0D01A15",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "b46bd60c573ddd47",
+     "game": "Aqutallion (Super Famicom) - Secret of the Stars",
+     "variant": "Aqutallion.SNES.EN.v0.9.3.original-title",
+     "version": "0.9.3",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4CA1696F",
+     "target_crc32": "D0D01A15",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/AqutallionSNES_0.9/Aqutallion.SNES.EN.v0.9.3.original-title.bps",
+     "sha256": "b46bd60c573ddd474cf01a1a32dd1b7f9a1e8fda937ec75ebdacc6e541c4f58f",
+     "size": 159331,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AqutallionSNES_0.9",
+     "notes": "**A one-off SNES translation**: this repository is about WonderSwan games, but this time Claude translated a Super Famicom game.\n\nAqutallion (アクタリオン) is Tecmo's 1993 Super Famicom RPG, the Japanese original of the game released in North America in 1995 as *Secret of the Stars*. The hero, son of a warrior who vanished, must gather the five Aqutallion, the warriors of the Star of Actos, and the eleven Kustera who help them, build a new town on the island and stop Homunculus and his Four Heavenly Kings.\n\nThis is a brand-new English translation made directly from the **Japanese** script, not from the US release. It keeps the original Japanese names and terms (Reina, Kou, Puchi, Dai, the Aqutallion and the Kustera, the Pennon and Banneret ranks, Dram, Boos, Gala and Godem, Grandpa Save, Gamel, Purun-Purun) instead of the US localization.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply the .bps patch to `Aqutallion (Japan).sfc` (No-Intro, unheadered, 1 MB, CRC32 4CA1696F) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 DBDF29C0.\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Aqutallion.SNES.EN.v0.9.3.bps\" \"Aqutallion (Japan).sfc\" \"Aqutallion (Japan) [EN v0.9.3].sfc\"\n```\n\nYou must …"
+    }
+   ]
+  },
   "D0F25F6D": {
    "crc32": "D0F25F6D",
    "size": 524288,
@@ -29109,6 +29081,34 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.1",
      "notes": "**Super Robot Taisen Compact 3** (スーパーロボット大戦コンパクト3) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2003). It is a crossover of mecha anime: the Mazinger series, Getter Robo, Combattler V, Mechander Robo, several Gundam series, Aura Battler Dunbine, The Vision of Escaflowne, Betterman and Acrobunch, plus an original side of enemies called the Shura. You move units on a map, fight with battle animations and spoken quotes, and between scenarios use the intermission menus to upgrade units and spend the Stage Bonus on your pilots. This patch translates all the text the game shows into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the story, the battle quotes, every menu, list and status page, the name-entry screen, the title menu, the 36 chapter cards, the HUD marks, the prologue scroll, the endings and the staff credits. The game's text catalog holds 17,188 text units and all of them are covered; the boot copyright page is romanized.\n* **Names and terms:** pilots, robots, attacks and terms follow official English and …"
+    }
+   ]
+  },
+  "DBDF29C0": {
+   "crc32": "DBDF29C0",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "517cc45c76894599",
+     "game": "Aqutallion (Super Famicom) - Secret of the Stars",
+     "variant": "Aqutallion.SNES.EN.v0.9.3",
+     "version": "0.9.3",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "4CA1696F",
+     "target_crc32": "DBDF29C0",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/AqutallionSNES_0.9/Aqutallion.SNES.EN.v0.9.3.bps",
+     "sha256": "517cc45c76894599cd9a7a37b88e30169b0b116a07a3d14060045fcf8bc3c62e",
+     "size": 167265,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AqutallionSNES_0.9",
+     "notes": "**A one-off SNES translation**: this repository is about WonderSwan games, but this time Claude translated a Super Famicom game.\n\nAqutallion (アクタリオン) is Tecmo's 1993 Super Famicom RPG, the Japanese original of the game released in North America in 1995 as *Secret of the Stars*. The hero, son of a warrior who vanished, must gather the five Aqutallion, the warriors of the Star of Actos, and the eleven Kustera who help them, build a new town on the island and stop Homunculus and his Four Heavenly Kings.\n\nThis is a brand-new English translation made directly from the **Japanese** script, not from the US release. It keeps the original Japanese names and terms (Reina, Kou, Puchi, Dai, the Aqutallion and the Kustera, the Pennon and Banneret ranks, Dram, Boos, Gala and Godem, Grandpa Save, Gamel, Purun-Purun) instead of the US localization.\n\n**Please read:** this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play. It must never be uploaded to romhacking sites (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply the .bps patch to `Aqutallion (Japan).sfc` (No-Intro, unheadered, 1 MB, CRC32 4CA1696F) with Floating IPS, beat or ROM Patcher JS. The result is 2 MB, CRC32 DBDF29C0.\n\nWith Floating IPS on the command line:\n\n```\nflips --apply \"Aqutallion.SNES.EN.v0.9.3.bps\" \"Aqutallion (Japan).sfc\" \"Aqutallion (Japan) [EN v0.9.3].sfc\"\n```\n\nYou must …"
     }
    ]
   },
