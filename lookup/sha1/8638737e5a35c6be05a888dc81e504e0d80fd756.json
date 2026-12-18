@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "8638737e5a35c6be05a888dc81e504e0d80fd756"
+ },
+ "crc32": "FA92418D",
+ "size": 4194304,
+ "md5": "aaa71e8698a1e765d655eb24fcac19e3",
+ "sha1": "8638737e5a35c6be05a888dc81e504e0d80fd756",
+ "names": [
+  "Digimon Tamers - Digimon Medley (Japan) (WS Compatible).wsc"
+ ],
+ "patches": [
+  {
+   "id": "3362043f9320eac8",
+   "game": "Digimon Medley & Digital Partner - Unlock All Digimon",
+   "variant": "DigimonMedley_Japan_UnlockAll",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "FA92418D",
+   "target_crc32": "DEED96A9",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonUnlockHacks_1.0/DigimonMedley_Japan_UnlockAll.bps",
+   "sha256": "3362043f9320eac8a682e716ffb45aacf2bb53fdf19e412878577c0e31e54d3a",
+   "size": 56,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
+   "notes": "**Digimon unlock hacks** for two WonderSwan Digimon games whose lists can only be completed with link devices (D-Ark, virtual pets, PocketStation). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock All**\n\nEvery time a save is loaded, the game's own unused debug routine \"unlock everything\" is run:\n* **D-Link**: the full DIGIMON SELECT list (all 58 Digimon, Imperialdramon and Omnimon included);\n* **Special Menu**: the Diaboromon, Kerpymon and Armageddemon bonus scenarios.\n\nYou need a save: start a game, save once, then choose Continue, Special Menu or D-Link. Saving in the game keeps the flags.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `DigimonMedley_EN_v0.9.3_UnlockAll.bps` | the English translation v0.9.3 (CRC32 1C024452) | EFD87E78 |\n| `DigimonMedley_EN_v0.9.2_UnlockAll.bps` | the English translation v0.9.2 (CRC32 33054FE3) | C0DF75C9 |\n| `DigimonMedley_Japan_Rev1_UnlockAll.bps` | Digimon Tamers - Digimon Medley (Japan) (Rev 1), CRC32 84A46949 | 777E5363 |\n| `DigimonMedley_Japan_UnlockAll.bps` | the first Japanese release, CRC32 FA92418D | DEED96A9 |\n\n**Digimon Adventure 02: Digital Partner (WonderSwan): D-1 All 72 Digimon**\n\nWhen you open D-1 from the title screen, all 72 Digimon of the list are registered (\"In all, 72 Digimon are registered\"), as if they had been received from the virtual pets through the adapter.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| …"
+  }
+ ],
+ "produced_by": []
+}
