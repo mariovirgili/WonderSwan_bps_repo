@@ -3645,6 +3645,11 @@
     "903179f6af5ddea2f139db18755b12a7d94c3608d02160770008f0172e23481d"
    ]
   },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:02425c8a54cd24c81d566ad6766b207964469575:wonderwitch/patches/Alchemist Marie & Elie - Futari no Atelier (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "61449d10f95c6e9071b27db339dde181ffeac77469609dc13a6583c0723e5f03"
+   ]
+  },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:036fc9659df891a74d1768aed98a3ef414511e5c:wonderwitch/patches/Tokei (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "6a8181baf9e7a32dc2e85802898257a6f25672f3db8c8ab4d97c24d5fccff8c7"
@@ -3665,24 +3670,14 @@
     "1ae7a726048327194b742a499230f1c3a46b62c732c4476086098df4aa1c6db0"
    ]
   },
-  "blob:mariovirgili/WonderSwanColor-AI_Translation:05e1c1a43b3d06a55bcd108e2d20db62a083c943:wonderwitch/patches/Course Out 2 (v0.0.1) (WonderWitch) (EN v0.9).bps": {
-   "entries": [
-    "fc86f0f69cf88cb67d6c1064d3e45a563df5f2ad32c742bf11922042e262dd9e"
-   ]
-  },
-  "blob:mariovirgili/WonderSwanColor-AI_Translation:07705100a327d2b6a86fa7fb45f20ed4f4de2ce1:wonderwitch/patches/UnderBabel (Main Data) (WonderWitch) (EN v0.9).bps": {
-   "entries": [
-    "9537d07a5eb70e7a19910d1deb1c1994fba433070ae3f9a6f4a8c6b07338c2c9"
-   ]
-  },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:0a242559995db2f0b127c67864e4167eefa52f48:wonderwitch/patches/Self Produce (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "e2f07910f223db85c60e6e6604fbeb31f3bb2859ef018d2086512ef9c1e66a2d"
    ]
   },
-  "blob:mariovirgili/WonderSwanColor-AI_Translation:0d3f2ef74d398b06feaa4a9b039e78d80ec8d9eb:wonderwitch/patches/Alchemist Marie & Elie - Futari no Atelier (WonderWitch) (EN v0.9).bps": {
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:0b2b3e6d02d982ffca7caf4bcc44403c3762f0b7:wonderwitch/patches/Course Out 2 (v0.0.1) (WonderWitch) (EN v0.9).bps": {
    "entries": [
-    "4f8a3b0f0fedc717f669041a02e7d00a486d96ea9e9c77c45dac669c26766188"
+    "b9b59d79e30277558bee39c6a2d7ab76dcb8458c664ee75675421d22b076cf0e"
    ]
   },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:0d9dd5909d5fe8d2db886e5afe5d046112c40868:wonderwitch/patches/Petit Shooo (WonderWitch) (EN v0.9).bps": {
@@ -3830,11 +3825,6 @@
     "55609c33c93d982fe0431f63e425e2a270fdd900b1c0ec387c0ebda10167aa93"
    ]
   },
-  "blob:mariovirgili/WonderSwanColor-AI_Translation:39ebb93cb5e01c5fa35448e41a3137c0194c9a59:wonderwitch/patches/UnderBabel (Supporting Data) (WonderWitch) (EN v0.9).bps": {
-   "entries": [
-    "dc72d2190d5d3c87bb21b2bc909a2023f23b6850dc3ce79b4110d4c2c542d942"
-   ]
-  },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:3e220cce394b2a97ba5b479eeac6e5f2b4d39d2a:wonderwitch/patches/Pastel Fantasy Deluxe (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "d414f1787f2877931c266dac3ac3230ca8d77ebce62f8dce7275f35cee99726b"
@@ -3845,9 +3835,9 @@
     "50a3973cd19958a27c5c96156f96dae4f223300565471fd8ed1cc4949649f7cc"
    ]
   },
-  "blob:mariovirgili/WonderSwanColor-AI_Translation:3e62f83f34f248d06cdfb50d7156e1a6866195b8:wonderwitch/patches/Kaikon (WonderWitch) (EN v0.9).bps": {
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:3f776a67b88ef6db342b556a7f193ff624cd8dec:wonderwitch/patches/Kaikon (WonderWitch) (EN v0.9).bps": {
    "entries": [
-    "e3d13efb5961b9907c42ce10cf1e8471cab552a3fdfef8acaac81c821677a51f"
+    "2aa4558f8daf57877e37a0cdbf5924e4cd58f97d2073c6706527dcdb48476f2b"
    ]
   },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:3f916d8d0fb6f118e579262eb482cc05724afc44:wonderwitch/patches/Shinobi, The (WonderWitch) (EN v0.9).bps": {
@@ -3920,11 +3910,6 @@
     "cbbbb2e7d5139a47a4935380f64cb6c27d07b2eed65f8e04b1f1cca7c75fff47"
    ]
   },
-  "blob:mariovirgili/WonderSwanColor-AI_Translation:516a777baacb8c5d47ffe3f433650b86197c7b33:wonderwitch/patches/Samoner (WonderWitch) (EN v0.9).bps": {
-   "entries": [
-    "454154f21cd70240a945805e56669c3484bd7eddabb8bd12cdb268b131fa9725"
-   ]
-  },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:52e0b56b292bcc35480f2a1f3ad0642fbfbf462c:wonderwitch/patches/PDA Mini for WonderWitch (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "e9204758f3b7d3e7c1593c2982d0bc4e8b1833a18f5f1db3412194fa11114f8f"
@@ -3958,11 +3943,6 @@
   "blob:mariovirgili/WonderSwanColor-AI_Translation:5b132d2f36e3e34f7ff5659b7bed90dc69a8579b:wonderwitch/patches/Nigero! (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "42a5ee4569778b3b82d73a5e5492ddafd143304601490d9ae222500a47dd6e21"
-   ]
-  },
-  "blob:mariovirgili/WonderSwanColor-AI_Translation:5d3015696a3db2ed70781948f5857b172a7551b3:wonderwitch/patches/Exnos (WonderWitch) (EN v0.9).bps": {
-   "entries": [
-    "358fe8ca755d8fa689fc5fb905e1b68ce87e021e1c963303354665923b5c86b6"
    ]
   },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:5d4a4865c4dee9d8ec8fe48e78ad322e057c9a92:wonderwitch/patches/Castle (WonderWitch) (EN v0.9).bps": {
@@ -4070,11 +4050,6 @@
     "59766d6da19c8b00d93417543827a1863e85fc0d6e87d29e62952b16af46e10f"
    ]
   },
-  "blob:mariovirgili/WonderSwanColor-AI_Translation:76de58420ff48a9c5362acc57f2a0c44a8f66a39:wonderwitch/patches/Biorhythm for WonderWitch (WonderWitch) (EN v0.9).bps": {
-   "entries": [
-    "60d687cc6e3b8f285b2725b4b9920ec467b6af63bbb0be41e3adc8dda1a81f86"
-   ]
-  },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:784441e5e45736bc0dc952b3f904f1788ba99e54:wonderwitch/patches/Putipati (v1.11) (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "fc8e8732a4346e504e03d300777d901a933825deb93881773ee32094a79db1bf"
@@ -4108,9 +4083,19 @@
     "003397d2b237303c5caa2c3b3e897d9662e9f652f7b8e20f92d5c4c4d307ae19"
    ]
   },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:8820b010e02be733643813d9d84bb10a2c67d409:wonderwitch/patches/Broom (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "2f44cbe428acab0e3cd7bc7bb2ff466c8f9a2ac4d07c2678c3242d1a2ba9cef9"
+   ]
+  },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:8c57d48c2e21abbdbb92b586c80c4a44e75cf73c:wonderwitch/patches/Bury (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "297ed5fe743de77c5e22702f1a752e670279249a3d8720416cdfe967cccd3595"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:8c8fe4348b39ebb248375bf0545cd376958d1ab1:wonderwitch/patches/GB Yu-Gi-Oh Database (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "9e097507f7af3cbca6345dd59aa1000839713548a195b3bc5348f3bbb298304f"
    ]
   },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:8d24d210a83e35551cb059fbe0572fae9322931e:wonderwitch/patches/Rhythmin (WonderWitch) (EN v0.9).bps": {
@@ -4258,6 +4243,11 @@
     "f332c19e9fe382e1c36294458e650ece3c1d0df44d2493a8a6815744d75925f0"
    ]
   },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:afd706e2b1c926e272be2b378e8e1a8ca1c14c35:wonderwitch/patches/Exnos (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "66afdfbc59bc75eff93d9f9914eb0c41ca968ce03bfdf62b9a490bac424c991d"
+   ]
+  },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:b240b0f26c308090e1895358044d4a9381f6ad3f:wonderwitch/patches/Course Out 3 (v0.0.1) (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "472c11cfdfbca8d17e7b8375a3b5fbba733b3e92e74159ee33da92bf8b24c8ae"
@@ -4273,6 +4263,11 @@
     "1e95d0293e9d05e3c0ed971fbc2ffd04282fab469b52a671e3de37ec29ec4291"
    ]
   },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:b79e28f17d14717bf20026eb3853d4ff00d647be:wonderwitch/patches/Biorhythm for WonderWitch (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "5b150998a60dd30c685e78823194c4bcc4197cd44cab2f00c471a5977de2548c"
+   ]
+  },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:ba2c1e4938bb09d76803a3ee5c5158310fb7742b:wonderwitch/patches/Puchipuchi (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "953dd0fa2e6ec6d22aedf59a1b5530566b9f0674e900c47338048dd389a172c7"
@@ -4281,6 +4276,11 @@
   "blob:mariovirgili/WonderSwanColor-AI_Translation:bc2486267f20a745950ed4dfa9205820da91b8db:wonderwitch/patches/Ping Pong Spy (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "a6d16f1b722edf51d5eefcf7337775e65ca0c60ac59cc6db9b94187074ede711"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:be8005170fe1f0580c29475e250e61f3d862ed38:wonderwitch/patches/UnderBabel (Main Data) (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "9d6e32d559a6707b8cfdf28651213843ca330262f30eb349dbe5ad1b8929c4a0"
    ]
   },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:c005ecb4298d5141872051142d349da1c5d704ea:wonderwitch/patches/Dai Meikyuu (WonderWitch) (EN v0.9).bps": {
@@ -4443,11 +4443,6 @@
     "16efe272daf39cdacb0baa195f93e3b94997dc8e39d139ae7efe7c3144bf6a27"
    ]
   },
-  "blob:mariovirgili/WonderSwanColor-AI_Translation:ea61e68a4922bdf599d8a486005c6809e33eafb7:wonderwitch/patches/GB Yu-Gi-Oh Database (WonderWitch) (EN v0.9).bps": {
-   "entries": [
-    "b8db1c229e940b2e0a78583bda7349cc8b31a02336f464b9a060e307b07007d8"
-   ]
-  },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:eb84684b895dce87d4b3e9538e832379f96e37f1:wonderwitch/patches/Kirin Editor + Kuro Pad (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "bae449c9cea7c8c6de938dd986c5ee0f76370b5fa794201be675a4c9781e2bdf"
@@ -4461,6 +4456,11 @@
   "blob:mariovirgili/WonderSwanColor-AI_Translation:f0439ca50343b761f69efbdc8eda952ab656811d:wonderwitch/patches/Tsunahiki (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "0a4a4a17e350e3f692ca9b5cc7fc2fdb9a15fe489c5ffe4a104a6f0a829d88f4"
+   ]
+  },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:f1a471faf8aef9a1ee57040f963534471c4a463b:wonderwitch/patches/UnderBabel (Supporting Data) (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "4f574b93131c1a1f9c3f38bab48cefb90d0b4a026fa57392b2de54966bd12346"
    ]
   },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:f1aeb54132883b8c027c2ac0faa1b02a04727616:wonderwitch/patches/Tank Move Color (WonderWitch) (EN v0.9).bps": {
@@ -4483,6 +4483,11 @@
     "7f749f3b06328033de51d8f324b829e30600344d9260e9ab6e54aa91e6c020ad"
    ]
   },
+  "blob:mariovirgili/WonderSwanColor-AI_Translation:f31b7cee56f08b70b3cb7b147ebd51f8a234b4c5:wonderwitch/patches/Samoner (WonderWitch) (EN v0.9).bps": {
+   "entries": [
+    "88f47bae34e1c22beb2f5d3d831f39449f3c6d878a3884748139c28310c439c2"
+   ]
+  },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:f573fc21b77a7332ac3a4fd6e3989659482974ab:wonderwitch/patches/12 Dots Text Viewer (v0.55) (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "de485f0ea793e4d1cb1623ff0614d4bc1b5d0f5de2d6ac0186def81f2a3f927e"
@@ -4496,11 +4501,6 @@
   "blob:mariovirgili/WonderSwanColor-AI_Translation:fb71069e4902c08ccd2d6bcb4ed2406002b1231e:wonderwitch/patches/Isigarki (WonderWitch) (EN v0.9).bps": {
    "entries": [
     "49a689eec14f650b1b0d5c82f4a86728dc5a89ca8b1dadfc28fe20c109f0f35f"
-   ]
-  },
-  "blob:mariovirgili/WonderSwanColor-AI_Translation:fbff3daadf8a60c74c93d0d52e0968968d711090:wonderwitch/patches/Broom (WonderWitch) (EN v0.9).bps": {
-   "entries": [
-    "43a6fa89012dcefdf50f8c753e41cd199defd176a66098422309f37b13a62b1b"
    ]
   },
   "blob:mariovirgili/WonderSwanColor-AI_Translation:fc23f20883c54ac612e3252fadf08f0fe9d57d73:wonderwitch/patches/Octopus Mahjong, The (v0.92) (WonderWitch) (EN v0.9).bps": {

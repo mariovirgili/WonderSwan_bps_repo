@@ -10,7 +10,7 @@
  ],
  "patches": [
   {
-   "id": "43a6fa89012dcefd",
+   "id": "2f44cbe428acab0e",
    "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Broom (WonderWitch) (EN v0.9)",
    "version": "0.9",
@@ -20,10 +20,10 @@
    "superseded": false,
    "format": "bps",
    "source_crc32": "7DD96405",
-   "target_crc32": "64807016",
+   "target_crc32": "5090C7A2",
    "target_size": 524288,
    "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Broom%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-   "sha256": "43a6fa89012dcefdf50f8c753e41cd199defd176a66098422309f37b13a62b1b",
+   "sha256": "2f44cbe428acab0e3cd7bc7bb2ff466c8f9a2ac4d07c2678c3242d1a2ba9cef9",
    "size": 541,
    "source": "mariovirgili/WonderSwanColor-AI_Translation",
    "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Broom%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"

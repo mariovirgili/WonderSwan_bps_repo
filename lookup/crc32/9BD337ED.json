@@ -1,15 +1,15 @@
 {
  "schema": 1,
  "query": {
-  "crc32": "6EE88E7C"
+  "crc32": "9BD337ED"
  },
- "crc32": "6EE88E7C",
+ "crc32": "9BD337ED",
  "size": 524288,
  "names": [],
  "patches": [],
  "produced_by": [
   {
-   "id": "60d687cc6e3b8f28",
+   "id": "5b150998a60dd30c",
    "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Biorhythm for WonderWitch (WonderWitch) (EN v0.9)",
    "version": "0.9",
@@ -19,11 +19,11 @@
    "superseded": false,
    "format": "bps",
    "source_crc32": "A5F52B59",
-   "target_crc32": "6EE88E7C",
+   "target_crc32": "9BD337ED",
    "target_size": 524288,
    "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Biorhythm%20for%20WonderWitch%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-   "sha256": "60d687cc6e3b8f285b2725b4b9920ec467b6af63bbb0be41e3adc8dda1a81f86",
-   "size": 7549,
+   "sha256": "5b150998a60dd30c685e78823194c4bcc4197cd44cab2f00c471a5977de2548c",
+   "size": 7556,
    "source": "mariovirgili/WonderSwanColor-AI_Translation",
    "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Biorhythm%20for%20WonderWitch%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
   }

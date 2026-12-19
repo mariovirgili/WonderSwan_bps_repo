@@ -3652,6 +3652,33 @@
    ],
    "produced_by": []
   },
+  "164B50E0": {
+   "crc32": "164B50E0",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2aa4558f8daf5787",
+     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+     "variant": "Kaikon (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F3E39740",
+     "target_crc32": "164B50E0",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Kaikon%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "2aa4558f8daf57877e37a0cdbf5924e4cd58f97d2073c6706527dcdb48476f2b",
+     "size": 17067,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Kaikon%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ]
+  },
   "16566668": {
    "crc32": "16566668",
    "size": 524288,
@@ -5285,7 +5312,7 @@
    ],
    "patches": [
     {
-     "id": "358fe8ca755d8fa6",
+     "id": "66afdfbc59bc75ef",
      "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
      "variant": "Exnos (WonderWitch) (EN v0.9)",
      "version": "0.9",
@@ -5295,11 +5322,11 @@
      "superseded": false,
      "format": "bps",
      "source_crc32": "1FBA3FCC",
-     "target_crc32": "B5432E0C",
+     "target_crc32": "8C255E3D",
      "target_size": 524288,
      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Exnos%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "358fe8ca755d8fa689fc5fb905e1b68ce87e021e1c963303354665923b5c86b6",
-     "size": 1564,
+     "sha256": "66afdfbc59bc75eff93d9f9914eb0c41ca968ce03bfdf62b9a490bac424c991d",
+     "size": 1568,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Exnos%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
@@ -7379,7 +7406,7 @@
    ],
    "patches": [
     {
-     "id": "4f8a3b0f0fedc717",
+     "id": "61449d10f95c6e90",
      "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
      "variant": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch) (EN v0.9)",
      "version": "0.9",
@@ -7389,11 +7416,11 @@
      "superseded": false,
      "format": "bps",
      "source_crc32": "30EF908E",
-     "target_crc32": "A1F5FFEF",
+     "target_crc32": "A8D6B3AB",
      "target_size": 524288,
      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Alchemist%20Marie%20%26%20Elie%20-%20Futari%20no%20Atelier%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "4f8a3b0f0fedc717f669041a02e7d00a486d96ea9e9c77c45dac669c26766188",
-     "size": 75099,
+     "sha256": "61449d10f95c6e9071b27db339dde181ffeac77469609dc13a6583c0723e5f03",
+     "size": 75019,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Alchemist%20Marie%20%26%20Elie%20-%20Futari%20no%20Atelier%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
@@ -8258,33 +8285,6 @@
     }
    ],
    "produced_by": []
-  },
-  "355F2D39": {
-   "crc32": "355F2D39",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "e3d13efb5961b990",
-     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
-     "variant": "Kaikon (WonderWitch) (EN v0.9)",
-     "version": "0.9",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "F3E39740",
-     "target_crc32": "355F2D39",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Kaikon%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "e3d13efb5961b9907c42ce10cf1e8471cab552a3fdfef8acaac81c821677a51f",
-     "size": 17151,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Kaikon%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
-    }
-   ]
   },
   "362F2960": {
    "crc32": "362F2960",
@@ -9522,6 +9522,33 @@
     }
    ]
   },
+  "3DB3C569": {
+   "crc32": "3DB3C569",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "4f574b93131c1a1f",
+     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+     "variant": "UnderBabel (Supporting Data) (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "F0B5886C",
+     "target_crc32": "3DB3C569",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/UnderBabel%20%28Supporting%20Data%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "4f574b93131c1a1f9c3f38bab48cefb90d0b4a026fa57392b2de54966bd12346",
+     "size": 43441,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/UnderBabel%20%28Supporting%20Data%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ]
+  },
   "3DF3E34C": {
    "crc32": "3DF3E34C",
    "size": 4194304,
@@ -10052,33 +10079,6 @@
     }
    ],
    "produced_by": []
-  },
-  "421FB7FA": {
-   "crc32": "421FB7FA",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "454154f21cd70240",
-     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
-     "variant": "Samoner (WonderWitch) (EN v0.9)",
-     "version": "0.9",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "C59BF216",
-     "target_crc32": "421FB7FA",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Samoner%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "454154f21cd70240a945805e56669c3484bd7eddabb8bd12cdb268b131fa9725",
-     "size": 30880,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Samoner%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
-    }
-   ]
   },
   "425EB893": {
    "crc32": "425EB893",
@@ -10934,6 +10934,33 @@
     }
    ]
   },
+  "478C1039": {
+   "crc32": "478C1039",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9d6e32d559a6707b",
+     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+     "variant": "UnderBabel (Main Data) (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "776D961C",
+     "target_crc32": "478C1039",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/UnderBabel%20%28Main%20Data%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "9d6e32d559a6707b8cfdf28651213843ca330262f30eb349dbe5ad1b8929c4a0",
+     "size": 43441,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/UnderBabel%20%28Main%20Data%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ]
+  },
   "485D0996": {
    "crc32": "485D0996",
    "size": 524288,
@@ -11056,7 +11083,7 @@
    ],
    "patches": [
     {
-     "id": "fc86f0f69cf88cb6",
+     "id": "b9b59d79e3027755",
      "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
      "variant": "Course Out 2 (v0.0.1) (WonderWitch) (EN v0.9)",
      "version": "0.0.1",
@@ -11066,11 +11093,11 @@
      "superseded": false,
      "format": "bps",
      "source_crc32": "4995EB60",
-     "target_crc32": "AC1809ED",
+     "target_crc32": "E56B5894",
      "target_size": 524288,
      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Course%20Out%202%20%28v0.0.1%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "fc86f0f69cf88cb67d6c1064d3e45a563df5f2ad32c742bf11922042e262dd9e",
-     "size": 6062,
+     "sha256": "b9b59d79e30277558bee39c6a2d7ab76dcb8458c664ee75675421d22b076cf0e",
+     "size": 6069,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Course%20Out%202%20%28v0.0.1%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
@@ -12603,6 +12630,33 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MahjongTouryuumon_0.9",
      "notes": "Mahjong Touryuumon (麻雀登龍門) is Sammy's 1999 four-player riichi mahjong game for the WonderSwan, released only in Japan (AI engine by Chat Noir). It has free play against 25 opponents with their own playing styles, six tournaments with entry fees and prize money, detailed records, a score calculator, link play and a full set of house rules.\n\n> Please read: this translation was made entirely with AI, as a personal project. It is shared as it is for anyone who wants to play, but it must never be uploaded to romhacking sites (romhacking.net and the like). It isn't up to the standard of a real fan translation and doesn't belong there.\n\n## How to patch\n\nApply `MahjongTouryuumon.EN.v0.9.bps` to *Mahjong Touryuumon (Japan) (Rev 3).ws* (1 MB, CRC32 E7E7FD4C) with Floating IPS, beat or ROM Patcher JS. Patched ROM CRC32 506E2215.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"MahjongTouryuumon.EN.v0.9.bps\" \"Mahjong Touryuumon (Japan) (Rev 3).ws\" \"Mahjong Touryuumon (EN v0.9).ws\"\n\nYou must provide your own copy of the original Japanese game to apply it.\n\nYou can also try the patched game in the browser with the web emulator: https://mariovirgili.github.io/wonderswan-web/\n\nSave data of the Japanese game is kept: the save format is unchanged.\n\n## What is translated\n\n* Save slots, name entry (with an English prompt; the Japanese kana keyboards are kept, the ABC page works for English names), Game Mode menu, Options.\n* Rules screen: all house rules (Kuitan, Sanrenkou, Tsumo …"
+    }
+   ]
+  },
+  "5090C7A2": {
+   "crc32": "5090C7A2",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "2f44cbe428acab0e",
+     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+     "variant": "Broom (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "7DD96405",
+     "target_crc32": "5090C7A2",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Broom%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "2f44cbe428acab0e3cd7bc7bb2ff466c8f9a2ac4d07c2678c3242d1a2ba9cef9",
+     "size": 541,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Broom%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
    ]
   },
@@ -15422,33 +15476,6 @@
     }
    ]
   },
-  "64807016": {
-   "crc32": "64807016",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "43a6fa89012dcefd",
-     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
-     "variant": "Broom (WonderWitch) (EN v0.9)",
-     "version": "0.9",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "7DD96405",
-     "target_crc32": "64807016",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Broom%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "43a6fa89012dcefdf50f8c753e41cd199defd176a66098422309f37b13a62b1b",
-     "size": 541,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Broom%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
-    }
-   ]
-  },
   "6498F0B2": {
    "crc32": "6498F0B2",
    "size": 524288,
@@ -16503,33 +16530,6 @@
    ],
    "produced_by": []
   },
-  "6EE88E7C": {
-   "crc32": "6EE88E7C",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "60d687cc6e3b8f28",
-     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
-     "variant": "Biorhythm for WonderWitch (WonderWitch) (EN v0.9)",
-     "version": "0.9",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "A5F52B59",
-     "target_crc32": "6EE88E7C",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Biorhythm%20for%20WonderWitch%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "60d687cc6e3b8f285b2725b4b9920ec467b6af63bbb0be41e3adc8dda1a81f86",
-     "size": 7549,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Biorhythm%20for%20WonderWitch%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
-    }
-   ]
-  },
   "6F304DCA": {
    "crc32": "6F304DCA",
    "size": 4194304,
@@ -16561,33 +16561,6 @@
     }
    ],
    "produced_by": []
-  },
-  "6F59A850": {
-   "crc32": "6F59A850",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "b8db1c229e940b2e",
-     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
-     "variant": "GB Yu-Gi-Oh Database (WonderWitch) (EN v0.9)",
-     "version": "0.9",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "BB90306F",
-     "target_crc32": "6F59A850",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/GB%20Yu-Gi-Oh%20Database%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "b8db1c229e940b2e0a78583bda7349cc8b31a02336f464b9a060e307b07007d8",
-     "size": 26772,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/GB%20Yu-Gi-Oh%20Database%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
-    }
-   ]
   },
   "701A156D": {
    "crc32": "701A156D",
@@ -17538,7 +17511,7 @@
    ],
    "patches": [
     {
-     "id": "9537d07a5eb70e7a",
+     "id": "9d6e32d559a6707b",
      "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
      "variant": "UnderBabel (Main Data) (WonderWitch) (EN v0.9)",
      "version": "0.9",
@@ -17548,11 +17521,11 @@
      "superseded": false,
      "format": "bps",
      "source_crc32": "776D961C",
-     "target_crc32": "E5466E2A",
+     "target_crc32": "478C1039",
      "target_size": 524288,
      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/UnderBabel%20%28Main%20Data%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "9537d07a5eb70e7a19910d1deb1c1994fba433070ae3f9a6f4a8c6b07338c2c9",
-     "size": 43521,
+     "sha256": "9d6e32d559a6707b8cfdf28651213843ca330262f30eb349dbe5ad1b8929c4a0",
+     "size": 43441,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/UnderBabel%20%28Main%20Data%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
@@ -18345,7 +18318,7 @@
    ],
    "patches": [
     {
-     "id": "43a6fa89012dcefd",
+     "id": "2f44cbe428acab0e",
      "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
      "variant": "Broom (WonderWitch) (EN v0.9)",
      "version": "0.9",
@@ -18355,10 +18328,10 @@
      "superseded": false,
      "format": "bps",
      "source_crc32": "7DD96405",
-     "target_crc32": "64807016",
+     "target_crc32": "5090C7A2",
      "target_size": 524288,
      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Broom%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "43a6fa89012dcefdf50f8c753e41cd199defd176a66098422309f37b13a62b1b",
+     "sha256": "2f44cbe428acab0e3cd7bc7bb2ff466c8f9a2ac4d07c2678c3242d1a2ba9cef9",
      "size": 541,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Broom%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
@@ -18681,33 +18654,6 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/OnePiece_0.9",
      "notes": "**From TV Animation One Piece: Chopper no Daibouken** (\"Chopper's Big Adventure\") is a 2003 Bandai action RPG for the WonderSwan Color that never left Japan. Chopper gets separated from the Straw Hats on an island where the villagers have been turned into animals. You explore the plains, a volcano, a cave and a temple, mix medicine from what you find, meet the crew in the village, and eat Rumble Balls to clear the Rumble Stages with Brain Point, Walk Point, Arm Point and Guard Point.\n\nThis patch translates it into English.\n\n**Download:** See attachment\n\n> **Please read:** this translation was made **entirely with AI** (Claude), as a personal project. I'm sharing it as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* The whole script: the opening, the village and its animal villagers, the crew's talks, every dungeon event, Fang and Raccoon, Azuki, Edamame and Daizu, and the ending.\n* Robin's tutorials and the \"How to Play\" pages of the Rumble Stages.\n* Menus: field menu (Items, Mix, Settings, Map), item actions, mixing, settings, dungeon map, save/load, village menus (Move, Talk, shop, crew), system messages and Yes/No questions.\n* All 256 item names and descriptions.\n* Graphics: title copyright, title menu (New Game / Continue / Resume), status labels, Yes/No boxes, the RUMBLE STAGE / SUCCESS / …"
-    }
-   ]
-  },
-  "7FB7F10B": {
-   "crc32": "7FB7F10B",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "dc72d2190d5d3c87",
-     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
-     "variant": "UnderBabel (Supporting Data) (WonderWitch) (EN v0.9)",
-     "version": "0.9",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "F0B5886C",
-     "target_crc32": "7FB7F10B",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/UnderBabel%20%28Supporting%20Data%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "dc72d2190d5d3c87bb21b2bc909a2023f23b6850dc3ce79b4110d4c2c542d942",
-     "size": 43521,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/UnderBabel%20%28Supporting%20Data%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
    ]
   },
@@ -21050,6 +20996,33 @@
    ],
    "produced_by": []
   },
+  "8C255E3D": {
+   "crc32": "8C255E3D",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "66afdfbc59bc75ef",
+     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+     "variant": "Exnos (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "1FBA3FCC",
+     "target_crc32": "8C255E3D",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Exnos%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "66afdfbc59bc75eff93d9f9914eb0c41ca968ce03bfdf62b9a490bac424c991d",
+     "size": 1568,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Exnos%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ]
+  },
   "8C488177": {
    "crc32": "8C488177",
    "size": 2097152,
@@ -23304,6 +23277,33 @@
     }
    ]
   },
+  "9BD337ED": {
+   "crc32": "9BD337ED",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "5b150998a60dd30c",
+     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+     "variant": "Biorhythm for WonderWitch (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A5F52B59",
+     "target_crc32": "9BD337ED",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Biorhythm%20for%20WonderWitch%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "5b150998a60dd30c685e78823194c4bcc4197cd44cab2f00c471a5977de2548c",
+     "size": 7556,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Biorhythm%20for%20WonderWitch%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ]
+  },
   "9BD8F08C": {
    "crc32": "9BD8F08C",
    "size": 4194304,
@@ -24319,33 +24319,6 @@
    ],
    "produced_by": []
   },
-  "A1F5FFEF": {
-   "crc32": "A1F5FFEF",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "4f8a3b0f0fedc717",
-     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
-     "variant": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch) (EN v0.9)",
-     "version": "0.9",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "30EF908E",
-     "target_crc32": "A1F5FFEF",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Alchemist%20Marie%20%26%20Elie%20-%20Futari%20no%20Atelier%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "4f8a3b0f0fedc717f669041a02e7d00a486d96ea9e9c77c45dac669c26766188",
-     "size": 75099,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Alchemist%20Marie%20%26%20Elie%20-%20Futari%20no%20Atelier%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
-    }
-   ]
-  },
   "A1FB16FC": {
    "crc32": "A1FB16FC",
    "size": 1048576,
@@ -24897,7 +24870,7 @@
    ],
    "patches": [
     {
-     "id": "60d687cc6e3b8f28",
+     "id": "5b150998a60dd30c",
      "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
      "variant": "Biorhythm for WonderWitch (WonderWitch) (EN v0.9)",
      "version": "0.9",
@@ -24907,11 +24880,11 @@
      "superseded": false,
      "format": "bps",
      "source_crc32": "A5F52B59",
-     "target_crc32": "6EE88E7C",
+     "target_crc32": "9BD337ED",
      "target_size": 524288,
      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Biorhythm%20for%20WonderWitch%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "60d687cc6e3b8f285b2725b4b9920ec467b6af63bbb0be41e3adc8dda1a81f86",
-     "size": 7549,
+     "sha256": "5b150998a60dd30c685e78823194c4bcc4197cd44cab2f00c471a5977de2548c",
+     "size": 7556,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Biorhythm%20for%20WonderWitch%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
@@ -25202,6 +25175,33 @@
    ],
    "produced_by": []
   },
+  "A8D6B3AB": {
+   "crc32": "A8D6B3AB",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "61449d10f95c6e90",
+     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+     "variant": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "30EF908E",
+     "target_crc32": "A8D6B3AB",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Alchemist%20Marie%20%26%20Elie%20-%20Futari%20no%20Atelier%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "61449d10f95c6e9071b27db339dde181ffeac77469609dc13a6583c0723e5f03",
+     "size": 75019,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Alchemist%20Marie%20%26%20Elie%20-%20Futari%20no%20Atelier%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ]
+  },
   "A9F5BF54": {
    "crc32": "A9F5BF54",
    "size": 8388608,
@@ -25327,6 +25327,33 @@
     }
    ],
    "produced_by": []
+  },
+  "AA579C69": {
+   "crc32": "AA579C69",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "88f47bae34e1c22b",
+     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+     "variant": "Samoner (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "C59BF216",
+     "target_crc32": "AA579C69",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Samoner%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "88f47bae34e1c22beb2f5d3d831f39449f3c6d878a3884748139c28310c439c2",
+     "size": 30845,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Samoner%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ]
   },
   "AA724CC2": {
    "crc32": "AA724CC2",
@@ -25530,33 +25557,6 @@
     }
    ],
    "produced_by": []
-  },
-  "AC1809ED": {
-   "crc32": "AC1809ED",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "fc86f0f69cf88cb6",
-     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
-     "variant": "Course Out 2 (v0.0.1) (WonderWitch) (EN v0.9)",
-     "version": "0.0.1",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "4995EB60",
-     "target_crc32": "AC1809ED",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Course%20Out%202%20%28v0.0.1%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "fc86f0f69cf88cb67d6c1064d3e45a563df5f2ad32c742bf11922042e262dd9e",
-     "size": 6062,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Course%20Out%202%20%28v0.0.1%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
-    }
-   ]
   },
   "AC6D6A70": {
    "crc32": "AC6D6A70",
@@ -26844,33 +26844,6 @@
     }
    ]
   },
-  "B5432E0C": {
-   "crc32": "B5432E0C",
-   "size": 524288,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "358fe8ca755d8fa6",
-     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
-     "variant": "Exnos (WonderWitch) (EN v0.9)",
-     "version": "0.9",
-     "language": "en",
-     "platform": "wonderswan",
-     "latest": true,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "1FBA3FCC",
-     "target_crc32": "B5432E0C",
-     "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Exnos%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "358fe8ca755d8fa689fc5fb905e1b68ce87e021e1c963303354665923b5c86b6",
-     "size": 1564,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Exnos%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
-    }
-   ]
-  },
   "B5596335": {
    "crc32": "B5596335",
    "size": 524288,
@@ -27811,7 +27784,7 @@
    ],
    "patches": [
     {
-     "id": "b8db1c229e940b2e",
+     "id": "9e097507f7af3cbc",
      "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
      "variant": "GB Yu-Gi-Oh Database (WonderWitch) (EN v0.9)",
      "version": "0.9",
@@ -27821,11 +27794,11 @@
      "superseded": false,
      "format": "bps",
      "source_crc32": "BB90306F",
-     "target_crc32": "6F59A850",
+     "target_crc32": "DBBF0883",
      "target_size": 524288,
      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/GB%20Yu-Gi-Oh%20Database%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "b8db1c229e940b2e0a78583bda7349cc8b31a02336f464b9a060e307b07007d8",
-     "size": 26772,
+     "sha256": "9e097507f7af3cbca6345dd59aa1000839713548a195b3bc5348f3bbb298304f",
+     "size": 26824,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/GB%20Yu-Gi-Oh%20Database%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
@@ -29224,7 +29197,7 @@
    ],
    "patches": [
     {
-     "id": "454154f21cd70240",
+     "id": "88f47bae34e1c22b",
      "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
      "variant": "Samoner (WonderWitch) (EN v0.9)",
      "version": "0.9",
@@ -29234,11 +29207,11 @@
      "superseded": false,
      "format": "bps",
      "source_crc32": "C59BF216",
-     "target_crc32": "421FB7FA",
+     "target_crc32": "AA579C69",
      "target_size": 524288,
      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Samoner%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "454154f21cd70240a945805e56669c3484bd7eddabb8bd12cdb268b131fa9725",
-     "size": 30880,
+     "sha256": "88f47bae34e1c22beb2f5d3d831f39449f3c6d878a3884748139c28310c439c2",
+     "size": 30845,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Samoner%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
@@ -32393,6 +32366,33 @@
     }
    ]
   },
+  "DBBF0883": {
+   "crc32": "DBBF0883",
+   "size": 524288,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "9e097507f7af3cbc",
+     "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+     "variant": "GB Yu-Gi-Oh Database (WonderWitch) (EN v0.9)",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "BB90306F",
+     "target_crc32": "DBBF0883",
+     "target_size": 524288,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/GB%20Yu-Gi-Oh%20Database%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "9e097507f7af3cbca6345dd59aa1000839713548a195b3bc5348f3bbb298304f",
+     "size": 26824,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/GB%20Yu-Gi-Oh%20Database%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ]
+  },
   "DBDF29C0": {
    "crc32": "DBDF29C0",
    "size": 2097152,
@@ -33735,30 +33735,30 @@
    ],
    "produced_by": []
   },
-  "E5466E2A": {
-   "crc32": "E5466E2A",
+  "E56B5894": {
+   "crc32": "E56B5894",
    "size": 524288,
    "names": [],
    "patches": [],
    "produced_by": [
     {
-     "id": "9537d07a5eb70e7a",
+     "id": "b9b59d79e3027755",
      "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
-     "variant": "UnderBabel (Main Data) (WonderWitch) (EN v0.9)",
-     "version": "0.9",
+     "variant": "Course Out 2 (v0.0.1) (WonderWitch) (EN v0.9)",
+     "version": "0.0.1",
      "language": "en",
      "platform": "wonderswan",
      "latest": true,
      "superseded": false,
      "format": "bps",
-     "source_crc32": "776D961C",
-     "target_crc32": "E5466E2A",
+     "source_crc32": "4995EB60",
+     "target_crc32": "E56B5894",
      "target_size": 524288,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/UnderBabel%20%28Main%20Data%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "9537d07a5eb70e7a19910d1deb1c1994fba433070ae3f9a6f4a8c6b07338c2c9",
-     "size": 43521,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Course%20Out%202%20%28v0.0.1%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+     "sha256": "b9b59d79e30277558bee39c6a2d7ab76dcb8458c664ee75675421d22b076cf0e",
+     "size": 6069,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/UnderBabel%20%28Main%20Data%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Course%20Out%202%20%28v0.0.1%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
    ]
   },
@@ -35312,7 +35312,7 @@
    ],
    "patches": [
     {
-     "id": "dc72d2190d5d3c87",
+     "id": "4f574b93131c1a1f",
      "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
      "variant": "UnderBabel (Supporting Data) (WonderWitch) (EN v0.9)",
      "version": "0.9",
@@ -35322,11 +35322,11 @@
      "superseded": false,
      "format": "bps",
      "source_crc32": "F0B5886C",
-     "target_crc32": "7FB7F10B",
+     "target_crc32": "3DB3C569",
      "target_size": 524288,
      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/UnderBabel%20%28Supporting%20Data%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "dc72d2190d5d3c87bb21b2bc909a2023f23b6850dc3ce79b4110d4c2c542d942",
-     "size": 43521,
+     "sha256": "4f574b93131c1a1f9c3f38bab48cefb90d0b4a026fa57392b2de54966bd12346",
+     "size": 43441,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/UnderBabel%20%28Supporting%20Data%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }
@@ -36014,7 +36014,7 @@
    ],
    "patches": [
     {
-     "id": "e3d13efb5961b990",
+     "id": "2aa4558f8daf5787",
      "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
      "variant": "Kaikon (WonderWitch) (EN v0.9)",
      "version": "0.9",
@@ -36024,11 +36024,11 @@
      "superseded": false,
      "format": "bps",
      "source_crc32": "F3E39740",
-     "target_crc32": "355F2D39",
+     "target_crc32": "164B50E0",
      "target_size": 524288,
      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Kaikon%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-     "sha256": "e3d13efb5961b9907c42ce10cf1e8471cab552a3fdfef8acaac81c821677a51f",
-     "size": 17151,
+     "sha256": "2aa4558f8daf57877e37a0cdbf5924e4cd58f97d2073c6706527dcdb48476f2b",
+     "size": 17067,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Kaikon%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
     }

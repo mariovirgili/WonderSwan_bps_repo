@@ -1,15 +1,15 @@
 {
  "schema": 1,
  "query": {
-  "crc32": "421FB7FA"
+  "crc32": "AA579C69"
  },
- "crc32": "421FB7FA",
+ "crc32": "AA579C69",
  "size": 524288,
  "names": [],
  "patches": [],
  "produced_by": [
   {
-   "id": "454154f21cd70240",
+   "id": "88f47bae34e1c22b",
    "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Samoner (WonderWitch) (EN v0.9)",
    "version": "0.9",
@@ -19,11 +19,11 @@
    "superseded": false,
    "format": "bps",
    "source_crc32": "C59BF216",
-   "target_crc32": "421FB7FA",
+   "target_crc32": "AA579C69",
    "target_size": 524288,
    "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Samoner%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-   "sha256": "454154f21cd70240a945805e56669c3484bd7eddabb8bd12cdb268b131fa9725",
-   "size": 30880,
+   "sha256": "88f47bae34e1c22beb2f5d3d831f39449f3c6d878a3884748139c28310c439c2",
+   "size": 30845,
    "source": "mariovirgili/WonderSwanColor-AI_Translation",
    "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Samoner%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
   }

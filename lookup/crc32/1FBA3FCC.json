@@ -10,7 +10,7 @@
  ],
  "patches": [
   {
-   "id": "358fe8ca755d8fa6",
+   "id": "66afdfbc59bc75ef",
    "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Exnos (WonderWitch) (EN v0.9)",
    "version": "0.9",
@@ -20,11 +20,11 @@
    "superseded": false,
    "format": "bps",
    "source_crc32": "1FBA3FCC",
-   "target_crc32": "B5432E0C",
+   "target_crc32": "8C255E3D",
    "target_size": 524288,
    "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Exnos%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-   "sha256": "358fe8ca755d8fa689fc5fb905e1b68ce87e021e1c963303354665923b5c86b6",
-   "size": 1564,
+   "sha256": "66afdfbc59bc75eff93d9f9914eb0c41ca968ce03bfdf62b9a490bac424c991d",
+   "size": 1568,
    "source": "mariovirgili/WonderSwanColor-AI_Translation",
    "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Exnos%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
   }

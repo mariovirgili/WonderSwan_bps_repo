@@ -13,7 +13,7 @@
  ],
  "patches": [
   {
-   "id": "9537d07a5eb70e7a",
+   "id": "9d6e32d559a6707b",
    "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "UnderBabel (Main Data) (WonderWitch) (EN v0.9)",
    "version": "0.9",
@@ -23,11 +23,11 @@
    "superseded": false,
    "format": "bps",
    "source_crc32": "776D961C",
-   "target_crc32": "E5466E2A",
+   "target_crc32": "478C1039",
    "target_size": 524288,
    "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/UnderBabel%20%28Main%20Data%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-   "sha256": "9537d07a5eb70e7a19910d1deb1c1994fba433070ae3f9a6f4a8c6b07338c2c9",
-   "size": 43521,
+   "sha256": "9d6e32d559a6707b8cfdf28651213843ca330262f30eb349dbe5ad1b8929c4a0",
+   "size": 43441,
    "source": "mariovirgili/WonderSwanColor-AI_Translation",
    "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/UnderBabel%20%28Main%20Data%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
   }
