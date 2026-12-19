@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-19T15:07:33+00:00",
+  "generated_at": "2026-12-19T18:25:22+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 727,
+  "count": 728,
   "entries": [
     {
       "id": "b9b59d79e3027755",
@@ -18761,10 +18761,10 @@
       "first_seen": "2026-11-15"
     },
     {
-      "id": "1a3c01d22c327432",
+      "id": "7b7e39c41bd3636b",
       "game": "Hunter X Hunter: Greed Island",
-      "variant": "Hunter.X.Hunter.-.Greed.Island.EN.v0.9.ALL.CAPS",
-      "version": "0.9",
+      "variant": "Hunter.X.Hunter.-.Greed.Island.EN.v0.9.1.ALL.CAPS",
+      "version": "0.9.1",
       "language": "en",
       "platform": "wonderswan_color",
       "latest": true,
@@ -18774,7 +18774,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "130AF567",
-      "target_crc32": "E08BCD72",
+      "target_crc32": "87B96DEC",
       "source_rom": {
         "crc32": "130AF567",
         "size": 8388608,
@@ -18782,19 +18782,19 @@
         "name": "Hunter X Hunter - Greed Island (Japan) (Rev 1).wsc"
       },
       "target_rom": {
-        "crc32": "E08BCD72",
+        "crc32": "87B96DEC",
         "size": 8388608,
         "crc32_from": "bps"
       },
-      "file_name": "Hunter.X.Hunter.-.Greed.Island.EN.v0.9.ALL.CAPS.bps",
-      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/HxH_GreedIsland_0.9/Hunter.X.Hunter.-.Greed.Island.EN.v0.9.ALL.CAPS.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/HxH_GreedIsland_0.9/Hunter.X.Hunter.-.Greed.Island.EN.v0.9.ALL.CAPS.bps",
-      "size": 1120400,
-      "sha256": "1a3c01d22c32743295bd9ad01e5a76b5d290bb6632ca194958918b711866c6fb",
+      "file_name": "Hunter.X.Hunter.-.Greed.Island.EN.v0.9.1.ALL.CAPS.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/HxH_GreedIsland_0.9/Hunter.X.Hunter.-.Greed.Island.EN.v0.9.1.ALL.CAPS.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/HxH_GreedIsland_0.9/Hunter.X.Hunter.-.Greed.Island.EN.v0.9.1.ALL.CAPS.bps",
+      "size": 1274744,
+      "sha256": "7b7e39c41bd3636b4e370fb120413abf920910a3e220209e2c4dc2657ff256c6",
       "patch_crc32": "2144DF1C",
       "source_size": 8388608,
       "target_size": 8388608,
-      "patch_crc32_footer": "840DB0EC",
+      "patch_crc32_footer": "D9651FBD",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -18802,23 +18802,23 @@
         "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
         "kind": "release_asset",
         "release_tag": "HxH_GreedIsland_0.9",
-        "release_name": "[Release] Hunter X Hunter: Greed Island (WonderSwan Color) - English v0.9 (normal and ALL CAPS)",
+        "release_name": "[Release] Hunter X Hunter: Greed Island (WonderSwan Color) - English v0.9.1 (normal and ALL CAPS)",
         "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/HxH_GreedIsland_0.9",
         "published_at": "2026-11-18T13:21:39Z",
         "prerelease": false,
-        "asset_name": "Hunter.X.Hunter.-.Greed.Island.EN.v0.9.ALL.CAPS.bps",
-        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/HxH_GreedIsland_0.9/Hunter.X.Hunter.-.Greed.Island.EN.v0.9.ALL.CAPS.bps",
+        "asset_name": "Hunter.X.Hunter.-.Greed.Island.EN.v0.9.1.ALL.CAPS.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/HxH_GreedIsland_0.9/Hunter.X.Hunter.-.Greed.Island.EN.v0.9.1.ALL.CAPS.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:763491630:2026-11-18T13:21:08Z:1120400",
-        "release_notes": "**Hunter X Hunter - Greed Island** is Bandai's 2003 WonderSwan Color RPG based on the Greed Island arc of Yoshihiro Togashi's *Hunter x Hunter*, released only in Japan. Gon and Killua enter Greed Island, the game made by Ging, train with Bisky, hunt for the 100 Specified Slot cards and run into Razor, the Bomber and the Phantom Troupe along the way. Battles are fought on a grid with Nen techniques and spell cards.\n\nCharacters use the **English dub / Viz names** (Gon, Killua, Bisky, Kurapika, Hisoka, Chrollo, Phinks, Feitan, Razor, Tsezguerra, Genthru, Binolt...), and cards use the official English names where they exist (Patch of Forest, Patch of Shore, Breath of Archangel, Risky Dice, Blue Planet...).\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the .bps patches to *Hunter X Hunter - Greed Island (Japan) (Rev 1).wsc* (No-Intro, 8 MB, CRC32 130AF567) with Floating IPS, beat or ROM Patcher JS. Keep the .wsc extension.\n\n* Normal: `Hunter X Hunter - Greed Island (EN v0.9).bps`, result CRC32 CA91BA94.\n* ALL CAPS: `Hunter X Hunter - Greed Island (EN v0.9, ALL CAPS).bps`, result CRC32 E08BCD72.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hunter X Hunter - Greed Island (EN …"
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:907155452:2026-12-19T18:21:24Z:1274744",
+        "release_notes": "**Hunter X Hunter - Greed Island** is Bandai's 2003 WonderSwan Color RPG based on the Greed Island arc of Yoshihiro Togashi's *Hunter x Hunter*, released only in Japan. Gon and Killua enter Greed Island, the game made by Ging, train with Bisky, hunt for the 100 Specified Slot cards and run into Razor, the Bomber and the Phantom Troupe along the way. Battles are fought on a grid with Nen techniques and spell cards.\n\nCharacters use the **English dub / Viz names** (Gon, Killua, Bisky, Kurapika, Hisoka, Chrollo, Phinks, Feitan, Razor, Tsezguerra, Genthru, Binolt...), and cards use the official English names where they exist (Patch of Forest, Patch of Shore, Breath of Archangel, Risky Dice, Blue Planet...).\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the .bps patches to *Hunter X Hunter - Greed Island (Japan) (Rev 1).wsc* (No-Intro, 8 MB, CRC32 130AF567) with Floating IPS, beat or ROM Patcher JS. Keep the .wsc extension.\n\n* Normal: `Hunter X Hunter - Greed Island (EN v0.9.1).bps`, result CRC32 ADA31A0A.\n* ALL CAPS: `Hunter X Hunter - Greed Island (EN v0.9.1, ALL CAPS).bps`, result CRC32 87B96DEC.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hunter X Hunter - Greed Island (EN …"
       },
-      "first_seen": "2026-11-18"
+      "first_seen": "2026-12-19"
     },
     {
-      "id": "6704c6e2a6025ceb",
+      "id": "223f67b4416ee1b6",
       "game": "Hunter X Hunter: Greed Island",
-      "variant": "Hunter.X.Hunter.-.Greed.Island.EN.v0.9",
-      "version": "0.9",
+      "variant": "Hunter.X.Hunter.-.Greed.Island.EN.v0.9.1",
+      "version": "0.9.1",
       "language": "en",
       "platform": "wonderswan_color",
       "latest": true,
@@ -18828,7 +18828,7 @@
       "requires_patch_ids": null,
       "format": "bps",
       "source_crc32": "130AF567",
-      "target_crc32": "CA91BA94",
+      "target_crc32": "ADA31A0A",
       "source_rom": {
         "crc32": "130AF567",
         "size": 8388608,
@@ -18836,19 +18836,19 @@
         "name": "Hunter X Hunter - Greed Island (Japan) (Rev 1).wsc"
       },
       "target_rom": {
-        "crc32": "CA91BA94",
+        "crc32": "ADA31A0A",
         "size": 8388608,
         "crc32_from": "bps"
       },
-      "file_name": "Hunter.X.Hunter.-.Greed.Island.EN.v0.9.bps",
-      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/HxH_GreedIsland_0.9/Hunter.X.Hunter.-.Greed.Island.EN.v0.9.bps",
-      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/HxH_GreedIsland_0.9/Hunter.X.Hunter.-.Greed.Island.EN.v0.9.bps",
-      "size": 1136702,
-      "sha256": "6704c6e2a6025ceb07273e4cb5b00535f5f12a3d7e42ac7482e9e85f73435a8a",
+      "file_name": "Hunter.X.Hunter.-.Greed.Island.EN.v0.9.1.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/HxH_GreedIsland_0.9/Hunter.X.Hunter.-.Greed.Island.EN.v0.9.1.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/HxH_GreedIsland_0.9/Hunter.X.Hunter.-.Greed.Island.EN.v0.9.1.bps",
+      "size": 1291046,
+      "sha256": "223f67b4416ee1b6b27b561f99a2eca852cd1e112b471d9a5879fdcfe371ce94",
       "patch_crc32": "2144DF1C",
       "source_size": 8388608,
       "target_size": 8388608,
-      "patch_crc32_footer": "965BFC9A",
+      "patch_crc32_footer": "BAD00FBF",
       "patch_checksum_ok": true,
       "bps_metadata": null,
       "origin": {
@@ -18856,17 +18856,17 @@
         "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
         "kind": "release_asset",
         "release_tag": "HxH_GreedIsland_0.9",
-        "release_name": "[Release] Hunter X Hunter: Greed Island (WonderSwan Color) - English v0.9 (normal and ALL CAPS)",
+        "release_name": "[Release] Hunter X Hunter: Greed Island (WonderSwan Color) - English v0.9.1 (normal and ALL CAPS)",
         "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/HxH_GreedIsland_0.9",
         "published_at": "2026-11-18T13:21:39Z",
         "prerelease": false,
-        "asset_name": "Hunter.X.Hunter.-.Greed.Island.EN.v0.9.bps",
-        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/HxH_GreedIsland_0.9/Hunter.X.Hunter.-.Greed.Island.EN.v0.9.bps",
+        "asset_name": "Hunter.X.Hunter.-.Greed.Island.EN.v0.9.1.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/HxH_GreedIsland_0.9/Hunter.X.Hunter.-.Greed.Island.EN.v0.9.1.bps",
         "archive_member": null,
-        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:763491512:2026-11-18T13:21:07Z:1136702",
-        "release_notes": "**Hunter X Hunter - Greed Island** is Bandai's 2003 WonderSwan Color RPG based on the Greed Island arc of Yoshihiro Togashi's *Hunter x Hunter*, released only in Japan. Gon and Killua enter Greed Island, the game made by Ging, train with Bisky, hunt for the 100 Specified Slot cards and run into Razor, the Bomber and the Phantom Troupe along the way. Battles are fought on a grid with Nen techniques and spell cards.\n\nCharacters use the **English dub / Viz names** (Gon, Killua, Bisky, Kurapika, Hisoka, Chrollo, Phinks, Feitan, Razor, Tsezguerra, Genthru, Binolt...), and cards use the official English names where they exist (Patch of Forest, Patch of Shore, Breath of Archangel, Risky Dice, Blue Planet...).\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the .bps patches to *Hunter X Hunter - Greed Island (Japan) (Rev 1).wsc* (No-Intro, 8 MB, CRC32 130AF567) with Floating IPS, beat or ROM Patcher JS. Keep the .wsc extension.\n\n* Normal: `Hunter X Hunter - Greed Island (EN v0.9).bps`, result CRC32 CA91BA94.\n* ALL CAPS: `Hunter X Hunter - Greed Island (EN v0.9, ALL CAPS).bps`, result CRC32 E08BCD72.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hunter X Hunter - Greed Island (EN …"
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:907155280:2026-12-19T18:21:24Z:1291046",
+        "release_notes": "**Hunter X Hunter - Greed Island** is Bandai's 2003 WonderSwan Color RPG based on the Greed Island arc of Yoshihiro Togashi's *Hunter x Hunter*, released only in Japan. Gon and Killua enter Greed Island, the game made by Ging, train with Bisky, hunt for the 100 Specified Slot cards and run into Razor, the Bomber and the Phantom Troupe along the way. Battles are fought on a grid with Nen techniques and spell cards.\n\nCharacters use the **English dub / Viz names** (Gon, Killua, Bisky, Kurapika, Hisoka, Chrollo, Phinks, Feitan, Razor, Tsezguerra, Genthru, Binolt...), and cards use the official English names where they exist (Patch of Forest, Patch of Shore, Breath of Archangel, Risky Dice, Blue Planet...).\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the .bps patches to *Hunter X Hunter - Greed Island (Japan) (Rev 1).wsc* (No-Intro, 8 MB, CRC32 130AF567) with Floating IPS, beat or ROM Patcher JS. Keep the .wsc extension.\n\n* Normal: `Hunter X Hunter - Greed Island (EN v0.9.1).bps`, result CRC32 ADA31A0A.\n* ALL CAPS: `Hunter X Hunter - Greed Island (EN v0.9.1, ALL CAPS).bps`, result CRC32 87B96DEC.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hunter X Hunter - Greed Island (EN …"
       },
-      "first_seen": "2026-11-18"
+      "first_seen": "2026-12-19"
     },
     {
       "id": "6e2d6db15b07c1c0",
@@ -19041,7 +19041,7 @@
       "version": "0.9",
       "language": "en",
       "platform": "wonderswan_color",
-      "latest": true,
+      "latest": false,
       "superseded": false,
       "duplicate_of": null,
       "requires_patched_rom": false,
@@ -19084,9 +19084,63 @@
         "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/HxH_SorezoreNoKetsui_0.9/Hunter.X.Hunter.-.Sorezore.no.Ketsui.T-En.v0.9.bps",
         "archive_member": null,
         "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:725398614:2026-11-08T22:29:08Z:2020495",
-        "release_notes": "**Hunter X Hunter: Sorezore no Ketsui** (\"Each One's Determination\") is Bandai's 2001 adventure for the WonderSwan Color, released only in Japan. It covers the months between the Zoldyck estate and the Yorknew reunion with four routes: Gon and Killua at Heavens Arena (Wing, Zushi, Nen training, Whale Island), Kurapika looking for bodyguard work, Leorio, and Hisoka. You explore with menu commands and fight Nen battles.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and it doesn't belong there.\n\n**Images**\n\n**How to patch**\n\nApply the .bps to *Hunter X Hunter - Sorezore no Ketsui (Japan)* (4 MB, CRC32 D0B20C5A) with Floating IPS, beat or ROM Patcher JS. Result: 8 MB, CRC32 F5CA2439. Keep the .wsc extension.\n\nYou must provide your own copy of the original Japanese game to apply it.\n\n**How it was made**\n\n* **Claude** read the game's font to build the character table (511 characters, kanji transcribed one by one), found the message engine and extracted the whole script (about 3,960 messages), then translated everything directly from the Japanese, with the names and Nen terms of the Viz manga and the 2011 dub.\n* **Claude** also did all the ROM hacking: the ROM was expanded to 8 MB, with a new variable-width …"
+        "release_notes": "**Hunter X Hunter: Sorezore no Ketsui** (\"Each One's Determination\") is Bandai's 2001 adventure for the WonderSwan Color, released only in Japan. It covers the months between the Zoldyck estate and the Yorknew reunion with four routes: Gon and Killua at Heavens Arena (Wing, Zushi, Nen training, Whale Island), Kurapika looking for bodyguard work, Leorio, and Hisoka. You explore with menu commands and fight Nen battles.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and it doesn't belong there.\n\n**Images**\n\n**How to patch**\n\nThere are two patches with the same translation; only the title screen differs.\n\n* Original title (Japanese title logo, as in v0.9): `Hunter.X.Hunter.-.Sorezore.no.Ketsui.T-En.v0.9.bps`, result 8 MB, CRC32 F5CA2439.\n* English title (\"~Each One's Determination~\" and \"HUNTER\" beside the X): `Hunter.X.Hunter.-.Sorezore.no.Ketsui.T-En.v0.9.1.English.title.bps`, result 8 MB, CRC32 D41F8955.\n\nApply one of them to *Hunter X Hunter - Sorezore no Ketsui (Japan)* (4 MB, CRC32 D0B20C5A) with Floating IPS, beat or ROM Patcher JS. Keep the .wsc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hunter.X.Hunter.-.Sorezore.no.Ketsui.T-En.v0.9.bps\" \"Hunter X Hunter - Sorezore no …"
       },
       "first_seen": "2026-11-09"
+    },
+    {
+      "id": "2f334ec1f07948c4",
+      "game": "Hunter X Hunter: Sorezore no Ketsui",
+      "variant": "Hunter.X.Hunter.-.Sorezore.no.Ketsui.T-En.v0.9.1.English.title",
+      "version": "0.9.1",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "D0B20C5A",
+      "target_crc32": "D41F8955",
+      "source_rom": {
+        "crc32": "D0B20C5A",
+        "size": 4194304,
+        "crc32_from": "bps",
+        "name": "Hunter X Hunter - Sorezore no Ketsui (Japan)"
+      },
+      "target_rom": {
+        "crc32": "D41F8955",
+        "size": 8388608,
+        "crc32_from": "bps"
+      },
+      "file_name": "Hunter.X.Hunter.-.Sorezore.no.Ketsui.T-En.v0.9.1.English.title.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/HxH_SorezoreNoKetsui_0.9/Hunter.X.Hunter.-.Sorezore.no.Ketsui.T-En.v0.9.1.English.title.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/HxH_SorezoreNoKetsui_0.9/Hunter.X.Hunter.-.Sorezore.no.Ketsui.T-En.v0.9.1.English.title.bps",
+      "size": 2303380,
+      "sha256": "2f334ec1f07948c4813aa6d81d9f84a2b469b88ae583ff679f6a96a9b97f7fe8",
+      "patch_crc32": "2144DF1C",
+      "source_size": 4194304,
+      "target_size": 8388608,
+      "patch_crc32_footer": "24DE735E",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "HxH_SorezoreNoKetsui_0.9",
+        "release_name": "[Release] Hunter X Hunter: Sorezore no Ketsui (WonderSwan Color) - English translation patch v0.9.1 (original and English title)",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/HxH_SorezoreNoKetsui_0.9",
+        "published_at": "2026-11-08T22:29:20Z",
+        "prerelease": false,
+        "asset_name": "Hunter.X.Hunter.-.Sorezore.no.Ketsui.T-En.v0.9.1.English.title.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/HxH_SorezoreNoKetsui_0.9/Hunter.X.Hunter.-.Sorezore.no.Ketsui.T-En.v0.9.1.English.title.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:907161305:2026-12-19T18:22:42Z:2303380",
+        "release_notes": "**Hunter X Hunter: Sorezore no Ketsui** (\"Each One's Determination\") is Bandai's 2001 adventure for the WonderSwan Color, released only in Japan. It covers the months between the Zoldyck estate and the Yorknew reunion with four routes: Gon and Killua at Heavens Arena (Wing, Zushi, Nen training, Whale Island), Kurapika looking for bodyguard work, Leorio, and Hisoka. You explore with menu commands and fight Nen battles.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and it doesn't belong there.\n\n**Images**\n\n**How to patch**\n\nThere are two patches with the same translation; only the title screen differs.\n\n* Original title (Japanese title logo, as in v0.9): `Hunter.X.Hunter.-.Sorezore.no.Ketsui.T-En.v0.9.bps`, result 8 MB, CRC32 F5CA2439.\n* English title (\"~Each One's Determination~\" and \"HUNTER\" beside the X): `Hunter.X.Hunter.-.Sorezore.no.Ketsui.T-En.v0.9.1.English.title.bps`, result 8 MB, CRC32 D41F8955.\n\nApply one of them to *Hunter X Hunter - Sorezore no Ketsui (Japan)* (4 MB, CRC32 D0B20C5A) with Floating IPS, beat or ROM Patcher JS. Keep the .wsc extension.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Hunter.X.Hunter.-.Sorezore.no.Ketsui.T-En.v0.9.bps\" \"Hunter X Hunter - Sorezore no …"
+      },
+      "first_seen": "2026-12-19"
     },
     {
       "id": "44269e17a448ffba",
