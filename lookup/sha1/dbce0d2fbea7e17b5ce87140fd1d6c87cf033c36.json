@@ -8,13 +8,13 @@
  "md5": "bf604845c6c4327aa75bc77de35fde0e",
  "sha1": "dbce0d2fbea7e17b5ce87140fd1d6c87cf033c36",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "Wonder Recorder (World) (Ja) (v1.01) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "cbe77f7de1cf63e5",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Wonder Recorder (v1.01) (WonderWitch) (EN v0.9)",
    "version": "1.01",
    "language": "en",

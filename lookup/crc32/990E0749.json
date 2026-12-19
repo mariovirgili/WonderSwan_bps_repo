@@ -8,13 +8,13 @@
  "md5": "0771aefa82c943f2a5c7f4e06174a51c",
  "sha1": "870ab0fff948e4cd672d710da1f027f42418826b",
  "names": [
-  "Cardinal Sins - Recycle Edition (World) (Ja) (v1.01) (WonderWitch) (Aftermarket) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Cardinal Sins - Recycle Edition (World) (Ja) (v1.01) (WonderWitch) (Aftermarket) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "903179f6af5ddea2",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Cardinal Sins - Recycle Edition (v1.01) (WonderWitch) (EN v0.9)",
    "version": "1.01",
    "language": "en",

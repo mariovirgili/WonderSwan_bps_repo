@@ -8,13 +8,13 @@
  "md5": "b8790595d63bcc51102b0a3c2a506fa4",
  "sha1": "74d4ccddd4cdd693062247e5724e028f67f16de9",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "Taitoru Moji Koudo-hyo (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "e031ba9ce6dc3741",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Taitoru Moji Koudo-hyo (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

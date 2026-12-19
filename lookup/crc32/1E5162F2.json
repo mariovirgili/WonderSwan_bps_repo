@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "1E5162F2"
+ },
+ "crc32": "1E5162F2",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "358393d06353ad23",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Mawase Mawase WonderSwan Mawase (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "858C53BB",
+   "target_crc32": "1E5162F2",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Mawase%20Mawase%20WonderSwan%20Mawase%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "358393d06353ad231d6d47a5c8d80fb81acf8de2bafc918ca6b9f41173a46d5b",
+   "size": 79,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Mawase%20Mawase%20WonderSwan%20Mawase%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

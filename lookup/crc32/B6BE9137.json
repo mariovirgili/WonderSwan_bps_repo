@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B6BE9137"
+ },
+ "crc32": "B6BE9137",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "7c9357b9f0dd723e",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "4 Koma TV (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B0A64ACE",
+   "target_crc32": "B6BE9137",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/4%20Koma%20TV%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "7c9357b9f0dd723ef39e7942bdb1951ba224ffec30d85be76686d93dce154f8c",
+   "size": 60327,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/4%20Koma%20TV%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

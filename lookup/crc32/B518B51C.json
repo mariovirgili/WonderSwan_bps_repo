@@ -8,13 +8,13 @@
  "md5": "f8b294a536ffa279ae23be92dd53cc50",
  "sha1": "23d88bf908b4fdaeabf4fe4f8531297ccaa6e2cd",
  "names": [
-  "Darkhero Figment - Doris Edition (World) (Ja) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Darkhero Figment - Doris Edition (World) (Ja) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "bd4680ae94eef799",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Darkhero Figment - Doris Edition (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

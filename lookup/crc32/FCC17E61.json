@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "FCC17E61"
+ },
+ "crc32": "FCC17E61",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "49a689eec14f650b",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Isigarki (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "FFE8CEE7",
+   "target_crc32": "FCC17E61",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Isigarki%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "49a689eec14f650b1b0d5c82f4a86728dc5a89ca8b1dadfc28fe20c109f0f35f",
+   "size": 519,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Isigarki%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

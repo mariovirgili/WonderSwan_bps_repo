@@ -8,13 +8,13 @@
  "md5": "3881098ceecab946e7fa83f5e34e6708",
  "sha1": "fa25fa391ff3f4650cd5c0428eca3877b139ccaa",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "Wago (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "9276621f1f0c1ec6",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Wago (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

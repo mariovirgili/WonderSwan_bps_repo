@@ -8,13 +8,13 @@
  "md5": "0ee0521ae126f82ad9411586075ad090",
  "sha1": "75b8041ed088615c0c1076ae14f803ec0e9d2cde",
  "names": [
-  "PDA Mini for WonderWitch (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "PDA Mini for WonderWitch (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
-   "id": "fdacb32690397751",
-   "game": "Ring Infinity",
+   "id": "e9204758f3b7d3e7",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "PDA Mini for WonderWitch (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",
@@ -23,11 +23,11 @@
    "superseded": false,
    "format": "bps",
    "source_crc32": "E2382A31",
-   "target_crc32": "A010C994",
+   "target_crc32": "B33CAD9F",
    "target_size": 524288,
    "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/PDA%20Mini%20for%20WonderWitch%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-   "sha256": "fdacb3269039775151ce47d268b01fe933e34c86d0758b13d42ea1811d66a3f5",
-   "size": 337,
+   "sha256": "e9204758f3b7d3e7c1593c2982d0bc4e8b1833a18f5f1db3412194fa11114f8f",
+   "size": 601,
    "source": "mariovirgili/WonderSwanColor-AI_Translation",
    "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/PDA%20Mini%20for%20WonderWitch%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
   }

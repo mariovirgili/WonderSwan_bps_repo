@@ -8,13 +8,13 @@
  "md5": "abd5d03033ce6386da751d09027eab9c",
  "sha1": "a70f8ef4a717d6eafa54e7e019cdf68fe2b552d1",
  "names": [
-  "Panzer Battle 3 (World) (Ja) (v3.00) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Panzer Battle 3 (World) (Ja) (v3.00) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "a1fe6dbcb00b6223",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Panzer Battle 3 (v3.00) (WonderWitch) (EN v0.9)",
    "version": "3.00",
    "language": "en",

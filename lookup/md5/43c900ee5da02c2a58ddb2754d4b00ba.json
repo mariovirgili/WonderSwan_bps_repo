@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "43c900ee5da02c2a58ddb2754d4b00ba"
+ },
+ "crc32": "A1818B41",
+ "size": 524288,
+ "md5": "43c900ee5da02c2a58ddb2754d4b00ba",
+ "sha1": "6baf411fb74d83325e3e13cb77bc475a81ec80cc",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Lolita Queen (World) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "ef2f3ac72cc169a4",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Lolita Queen (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A1818B41",
+   "target_crc32": "EC31A2F8",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Lolita%20Queen%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "ef2f3ac72cc169a4bcac7ce2a43b7dec3054bf7b13a8cc7752f262ed4dcf3d73",
+   "size": 1100,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Lolita%20Queen%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "0CBC8A6E"
+ },
+ "crc32": "0CBC8A6E",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "71fc6e22db56f944",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Saorin Puzzle (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F32DB2F1",
+   "target_crc32": "0CBC8A6E",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Saorin%20Puzzle%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "71fc6e22db56f944f55d49a8df4661b011d51424e0b3144fff163c67531e6478",
+   "size": 596,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Saorin%20Puzzle%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

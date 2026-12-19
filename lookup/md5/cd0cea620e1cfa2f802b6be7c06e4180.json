@@ -8,13 +8,13 @@
  "md5": "cd0cea620e1cfa2f802b6be7c06e4180",
  "sha1": "b8a44c661c18b63dbbc84d7d6b5e7ad005f70292",
  "names": [
-  "Bury (World) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Bury (World) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "297ed5fe743de77c",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Bury (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

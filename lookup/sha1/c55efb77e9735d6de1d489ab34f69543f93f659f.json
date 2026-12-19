@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "c55efb77e9735d6de1d489ab34f69543f93f659f"
+ },
+ "crc32": "EC2E8B11",
+ "size": 524288,
+ "md5": "e8ab29d8042b769610ec0e1719d2d03c",
+ "sha1": "c55efb77e9735d6de1d489ab34f69543f93f659f",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Tank Move Color (World) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "2be7fbec8fc20da8",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Tank Move Color (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "EC2E8B11",
+   "target_crc32": "148E6274",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Tank%20Move%20Color%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "2be7fbec8fc20da82c0f917c676365968c789678220c0d09d5b86170fa144691",
+   "size": 131,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Tank%20Move%20Color%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

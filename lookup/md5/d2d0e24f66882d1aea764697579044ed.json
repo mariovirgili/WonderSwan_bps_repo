@@ -8,13 +8,13 @@
  "md5": "d2d0e24f66882d1aea764697579044ed",
  "sha1": "1f344854ffae78e7e6f45c9f74d2324fb6d07973",
  "names": [
-  "Rhythmin (World) (Ja) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Rhythmin (World) (Ja) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "89cde38a2c1d530e",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Rhythmin (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

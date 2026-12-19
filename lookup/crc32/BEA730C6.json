@@ -8,13 +8,13 @@
  "md5": "8a60c805059cdc9161aa9859f08cce63",
  "sha1": "1c4f0145c44650e9e28d7ae8ad3d31bc5447e2bd",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "Tonde Stone (World) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "9368773ad4488892",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Tonde Stone (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

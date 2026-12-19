@@ -8,13 +8,13 @@
  "md5": "77adaef836c51d22cd9aa31ce68a7b95",
  "sha1": "9d6e03ce1b30ab3803ef257c493bab3bb4406bed",
  "names": [
-  "Okiraku Daisakusen (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Okiraku Daisakusen (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "5aa39a52d0e79841",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Okiraku Daisakusen (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

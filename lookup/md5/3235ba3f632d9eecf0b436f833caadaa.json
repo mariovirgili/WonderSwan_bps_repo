@@ -8,13 +8,13 @@
  "md5": "3235ba3f632d9eecf0b436f833caadaa",
  "sha1": "b7ac95a8c544ed88182e92fda2f15e2411441fcc",
  "names": [
-  "GPS TOOL for WonderSwan (World) (Ja) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "GPS TOOL for WonderSwan (World) (Ja) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "fa5004db00aeae4b",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "GPS TOOL for WonderSwan (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

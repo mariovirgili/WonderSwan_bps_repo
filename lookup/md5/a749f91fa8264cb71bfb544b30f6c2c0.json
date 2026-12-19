@@ -8,13 +8,13 @@
  "md5": "a749f91fa8264cb71bfb544b30f6c2c0",
  "sha1": "fd473d823b6c347c1a49cc25b91119138ac9f1e1",
  "names": [
-  "One Dazen Won! (World) (v0.02) (Proto) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "One Dazen Won! (World) (v0.02) (Proto) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "bfb1a24ff6edf37a",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "One Dazen Won! (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

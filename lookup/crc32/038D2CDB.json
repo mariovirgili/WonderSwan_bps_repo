@@ -6,12 +6,12 @@
  "crc32": "038D2CDB",
  "size": 524288,
  "names": [
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc"
  ],
  "patches": [
   {
    "id": "2a3917d06d87dba7",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Beem (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

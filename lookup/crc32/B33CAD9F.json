@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B33CAD9F"
+ },
+ "crc32": "B33CAD9F",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "e9204758f3b7d3e7",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "PDA Mini for WonderWitch (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "E2382A31",
+   "target_crc32": "B33CAD9F",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/PDA%20Mini%20for%20WonderWitch%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "e9204758f3b7d3e7c1593c2982d0bc4e8b1833a18f5f1db3412194fa11114f8f",
+   "size": 601,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/PDA%20Mini%20for%20WonderWitch%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

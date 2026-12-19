@@ -8,13 +8,13 @@
  "md5": "193f1d409663fb29324947632a697797",
  "sha1": "6c9f158d07acd310bb993224e904608b97e4c4dd",
  "names": [
-  "Frontier (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Frontier (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "2526d44ad4c386b5",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Frontier (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

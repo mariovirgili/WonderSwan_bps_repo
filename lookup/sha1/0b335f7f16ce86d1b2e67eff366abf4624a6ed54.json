@@ -8,13 +8,13 @@
  "md5": "cb88169fda94e025ddfa14ddac9d648e",
  "sha1": "0b335f7f16ce86d1b2e67eff366abf4624a6ed54",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "With a Dory (World) (Ja) (Proto) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "816ff5974c16a117",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "With a Dory (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

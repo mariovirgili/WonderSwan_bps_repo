@@ -8,13 +8,13 @@
  "md5": "ecec4c9543f677af7d35a8b9dcdbaa7a",
  "sha1": "7c7378db054f3b47f6ebcc62a050e5528e4963e3",
  "names": [
-  "Kirin Editor + Kuro Pad (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Kirin Editor + Kuro Pad (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "bae449c9cea7c8c6",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Kirin Editor + Kuro Pad (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

@@ -8,13 +8,13 @@
  "md5": "087904e81a6dab5c132cae81a8487401",
  "sha1": "bb052d6be2796994408265fb6471b36331aa0d98",
  "names": [
-  "Ore no Kakeibo (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Ore no Kakeibo (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "762219297d2966f2",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Ore no Kakeibo (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

@@ -8,13 +8,13 @@
  "md5": "e0d4f925005cabb7846ad5f564ba57e7",
  "sha1": "051f2ce67a48777162244312762b41b1a7e96e04",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "Wave Q (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "5f2c037f4c48782a",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Wave Q (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

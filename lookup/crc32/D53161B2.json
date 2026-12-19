@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D53161B2"
+ },
+ "crc32": "D53161B2",
+ "size": 524288,
+ "md5": "5f3ffe13a877428ce7821ec04958514f",
+ "sha1": "b2c50bb2d28ccfd4d11ddd6b7dc5d359297afc13",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Chuuka Taisen (World) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "22ef3965cf4b022b",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Chuuka Taisen (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D53161B2",
+   "target_crc32": "69CE8765",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Chuuka%20Taisen%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "22ef3965cf4b022b857c8bbf444b1bbf9e85ec141a5fd291c8f45404b117f417",
+   "size": 4951,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Chuuka%20Taisen%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

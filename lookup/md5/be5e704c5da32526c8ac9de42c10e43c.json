@@ -8,13 +8,13 @@
  "md5": "be5e704c5da32526c8ac9de42c10e43c",
  "sha1": "e868b1495dcb9e64bfc327e029cc651a34f3cf76",
  "names": [
-  "Darkhero Figment - Calibur Edition (World) (Ja) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Darkhero Figment - Calibur Edition (World) (Ja) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "52d39fb9e4d71583",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Darkhero Figment - Calibur Edition (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

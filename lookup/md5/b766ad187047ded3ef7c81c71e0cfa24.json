@@ -8,13 +8,13 @@
  "md5": "b766ad187047ded3ef7c81c71e0cfa24",
  "sha1": "4f67fdfe7b97bbe76086e57b6ed823a9b1dd6d79",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "otto (World) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "ee49d7dad1d0132f",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "otto (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

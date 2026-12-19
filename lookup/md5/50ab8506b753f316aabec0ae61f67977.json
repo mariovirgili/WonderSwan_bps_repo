@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "50ab8506b753f316aabec0ae61f67977"
+ },
+ "crc32": "420FF6CE",
+ "size": 524288,
+ "md5": "50ab8506b753f316aabec0ae61f67977",
+ "sha1": "70e2cc6cb0b001b090815b6b89f715b103ffdc47",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Octopus Mahjong, The (World) (Ja) (v0.92) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "af5446cd9cdba03f",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Octopus Mahjong, The (v0.92) (WonderWitch) (EN v0.9)",
+   "version": "0.92",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "420FF6CE",
+   "target_crc32": "3ACAD6F7",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Octopus%20Mahjong%2C%20The%20%28v0.92%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "af5446cd9cdba03f1b036c7369b37fd1c9f99f34d7bc9da355e55cf03e4cfd3d",
+   "size": 5532,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Octopus%20Mahjong%2C%20The%20%28v0.92%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

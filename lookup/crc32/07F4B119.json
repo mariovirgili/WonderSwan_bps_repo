@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "07F4B119"
+ },
+ "crc32": "07F4B119",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "5ac2db289372eb5a",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Ritual (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "3115C951",
+   "target_crc32": "07F4B119",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Ritual%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "5ac2db289372eb5ae252bc6ff9a9609ca6b7f5c378f434fd10be094c2cc22f49",
+   "size": 843,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Ritual%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

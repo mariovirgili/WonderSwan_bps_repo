@@ -6,12 +6,12 @@
  "crc32": "4C580C60",
  "size": 524288,
  "names": [
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc"
  ],
  "patches": [
   {
-   "id": "0ed277faad5e1f00",
-   "game": "Ring Infinity",
+   "id": "4d21edf9dbce8545",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Doukutsu Tantei Oke (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",
@@ -20,11 +20,11 @@
    "superseded": false,
    "format": "bps",
    "source_crc32": "4C580C60",
-   "target_crc32": "5FE8D552",
+   "target_crc32": "F3FC9B35",
    "target_size": 524288,
    "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Doukutsu%20Tantei%20Oke%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-   "sha256": "0ed277faad5e1f007fedd406202e95eaafbdd9f7dd82974a3036dd13989e8525",
-   "size": 170,
+   "sha256": "4d21edf9dbce8545afcdd16dc41a4df9b378a8735ff4045bd524eefd922a9fac",
+   "size": 261,
    "source": "mariovirgili/WonderSwanColor-AI_Translation",
    "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Doukutsu%20Tantei%20Oke%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
   }

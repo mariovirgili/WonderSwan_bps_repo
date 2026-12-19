@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "D008C8CC"
+ },
+ "crc32": "D008C8CC",
+ "size": 524288,
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc"
+ ],
+ "patches": [
+  {
+   "id": "4ace3c625ece7d79",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Visual Sequencer MUCOS (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "D008C8CC",
+   "target_crc32": "5D565980",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Visual%20Sequencer%20MUCOS%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "4ace3c625ece7d79dec3a7909e6a36317473cd4bc34f2145e3cb2566224d9cd9",
+   "size": 803,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Visual%20Sequencer%20MUCOS%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

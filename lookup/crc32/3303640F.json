@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "3303640F"
+ },
+ "crc32": "3303640F",
+ "size": 524288,
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc"
+ ],
+ "patches": [
+  {
+   "id": "7f5f00e59143548f",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Yoneshichi Note TR2 (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "3303640F",
+   "target_crc32": "7904E644",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Yoneshichi%20Note%20TR2%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "7f5f00e59143548ff74d308023a2f4a5a7436c77b4a8d355fa918e3a97817f37",
+   "size": 498,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Yoneshichi%20Note%20TR2%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

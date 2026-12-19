@@ -8,13 +8,13 @@
  "md5": "dda2b238034e398a354f9c39be4af8f0",
  "sha1": "42a73b531bd2db039ad3bde63cabec4026cd550b",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "Saint Dagrat Monogatari (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "1a84297297c3feae",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Saint Dagrat Monogatari (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "2d98693157b682ab0878c2dbbe6da35ea7726c8d"
+ },
+ "crc32": "79C048F7",
+ "size": 524288,
+ "md5": "49c60e560b219f74a08c3f09b885d55a",
+ "sha1": "2d98693157b682ab0878c2dbbe6da35ea7726c8d",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Puchipuchi (World) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "953dd0fa2e6ec6d2",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Puchipuchi (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "79C048F7",
+   "target_crc32": "8AB0A6F3",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Puchipuchi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "953dd0fa2e6ec6d22aedf59a1b5530566b9f0674e900c47338048dd389a172c7",
+   "size": 144,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Puchipuchi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

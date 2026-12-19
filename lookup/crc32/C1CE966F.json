@@ -8,13 +8,13 @@
  "md5": "3c2279c2d08f4b29b142d57924d92a01",
  "sha1": "415b0efb28e3dcca99477cc18ccba838d829fdec",
  "names": [
-  "Atchi Muite Hoitsu! (World) (Ja) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Atchi Muite Hoitsu! (World) (Ja) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "f15b6420130f807f",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Atchi Muite Hoitsu! (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

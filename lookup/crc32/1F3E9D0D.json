@@ -8,13 +8,13 @@
  "md5": "27c388c82a0764abc1619b06e55603a9",
  "sha1": "6ed10341a1016d6cd2a88d22665ef683c4a624de",
  "names": [
-  "Inu Renda (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Inu Renda (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "16efe272daf39cda",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Inu Renda (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

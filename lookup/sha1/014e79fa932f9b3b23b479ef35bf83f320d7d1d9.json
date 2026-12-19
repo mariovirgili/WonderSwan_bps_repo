@@ -8,13 +8,13 @@
  "md5": "c66b91885325390de8383b86ebc4944b",
  "sha1": "014e79fa932f9b3b23b479ef35bf83f320d7d1d9",
  "names": [
-  "Dash Straight (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Dash Straight (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "fe60f0aa48d56a39",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Dash Straight (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

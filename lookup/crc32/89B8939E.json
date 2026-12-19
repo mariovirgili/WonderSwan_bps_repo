@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "89B8939E"
+ },
+ "crc32": "89B8939E",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "d455fc5ad7b5d7b7",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Petit SounD (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BB00FD33",
+   "target_crc32": "89B8939E",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Petit%20SounD%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "d455fc5ad7b5d7b73905ed7148fa3e53d25287e0489ab15209dc553a070e40a6",
+   "size": 1228,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Petit%20SounD%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

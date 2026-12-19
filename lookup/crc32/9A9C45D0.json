@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "9A9C45D0"
+ },
+ "crc32": "9A9C45D0",
+ "size": 524288,
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc"
+ ],
+ "patches": [
+  {
+   "id": "e2e5c135cd79b464",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "SMFPlay (v0.1) (WonderWitch) (EN v0.9)",
+   "version": "0.1",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "9A9C45D0",
+   "target_crc32": "E2D1C9E7",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/SMFPlay%20%28v0.1%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "e2e5c135cd79b464e9265383876cf25210b370449e298ae9c87871986dd33203",
+   "size": 609,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/SMFPlay%20%28v0.1%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

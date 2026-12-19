@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "e1e80b6d324329a29df8e0eade9d5823f20bb19e"
+ },
+ "crc32": "1454110B",
+ "size": 524288,
+ "md5": "b8dbd4a8d26be12a8c818c6e1c2b1d74",
+ "sha1": "e1e80b6d324329a29df8e0eade9d5823f20bb19e",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Mogura Tatake (World) (Ja) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "8762afeb19ee7eb4",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Mogura Tatake (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1454110B",
+   "target_crc32": "B1793561",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Mogura%20Tatake%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "8762afeb19ee7eb4d2f5fdeb63ae623bed72debf22bda9a269f467f20df3e216",
+   "size": 551,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Mogura%20Tatake%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

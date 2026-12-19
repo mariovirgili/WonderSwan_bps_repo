@@ -8,13 +8,13 @@
  "md5": "29628210239c775c6fe514a1b1ec5722",
  "sha1": "31dbc8c70e651d6c7985bec5824caf51c520edb2",
  "names": [
-  "Patto Golf (World) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Patto Golf (World) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "e759d363a7f5c069",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Patto Golf (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

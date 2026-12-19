@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "4adf35b783ad43bcac2625eee4144353f8e62daf"
+ },
+ "crc32": "65334388",
+ "size": 524288,
+ "md5": "82e3065c8fcc455272851c8a2146e4ac",
+ "sha1": "4adf35b783ad43bcac2625eee4144353f8e62daf",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Doukyuu Tantei Oke Solo (World) (Ja) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "551d0dcfc91974d3",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Doukyuu Tantei Oke Solo (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "65334388",
+   "target_crc32": "469F02F4",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Doukyuu%20Tantei%20Oke%20Solo%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "551d0dcfc91974d3dc335ea64ba65a19b77d5119812045abfda6887462e02f75",
+   "size": 1360,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Doukyuu%20Tantei%20Oke%20Solo%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

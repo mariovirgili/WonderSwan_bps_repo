@@ -8,13 +8,13 @@
  "md5": "31077cc5fc6df151f9413bf18b5179dc",
  "sha1": "b520a9191be5194a0dac0a961fc45c103d0559d3",
  "names": [
-  "Castle (World) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Castle (World) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "d1c1985f47438d90",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Castle (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

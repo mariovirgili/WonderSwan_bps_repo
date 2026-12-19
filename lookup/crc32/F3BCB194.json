@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F3BCB194"
+ },
+ "crc32": "F3BCB194",
+ "size": 524288,
+ "md5": "2e6e49968ac8b453a33c0a73fd6fed3f",
+ "sha1": "3e2801c92a0a234a8d6b85ee9b18081842170271",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Pudding Maker (World) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "ec067eba95709bd7",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Pudding Maker (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F3BCB194",
+   "target_crc32": "CD654C69",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Pudding%20Maker%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "ec067eba95709bd78f354332fcbc9de794880ed34cd8d4fe260f6c617abee1dc",
+   "size": 374,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Pudding%20Maker%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

@@ -8,13 +8,13 @@
  "md5": "800b06e8675cb38ee7cc6b22c48bd9fd",
  "sha1": "d94628a3f727453f911da82ae8eb4262d31d0f1a",
  "names": [
-  "Hashire! Taiboku! (World) (v0.5) (Proto) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Hashire! Taiboku! (World) (v0.5) (Proto) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "634d2aad983c9ca9",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Hashire! Taiboku! (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

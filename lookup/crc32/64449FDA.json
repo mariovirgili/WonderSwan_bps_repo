@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "64449FDA"
+ },
+ "crc32": "64449FDA",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "bc119551b5eaa9db",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Mini Tennis (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "02A13DF7",
+   "target_crc32": "64449FDA",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Mini%20Tennis%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "bc119551b5eaa9db1e79730945d38f5880392518cd56427d8a1f5c3573c2960d",
+   "size": 479,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Mini%20Tennis%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

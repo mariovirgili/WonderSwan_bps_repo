@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "42EA9BA3"
+ },
+ "crc32": "42EA9BA3",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "2f051c9acfe3a455",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Invader DX & Boss DX (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "106CBD97",
+   "target_crc32": "42EA9BA3",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Invader%20DX%20%26%20Boss%20DX%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "2f051c9acfe3a455063d302ce55caf3784d485372f216c7a8565063ecfd743bd",
+   "size": 3813,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Invader%20DX%20%26%20Boss%20DX%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "ddee28ff6b9e0f07047bd0df483c5eaaa782c378"
+ },
+ "crc32": "F6569CC8",
+ "size": 524288,
+ "md5": "711d0c71efdce974065f121a237c866b",
+ "sha1": "ddee28ff6b9e0f07047bd0df483c5eaaa782c378",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Features (World) (v2.001) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "0fbdc23c1bb8ecc1",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Features (v2.001) (WonderWitch) (EN v0.9)",
+   "version": "2.001",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F6569CC8",
+   "target_crc32": "4D93D2B3",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Features%20%28v2.001%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "0fbdc23c1bb8ecc1f4d15504a850a0ba52c624bfcfdb45ffe840729f3e67afb8",
+   "size": 1467,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Features%20%28v2.001%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

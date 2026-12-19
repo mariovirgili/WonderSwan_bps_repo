@@ -8,13 +8,13 @@
  "md5": "aa1917013a1792907d0564178235ea84",
  "sha1": "8ff429ca2529a8b22b58ea5987cd54b8e495dcc7",
  "names": [
-  "CNLink (World) (Ja) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "CNLink (World) (Ja) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "55609c33c93d982f",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "CNLink (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

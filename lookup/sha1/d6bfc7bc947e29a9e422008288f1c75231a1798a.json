@@ -8,13 +8,13 @@
  "md5": "e5bd801f114abb5c3d019e46a6544484",
  "sha1": "d6bfc7bc947e29a9e422008288f1c75231a1798a",
  "names": [
-  "Nijiiro Dandodan (World) (Ja) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Nijiiro Dandodan (World) (Ja) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "4521e3266dbd79df",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Nijiiro Dandodan (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

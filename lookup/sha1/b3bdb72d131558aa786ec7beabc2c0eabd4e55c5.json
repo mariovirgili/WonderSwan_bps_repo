@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "b3bdb72d131558aa786ec7beabc2c0eabd4e55c5"
+ },
+ "crc32": "EFA0D4B1",
+ "size": 524288,
+ "md5": "7c28aa69d3835ad083469059926c7400",
+ "sha1": "b3bdb72d131558aa786ec7beabc2c0eabd4e55c5",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Kasanegasane (World) (Ja) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "84973af24af4d8dc",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Kasanegasane (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "EFA0D4B1",
+   "target_crc32": "D88E8317",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Kasanegasane%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "84973af24af4d8dc5fc5b241b4a0aeaebff825d29cc69a466b1ed58d46e43fb7",
+   "size": 669,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Kasanegasane%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

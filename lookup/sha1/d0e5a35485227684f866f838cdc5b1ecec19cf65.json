@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "d0e5a35485227684f866f838cdc5b1ecec19cf65"
+ },
+ "crc32": "1143A561",
+ "size": 524288,
+ "md5": "7c07e9e1636b44ac6e70c96514d4f517",
+ "sha1": "d0e5a35485227684f866f838cdc5b1ecec19cf65",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Course Out 3 (World) (Ja) (v0.0.1) (Proto) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "472c11cfdfbca8d1",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Course Out 3 (v0.0.1) (WonderWitch) (EN v0.9)",
+   "version": "0.0.1",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "1143A561",
+   "target_crc32": "93EAC9C0",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Course%20Out%203%20%28v0.0.1%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "472c11cfdfbca8d17e7b8375a3b5fbba733b3e92e74159ee33da92bf8b24c8ae",
+   "size": 2877,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Course%20Out%203%20%28v0.0.1%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

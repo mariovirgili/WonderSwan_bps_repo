@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "36b868d2ecb681a3f165316d1507b570"
+ },
+ "crc32": "7E86E88E",
+ "size": 524288,
+ "md5": "36b868d2ecb681a3f165316d1507b570",
+ "sha1": "5b4476e5f7f678660c8c9498ff4d9dfd80ddc23f",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Project E-Force (World) (2001-11-10) (Proto) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "40e09945c4996403",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Project E-Force (2001-11-10) (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "7E86E88E",
+   "target_crc32": "5825EC5D",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Project%20E-Force%20%282001-11-10%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "40e09945c499640379c38cfbbca1ac3b1e13ad5302cb01bb3a0c00344fa4ee0d",
+   "size": 1222,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Project%20E-Force%20%282001-11-10%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

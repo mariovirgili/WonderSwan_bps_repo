@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "3884DD9F"
+ },
+ "crc32": "3884DD9F",
+ "size": 524288,
+ "md5": "a2f36a35f85a1992cf9618a332b73b9f",
+ "sha1": "da2287392a0d809d8514078cdfef0ddd8bb63a50",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Isomon - Get Oh No!! (World) (Ja) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "a9a676211e32fdf6",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Isomon - Get Oh No!! (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "3884DD9F",
+   "target_crc32": "CBA4B1B0",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Isomon%20-%20Get%20Oh%20No%21%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "a9a676211e32fdf66689467539ee4abeb7d5cf9afd92a63050286cf35df3c630",
+   "size": 17431,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Isomon%20-%20Get%20Oh%20No%21%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

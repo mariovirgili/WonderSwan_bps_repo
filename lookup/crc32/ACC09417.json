@@ -8,13 +8,13 @@
  "md5": "5213ab72728b74983846d9e942e7abce",
  "sha1": "a76ed9de7aa36ce9a65bed9ad56cbc4ab12a14c2",
  "names": [
-  "Kiss Communication (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Kiss Communication (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "1e95d0293e9d05e3",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Kiss Communication (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

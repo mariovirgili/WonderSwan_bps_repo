@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "b43e1cac9f2dfe20f072bec1d4a2f3cbd02580e1"
+ },
+ "crc32": "224B58F5",
+ "size": 524288,
+ "md5": "67bfe0ac9715afe30a47c459b4451be3",
+ "sha1": "b43e1cac9f2dfe20f072bec1d4a2f3cbd02580e1",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Truchet (World) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "27aa54788f248235",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Truchet (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "224B58F5",
+   "target_crc32": "68967464",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Truchet%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "27aa54788f24823590afdc29f7c11d75ecace638245691905daadabb0bd72f0b",
+   "size": 51,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Truchet%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

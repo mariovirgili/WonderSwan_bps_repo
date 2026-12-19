@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "530c8262d5a0753434fb0167152c6adb"
+ },
+ "crc32": "54F597A5",
+ "size": 524288,
+ "md5": "530c8262d5a0753434fb0167152c6adb",
+ "sha1": "82a58fb19a550f6a39d6b8c38b5ffe8b2bcad4e7",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "ReSiA System (World) (Ja) (v0.10) (Proto) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "a91d6a01d75c2732",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "ReSiA System (v0.10) (WonderWitch) (EN v0.9)",
+   "version": "0.10",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "54F597A5",
+   "target_crc32": "591597FD",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/ReSiA%20System%20%28v0.10%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "a91d6a01d75c2732c6db31524c63b49fbb3cdf79ff0838c3b63a3b4a022e733a",
+   "size": 5415,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/ReSiA%20System%20%28v0.10%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

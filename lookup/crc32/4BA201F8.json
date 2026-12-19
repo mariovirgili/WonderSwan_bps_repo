@@ -8,13 +8,13 @@
  "md5": "4b212e1e2287711d0a53e42ac581158b",
  "sha1": "1e32ad24f65f533072dd1882bdbeaa6c31f4c4de",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "Tsubo Game (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "9b26196ee8c5e620",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Tsubo Game (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

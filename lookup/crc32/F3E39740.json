@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F3E39740"
+ },
+ "crc32": "F3E39740",
+ "size": 524288,
+ "md5": "2a0e86aa27d81e287609a0bac8c265ee",
+ "sha1": "6274ae1930da17d1a1d2072115c7715aa09d2c2c",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Kaikon (World) (Ja) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "e3d13efb5961b990",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Kaikon (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F3E39740",
+   "target_crc32": "355F2D39",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Kaikon%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "e3d13efb5961b9907c42ce10cf1e8471cab552a3fdfef8acaac81c821677a51f",
+   "size": 17151,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Kaikon%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

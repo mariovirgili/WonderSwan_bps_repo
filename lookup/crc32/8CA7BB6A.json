@@ -8,13 +8,13 @@
  "md5": "87f425985e0b0aa26ef8ef1603d3673d",
  "sha1": "ad5fcc5fad0c9e06ea1f805676eafb5d1698d38e",
  "names": [
-  "Chains (World) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Chains (World) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "d5e2bb4ed3cf04ba",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Chains (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

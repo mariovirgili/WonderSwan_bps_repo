@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "F4B6EEF1"
+ },
+ "crc32": "F4B6EEF1",
+ "size": 524288,
+ "md5": "39e182b9d7f3c9a24c8c81d1d22b9dbe",
+ "sha1": "1ac3e3699d7b1c729ead86fb8db4da85e0c6bbe6",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Putipati (World) (v1.11) (WonderWitch) (WWGP2002) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "fc8e8732a4346e50",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Putipati (v1.11) (WonderWitch) (EN v0.9)",
+   "version": "1.11",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "F4B6EEF1",
+   "target_crc32": "136F4441",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Putipati%20%28v1.11%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "fc8e8732a4346e504e03d300777d901a933825deb93881773ee32094a79db1bf",
+   "size": 1569,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Putipati%20%28v1.11%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

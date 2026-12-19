@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "92340c23a427709201ce8991580f0602"
+ },
+ "crc32": "CBD54885",
+ "size": 524288,
+ "md5": "92340c23a427709201ce8991580f0602",
+ "sha1": "02f8ec6c37fed089e3ceb91d75658d57b740cb36",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Nigero! (World) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "42a5ee4569778b3b",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Nigero! (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "CBD54885",
+   "target_crc32": "4CA4DA5E",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Nigero%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "42a5ee4569778b3b82d73a5e5492ddafd143304601490d9ae222500a47dd6e21",
+   "size": 39,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Nigero%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

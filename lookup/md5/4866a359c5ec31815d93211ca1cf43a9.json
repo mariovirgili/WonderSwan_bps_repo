@@ -8,13 +8,13 @@
  "md5": "4866a359c5ec31815d93211ca1cf43a9",
  "sha1": "77aafdc5b0ad79c148bf287ba0e595b69df5d30a",
  "names": [
-  "One Kiri (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "One Kiri (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "bbf865f063715563",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "One Kiri (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

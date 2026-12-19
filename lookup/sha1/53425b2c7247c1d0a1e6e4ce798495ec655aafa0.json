@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "sha1": "53425b2c7247c1d0a1e6e4ce798495ec655aafa0"
+ },
+ "crc32": "ADB27977",
+ "size": 524288,
+ "md5": "7239d45d91cee84e217b13da53bda5da",
+ "sha1": "53425b2c7247c1d0a1e6e4ce798495ec655aafa0",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "C-Man (World) (Ja) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "bc4eb6d7bd232e89",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "C-Man (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "ADB27977",
+   "target_crc32": "0D13E2B5",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/C-Man%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "bc4eb6d7bd232e8953328ad33a580f941a446ddffe61910e694de815adfec767",
+   "size": 40,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/C-Man%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

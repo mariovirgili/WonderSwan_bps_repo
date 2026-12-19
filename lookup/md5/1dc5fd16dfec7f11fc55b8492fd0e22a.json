@@ -8,13 +8,13 @@
  "md5": "1dc5fd16dfec7f11fc55b8492fd0e22a",
  "sha1": "e96dbba8604f7c823deb08f5f7ef6b64025f338f",
  "names": [
-  "Ping Pong Spy (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Ping Pong Spy (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "a6d16f1b722edf51",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Ping Pong Spy (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

@@ -8,13 +8,13 @@
  "md5": "aa31cecfbdf79a662e697d6542910143",
  "sha1": "745efdee7df5d32502b3213500f8578bd4f34575",
  "names": [
-  "Pladel (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Pladel (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "4209b8e202a329fd",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Pladel (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

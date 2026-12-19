@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "6F59A850"
+ },
+ "crc32": "6F59A850",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "b8db1c229e940b2e",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "GB Yu-Gi-Oh Database (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BB90306F",
+   "target_crc32": "6F59A850",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/GB%20Yu-Gi-Oh%20Database%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "b8db1c229e940b2e0a78583bda7349cc8b31a02336f464b9a060e307b07007d8",
+   "size": 26772,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/GB%20Yu-Gi-Oh%20Database%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

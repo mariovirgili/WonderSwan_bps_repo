@@ -8,13 +8,13 @@
  "md5": "7e45fad73f2831e1b85e9d78c35d663d",
  "sha1": "04be60ac017924eecc3598f84490eb3188bc87a4",
  "names": [
-  "Monmon Gunner (World) (Ja) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Monmon Gunner (World) (Ja) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "c099146cfeabf91e",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Monmon Gunner (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

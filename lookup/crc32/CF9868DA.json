@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "CF9868DA"
+ },
+ "crc32": "CF9868DA",
+ "size": 524288,
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc"
+ ],
+ "patches": [
+  {
+   "id": "263dcfc05b447614",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Neko no Me Byua (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "CF9868DA",
+   "target_crc32": "00BD415C",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Neko%20no%20Me%20Byua%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "263dcfc05b447614a1719116e1244e96523cc25a7f481cdc07fca7ea8ef873a6",
+   "size": 706,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Neko%20no%20Me%20Byua%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

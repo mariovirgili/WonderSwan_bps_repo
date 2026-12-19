@@ -8,13 +8,13 @@
  "md5": "856a8f0e69b414b5995bd5d0c4c4d07a",
  "sha1": "a98e383819dfc497fae86e9ae5ab9a36dffe350f",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "Slipull (World) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "aafce09fbf415018",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Slipull (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

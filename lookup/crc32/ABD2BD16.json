@@ -9,12 +9,12 @@
  "sha1": "c93f5fa02333c924cae70929890b93666b5e6110",
  "names": [
   "7 Days Left (World) (Ja) (v1.00) (WonderWitch) (WWGP2002) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc"
  ],
  "patches": [
   {
    "id": "21f158ff205252b7",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "7 Days Left (v1.00) (WonderWitch) (EN v0.9)",
    "version": "1.00",
    "language": "en",

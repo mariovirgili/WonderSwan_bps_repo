@@ -9,12 +9,12 @@
  "sha1": "4f833f9cd823b25b12affae9feeeff0e0c0f05a0",
  "names": [
   "50 Oto Nyouryoku (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc"
  ],
  "patches": [
   {
    "id": "da9fd8f1e64e48ef",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "50 Oto Nyouryoku (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

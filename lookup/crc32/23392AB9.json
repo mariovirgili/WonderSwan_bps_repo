@@ -8,13 +8,13 @@
  "md5": "0d73d3a3d2be0ba7ad3eee449225092d",
  "sha1": "b14df1d9a32af6cf0e548a1b523d5460015634a2",
  "names": [
-  "Atakshii (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Atakshii (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "9f46424bdc5a3b26",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Atakshii (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

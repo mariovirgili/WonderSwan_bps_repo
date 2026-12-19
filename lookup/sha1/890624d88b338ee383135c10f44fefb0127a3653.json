@@ -8,13 +8,13 @@
  "md5": "32f747338ee3752f39fb15d4b67786b5",
  "sha1": "890624d88b338ee383135c10f44fefb0127a3653",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "Trap Trap (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "6c87c52f61130561",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Trap Trap (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

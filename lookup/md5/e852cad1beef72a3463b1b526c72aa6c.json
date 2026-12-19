@@ -8,13 +8,13 @@
  "md5": "e852cad1beef72a3463b1b526c72aa6c",
  "sha1": "3174693dd4d5c367480880dd967c2252e1ffb7b6",
  "names": [
-  "Illusion Garden (World) (Ja) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Illusion Garden (World) (Ja) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "09b1eaa9bb4232a7",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Illusion Garden (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

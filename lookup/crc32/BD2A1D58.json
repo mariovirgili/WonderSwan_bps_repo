@@ -8,13 +8,13 @@
  "md5": "a935d6f0cbc66bbe0d33295376b14229",
  "sha1": "a95164b29c077fa1e322b553cc09157220e496c0",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "War Cup (World) (Ja) (Proto) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "c18bc241722f3358",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "War Cup (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

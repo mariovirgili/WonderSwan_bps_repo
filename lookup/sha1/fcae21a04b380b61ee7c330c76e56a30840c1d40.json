@@ -8,13 +8,13 @@
  "md5": "ab31205c92a8094c901e7fa6d74b68e4",
  "sha1": "fcae21a04b380b61ee7c330c76e56a30840c1d40",
  "names": [
-  "BOM Danna (World) (Ja) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "BOM Danna (World) (Ja) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "c6ad032187814c11",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "BOM Danna (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

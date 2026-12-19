@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "21f820c75fd11e7de6fa0626c497fa80"
+ },
+ "crc32": "8240AD86",
+ "size": 524288,
+ "md5": "21f820c75fd11e7de6fa0626c497fa80",
+ "sha1": "4e79c6923ead01db8a0cefb21295d9ba62f1f65d",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Ishikari (World) (Ja) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "7f5d783fb3fe15e9",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Ishikari (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "8240AD86",
+   "target_crc32": "06326A78",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Ishikari%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "7f5d783fb3fe15e90ca1dda543245661009cdf2fcf62580c23d7928e444af1be",
+   "size": 1017,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Ishikari%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

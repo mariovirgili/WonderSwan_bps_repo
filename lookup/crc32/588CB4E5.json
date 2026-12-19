@@ -8,13 +8,13 @@
  "md5": "1e5d255cb70cb7818c0a365b1483cd85",
  "sha1": "9f2fd8e2a53210c771b725e0812bcbf3af7262eb",
  "names": [
-  "Pink Passer (World) (Ja) (v0.01) (Proto) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Pink Passer (World) (Ja) (v0.01) (Proto) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "fb2ec4600c5b0dc2",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Pink Passer (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

@@ -8,13 +8,13 @@
  "md5": "251489fe328ce50b1780279444c5e1cf",
  "sha1": "97988d73e1105d4ec9b4036df59697f11282834a",
  "names": [
-  "Poker (World) (Ja) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Poker (World) (Ja) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "003397d2b237303c",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Poker (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

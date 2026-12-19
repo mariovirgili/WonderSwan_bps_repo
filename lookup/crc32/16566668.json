@@ -8,13 +8,13 @@
  "md5": "82858b990480d65bfac3a744974ef35b",
  "sha1": "6448c0a7b3fc55616ab46114c06b60003def236c",
  "names": [
-  "Moverang (World) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Moverang (World) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "1ac604e9fe5ac577",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Moverang (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

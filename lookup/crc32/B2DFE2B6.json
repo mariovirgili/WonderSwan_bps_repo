@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "B2DFE2B6"
+ },
+ "crc32": "B2DFE2B6",
+ "size": 524288,
+ "md5": "51d694cbbf97691123cb6f772117339e",
+ "sha1": "dc861cf2fee041f0775f403bfc6f6f49afd81a9b",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Judgement Silversword (World) (Ja) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "da8a8ed550411d9a",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Judgement Silversword (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "B2DFE2B6",
+   "target_crc32": "55732697",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Judgement%20Silversword%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "da8a8ed550411d9a1c3f46974dfda597ee8f54cf6ecc17654049232c3dc2151a",
+   "size": 1135,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Judgement%20Silversword%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

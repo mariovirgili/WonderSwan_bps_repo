@@ -8,13 +8,13 @@
  "md5": "191333fc2d441f624fd18e416f0ba4b8",
  "sha1": "b8e5bbe511fa341edc94864941668a5cc7f5b6bd",
  "names": [
-  "Mr. Oha no Ko Bouken - Sai Shuushou Saraba Aishi no Shooting (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Mr. Oha no Ko Bouken - Sai Shuushou Saraba Aishi no Shooting (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "6215d9ef9de0c695",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Mr. Oha no Ko Bouken - Sai Shuushou Saraba Aishi no Shooting (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "BB52342C"
+ },
+ "crc32": "BB52342C",
+ "size": 524288,
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc"
+ ],
+ "patches": [
+  {
+   "id": "de485f0ea793e4d1",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "12 Dots Text Viewer (v0.55) (WonderWitch) (EN v0.9)",
+   "version": "0.55",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "BB52342C",
+   "target_crc32": "F3DB3276",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/12%20Dots%20Text%20Viewer%20%28v0.55%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "de485f0ea793e4d1cb1623ff0614d4bc1b5d0f5de2d6ac0186def81f2a3f927e",
+   "size": 117,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/12%20Dots%20Text%20Viewer%20%28v0.55%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

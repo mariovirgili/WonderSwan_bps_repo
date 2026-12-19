@@ -8,13 +8,13 @@
  "md5": "c8c1f7b00d5f906500691b3a8b34c2ff",
  "sha1": "1fab22afd9b4c709e32bf12c61b03c3d3f58a65d",
  "names": [
-  "Renda Machine (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Renda Machine (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "1e028d284eb900d4",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Renda Machine (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

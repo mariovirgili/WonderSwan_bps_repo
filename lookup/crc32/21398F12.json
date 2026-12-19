@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "21398F12"
+ },
+ "crc32": "21398F12",
+ "size": 524288,
+ "md5": "1cf9821efd3c9e61ba6c8a6cb7c197c6",
+ "sha1": "e76c5d3393adbb541a01df37d2f69a71c7e0db9c",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Radius Theta (World) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "3c2c73a3cdd698e9",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Radius Theta (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "21398F12",
+   "target_crc32": "5FD1CD03",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Radius%20Theta%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "3c2c73a3cdd698e9bb7dab85150140589cc3c65b8bc5581171e1b1cc581e945a",
+   "size": 44,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Radius%20Theta%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

@@ -8,13 +8,13 @@
  "md5": "91e0aa40486cabdbe8511e0b4933e859",
  "sha1": "2dfdcd272974ab2b5ae313f0f0d29662315ebf44",
  "names": [
-  "Arubi (World) (Ja) (v0.08) (Proto) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Arubi (World) (Ja) (v0.08) (Proto) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "040463d714350156",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Arubi (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

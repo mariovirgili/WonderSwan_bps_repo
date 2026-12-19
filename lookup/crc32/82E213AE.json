@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "82E213AE"
+ },
+ "crc32": "82E213AE",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "b0e50b6762e156b9",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Darkhero Figment 2 (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "3951D2D0",
+   "target_crc32": "82E213AE",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Darkhero%20Figment%202%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "b0e50b6762e156b98dca1d58b30d4be9611dfb768be8c47fb20482de4f14ef83",
+   "size": 101595,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Darkhero%20Figment%202%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

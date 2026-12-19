@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "12011b5237fdb7b121a58015eab95415"
+ },
+ "crc32": "EDBDAED6",
+ "size": 524288,
+ "md5": "12011b5237fdb7b121a58015eab95415",
+ "sha1": "351ed3f5fa4c0a58efba358f110d0812a99c3119",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Slipull Lite (World) (Proto) (WonderWitch) (Unl).ws"
+ ],
+ "patches": [
+  {
+   "id": "f54d51b4f99e72af",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Slipull Lite (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "EDBDAED6",
+   "target_crc32": "0BF99DBD",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Slipull%20Lite%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "f54d51b4f99e72af073c63af5f0c21195fbaac4bd2f7037827d92ea7fa9e6a5a",
+   "size": 62,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Slipull%20Lite%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

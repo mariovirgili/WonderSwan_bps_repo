@@ -8,13 +8,13 @@
  "md5": "272e5f7eba5a0f9866420d08c5bcd319",
  "sha1": "b8825693d0106b199d78b0bcb72063095f0babca",
  "names": [
-  "Hoippuru for WonderSwan (World) (Ja) (v2.00) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Hoippuru for WonderSwan (World) (Ja) (v2.00) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "084326dc47e59535",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Hoippuru for WonderSwan (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

@@ -8,13 +8,13 @@
  "md5": "0d2d573cfb01cbc34987dbcdcb6f7af6",
  "sha1": "6b7c041155c3816190f4f46029406bc94aa7dfc1",
  "names": [
-  "Pladel 2 (World) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Pladel 2 (World) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
-   "id": "d47aba3325db47ce",
-   "game": "Ring Infinity",
+   "id": "006e5122d6b90b5d",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Pladel 2 (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",
@@ -23,11 +23,11 @@
    "superseded": false,
    "format": "bps",
    "source_crc32": "9FDC9413",
-   "target_crc32": "DA151578",
+   "target_crc32": "5FE81B90",
    "target_size": 524288,
    "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Pladel%202%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-   "sha256": "d47aba3325db47ce3665b977cc632c073a65eac635ce16cf72332e583c280783",
-   "size": 354,
+   "sha256": "006e5122d6b90b5df63b73b3bc6836e63e24a3137792c903c19553adfd280f2a",
+   "size": 961,
    "source": "mariovirgili/WonderSwanColor-AI_Translation",
    "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Pladel%202%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
   }

@@ -8,13 +8,13 @@
  "md5": "06ed01732bb0d1d4c9f90b8c077d92c4",
  "sha1": "ab3023c4002908317407ab2c20052772f37953b8",
  "names": [
-  "Neojan (World) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Neojan (World) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "4a1f9a91bf7a0c65",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Neojan (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

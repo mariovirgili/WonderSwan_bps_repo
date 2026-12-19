@@ -8,13 +8,13 @@
  "md5": "aed87c8568764cc547409c2ee564411a",
  "sha1": "754c81a748cf5e193ea369d59a52f74e8c86e350",
  "names": [
-  "House Keeper - 1.5 Generation (World) (Ja) (Proto) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "House Keeper - 1.5 Generation (World) (Ja) (Proto) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "18f5988fff89f95b",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "House Keeper - 1.5 Generation (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

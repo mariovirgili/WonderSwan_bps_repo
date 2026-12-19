@@ -8,13 +8,13 @@
  "md5": "9bbc6bc373491c428c92b75306dbef47",
  "sha1": "e5c1c89eebcc365a8a3f3e37f52b6d856d37308f",
  "names": [
-  "Omiyage o Kaou! (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Omiyage o Kaou! (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "d423884b7efda870",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Omiyage o Kaou! (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

@@ -8,13 +8,13 @@
  "md5": "90fb598b7ea00b22806ce2546977d71c",
  "sha1": "59ab9b892492968cd95307159e961ba9243a31c0",
  "names": [
-  "Hayauchi! (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Hayauchi! (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "463c1872e37becb9",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Hayauchi! (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

@@ -8,13 +8,13 @@
  "md5": "ef82747e84da1ff8bce3f60b1dbd05e9",
  "sha1": "37d595e8da81323ad4846f6a9d85a040c5da2c6e",
  "names": [
-  "Jiban Ryuoki - WonderSwan Edition (World) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Jiban Ryuoki - WonderSwan Edition (World) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "6b7183ad8827126f",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Jiban Ryuoki - WonderSwan Edition (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "514BBBD2"
+ },
+ "crc32": "514BBBD2",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "32d50392582ebf83",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Honey (v0.4) (WonderWitch) (EN v0.9)",
+   "version": "0.4",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "5B892C30",
+   "target_crc32": "514BBBD2",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Honey%20%28v0.4%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "32d50392582ebf83c1f40a93fb6bee7899d9f62d6f4f288b833b398bf45fe4f5",
+   "size": 507,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Honey%20%28v0.4%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

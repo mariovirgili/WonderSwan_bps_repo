@@ -8,13 +8,13 @@
  "md5": "44027b176afea111bc56c22224ccd3bf",
  "sha1": "ca1f7273d209cffcfa45ca9d32c90fb68783ff9c",
  "names": [
-  "Chikyou o Mamore Ozon-sou (World) (Ja) (Proto) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Chikyou o Mamore Ozon-sou (World) (Ja) (Proto) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "84ce9bc5759d080b",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Chikyou o Mamore Ozon-sou (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

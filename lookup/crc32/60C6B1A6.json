@@ -8,13 +8,13 @@
  "md5": "dd54f454914303d9457c32b7a4f29a5d",
  "sha1": "d10dfdb196e80b856626fa75a973cd64022f24a5",
  "names": [
-  "Bio Worms (World) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Bio Worms (World) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "0358a79ffcd736a5",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Bio Worms (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

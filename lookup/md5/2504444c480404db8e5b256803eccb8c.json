@@ -8,13 +8,13 @@
  "md5": "2504444c480404db8e5b256803eccb8c",
  "sha1": "6bb3355adb2a54b2ea37d3c3c2213a22c339928c",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "Senbetsu (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "5ee45a16535a4060",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Senbetsu (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

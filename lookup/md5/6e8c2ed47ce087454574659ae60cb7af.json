@@ -8,13 +8,13 @@
  "md5": "6e8c2ed47ce087454574659ae60cb7af",
  "sha1": "7c8727a33d9ed19f39d7a46f7ef7eaf14339fd12",
  "names": [
-  "Mahha de Tsuugaku!! (World) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Mahha de Tsuugaku!! (World) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "9f9efdc7493583a9",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Mahha de Tsuugaku!! (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

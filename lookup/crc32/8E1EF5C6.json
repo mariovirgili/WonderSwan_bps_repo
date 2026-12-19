@@ -8,13 +8,13 @@
  "md5": "c9110860e3ad6136fcbd4146a59d334e",
  "sha1": "e6a82aee826f99aef14c8a7d4907f7acb5a0c03c",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "Triangle (World) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "59766d6da19c8b00",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Triangle (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

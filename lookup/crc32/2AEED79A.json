@@ -6,12 +6,12 @@
  "crc32": "2AEED79A",
  "size": 524288,
  "names": [
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc"
  ],
  "patches": [
   {
    "id": "37c8f36b313d3600",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "SLG Kyara Idou Sanpuru (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

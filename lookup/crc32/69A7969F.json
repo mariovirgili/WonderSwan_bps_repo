@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "69A7969F"
+ },
+ "crc32": "69A7969F",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "60b6f4499c9a1b19",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Shinobi, The (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "CF087D98",
+   "target_crc32": "69A7969F",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Shinobi%2C%20The%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "60b6f4499c9a1b1974b2bc12de48c705a94925de5d40a73d1324fe0600732536",
+   "size": 44,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Shinobi%2C%20The%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

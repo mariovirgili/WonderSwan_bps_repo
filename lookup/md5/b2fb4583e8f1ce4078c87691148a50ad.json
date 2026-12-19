@@ -8,13 +8,13 @@
  "md5": "b2fb4583e8f1ce4078c87691148a50ad",
  "sha1": "9a61fe249f8ab9518ebf6702ba728ef4eb20a992",
  "names": [
-  "Ice Cream Shop (World) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Ice Cream Shop (World) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "aa7f923c184e8f5b",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Ice Cream Shop (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

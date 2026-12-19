@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "15D6E08D"
+ },
+ "crc32": "15D6E08D",
+ "size": 524288,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "72dc9d747e909a3f",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Pocket Musician (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "C0AE5C27",
+   "target_crc32": "15D6E08D",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Pocket%20Musician%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "72dc9d747e909a3f2310d6a1ec995d911e6dc3dc1e8df1378b5c6c90598f13b8",
+   "size": 7070,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Pocket%20Musician%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ]
+}

@@ -8,13 +8,13 @@
  "md5": "56c0bfcc7a5afd6822a0141b00d7477a",
  "sha1": "490a31811c85aa9a71ae9dcf77f3fd1a39b368b5",
  "names": [
-  "Datchuchu (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Datchuchu (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "cbbbb2e7d5139a47",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Datchuchu (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

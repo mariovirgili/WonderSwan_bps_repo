@@ -8,13 +8,13 @@
  "md5": "e87d281ad7a79e3f392d13bd6031c818",
  "sha1": "cadd951a2ee49333a645e363f6fe072f8768ab75",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "Star Ochi (World) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "df109344272e9f6a",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Star Ochi (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

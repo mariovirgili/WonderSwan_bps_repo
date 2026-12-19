@@ -8,13 +8,13 @@
  "md5": "8f94b805c66528ea578053e1f250cd93",
  "sha1": "68bd4a32428d81743e76057df428775efcd86cb8",
  "names": [
-  "Reversi (World) (Ja) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Reversi (World) (Ja) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "98aa0d3f11b00517",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Reversi (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

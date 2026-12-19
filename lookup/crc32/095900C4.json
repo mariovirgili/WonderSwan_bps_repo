@@ -9,12 +9,12 @@
  "sha1": "3a12b097f256590604f633e29ba4ad46573643d8",
  "names": [
   "15 Game (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc"
  ],
  "patches": [
   {
    "id": "17f03844aeeb9534",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "15 Game (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

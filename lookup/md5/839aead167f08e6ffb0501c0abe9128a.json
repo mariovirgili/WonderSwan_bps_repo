@@ -8,13 +8,13 @@
  "md5": "839aead167f08e6ffb0501c0abe9128a",
  "sha1": "cc536eaa48f3f3d35c58d3916ef993da4e3e8498",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "Taisen Othello Game (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "3d9f6bc8dd8b4f67",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Taisen Othello Game (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

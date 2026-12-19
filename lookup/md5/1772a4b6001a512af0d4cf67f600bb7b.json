@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "1772a4b6001a512af0d4cf67f600bb7b"
+ },
+ "crc32": "5D6A60E0",
+ "size": 524288,
+ "md5": "1772a4b6001a512af0d4cf67f600bb7b",
+ "sha1": "2852443d640249e415a6657335f1d304bd24666b",
+ "names": [
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Petit Shooo (World) (WonderWitch) (Unl).wsc"
+ ],
+ "patches": [
+  {
+   "id": "bd02d937616de9ad",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
+   "variant": "Petit Shooo (WonderWitch) (EN v0.9)",
+   "version": "0.9",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "5D6A60E0",
+   "target_crc32": "8A9D6870",
+   "target_size": 524288,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Petit%20Shooo%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
+   "sha256": "bd02d937616de9ad1140dc0fc5cd4cd7f2a2432f4e2c8838f18df8f6f048636e",
+   "size": 205,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Petit%20Shooo%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+  }
+ ],
+ "produced_by": []
+}

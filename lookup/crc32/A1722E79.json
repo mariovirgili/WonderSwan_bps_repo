@@ -8,13 +8,13 @@
  "md5": "b65a5034f5ddc920f0de1c69b500e2b8",
  "sha1": "95d3f7b07d3b191163b6e49a09f54330307cdff4",
  "names": [
-  "EF-Cribbage (World) (Ja) (v0.28) (Proto) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "EF-Cribbage (World) (Ja) (v0.28) (Proto) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "9c0b2d8c0dcd1904",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "EF-Cribbage (v0.28) (WonderWitch) (EN v0.9)",
    "version": "0.28",
    "language": "en",

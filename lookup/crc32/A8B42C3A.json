@@ -8,13 +8,13 @@
  "md5": "4df231db0c2155b56b3f5d9a12e967c9",
  "sha1": "eea884df6486abe65d1580b44224b07c3a6514f9",
  "names": [
-  "Dai Meikyuu (World) (Ja) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Dai Meikyuu (World) (Ja) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "e3036f9f0db4cb3b",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Dai Meikyuu (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

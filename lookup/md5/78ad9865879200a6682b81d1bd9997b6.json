@@ -8,13 +8,13 @@
  "md5": "78ad9865879200a6682b81d1bd9997b6",
  "sha1": "e47a0219abdae7251045defbd4dc78715f2e68ad",
  "names": [
-  "Denkou Keijiki (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Denkou Keijiki (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "fd9e298de6f7a2fd",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Denkou Keijiki (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

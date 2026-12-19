@@ -8,13 +8,13 @@
  "md5": "9a3b89f86a19cce6ca3f5b3fa457a603",
  "sha1": "bb14d8e1681d351bb8e14eec04d2fef1d9d5bfa2",
  "names": [
-  "Invader DX & Boss DX (World) (Ja) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Invader DX & Boss DX (World) (Ja) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
-   "id": "b9ab14c8ac95ca12",
-   "game": "Ring Infinity",
+   "id": "2f051c9acfe3a455",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Invader DX & Boss DX (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",
@@ -23,11 +23,11 @@
    "superseded": false,
    "format": "bps",
    "source_crc32": "106CBD97",
-   "target_crc32": "296C91A8",
+   "target_crc32": "42EA9BA3",
    "target_size": 524288,
    "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Invader%20DX%20%26%20Boss%20DX%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-   "sha256": "b9ab14c8ac95ca125b795668ae1dd2dd4950fb4227124429c2545d95cf7bf406",
-   "size": 1886,
+   "sha256": "2f051c9acfe3a455063d302ce55caf3784d485372f216c7a8565063ecfd743bd",
+   "size": 3813,
    "source": "mariovirgili/WonderSwanColor-AI_Translation",
    "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Invader%20DX%20%26%20Boss%20DX%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
   }

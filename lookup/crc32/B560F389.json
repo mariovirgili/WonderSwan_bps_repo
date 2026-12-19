@@ -8,13 +8,13 @@
  "md5": "99175a62b73bec5e8789152b88d959da",
  "sha1": "33360eb754ed0fadb10e0d709f5c19bf7494597e",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "Yuuki Paint (World) (v1.01) (WonderWitch) (WWGP2001) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "b1cb98320599868a",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Yuuki Paint (v1.01) (WonderWitch) (EN v0.9)",
    "version": "1.01",
    "language": "en",

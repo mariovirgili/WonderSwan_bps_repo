@@ -9,12 +9,12 @@
  "sha1": "372e5bf6b77241142b1a914512f9b42d0ba98893",
  "names": [
   "3D Othello (World) (Ja) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc"
  ],
  "patches": [
   {
    "id": "40229065abafe0ee",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "3D Othello (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

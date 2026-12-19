@@ -8,13 +8,13 @@
  "md5": "fa596d2ea26361cea8a68abbf8f71134",
  "sha1": "16b72bf9b283cad08de33b32486c9996c0aacafe",
  "names": [
-  "Balloon (World) (WonderWitch) (Unl).ws",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Balloon (World) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "3a92a95ccdb667ea",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Balloon (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

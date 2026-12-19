@@ -8,13 +8,13 @@
  "md5": "e08e74129419447e2b1be4a8c183de12",
  "sha1": "41cb5404a1d1e6d03baeb40afc3a81d0d30fb169",
  "names": [
-  "Ring Infinity (Japan)",
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
   "Yopparau Game for WonderWitch (World) (WonderWitch) (Unl).ws"
  ],
  "patches": [
   {
    "id": "48f31dee0f5d4ba9",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Yopparau Game for WonderWitch (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",

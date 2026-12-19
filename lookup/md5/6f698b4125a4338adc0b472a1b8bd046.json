@@ -8,13 +8,13 @@
  "md5": "6f698b4125a4338adc0b472a1b8bd046",
  "sha1": "8ac7f5e8bc7a1df17b851496ca8c143fccde7d9f",
  "names": [
-  "Darkhero Figment 2 (World) (Ja) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Darkhero Figment 2 (World) (Ja) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
-   "id": "3da7766fb8a54322",
-   "game": "Ring Infinity",
+   "id": "b0e50b6762e156b9",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Darkhero Figment 2 (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",
@@ -23,11 +23,11 @@
    "superseded": false,
    "format": "bps",
    "source_crc32": "3951D2D0",
-   "target_crc32": "D52DD43F",
+   "target_crc32": "82E213AE",
    "target_size": 524288,
    "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/_files/wonderwitch/patches/Darkhero%20Figment%202%20%28WonderWitch%29%20%28EN%20v0.9%29.bps",
-   "sha256": "3da7766fb8a54322bdd0665afe78c1582063c03638338ae29b773fe928b6b6cb",
-   "size": 98234,
+   "sha256": "b0e50b6762e156b98dca1d58b30d4be9611dfb768be8c47fb20482de4f14ef83",
+   "size": 101595,
    "source": "mariovirgili/WonderSwanColor-AI_Translation",
    "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Darkhero%20Figment%202%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
   }

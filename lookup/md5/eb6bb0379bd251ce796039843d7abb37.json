@@ -8,13 +8,13 @@
  "md5": "eb6bb0379bd251ce796039843d7abb37",
  "sha1": "1346956e01b71c3e31a4bb1df3b090c4a1c0650d",
  "names": [
-  "Hebi (World) (Ja) (WonderWitch) (Unl).wsc",
-  "Ring Infinity (Japan)"
+  "Alchemist Marie & Elie - Futari no Atelier (Japan) (Demo) (WonderWitch).wsc",
+  "Hebi (World) (Ja) (WonderWitch) (Unl).wsc"
  ],
  "patches": [
   {
    "id": "5e21725bcf804290",
-   "game": "Ring Infinity",
+   "game": "Alchemist Marie & Elie - Futari no Atelier (WonderWitch)",
    "variant": "Hebi (WonderWitch) (EN v0.9)",
    "version": "0.9",
    "language": "en",
