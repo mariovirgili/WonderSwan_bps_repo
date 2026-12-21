@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "8A51F881"
+ },
+ "crc32": "8A51F881",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "57cfcd4a4570caf1",
+   "game": "Digimon Medley, Digital Partner & D-1 Tamers - Unlock hacks",
+   "variant": "D1Tamers_Japan_Rev1_WonderGateUnlock",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "62F4E4B4",
+   "target_crc32": "8A51F881",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonUnlockHacks_1.0/D1Tamers_Japan_Rev1_WonderGateUnlock.bps",
+   "sha256": "57cfcd4a4570caf1baf400bb029086e0786df6ddc8e4a2506a0b56678c5bcd23",
+   "size": 78,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
+   "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+  }
+ ]
+}

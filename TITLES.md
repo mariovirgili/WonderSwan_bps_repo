@@ -5,11 +5,11 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | WonderSwan | 219 | 159 (+8 ⚠️ another dump) |
-| WonderSwan Color | 229 | 165 (+1 ⚠️ another dump) |
+| WonderSwan Color | 229 | 166 (+1 ⚠️ another dump) |
 
-Last change to the patch catalog: 2026-12-19.
+Last change to the patch catalog: 2026-12-21.
 
-## Titles with translation patches (333)
+## Titles with translation patches (334)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -72,6 +72,7 @@ Last change to the patch catalog: 2026-12-19.
 | ⚠️ | Dicing Knight. (Japan) | WonderSwan Color | ⚠️ for another dump of this title (ROM CRC32 `D28DC930`): **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dicing-knight-v1.2) |
 | ✅ | Digimon Adventure - Anode Tamer (Japan) (Rev 1) | WonderSwan | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonAnodeTamer_0.9) |
 | ✅ | Digimon Adventure - Cathode Tamer (Japan) | WonderSwan | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonCathodeTamer_0.9) |
+| ✅ | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0) |
 | ✅ | Digimon Adventure Campaign (Japan) (Limited Version) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/digimon-adventure-campaign-v1.0) |
 | ✅ | Digimon Tamers - Battle Spirit Ver. 1.5 (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonTamersBattleSpirit15_0.9) |
 | ✅ | Digimon Tamers - Brave Tamer (Japan) (Rev 1) | WonderSwan Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Digimon-tamers_v0.9) |
@@ -612,7 +613,7 @@ Last change to the patch catalog: 2026-12-19.
 | ⚠️ | **Dicing Knight. (Japan)** | `1887389C` | ⚠️ for another dump of this title (ROM CRC32 `D28DC930`): **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dicing-knight-v1.2) |
 |  | Digimon - Anode Tamer & Cathode Tamer - Veedramon Version (Hong Kong) (En) | `77689273` | — |
 |  | Digimon - Anode Tamer & Cathode Tamer - Veedramon Version (Korea) (En) | `7B2A02E3` | — |
-|  | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1) (WS Compatible) | `62F4E4B4` | — |
+| ✅ | **Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1) (WS Compatible)** | `62F4E4B4` | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0) |
 |  | Digimon Adventure 02 - D1 Tamers (Japan) (WS Compatible) | `4D28637E` | — |
 |  | Digimon Tamers - Battle Spirit (Japan, Korea) (En,Ja) | `C927BFCB` | — |
 | ✅ | **Digimon Tamers - Battle Spirit Ver. 1.5 (Japan)** | `6CAAD4A2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonTamersBattleSpirit15_0.9) |
@@ -805,7 +806,7 @@ Last change to the patch catalog: 2026-12-19.
 | ✅ | **Yuuki Paint (World) (v1.01) (WonderWitch) (WWGP2001)** | `B560F389` | **English**: [mariovirgili v1.01](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Yuuki%20Paint%20%28v1.01%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **Yuuki Paint (World) (v1.20) (WonderWitch)** | `21FA994C` | **English**: [mariovirgili v1.20](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Yuuki%20Paint%20%28v1.20%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 
-## Other ROM versions with patches (42)
+## Other ROM versions with patches (43)
 
 Patches made for a ROM that is not in the lists above (another dump, revision or a modified ROM).
 
@@ -842,6 +843,7 @@ Patches made for a ROM that is not in the lists above (another dump, revision or
 | Bishoujo Senshi Sailor Moon S | `FE7374D2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SailorMoonS_GG_0.9) |
 | Densha de Go 2 | `06D88203` | **English**: [Gand46 v0.4.17](https://github.com/Gand46/Densha-de-Go-2-Wonderswan-English-Translation-AI_GPT/blob/main/densha/patches/Densha_de_Go_2_EN_v0.4.17_from_v0.4.16_INCREMENTAL.bps) |
 | Digimon Medley & Digital Partner - Unlock All Digimon | `33054FE3` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0) |
+| Digimon Medley, Digital Partner & D-1 Tamers - Unlock hacks | `74A1AE86` | **English**: [mariovirgili v0.97](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0) |
 | Front Mission | `A6C6E19B` | **English**: [Gand46 v033](https://github.com/Gand46/Front-Mission-Wonderswan-English-Translation-AI_GPT/blob/main/history/v034/history/v033/patches/v033_TEST_from_v032.bps) |
 | GnG Trainer | `EE8B3230` | **English**: [mariovirgili](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Test) |
 | Kakutou Ryouri Densetsu Bistro Recipe - Gekitou Foodon Battle Hen (Game Boy Color) | `459A126B` | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipeGBC_0.9) |
