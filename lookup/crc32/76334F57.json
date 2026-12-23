@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "76334F57"
+ },
+ "crc32": "76334F57",
+ "size": 4194304,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "477b0e917c2fac9d",
+   "game": "Digimon Medley, Digital Partner & D-1 Tamers - Unlock hacks",
+   "variant": "D1Tamers_EN_v0.97_WonderGateUnlock_v1.2",
+   "version": "0.97",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "74A1AE86",
+   "target_crc32": "76334F57",
+   "target_size": 4194304,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonUnlockHacks_1.0/D1Tamers_EN_v0.97_WonderGateUnlock_v1.2.bps",
+   "sha256": "477b0e917c2fac9da603c5ecc9ed96837a0ff9350f7b36d073a1a420b0b1b2ee",
+   "size": 257,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
+   "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
+  }
+ ]
+}

@@ -72,7 +72,7 @@ Last change to the patch catalog: 2026-12-23.
 | ⚠️ | Dicing Knight. (Japan) | WonderSwan Color | ⚠️ for another dump of this title (ROM CRC32 `D28DC930`): **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dicing-knight-v1.2) |
 | ✅ | Digimon Adventure - Anode Tamer (Japan) (Rev 1) | WonderSwan | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonAnodeTamer_0.9) |
 | ✅ | Digimon Adventure - Cathode Tamer (Japan) | WonderSwan | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonCathodeTamer_0.9) |
-| ✅ | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0) |
+| ✅ | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1) (WS Compatible) | WonderSwan Color | **English**: [mariovirgili v1.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0) |
 | ✅ | Digimon Adventure Campaign (Japan) (Limited Version) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/digimon-adventure-campaign-v1.0) |
 | ✅ | Digimon Tamers - Battle Spirit Ver. 1.5 (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonTamersBattleSpirit15_0.9) |
 | ✅ | Digimon Tamers - Brave Tamer (Japan) (Rev 1) | WonderSwan Color | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Digimon-tamers_v0.9) |
@@ -614,7 +614,7 @@ Last change to the patch catalog: 2026-12-23.
 | ⚠️ | **Dicing Knight. (Japan)** | `1887389C` | ⚠️ for another dump of this title (ROM CRC32 `D28DC930`): **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dicing-knight-v1.2) |
 |  | Digimon - Anode Tamer & Cathode Tamer - Veedramon Version (Hong Kong) (En) | `77689273` | — |
 |  | Digimon - Anode Tamer & Cathode Tamer - Veedramon Version (Korea) (En) | `7B2A02E3` | — |
-| ✅ | **Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1) (WS Compatible)** | `62F4E4B4` | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0) |
+| ✅ | **Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1) (WS Compatible)** | `62F4E4B4` | **English**: [mariovirgili v1.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0) |
 |  | Digimon Adventure 02 - D1 Tamers (Japan) (WS Compatible) | `4D28637E` | — |
 |  | Digimon Tamers - Battle Spirit (Japan, Korea) (En,Ja) | `C927BFCB` | — |
 | ✅ | **Digimon Tamers - Battle Spirit Ver. 1.5 (Japan)** | `6CAAD4A2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonTamersBattleSpirit15_0.9) |

@@ -4722,7 +4722,7 @@
      "size": 56,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
-     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     }
    ],
    "produced_by": [
@@ -7795,7 +7795,7 @@
      "size": 56,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
-     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     }
    ],
    "produced_by": []
@@ -14688,7 +14688,7 @@
      "size": 49,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
-     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     }
    ]
   },
@@ -14910,7 +14910,7 @@
      "size": 47,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
-     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     }
    ]
   },
@@ -15373,13 +15373,33 @@
    ],
    "patches": [
     {
+     "id": "3a3782af8f5c01ab",
+     "game": "Digimon Medley, Digital Partner & D-1 Tamers - Unlock hacks",
+     "variant": "D1Tamers_Japan_Rev1_WonderGateUnlock_v1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "62F4E4B4",
+     "target_crc32": "6AF9C948",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonUnlockHacks_1.0/D1Tamers_Japan_Rev1_WonderGateUnlock_v1.2.bps",
+     "sha256": "3a3782af8f5c01ab749f5c0be58d8d4909b1de9327a014020a1df94fe7836035",
+     "size": 115,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
+    },
+    {
      "id": "57cfcd4a4570caf1",
      "game": "Digimon Medley, Digital Partner & D-1 Tamers - Unlock hacks",
      "variant": "D1Tamers_Japan_Rev1_WonderGateUnlock",
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "62F4E4B4",
@@ -15390,7 +15410,7 @@
      "size": 78,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
-     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     }
    ],
    "produced_by": []
@@ -16055,6 +16075,34 @@
     }
    ]
   },
+  "6AF9C948": {
+   "crc32": "6AF9C948",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "3a3782af8f5c01ab",
+     "game": "Digimon Medley, Digital Partner & D-1 Tamers - Unlock hacks",
+     "variant": "D1Tamers_Japan_Rev1_WonderGateUnlock_v1.2",
+     "version": "1.2",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "62F4E4B4",
+     "target_crc32": "6AF9C948",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonUnlockHacks_1.0/D1Tamers_Japan_Rev1_WonderGateUnlock_v1.2.bps",
+     "sha256": "3a3782af8f5c01ab749f5c0be58d8d4909b1de9327a014020a1df94fe7836035",
+     "size": 115,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
+    }
+   ]
+  },
   "6B22E5D1": {
    "crc32": "6B22E5D1",
    "size": 4194304,
@@ -16142,34 +16190,6 @@
     }
    ],
    "produced_by": []
-  },
-  "6BD12B48": {
-   "crc32": "6BD12B48",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "90ce723ad6d63e36",
-     "game": "Saint Seiya - Ougon Densetsu Hen - Perfect Edition",
-     "variant": "Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.PT-BR.v0.1.2",
-     "version": "0.1.2",
-     "language": "pt",
-     "platform": "wonderswan_color",
-     "latest": false,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "6E8A792D",
-     "target_crc32": "6BD12B48",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SaintSeiya_PT-BR_0.1/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.PT-BR.v0.1.2.bps",
-     "sha256": "90ce723ad6d63e36e479f510c43372e5cdd7dfd724111e3597d2407e65022b78",
-     "size": 85038,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_PT-BR_0.1",
-     "notes": "**Saint Seiya: Ougon Densetsu Hen Perfect Edition** is a 2003 WonderSwan Color game by Bandai, a remake of the 1987 Famicom game, released only in Japan. This is a **Brazilian Portuguese** version of the English translation v0.9.6, made at the request of a Brazilian player. It uses the names of the Brazilian dub, *Os Cavaleiros do Zodíaco*: Cavaleiros, Armaduras, Atena, Grande Mestre, Mestre Ancião, Máscara da Morte, Aioria, Miro, Afrodite, Meteoro de Pégaso, Cólera do Dragão, Pó de Diamante...\n\n**v0.9.3 is a test version for review:** it has not been checked by a native speaker yet.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the .bps patches to *Saint Seiya - Ougon Densetsu Hen - Perfect Edition (Japan).wsc* (2 MB, CRC32 6E8A792D) with Floating IPS, beat or ROM Patcher JS. Keep the .wsc extension.\n\n* Normal: `Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.9.3).bps`, result CRC32 B83EE901.\n* ALL CAPS: `Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.9.3, ALL CAPS).bps`, result CRC32 70E1A227.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.9.3).bps\" \"Saint Seiya - Ougon Densetsu Hen - …"
-    }
-   ]
   },
   "6BF51472": {
    "crc32": "6BF51472",
@@ -16585,46 +16605,6 @@
      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SaintSeiya_PT-BR_0.1/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.PT-BR.v0.9.3.ALL.CAPS.bps",
      "sha256": "4cea0eb5356950d1ef9449cd9ee1ed4d2b0347c25e5bd750f60662da460c9759",
      "size": 85292,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_PT-BR_0.1",
-     "notes": "**Saint Seiya: Ougon Densetsu Hen Perfect Edition** is a 2003 WonderSwan Color game by Bandai, a remake of the 1987 Famicom game, released only in Japan. This is a **Brazilian Portuguese** version of the English translation v0.9.6, made at the request of a Brazilian player. It uses the names of the Brazilian dub, *Os Cavaleiros do Zodíaco*: Cavaleiros, Armaduras, Atena, Grande Mestre, Mestre Ancião, Máscara da Morte, Aioria, Miro, Afrodite, Meteoro de Pégaso, Cólera do Dragão, Pó de Diamante...\n\n**v0.9.3 is a test version for review:** it has not been checked by a native speaker yet.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the .bps patches to *Saint Seiya - Ougon Densetsu Hen - Perfect Edition (Japan).wsc* (2 MB, CRC32 6E8A792D) with Floating IPS, beat or ROM Patcher JS. Keep the .wsc extension.\n\n* Normal: `Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.9.3).bps`, result CRC32 B83EE901.\n* ALL CAPS: `Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.9.3, ALL CAPS).bps`, result CRC32 70E1A227.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.9.3).bps\" \"Saint Seiya - Ougon Densetsu Hen - …"
-    },
-    {
-     "id": "90ce723ad6d63e36",
-     "game": "Saint Seiya - Ougon Densetsu Hen - Perfect Edition",
-     "variant": "Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.PT-BR.v0.1.2",
-     "version": "0.1.2",
-     "language": "pt",
-     "platform": "wonderswan_color",
-     "latest": false,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "6E8A792D",
-     "target_crc32": "6BD12B48",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SaintSeiya_PT-BR_0.1/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.PT-BR.v0.1.2.bps",
-     "sha256": "90ce723ad6d63e36e479f510c43372e5cdd7dfd724111e3597d2407e65022b78",
-     "size": 85038,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_PT-BR_0.1",
-     "notes": "**Saint Seiya: Ougon Densetsu Hen Perfect Edition** is a 2003 WonderSwan Color game by Bandai, a remake of the 1987 Famicom game, released only in Japan. This is a **Brazilian Portuguese** version of the English translation v0.9.6, made at the request of a Brazilian player. It uses the names of the Brazilian dub, *Os Cavaleiros do Zodíaco*: Cavaleiros, Armaduras, Atena, Grande Mestre, Mestre Ancião, Máscara da Morte, Aioria, Miro, Afrodite, Meteoro de Pégaso, Cólera do Dragão, Pó de Diamante...\n\n**v0.9.3 is a test version for review:** it has not been checked by a native speaker yet.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the .bps patches to *Saint Seiya - Ougon Densetsu Hen - Perfect Edition (Japan).wsc* (2 MB, CRC32 6E8A792D) with Floating IPS, beat or ROM Patcher JS. Keep the .wsc extension.\n\n* Normal: `Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.9.3).bps`, result CRC32 B83EE901.\n* ALL CAPS: `Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.9.3, ALL CAPS).bps`, result CRC32 70E1A227.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.9.3).bps\" \"Saint Seiya - Ougon Densetsu Hen - …"
-    },
-    {
-     "id": "42261ed9cb51da6e",
-     "game": "Saint Seiya - Ougon Densetsu Hen - Perfect Edition",
-     "variant": "Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.PT-BR.v0.1.2.ALL.CAPS",
-     "version": "0.1.2",
-     "language": "pt",
-     "platform": "wonderswan_color",
-     "latest": false,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "6E8A792D",
-     "target_crc32": "892B0306",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SaintSeiya_PT-BR_0.1/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.PT-BR.v0.1.2.ALL.CAPS.bps",
-     "sha256": "42261ed9cb51da6ebf2ccc87ab36954f80e1d3fb8ee1a14137bcdbaa97afd339",
-     "size": 85035,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_PT-BR_0.1",
      "notes": "**Saint Seiya: Ougon Densetsu Hen Perfect Edition** is a 2003 WonderSwan Color game by Bandai, a remake of the 1987 Famicom game, released only in Japan. This is a **Brazilian Portuguese** version of the English translation v0.9.6, made at the request of a Brazilian player. It uses the names of the Brazilian dub, *Os Cavaleiros do Zodíaco*: Cavaleiros, Armaduras, Atena, Grande Mestre, Mestre Ancião, Máscara da Morte, Aioria, Miro, Afrodite, Meteoro de Pégaso, Cólera do Dragão, Pó de Diamante...\n\n**v0.9.3 is a test version for review:** it has not been checked by a native speaker yet.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the .bps patches to *Saint Seiya - Ougon Densetsu Hen - Perfect Edition (Japan).wsc* (2 MB, CRC32 6E8A792D) with Floating IPS, beat or ROM Patcher JS. Keep the .wsc extension.\n\n* Normal: `Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.9.3).bps`, result CRC32 B83EE901.\n* ALL CAPS: `Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.9.3, ALL CAPS).bps`, result CRC32 70E1A227.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.9.3).bps\" \"Saint Seiya - Ougon Densetsu Hen - …"
@@ -17447,7 +17427,27 @@
      "size": 78,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
-     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
+    },
+    {
+     "id": "477b0e917c2fac9d",
+     "game": "Digimon Medley, Digital Partner & D-1 Tamers - Unlock hacks",
+     "variant": "D1Tamers_EN_v0.97_WonderGateUnlock_v1.2",
+     "version": "0.97",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "74A1AE86",
+     "target_crc32": "76334F57",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonUnlockHacks_1.0/D1Tamers_EN_v0.97_WonderGateUnlock_v1.2.bps",
+     "sha256": "477b0e917c2fac9da603c5ecc9ed96837a0ff9350f7b36d073a1a420b0b1b2ee",
+     "size": 257,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     }
    ],
    "produced_by": []
@@ -17592,6 +17592,34 @@
      "size": 239,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Yuuki%20Paint%20%28v1.01%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps"
+    }
+   ]
+  },
+  "76334F57": {
+   "crc32": "76334F57",
+   "size": 4194304,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "477b0e917c2fac9d",
+     "game": "Digimon Medley, Digital Partner & D-1 Tamers - Unlock hacks",
+     "variant": "D1Tamers_EN_v0.97_WonderGateUnlock_v1.2",
+     "version": "0.97",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "74A1AE86",
+     "target_crc32": "76334F57",
+     "target_size": 4194304,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/DigimonUnlockHacks_1.0/D1Tamers_EN_v0.97_WonderGateUnlock_v1.2.bps",
+     "sha256": "477b0e917c2fac9da603c5ecc9ed96837a0ff9350f7b36d073a1a420b0b1b2ee",
+     "size": 257,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     }
    ]
   },
@@ -17766,7 +17794,7 @@
      "size": 56,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
-     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     }
    ]
   },
@@ -19637,7 +19665,7 @@
      "size": 56,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
-     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     },
     {
      "id": "a805471859c5fb77",
@@ -20514,7 +20542,7 @@
      "size": 49,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
-     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     }
    ],
    "produced_by": [
@@ -20603,34 +20631,6 @@
     }
    ],
    "produced_by": []
-  },
-  "892B0306": {
-   "crc32": "892B0306",
-   "size": 2097152,
-   "names": [],
-   "patches": [],
-   "produced_by": [
-    {
-     "id": "42261ed9cb51da6e",
-     "game": "Saint Seiya - Ougon Densetsu Hen - Perfect Edition",
-     "variant": "Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.PT-BR.v0.1.2.ALL.CAPS",
-     "version": "0.1.2",
-     "language": "pt",
-     "platform": "wonderswan_color",
-     "latest": false,
-     "superseded": false,
-     "format": "bps",
-     "source_crc32": "6E8A792D",
-     "target_crc32": "892B0306",
-     "target_size": 2097152,
-     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/SaintSeiya_PT-BR_0.1/Saint.Seiya.-.Ougon.Densetsu.Hen.-.Perfect.Edition.PT-BR.v0.1.2.ALL.CAPS.bps",
-     "sha256": "42261ed9cb51da6ebf2ccc87ab36954f80e1d3fb8ee1a14137bcdbaa97afd339",
-     "size": 85035,
-     "source": "mariovirgili/WonderSwanColor-AI_Translation",
-     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SaintSeiya_PT-BR_0.1",
-     "notes": "**Saint Seiya: Ougon Densetsu Hen Perfect Edition** is a 2003 WonderSwan Color game by Bandai, a remake of the 1987 Famicom game, released only in Japan. This is a **Brazilian Portuguese** version of the English translation v0.9.6, made at the request of a Brazilian player. It uses the names of the Brazilian dub, *Os Cavaleiros do Zodíaco*: Cavaleiros, Armaduras, Atena, Grande Mestre, Mestre Ancião, Máscara da Morte, Aioria, Miro, Afrodite, Meteoro de Pégaso, Cólera do Dragão, Pó de Diamante...\n\n**v0.9.3 is a test version for review:** it has not been checked by a native speaker yet.\n\n> **Please read:** this translation was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play. It must **never be uploaded to romhacking sites** (romhacking.net and the like): it isn't up to the standard of a real fan translation and doesn't belong there.\n\n**How to patch**\n\nApply one of the .bps patches to *Saint Seiya - Ougon Densetsu Hen - Perfect Edition (Japan).wsc* (2 MB, CRC32 6E8A792D) with Floating IPS, beat or ROM Patcher JS. Keep the .wsc extension.\n\n* Normal: `Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.9.3).bps`, result CRC32 B83EE901.\n* ALL CAPS: `Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.9.3, ALL CAPS).bps`, result CRC32 70E1A227.\n\nWith Floating IPS on the command line:\n\n    flips --apply \"Saint Seiya - Ougon Densetsu Hen - Perfect Edition (PT-BR v0.9.3).bps\" \"Saint Seiya - Ougon Densetsu Hen - …"
-    }
-   ]
   },
   "89B8939E": {
    "crc32": "89B8939E",
@@ -20765,7 +20765,7 @@
      "version": "1.0",
      "language": "en",
      "platform": "wonderswan_color",
-     "latest": true,
+     "latest": false,
      "superseded": false,
      "format": "bps",
      "source_crc32": "62F4E4B4",
@@ -20776,7 +20776,7 @@
      "size": 78,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
-     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     }
    ]
   },
@@ -23655,7 +23655,7 @@
      "size": 78,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
-     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     }
    ]
   },
@@ -27354,7 +27354,7 @@
      "size": 47,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
-     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     }
    ],
    "produced_by": []
@@ -28941,7 +28941,7 @@
      "size": 56,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
-     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     }
    ]
   },
@@ -33131,7 +33131,7 @@
      "size": 56,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
-     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     }
    ]
   },
@@ -35373,7 +35373,7 @@
      "size": 56,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
-     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     }
    ]
   },
@@ -37339,7 +37339,7 @@
      "size": 56,
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0",
-     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**New: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `D1Tamers_EN_v0.97_WonderGateUnlock.bps` | Nikc's English translation v0.97, CRC32 74A1AE86 | 9C04B2B3 |\n| `D1Tamers_Japan_Rev1_WonderGateUnlock.bps` | Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1), CRC32 62F4E4B4 | 8A51F881 |\n\nThe English translation is by Nikc and is not included: apply it first.\n\n**Digimon Tamers: Digimon Medley (WonderSwan Color): Unlock …"
+     "notes": "**Digimon unlock hacks** for three WonderSwan Digimon games with content that needed link devices or online services (D-Ark, virtual pets, PocketStation, WonderGate). Small cheat patches made by Claude; /u/Gio-74 did only a final check.\n\n**Updated to v1.2: Digimon Adventure 02: D-1 Tamers (WonderSwan Color): WonderGate Unlock**\n\nRestores the content that needed the WonderGate online service. After the ending all four gates are open, and the final map and its boss depend on how many of the four towers have been cleared:\n\n| Towers cleared | Final map | Boss |\n| --- | --- | --- |\n| 1 | green | Moon=Millenniummon |\n| 2 | red | Volcamon |\n| 3 | yellow | Mummymon |\n| 4 | blue | Arukenimon |\n\n* Nikc's English translation v0.97 already opens the gates (register with Jijimon after the ending), but all at once, so the game goes straight to the blue map. With this patch the red and yellow maps and their bosses can be reached too.\n* A save with all four towers already cleared only shows the blue map.\n* Nothing changes before the ending. The online tournament and rankings are not restored.\n* **New in v1.2, Link List** (WonderWave Gym, \"WonderWave\"): 8 of the 136 lines always stayed empty: Infermon, GranKuwagamon, Shadramon, Quetzalmon, Baronmon, Tylomon, Thunderballmon and ShellNumemon, which are not Digimon of this game. They are now shown, with English names in the English version. They can only be selected in that list, not used as partners. The other lines still need the Digimon to …"
     }
    ],
    "produced_by": []

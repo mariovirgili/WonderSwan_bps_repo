@@ -2848,22 +2848,6 @@
   "asset:mariovirgili/WonderSwanColor-AI_Translation:790501398:2026-11-25T07:16:52Z:86100": {
    "entries": []
   },
-  "asset:mariovirgili/WonderSwanColor-AI_Translation:798143626:2026-11-26T23:34:38Z:85038": {
-   "entries": [
-    "90ce723ad6d63e36e479f510c43372e5cdd7dfd724111e3597d2407e65022b78"
-   ]
-  },
-  "asset:mariovirgili/WonderSwanColor-AI_Translation:798143667:2026-11-26T23:34:38Z:85035": {
-   "entries": [
-    "42261ed9cb51da6ebf2ccc87ab36954f80e1d3fb8ee1a14137bcdbaa97afd339"
-   ]
-  },
-  "asset:mariovirgili/WonderSwanColor-AI_Translation:798143682:2026-11-26T23:34:05Z:152520": {
-   "entries": []
-  },
-  "asset:mariovirgili/WonderSwanColor-AI_Translation:798143699:2026-11-26T23:34:06Z:190725": {
-   "entries": []
-  },
   "asset:mariovirgili/WonderSwanColor-AI_Translation:800420553:2026-11-27T12:32:34Z:430648": {
    "entries": [
     "0f78cb84eb5a946a09a708128ef3dbd8eab53ffed5a2f5e2e88347f074b347d2"
@@ -3340,6 +3324,26 @@
   },
   "asset:mariovirgili/WonderSwanColor-AI_Translation:927952309:2026-12-23T12:37:28Z:258273": {
    "entries": []
+  },
+  "asset:mariovirgili/WonderSwanColor-AI_Translation:930118753:2026-12-23T19:54:26Z:257": {
+   "entries": [
+    "477b0e917c2fac9da603c5ecc9ed96837a0ff9350f7b36d073a1a420b0b1b2ee"
+   ]
+  },
+  "asset:mariovirgili/WonderSwanColor-AI_Translation:930118824:2026-12-23T19:54:27Z:115": {
+   "entries": [
+    "3a3782af8f5c01ab749f5c0be58d8d4909b1de9327a014020a1df94fe7836035"
+   ]
+  },
+  "asset:mariovirgili/WonderSwanColor-AI_Translation:930118904:2026-12-23T19:54:28Z:5119": {
+   "entries": [
+    "ee4ef052dbb5eb392be48775c0702624c1fd01e891db9dbab27eebca5a22d081",
+    "31eb3f31a6c2d1e83b7db4b4ff1644aa8173b0c71cb3d6b06e9fc148bc1ebece",
+    "35abd2b3d64dfbcf78ef7056cad8ffbd49695cfa8c01785bf30a0040864950e2",
+    "3362043f9320eac8a682e716ffb45aacf2bb53fdf19e412878577c0e31e54d3a",
+    "78e3ec0d22dc3a603678b681153d366dc3ff6043697951ca4ae43ed304994009",
+    "ecd91afe31e05f26f25ecc68b03e3b00336f237ed347b512b6b9b0598bab4f64"
+   ]
   },
   "blob:Gand46/BlueWingBlitz-Wonderswan-English-Translation-AI_GPT:1ba4d77bf8f71be12be042beec307d9d1103b015:patch/Blue_Wing_Blitz_EN_Phase50_v5.0.0-test.1.bps": {
    "entries": [
