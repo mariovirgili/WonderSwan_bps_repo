@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "query": {
+  "md5": "ccab821fe0db8dc9c468d2d3479b530a"
+ },
+ "crc32": "47659B2C",
+ "size": 1048576,
+ "md5": "ccab821fe0db8dc9c468d2d3479b530a",
+ "sha1": "fb53c28bd48174d3829467f1ab81d3f87f9a7f5b",
+ "names": [
+  "Tonpuusou (Japan) (WS Compatible).wsc",
+  "Tonpuusou (Japan).wsc"
+ ],
+ "patches": [
+  {
+   "id": "a302699d812908df",
+   "game": "Tonpuusou",
+   "variant": "tonpuusou-en-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "47659B2C",
+   "target_crc32": "B7BD8C9C",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/tonpuusou-v1.0/tonpuusou-en-1.0.bps",
+   "sha256": "a302699d812908df4699c1d1096bc867d55112660f56ab969eccc5bc34102c29",
+   "size": 147557,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tonpuusou-v1.0",
+   "notes": "**Tonpuusou** (東風荘) is a riichi mahjong game from Bandai, released in Japan on 28 June 2001. It brings the well known Japanese online mahjong service of the same name to a handheld, with the computer playing the other seats. There are three tables: **Tong-Pu-Sou 1** is a short East-only game, **2** plays the East and South rounds, and **3** is three-player mahjong. You can play or just watch the computer players. It's a full game without any network: only its rating exchange and the national yakuman ranking used Bandai's Mobile WonderGate. This patch translates the whole game into English, and it fixes the freeze that made it look unplayable in many emulators.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The match:** the call buttons (Riichi, Tsumo, Ron, Chii, Pon, Kan, Pass), the wind markers, all 73 names of hands, limits and draws, and the score and result screens.\n* **Menus and records:** mode select, options, your records and yakuman counts.\n* **The help pages** on what a Rating is, and the **Author's Ramblings**, the pages in which the author of the PC service answers …"
+  },
+  {
+   "id": "461ab1f966a25a13",
+   "game": "Tonpuusou",
+   "variant": "tonpuusou-en-unlocked-1.0",
+   "version": "1.0",
+   "language": "en",
+   "platform": "wonderswan_color",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "47659B2C",
+   "target_crc32": "653B50CD",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/PokemonGoDB/wonderswan-english-patches/tonpuusou-v1.0/tonpuusou-en-unlocked-1.0.bps",
+   "sha256": "461ab1f966a25a13fa2a4b00a4a051afb2eb92ddb6e90e98c8654ae85fd9179c",
+   "size": 147577,
+   "source": "PokemonGoDB/wonderswan-english-patches",
+   "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tonpuusou-v1.0",
+   "notes": "**Tonpuusou** (東風荘) is a riichi mahjong game from Bandai, released in Japan on 28 June 2001. It brings the well known Japanese online mahjong service of the same name to a handheld, with the computer playing the other seats. There are three tables: **Tong-Pu-Sou 1** is a short East-only game, **2** plays the East and South rounds, and **3** is three-player mahjong. You can play or just watch the computer players. It's a full game without any network: only its rating exchange and the national yakuman ranking used Bandai's Mobile WonderGate. This patch translates the whole game into English, and it fixes the freeze that made it look unplayable in many emulators.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **The match:** the call buttons (Riichi, Tsumo, Ron, Chii, Pon, Kan, Pass), the wind markers, all 73 names of hands, limits and draws, and the score and result screens.\n* **Menus and records:** mode select, options, your records and yakuman counts.\n* **The help pages** on what a Rating is, and the **Author's Ramblings**, the pages in which the author of the PC service answers …"
+  }
+ ],
+ "produced_by": []
+}

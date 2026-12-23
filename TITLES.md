@@ -5,11 +5,11 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | WonderSwan | 219 | 159 (+8 ⚠️ another dump) |
-| WonderSwan Color | 229 | 166 (+1 ⚠️ another dump) |
+| WonderSwan Color | 229 | 167 (+1 ⚠️ another dump) |
 
-Last change to the patch catalog: 2026-12-21.
+Last change to the patch catalog: 2026-12-23.
 
-## Titles with translation patches (334)
+## Titles with translation patches (335)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -315,6 +315,7 @@ Last change to the patch catalog: 2026-12-21.
 | ✅ | Time Bokan Series - Bokan Densetsu - Buta mo Odaterya Doronboo (Japan) | WonderSwan | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BokanDensetsu_0.9) |
 | ✅ | Tokyo Majin Gakuen - Fuju Houroku (Japan) | WonderSwan | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tokyo-majin-gakuen-v1.2) |
 | ✅ | Tonde Stone (World) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Tonde%20Stone%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
+| ✅ | Tonpuusou (Japan) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tonpuusou-v1.0) |
 | ✅ | Trap Trap (World) (Ja) (WonderWitch) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Trap%20Trap%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Triangle (World) (WonderWitch) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Triangle%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Truchet (World) (WonderWitch) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Truchet%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
@@ -783,7 +784,7 @@ Last change to the patch catalog: 2026-12-21.
 | ✅ | **Terrors 2 (Japan) (WS Compatible)** | `9BD8F08C` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Terrors2_0.9) |
 |  | Tetris (Japan) (En) (WS Compatible) | `7B0CAEA9` | — |
 | ✅ | **Tonde Stone (World) (WonderWitch)** | `BEA730C6` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Tonde%20Stone%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
-|  | Tonpuusou (Japan) (WS Compatible) | `47659B2C` | — |
+| ✅ | **Tonpuusou (Japan) (WS Compatible)** | `47659B2C` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tonpuusou-v1.0) |
 | ✅ | **Uchuu Senkan Yamato (Japan) (WS Compatible)** | `5793BDDA` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/UchuuSenkanYamato_0.9) |
 | ✅ | **Ultraman - Hikari no Kuni no Shisha (Japan)** | `DE2208AB` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Ultraman_0.9) |
 | ✅ | **UnderBabel (Main Data) (World) (Ja) (WonderWitch)** | `776D961C` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/UnderBabel%20%28Main%20Data%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
