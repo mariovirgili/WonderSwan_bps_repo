@@ -123,7 +123,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | GPS TOOL for WonderSwan (World) (Ja) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/GPS%20TOOL%20for%20WonderSwan%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Guilty Gear Petit (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Petit_0.9) |
 | ✅ | Guilty Gear Petit 2 (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Petit2_v0.9) |
-| ✅ | GunPey (Japan) | WonderSwan | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GunPey_Color_0.9) |
+| ✅ | GunPey (Japan) | WonderSwan | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GunPey_Color_0.9) |
 | ✅ | GunPey EX (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gunpey-ex-v1.0) |
 | ⚠️ | Hanafuda Shiyouyo (Japan) | WonderSwan | ⚠️ for another dump of this title (ROM CRC32 `8E027330`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/hanafuda-shiyouyo-v1.0) |
 | ✅ | Hanjuku Hero - Ah, Sekai yo Hanjuku Nare...!! (Japan) (Rev 1) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/HanjukuHero_0.9) |
@@ -423,7 +423,7 @@ Last change to the patch catalog: 2026-12-25.
 | ⚠️ | **Glocal Hexcite (Japan)** | `4AED3911` | ⚠️ for another dump of this title (ROM CRC32 `8FCD6D2C`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/glocal-hexcite-v1.0) |
 | ⚠️ | **Gomoku Narabe & Reversi - Touryuumon (Japan)** | `A9F11523` | ⚠️ for another dump of this title (ROM CRC32 `6CD1411E`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gomoku-reversi-v1.0) |
 | ✅ | **Goraku Ou Tango! (Japan) (Rev 2)** | `00137E86` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/goraku-ou-tango-v1.1) |
-| ✅ | **GunPey (Japan)** | `A1656BBB` | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GunPey_Color_0.9) |
+| ✅ | **GunPey (Japan)** | `A1656BBB` | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GunPey_Color_0.9) |
 | ⚠️ | **Hanafuda Shiyouyo (Japan)** | `4B22270D` | ⚠️ for another dump of this title (ROM CRC32 `8E027330`): **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/hanafuda-shiyouyo-v1.0) |
 | ✅ | **Harobots (Japan)** | `AA525C04` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/harobots-v1.0) |
 | ✅ | **Harobots (Japan) (Rev 1)** | `F75CE82C` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/harobots-v1.0) |

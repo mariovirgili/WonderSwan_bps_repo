@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-25T18:46:01+00:00",
+  "generated_at": "2026-12-25T23:51:42+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 749,
+  "count": 750,
   "entries": [
     {
       "id": "b9b59d79e3027755",
@@ -19251,7 +19251,7 @@
       "version": "0.9.1",
       "language": "en",
       "platform": "wonderswan",
-      "latest": true,
+      "latest": false,
       "superseded": false,
       "duplicate_of": null,
       "requires_patched_rom": false,
@@ -19294,7 +19294,61 @@
         "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/GunPey_Color_0.9/GunPey.Color.v0.9.1.bps",
         "archive_member": null,
         "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:941410792:2026-12-25T15:49:57Z:1475",
-        "release_notes": "**GunPey** is the puzzle game Bandai released with the WonderSwan in March 1999, made by Koto and named after Gunpei Yokoi. Panels carrying line fragments rise from the bottom of a 5x10 field; swap them up and down to join an unbroken line from the left edge to the right edge and clear it. It has Endless, Stage, Puzzle, Story and Free modes.\n\nThis patch turns the black-and-white game into a **WonderSwan Color** game. The graphics are the original ones: each area of the screen gets four colours in place of its four grey shades. The game is already in English, so there is no translation here.\n\n* **Intro:** each of the six scenes has its own colours (the town, the desert, the farm, the big tree, the train).\n* **Title, mode select, records:** wood, paper and a maroon logo.\n* **Game (all modes):** colours taken from the PlayStation version of Gunpey: dark grey cells, olive-yellow grid, white lines, green cursor, a pink line when it connects, plank frame.\n* **Story:** Vincent is a green frog with a brown hat, as on PlayStation; the cutscenes have four colour settings (desert, town, saloon, night).\n\nIt needs a WonderSwan Color or SwanCrystal, or an emulator. On a black-and-white WonderSwan the game looks as it always did.\n\n> **Please read:** this patch was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like). It isn't up to the standard of a real hack …"
+        "release_notes": "**GunPey** is the puzzle game Bandai released with the WonderSwan in March 1999, made by Koto and named after Gunpei Yokoi. Panels carrying line fragments rise from the bottom of a 5x10 field; swap them up and down to join an unbroken line from the left edge to the right edge and clear it. It has Endless, Stage, Puzzle, Story and Free modes.\n\nThese patches turn the black-and-white game into a **WonderSwan Color** game. The game is already in English, so there is no translation here. There are two editions; pick one:\n\n| Edition | File | What it does | Patched ROM |\n|---|---|---|---|\n| **16 colours, v1.0** (new) | `GunPey.16colours.v1.0.bps` | Uses the console's 16-colour mode: every tile is redrawn with up to 16 colours. | 2 MB, CRC32 F45DF411 |\n| 4 colours, v0.9.1 | `GunPey.Color.v0.9.1.bps` | The original graphics: each area of the screen gets four colours in place of its four grey shades. | 1 MB, CRC32 8930CA5E |\n\n**16-colour edition v1.0**\n\n* **Game (all modes):** playfield and lines with the colours of the PlayStation version of Gunpey, shaded panels, hand-redrawn explosions, wooden frame with nails, green score labels, gradient texts, and the character portraits in full colour.\n* **Title, mode select, records, ranking, results, Continue:** full pictures in 16 colours.\n* **Intro, Story cutscenes, VS screens, ending:** backgrounds and characters (Vincent the frog, the cat girl, the black cats, the penguins, the pig, the vulture...) in 16 colours.\n\n**4-colour edition …"
+      },
+      "first_seen": "2026-12-25"
+    },
+    {
+      "id": "d98f7767437bad68",
+      "game": "GunPey",
+      "variant": "GunPey.16colours.v1.0",
+      "version": "1.0",
+      "language": "en",
+      "platform": "wonderswan",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "A1656BBB",
+      "target_crc32": "F45DF411",
+      "source_rom": {
+        "crc32": "A1656BBB",
+        "size": 1048576,
+        "crc32_from": "bps",
+        "name": "GunPey (Japan).ws"
+      },
+      "target_rom": {
+        "crc32": "F45DF411",
+        "size": 2097152,
+        "crc32_from": "bps"
+      },
+      "file_name": "GunPey.16colours.v1.0.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/GunPey_Color_0.9/GunPey.16colours.v1.0.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/GunPey_Color_0.9/GunPey.16colours.v1.0.bps",
+      "size": 445030,
+      "sha256": "d98f7767437bad68d4e1e96cd22ef89e1f3d8df0fb9d2dbf6a51ac692dbba3ba",
+      "patch_crc32": "2144DF1C",
+      "source_size": 1048576,
+      "target_size": 2097152,
+      "patch_crc32_footer": "25A0518F",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "GunPey_Color_0.9",
+        "release_name": "[Release] GunPey (WonderSwan) - WonderSwan Color colour patch: 16 colours v1.0 + 4 colours v0.9.1",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GunPey_Color_0.9",
+        "published_at": "2026-12-25T15:50:24Z",
+        "prerelease": false,
+        "asset_name": "GunPey.16colours.v1.0.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/GunPey_Color_0.9/GunPey.16colours.v1.0.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:943392263:2026-12-25T23:48:18Z:445030",
+        "release_notes": "**GunPey** is the puzzle game Bandai released with the WonderSwan in March 1999, made by Koto and named after Gunpei Yokoi. Panels carrying line fragments rise from the bottom of a 5x10 field; swap them up and down to join an unbroken line from the left edge to the right edge and clear it. It has Endless, Stage, Puzzle, Story and Free modes.\n\nThese patches turn the black-and-white game into a **WonderSwan Color** game. The game is already in English, so there is no translation here. There are two editions; pick one:\n\n| Edition | File | What it does | Patched ROM |\n|---|---|---|---|\n| **16 colours, v1.0** (new) | `GunPey.16colours.v1.0.bps` | Uses the console's 16-colour mode: every tile is redrawn with up to 16 colours. | 2 MB, CRC32 F45DF411 |\n| 4 colours, v0.9.1 | `GunPey.Color.v0.9.1.bps` | The original graphics: each area of the screen gets four colours in place of its four grey shades. | 1 MB, CRC32 8930CA5E |\n\n**16-colour edition v1.0**\n\n* **Game (all modes):** playfield and lines with the colours of the PlayStation version of Gunpey, shaded panels, hand-redrawn explosions, wooden frame with nails, green score labels, gradient texts, and the character portraits in full colour.\n* **Title, mode select, records, ranking, results, Continue:** full pictures in 16 colours.\n* **Intro, Story cutscenes, VS screens, ending:** backgrounds and characters (Vincent the frog, the cat girl, the black cats, the penguins, the pig, the vulture...) in 16 colours.\n\n**4-colour edition …"
       },
       "first_seen": "2026-12-25"
     },
