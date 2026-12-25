@@ -6011,6 +6011,34 @@
     }
    ]
   },
+  "25D5188A": {
+   "crc32": "25D5188A",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "01a630d5b8626da7",
+     "game": "Judgement Silversword",
+     "variant": "JudgementSilverswordRebirth_Rev5C21_EN_v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "85C4C9A1",
+     "target_crc32": "25D5188A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/JSSRebirth_0.9/JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps",
+     "sha256": "01a630d5b8626da7adb2c62b75dc0de8e6c93e4c6f0e16e6809d9d8d81bdfb92",
+     "size": 1352,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/JSSRebirth_0.9",
+     "notes": "The game was already almost entirely in English. This patch translates the little Japanese that was left. Claude did all the work (ROM analysis, translation, graphics, tools, testing); /u/Gio-74 did only a final check. Made only with AI, for personal use.\n\n## What is translated\n* The health notice under \"M-KAI PRESENTS\": \"Play in a well-lit room and don't hold it too close.\"\n* The message shown on a monochrome WonderSwan: \"WonderSwan Color only.\"\n* Three system messages that normally never appear (process not loaded, file not found, serial library name).\n\nGameplay, menus, music and voices are unchanged.\n\n## Patches\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps` | Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21), CRC32 85C4C9A1 | 25D5188A |\n| `JudgementSilverswordRebirth_Rev4321_EN_v0.9.bps` | Judgement Silversword - Rebirth Edition (Japan) (Rev 4321), CRC32 AA13E9DE | A893EB0B |\n\nThese are not for the Arrange Edition ROMs.\n\n## How to patch\nUse Floating IPS, beat or ROM Patcher JS, for example:\n\n    flips --apply JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps \"Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21).wsc\" \"Judgement Silversword - Rebirth Edition (EN v0.9).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\nThe game can also be tried in the web emulator: https://mariovirgili.github.io/wonderswan-web/\nThe original header checksum is kept.\n\n## How it was made\n* The …"
+    }
+   ]
+  },
   "25E2BA75": {
    "crc32": "25E2BA75",
    "size": 2097152,
@@ -19860,6 +19888,7 @@
    "md5": "b017d367af1ba43171beba3e184d9ee9",
    "sha1": "58c691cb31f96eea5689693fd23768d02e8b133f",
    "names": [
+    "Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21)",
     "Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21).wsc"
    ],
    "patches": [
@@ -19922,6 +19951,26 @@
      "source": "mariovirgili/WonderSwanColor-AI_Translation",
      "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/JSS_Arrange_2.7",
      "notes": "A visual remix of the WonderSwan Color vertical shmup *Judgement Silversword – Rebirth Edition*.\nOne patch gives you **both editions in a single ROM** with a boot menu: the untouched **Normal Edition** and the new **Arrange Edition**. Gameplay, hitboxes, stage scripts and music are the same as the original in both.\n\nPatch by **/u/Gio-74**, ROM hacking and tools by Claude (Anthropic).\n\n---\n\n## What's new in the Arrange Edition\n\n**Backgrounds**\n- Stage 1: a solar corona instead of the Earth, fading into space\n- Stage 4: an icy moon with jagged rocky cliff edges, and an asteroid field instead of the Moon\n- Stage 5: Saturn instead of the gas giant, with soft edges\n- Final stage: a temple-mosaic floor, a nebula sky and a Doré-style backdrop for the final boss\n\n**Sprites, in a biomechanical \"organic mecha\" style**\n- A new player ship: an organic mecha with a green visor, armoured shoulders and arm cannons. It has 6 animation frames (banking and thrusters), and the lives icon in the HUD matches it.\n- **Every enemy redrawn**: wasps, beetle walkers and their rolled-up shells, claw fighters, moths, manta bombers, horned cruisers, a grey bio-robot, spore orbs that turn and open their eye, bone blades, a scythe mantis and spore missiles.\n- **Bosses redesigned**:\n  - MAGNIFICENCE is now a carapace-and-bone colossus.\n  - The Saturn battleship is a bone-white manta dreadnought.\n  - The MIRROR SHIELD judge carries an eye of flesh and bone.\n- New sprite palettes: emerald enemies, and crimson …"
+    },
+    {
+     "id": "01a630d5b8626da7",
+     "game": "Judgement Silversword",
+     "variant": "JudgementSilverswordRebirth_Rev5C21_EN_v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": false,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "85C4C9A1",
+     "target_crc32": "25D5188A",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/JSSRebirth_0.9/JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps",
+     "sha256": "01a630d5b8626da7adb2c62b75dc0de8e6c93e4c6f0e16e6809d9d8d81bdfb92",
+     "size": 1352,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/JSSRebirth_0.9",
+     "notes": "The game was already almost entirely in English. This patch translates the little Japanese that was left. Claude did all the work (ROM analysis, translation, graphics, tools, testing); /u/Gio-74 did only a final check. Made only with AI, for personal use.\n\n## What is translated\n* The health notice under \"M-KAI PRESENTS\": \"Play in a well-lit room and don't hold it too close.\"\n* The message shown on a monochrome WonderSwan: \"WonderSwan Color only.\"\n* Three system messages that normally never appear (process not loaded, file not found, serial library name).\n\nGameplay, menus, music and voices are unchanged.\n\n## Patches\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps` | Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21), CRC32 85C4C9A1 | 25D5188A |\n| `JudgementSilverswordRebirth_Rev4321_EN_v0.9.bps` | Judgement Silversword - Rebirth Edition (Japan) (Rev 4321), CRC32 AA13E9DE | A893EB0B |\n\nThese are not for the Arrange Edition ROMs.\n\n## How to patch\nUse Floating IPS, beat or ROM Patcher JS, for example:\n\n    flips --apply JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps \"Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21).wsc\" \"Judgement Silversword - Rebirth Edition (EN v0.9).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\nThe game can also be tried in the web emulator: https://mariovirgili.github.io/wonderswan-web/\nThe original header checksum is kept.\n\n## How it was made\n* The …"
     }
    ],
    "produced_by": []
@@ -25469,6 +25518,34 @@
     }
    ]
   },
+  "A893EB0B": {
+   "crc32": "A893EB0B",
+   "size": 2097152,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "63b8d24311032197",
+     "game": "Judgement Silversword",
+     "variant": "JudgementSilverswordRebirth_Rev4321_EN_v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AA13E9DE",
+     "target_crc32": "A893EB0B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/JSSRebirth_0.9/JudgementSilverswordRebirth_Rev4321_EN_v0.9.bps",
+     "sha256": "63b8d243110321973656a2350809242b0844049f923982cfddf54a37ddfd69e3",
+     "size": 1352,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/JSSRebirth_0.9",
+     "notes": "The game was already almost entirely in English. This patch translates the little Japanese that was left. Claude did all the work (ROM analysis, translation, graphics, tools, testing); /u/Gio-74 did only a final check. Made only with AI, for personal use.\n\n## What is translated\n* The health notice under \"M-KAI PRESENTS\": \"Play in a well-lit room and don't hold it too close.\"\n* The message shown on a monochrome WonderSwan: \"WonderSwan Color only.\"\n* Three system messages that normally never appear (process not loaded, file not found, serial library name).\n\nGameplay, menus, music and voices are unchanged.\n\n## Patches\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps` | Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21), CRC32 85C4C9A1 | 25D5188A |\n| `JudgementSilverswordRebirth_Rev4321_EN_v0.9.bps` | Judgement Silversword - Rebirth Edition (Japan) (Rev 4321), CRC32 AA13E9DE | A893EB0B |\n\nThese are not for the Arrange Edition ROMs.\n\n## How to patch\nUse Floating IPS, beat or ROM Patcher JS, for example:\n\n    flips --apply JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps \"Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21).wsc\" \"Judgement Silversword - Rebirth Edition (EN v0.9).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\nThe game can also be tried in the web emulator: https://mariovirgili.github.io/wonderswan-web/\nThe original header checksum is kept.\n\n## How it was made\n* The …"
+    }
+   ]
+  },
   "A8ACDDA0": {
    "crc32": "A8ACDDA0",
    "size": 4194304,
@@ -25625,6 +25702,39 @@
      "source": "PokemonGoDB/wonderswan-english-patches",
      "page": "https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol3-a-baoa-qu-v1.0",
      "notes": "**Kidou Senshi Gundam Vol. 3: A Baoa Qu** (機動戦士ガンダム Vol.3 -A BAOA QU-, \"Mobile Suit Gundam Vol. 3: A Baoa Qu\") is Bandai's 2002 game for the WonderSwan Color, released only in Japan, and the last of three cartridges that retell the 1979 anime *Mobile Suit Gundam*. It covers episodes 31-43: the White Base back in space, Solomon, Lalah Sune and the Elmeth, and the final battle at A Baoa Qu. Each episode is told in story scenes, with mobile-suit battles in between; a new game can carry over Amuro's skill from the earlier volumes.\n\nThis patch translates it into English. Vol. 1, Vol. 2 and Vol. 3 each have their own patch and their own page.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* The whole script: every story scene and narration, the battle chatter and radio calls, the battle report comments, the tips, the epilogue and the staff credits.\n* Every menu and prompt: the map and destination prompts, the event list, saving, quitting and continuing.\n* Everything drawn as a picture: the episode title cards, the battle report panel, the carry-over panel, the event list header and the …"
+    }
+   ],
+   "produced_by": []
+  },
+  "AA13E9DE": {
+   "crc32": "AA13E9DE",
+   "size": 2097152,
+   "md5": "282ff1481a55f7483d8defa4c9c1d81b",
+   "sha1": "1dc66ac8ac21eb651723428657c9b18cb80d9ee0",
+   "names": [
+    "Judgement Silversword - Rebirth Edition (Japan) (Rev 4321)",
+    "Judgement Silversword - Rebirth Edition (Japan) (Rev 4321).wsc"
+   ],
+   "patches": [
+    {
+     "id": "63b8d24311032197",
+     "game": "Judgement Silversword",
+     "variant": "JudgementSilverswordRebirth_Rev4321_EN_v0.9",
+     "version": "0.9",
+     "language": "en",
+     "platform": "wonderswan_color",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "AA13E9DE",
+     "target_crc32": "A893EB0B",
+     "target_size": 2097152,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/JSSRebirth_0.9/JudgementSilverswordRebirth_Rev4321_EN_v0.9.bps",
+     "sha256": "63b8d243110321973656a2350809242b0844049f923982cfddf54a37ddfd69e3",
+     "size": 1352,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/JSSRebirth_0.9",
+     "notes": "The game was already almost entirely in English. This patch translates the little Japanese that was left. Claude did all the work (ROM analysis, translation, graphics, tools, testing); /u/Gio-74 did only a final check. Made only with AI, for personal use.\n\n## What is translated\n* The health notice under \"M-KAI PRESENTS\": \"Play in a well-lit room and don't hold it too close.\"\n* The message shown on a monochrome WonderSwan: \"WonderSwan Color only.\"\n* Three system messages that normally never appear (process not loaded, file not found, serial library name).\n\nGameplay, menus, music and voices are unchanged.\n\n## Patches\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps` | Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21), CRC32 85C4C9A1 | 25D5188A |\n| `JudgementSilverswordRebirth_Rev4321_EN_v0.9.bps` | Judgement Silversword - Rebirth Edition (Japan) (Rev 4321), CRC32 AA13E9DE | A893EB0B |\n\nThese are not for the Arrange Edition ROMs.\n\n## How to patch\nUse Floating IPS, beat or ROM Patcher JS, for example:\n\n    flips --apply JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps \"Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21).wsc\" \"Judgement Silversword - Rebirth Edition (EN v0.9).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\nThe game can also be tried in the web emulator: https://mariovirgili.github.io/wonderswan-web/\nThe original header checksum is kept.\n\n## How it was made\n* The …"
     }
    ],
    "produced_by": []
@@ -38025,6 +38135,7 @@
   "26c76cfcb14c5c8799dbe4367184d4a5": "66B617D5",
   "272e5f7eba5a0f9866420d08c5bcd319": "D9C701A4",
   "27c388c82a0764abc1619b06e55603a9": "1F3E9D0D",
+  "282ff1481a55f7483d8defa4c9c1d81b": "AA13E9DE",
   "28b86502680c72f93c6a0fda4084af9f": "8111A9B1",
   "29628210239c775c6fe514a1b1ec5722": "FA3BE632",
   "29badb7011c6d4d7b2047249f24fafb9": "9F35D00F",
@@ -38339,6 +38450,7 @@
   "1bc1e831b9e2aefc59f2cac5f19f7d22be574fc1": "8A8B827C",
   "1c4f0145c44650e9e28d7ae8ad3d31bc5447e2bd": "BEA730C6",
   "1d3fac0a6d10a7d731ec1e3827607fed98bb1357": "8419E454",
+  "1dc66ac8ac21eb651723428657c9b18cb80d9ee0": "AA13E9DE",
   "1e32ad24f65f533072dd1882bdbeaa6c31f4c4de": "4BA201F8",
   "1eb729aa9ab0a7df6f8a3470a6fede59d7622d4a": "0C9CB12C",
   "1f344854ffae78e7e6f45c9f74d2324fb6d07973": "78A07676",

@@ -5,11 +5,11 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 | System | Titles | With a translation patch |
 | --- | ---: | ---: |
 | WonderSwan | 219 | 160 (+8 ⚠️ another dump) |
-| WonderSwan Color | 229 | 167 (+1 ⚠️ another dump) |
+| WonderSwan Color | 229 | 168 (+1 ⚠️ another dump) |
 
 Last change to the patch catalog: 2026-12-25.
 
-## Titles with translation patches (336)
+## Titles with translation patches (337)
 
 | | Title | System | Patches (newest version of each author) |
 | :---: | --- | --- | --- |
@@ -154,6 +154,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Isomon - Get Oh No!! (World) (Ja) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Isomon%20-%20Get%20Oh%20No%21%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Jiban Ryuoki - WonderSwan Edition (World) (WonderWitch) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Jiban%20Ryuoki%20-%20WonderSwan%20Edition%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Judgement Silversword (World) (Ja) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Judgement%20Silversword%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
+| ✅ | Judgement Silversword - Rebirth Edition (Japan) (Rev 4321) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/JSSRebirth_0.9) |
 | ✅ | Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21) | WonderSwan Color | **English**: [mariovirgili v2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/JSS_Arrange_2.7) |
 | ✅ | Kaikon (World) (Ja) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Kaikon%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Kakutou Ryouri Densetsu Bistro Recipe - Wonder Battle Hen (Japan) | WonderSwan | **English**: [mariovirgili v1.0](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/BistroRecipe_0.9) |
@@ -682,7 +683,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | **Inuyasha - Kagome no Yume Nikki (Japan)** | `44453234` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-kagome-no-yume-nikki-v1.1) |
 | ✅ | **Isomon - Get Oh No!! (World) (Ja) (WonderWitch)** | `3884DD9F` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Isomon%20-%20Get%20Oh%20No%21%21%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **Judgement Silversword (World) (Ja) (WonderWitch)** | `B2DFE2B6` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Judgement%20Silversword%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
-|  | Judgement Silversword - Rebirth Edition (Japan) (Rev 4321) | `AA13E9DE` | — |
+| ✅ | **Judgement Silversword - Rebirth Edition (Japan) (Rev 4321)** | `AA13E9DE` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/JSSRebirth_0.9) |
 | ✅ | **Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21)** | `85C4C9A1` | **English**: [mariovirgili v2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/JSS_Arrange_2.7) |
 |  | Juicy Crew (World) (WonderWitch) | `858AC811` | — |
 | ✅ | **Kaikon (World) (Ja) (WonderWitch)** | `F3E39740` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Kaikon%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |

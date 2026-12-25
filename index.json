@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "repository": "mariovirgili/WonderSwan_bps_repo",
-  "generated_at": "2026-12-25T15:54:38+00:00",
+  "generated_at": "2026-12-25T18:46:01+00:00",
   "sources": [
     "mariovirgili/WonderSwanColor-AI_Translation",
     "PokemonGoDB/wonderswan-english-patches",
@@ -32,7 +32,7 @@
     "wonderswan_color",
     null
   ],
-  "count": 747,
+  "count": 749,
   "entries": [
     {
       "id": "b9b59d79e3027755",
@@ -20713,6 +20713,118 @@
         "release_notes": "**Inuyasha: Kagome no Yume Nikki** (犬夜叉 かごめの夢日記, \"Kagome's Dream Diary\") is a raising game for the WonderSwan Color, based on Rumiko Takahashi's Inuyasha (Bandai, 2002). Kagome looks after Inuyasha in a dream: the game runs over 15 days of 6 time slots each, you choose where to go on a map, meet visitors and villagers, give Inuyasha things, and read the results in a dream diary and a status card. A Memory Box (思い出箱) on the title menu keeps a \"Daily Life Guide\" of what you have seen. It was released only in Japan. This patch translates all the text the game shows into English and lets you type your name with Latin letters.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* **Everything the player reads:** the opening and the dream scenes, the village events, the diary (events, schedule, status), the command menu, the status card, the item list and item notices, the explore map and its prompts, the mini-games' instructions that can be reached, and the staff roll. The project's checks drew 17,262 text strings with the game's own text drawing, with 0 Japanese characters left in them.\n* …"
       },
       "first_seen": "2026-12-14"
+    },
+    {
+      "id": "01a630d5b8626da7",
+      "game": "Judgement Silversword",
+      "variant": "JudgementSilverswordRebirth_Rev5C21_EN_v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": false,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "85C4C9A1",
+      "target_crc32": "25D5188A",
+      "source_rom": {
+        "crc32": "85C4C9A1",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "notes_crc32_mismatch": "AA13E9DE",
+        "name": "Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21)"
+      },
+      "target_rom": {
+        "crc32": "25D5188A",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "notes_crc32_mismatch": "A893EB0B"
+      },
+      "file_name": "JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/JSSRebirth_0.9/JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/JSSRebirth_0.9/JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps",
+      "size": 1352,
+      "sha256": "01a630d5b8626da7adb2c62b75dc0de8e6c93e4c6f0e16e6809d9d8d81bdfb92",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "DAF3EC7E",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "JSSRebirth_0.9",
+        "release_name": "Judgement Silversword - Rebirth Edition (WSC) EN v0.9",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/JSSRebirth_0.9",
+        "published_at": "2026-12-25T18:44:23Z",
+        "prerelease": false,
+        "asset_name": "JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/JSSRebirth_0.9/JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:942174895:2026-12-25T18:44:11Z:1352",
+        "release_notes": "The game was already almost entirely in English. This patch translates the little Japanese that was left. Claude did all the work (ROM analysis, translation, graphics, tools, testing); /u/Gio-74 did only a final check. Made only with AI, for personal use.\n\n## What is translated\n* The health notice under \"M-KAI PRESENTS\": \"Play in a well-lit room and don't hold it too close.\"\n* The message shown on a monochrome WonderSwan: \"WonderSwan Color only.\"\n* Three system messages that normally never appear (process not loaded, file not found, serial library name).\n\nGameplay, menus, music and voices are unchanged.\n\n## Patches\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps` | Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21), CRC32 85C4C9A1 | 25D5188A |\n| `JudgementSilverswordRebirth_Rev4321_EN_v0.9.bps` | Judgement Silversword - Rebirth Edition (Japan) (Rev 4321), CRC32 AA13E9DE | A893EB0B |\n\nThese are not for the Arrange Edition ROMs.\n\n## How to patch\nUse Floating IPS, beat or ROM Patcher JS, for example:\n\n    flips --apply JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps \"Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21).wsc\" \"Judgement Silversword - Rebirth Edition (EN v0.9).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\nThe game can also be tried in the web emulator: https://mariovirgili.github.io/wonderswan-web/\nThe original header checksum is kept.\n\n## How it was made\n* The …"
+      },
+      "first_seen": "2026-12-25"
+    },
+    {
+      "id": "63b8d24311032197",
+      "game": "Judgement Silversword",
+      "variant": "JudgementSilverswordRebirth_Rev4321_EN_v0.9",
+      "version": "0.9",
+      "language": "en",
+      "platform": "wonderswan_color",
+      "latest": true,
+      "superseded": false,
+      "duplicate_of": null,
+      "requires_patched_rom": false,
+      "requires_patch_ids": null,
+      "format": "bps",
+      "source_crc32": "AA13E9DE",
+      "target_crc32": "A893EB0B",
+      "source_rom": {
+        "crc32": "AA13E9DE",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "notes_crc32_mismatch": "85C4C9A1",
+        "name": "Judgement Silversword - Rebirth Edition (Japan) (Rev 4321)"
+      },
+      "target_rom": {
+        "crc32": "A893EB0B",
+        "size": 2097152,
+        "crc32_from": "bps",
+        "notes_crc32_mismatch": "25D5188A"
+      },
+      "file_name": "JudgementSilverswordRebirth_Rev4321_EN_v0.9.bps",
+      "path": "patches/mariovirgili/WonderSwanColor-AI_Translation/JSSRebirth_0.9/JudgementSilverswordRebirth_Rev4321_EN_v0.9.bps",
+      "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/JSSRebirth_0.9/JudgementSilverswordRebirth_Rev4321_EN_v0.9.bps",
+      "size": 1352,
+      "sha256": "63b8d243110321973656a2350809242b0844049f923982cfddf54a37ddfd69e3",
+      "patch_crc32": "2144DF1C",
+      "source_size": 2097152,
+      "target_size": 2097152,
+      "patch_crc32_footer": "308BF878",
+      "patch_checksum_ok": true,
+      "bps_metadata": null,
+      "origin": {
+        "source": "mariovirgili/WonderSwanColor-AI_Translation",
+        "source_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation",
+        "kind": "release_asset",
+        "release_tag": "JSSRebirth_0.9",
+        "release_name": "Judgement Silversword - Rebirth Edition (WSC) EN v0.9",
+        "release_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/JSSRebirth_0.9",
+        "published_at": "2026-12-25T18:44:23Z",
+        "prerelease": false,
+        "asset_name": "JudgementSilverswordRebirth_Rev4321_EN_v0.9.bps",
+        "download_url": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/download/JSSRebirth_0.9/JudgementSilverswordRebirth_Rev4321_EN_v0.9.bps",
+        "archive_member": null,
+        "key": "asset:mariovirgili/WonderSwanColor-AI_Translation:942174960:2026-12-25T18:44:11Z:1352",
+        "release_notes": "The game was already almost entirely in English. This patch translates the little Japanese that was left. Claude did all the work (ROM analysis, translation, graphics, tools, testing); /u/Gio-74 did only a final check. Made only with AI, for personal use.\n\n## What is translated\n* The health notice under \"M-KAI PRESENTS\": \"Play in a well-lit room and don't hold it too close.\"\n* The message shown on a monochrome WonderSwan: \"WonderSwan Color only.\"\n* Three system messages that normally never appear (process not loaded, file not found, serial library name).\n\nGameplay, menus, music and voices are unchanged.\n\n## Patches\n| Patch | For | Result CRC32 |\n| --- | --- | --- |\n| `JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps` | Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21), CRC32 85C4C9A1 | 25D5188A |\n| `JudgementSilverswordRebirth_Rev4321_EN_v0.9.bps` | Judgement Silversword - Rebirth Edition (Japan) (Rev 4321), CRC32 AA13E9DE | A893EB0B |\n\nThese are not for the Arrange Edition ROMs.\n\n## How to patch\nUse Floating IPS, beat or ROM Patcher JS, for example:\n\n    flips --apply JudgementSilverswordRebirth_Rev5C21_EN_v0.9.bps \"Judgement Silversword - Rebirth Edition (Japan) (Rev 5C21).wsc\" \"Judgement Silversword - Rebirth Edition (EN v0.9).wsc\"\n\nYou must provide your own copy of the original Japanese game to apply it.\nThe game can also be tried in the web emulator: https://mariovirgili.github.io/wonderswan-web/\nThe original header checksum is kept.\n\n## How it was made\n* The …"
+      },
+      "first_seen": "2026-12-25"
     },
     {
       "id": "b0f09290b00c7644",
