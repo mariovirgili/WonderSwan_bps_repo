@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "query": {
+  "crc32": "8930CA5E"
+ },
+ "crc32": "8930CA5E",
+ "size": 1048576,
+ "names": [],
+ "patches": [],
+ "produced_by": [
+  {
+   "id": "59462226456afe17",
+   "game": "GunPey",
+   "variant": "GunPey.Color.v0.9.1",
+   "version": "0.9.1",
+   "language": "en",
+   "platform": "wonderswan",
+   "latest": true,
+   "superseded": false,
+   "format": "bps",
+   "source_crc32": "A1656BBB",
+   "target_crc32": "8930CA5E",
+   "target_size": 1048576,
+   "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/GunPey_Color_0.9/GunPey.Color.v0.9.1.bps",
+   "sha256": "59462226456afe172b9697ccf3231b1ea2ec3980f65d82fe124dcb656f5046f8",
+   "size": 1475,
+   "source": "mariovirgili/WonderSwanColor-AI_Translation",
+   "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GunPey_Color_0.9",
+   "notes": "**GunPey** is the puzzle game Bandai released with the WonderSwan in March 1999, made by Koto and named after Gunpei Yokoi. Panels carrying line fragments rise from the bottom of a 5x10 field; swap them up and down to join an unbroken line from the left edge to the right edge and clear it. It has Endless, Stage, Puzzle, Story and Free modes.\n\nThis patch turns the black-and-white game into a **WonderSwan Color** game. The graphics are the original ones: each area of the screen gets four colours in place of its four grey shades. The game is already in English, so there is no translation here.\n\n* **Intro:** each of the six scenes has its own colours (the town, the desert, the farm, the big tree, the train).\n* **Title, mode select, records:** wood, paper and a maroon logo.\n* **Game (all modes):** colours taken from the PlayStation version of Gunpey: dark grey cells, olive-yellow grid, white lines, green cursor, a pink line when it connects, plank frame.\n* **Story:** Vincent is a green frog with a brown hat, as on PlayStation; the cutscenes have four colour settings (desert, town, saloon, night).\n\nIt needs a WonderSwan Color or SwanCrystal, or an emulator. On a black-and-white WonderSwan the game looks as it always did.\n\n> **Please read:** this patch was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like). It isn't up to the standard of a real hack …"
+  }
+ ]
+}

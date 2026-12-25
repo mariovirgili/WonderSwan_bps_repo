@@ -20632,6 +20632,34 @@
    ],
    "produced_by": []
   },
+  "8930CA5E": {
+   "crc32": "8930CA5E",
+   "size": 1048576,
+   "names": [],
+   "patches": [],
+   "produced_by": [
+    {
+     "id": "59462226456afe17",
+     "game": "GunPey",
+     "variant": "GunPey.Color.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A1656BBB",
+     "target_crc32": "8930CA5E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/GunPey_Color_0.9/GunPey.Color.v0.9.1.bps",
+     "sha256": "59462226456afe172b9697ccf3231b1ea2ec3980f65d82fe124dcb656f5046f8",
+     "size": 1475,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GunPey_Color_0.9",
+     "notes": "**GunPey** is the puzzle game Bandai released with the WonderSwan in March 1999, made by Koto and named after Gunpei Yokoi. Panels carrying line fragments rise from the bottom of a 5x10 field; swap them up and down to join an unbroken line from the left edge to the right edge and clear it. It has Endless, Stage, Puzzle, Story and Free modes.\n\nThis patch turns the black-and-white game into a **WonderSwan Color** game. The graphics are the original ones: each area of the screen gets four colours in place of its four grey shades. The game is already in English, so there is no translation here.\n\n* **Intro:** each of the six scenes has its own colours (the town, the desert, the farm, the big tree, the train).\n* **Title, mode select, records:** wood, paper and a maroon logo.\n* **Game (all modes):** colours taken from the PlayStation version of Gunpey: dark grey cells, olive-yellow grid, white lines, green cursor, a pink line when it connects, plank frame.\n* **Story:** Vincent is a green frog with a brown hat, as on PlayStation; the cutscenes have four colour settings (desert, town, saloon, night).\n\nIt needs a WonderSwan Color or SwanCrystal, or an emulator. On a black-and-white WonderSwan the game looks as it always did.\n\n> **Please read:** this patch was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like). It isn't up to the standard of a real hack …"
+    }
+   ]
+  },
   "89B8939E": {
    "crc32": "89B8939E",
    "size": 524288,
@@ -24369,6 +24397,38 @@
      "notes": "**From TV Animation One Piece: Grand Battle Swan Colosseum** is Bandai and Dimps' 2002 fighting game for the WonderSwan Color, released only in Japan. It covers the story up to the Alabasta saga: Twin Capes, Whisky Peak, Little Garden, Drum Island, then Alabasta. In Event Battle each of the 13 fighters takes on seven opponents across seven stages, with a short exchange before every fight. Most of them replay a moment from the series, and a few are \"what if\" match-ups that never happened in canon. Along the way there's a Kung-fu Dugong bonus round, a final showdown with Crocodile in the underground temple, and 60 wanted posters to collect, each with its own effect.\n\nThis patch translates it into English.\n\n> **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call and played the build before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.\n\n**What's translated**\n\n* All the game's text: every Event Battle scene, all 13 endings, the battle call-outs, the wanted posters and their effects, and the Luffy vs Crocodile finale.\n* Graphics: the title menu, banners, buttons, settings, the Continue screen, the poster screen, the character name tags on select and VS screens, stage names, …"
     }
    ]
+  },
+  "A1656BBB": {
+   "crc32": "A1656BBB",
+   "size": 1048576,
+   "md5": "816c81b156146be62a45edd7d7d49fc6",
+   "sha1": "ee4b777f029bac9561e60c19407d08360e733822",
+   "names": [
+    "GunPey (Japan).ws"
+   ],
+   "patches": [
+    {
+     "id": "59462226456afe17",
+     "game": "GunPey",
+     "variant": "GunPey.Color.v0.9.1",
+     "version": "0.9.1",
+     "language": "en",
+     "platform": "wonderswan",
+     "latest": true,
+     "superseded": false,
+     "format": "bps",
+     "source_crc32": "A1656BBB",
+     "target_crc32": "8930CA5E",
+     "target_size": 1048576,
+     "url": "https://raw.githubusercontent.com/mariovirgili/WonderSwan_bps_repo/main/patches/mariovirgili/WonderSwanColor-AI_Translation/GunPey_Color_0.9/GunPey.Color.v0.9.1.bps",
+     "sha256": "59462226456afe172b9697ccf3231b1ea2ec3980f65d82fe124dcb656f5046f8",
+     "size": 1475,
+     "source": "mariovirgili/WonderSwanColor-AI_Translation",
+     "page": "https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/GunPey_Color_0.9",
+     "notes": "**GunPey** is the puzzle game Bandai released with the WonderSwan in March 1999, made by Koto and named after Gunpei Yokoi. Panels carrying line fragments rise from the bottom of a 5x10 field; swap them up and down to join an unbroken line from the left edge to the right edge and clear it. It has Endless, Stage, Puzzle, Story and Free modes.\n\nThis patch turns the black-and-white game into a **WonderSwan Color** game. The graphics are the original ones: each area of the screen gets four colours in place of its four grey shades. The game is already in English, so there is no translation here.\n\n* **Intro:** each of the six scenes has its own colours (the town, the desert, the farm, the big tree, the train).\n* **Title, mode select, records:** wood, paper and a maroon logo.\n* **Game (all modes):** colours taken from the PlayStation version of Gunpey: dark grey cells, olive-yellow grid, white lines, green cursor, a pink line when it connects, plank frame.\n* **Story:** Vincent is a green frog with a brown hat, as on PlayStation; the cutscenes have four colour settings (desert, town, saloon, night).\n\nIt needs a WonderSwan Color or SwanCrystal, or an emulator. On a black-and-white WonderSwan the game looks as it always did.\n\n> **Please read:** this patch was made **entirely with AI**, as a personal project. It is shared as it is for anyone who wants to play, but it must **never be uploaded to romhacking sites** (romhacking.net and the like). It isn't up to the standard of a real hack …"
+    }
+   ],
+   "produced_by": []
   },
   "A166E9D1": {
    "crc32": "A166E9D1",
@@ -38075,6 +38135,7 @@
   "7fcfdfc71e481a591bbf389f04f85ede": "A6A6EC51",
   "800b06e8675cb38ee7cc6b22c48bd9fd": "6498F0B2",
   "8076ca0e14148164ce45e8a4ac330b6e": "095900C4",
+  "816c81b156146be62a45edd7d7d49fc6": "A1656BBB",
   "82858b990480d65bfac3a744974ef35b": "16566668",
   "82e3065c8fcc455272851c8a2146e4ac": "65334388",
   "839aead167f08e6ffb0501c0abe9128a": "18597D3C",
@@ -38578,6 +38639,7 @@
   "ecbaf210f92c75a55df9dff4777ea364596ae0c9": "F75CE82C",
   "ecea24db6e65254ab4d6e312de0eb951c7df716f": "AB59DE2E",
   "ee02c332c6ff79e700ff1285677654fb0cb2d209": "B0A64ACE",
+  "ee4b777f029bac9561e60c19407d08360e733822": "A1656BBB",
   "eea884df6486abe65d1580b44224b07c3a6514f9": "A8B42C3A",
   "efcf8f92357ffc6f6ec0e4aa960cd97a5070836e": "6142FD9D",
   "f1d2f1426b731c3420b22d00988842102306a517": "21FA994C",
