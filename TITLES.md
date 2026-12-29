@@ -7,7 +7,7 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 | WonderSwan | 219 | 160 (+8 ⚠️ another dump) |
 | WonderSwan Color | 229 | 168 (+1 ⚠️ another dump) |
 
-Last change to the patch catalog: 2026-12-25.
+Last change to the patch catalog: 2026-12-29.
 
 ## Titles with translation patches (337)
 
@@ -20,7 +20,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | 50 Oto Nyouryoku (World) (Ja) (WonderWitch) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/50%20Oto%20Nyouryoku%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | 7 Days Left (World) (Ja) (v1.00) (WonderWitch) (WWGP2002) | WonderSwan | **English**: [mariovirgili v1.00](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/7%20Days%20Left%20%28v1.00%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | 7 Days Left (World) (Ja) (v1.01) (WonderWitch) | WonderSwan | **English**: [mariovirgili v1.01](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/7%20Days%20Left%20%28v1.01%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
-| ✅ | Alchemist Marie & Elie - Futari no Atelier (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AtelierMarieElie_0.9.2) |
+| ✅ | Alchemist Marie & Elie - Futari no Atelier (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AtelierMarieElie_0.9.2) |
 | ✅ | Anchorz Field (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/anchorz-field-v1.0) |
 | ✅ | Another Heaven - Memory of those Days (Japan) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/another-heaven-v1.1) |
 | ✅ | Arc the Lad - Kishin Fukkatsu (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/ArcTheLad_0.9) |
@@ -165,7 +165,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Kidou Senshi Gundam - Giren no Yabou - Tokubetsu Hen - Aoki Hoshi no Hasha (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Giren_0.9) |
 | ✅ | Kidou Senshi Gundam SEED (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-seed-v1.1) |
 | ✅ | Kidou Senshi Gundam Vol. 1 - Side 7 (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol1-side7-v1.2) |
-| ✅ | Kidou Senshi Gundam Vol. 2 - Jaburo (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol2-jaburo-v1.2) |
+| ✅ | Kidou Senshi Gundam Vol. 2 - Jaburo (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol2-jaburo-v1.3) |
 | ✅ | Kidou Senshi Gundam Vol. 3 - A Baoa Qu (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol3-a-baoa-qu-v1.2) |
 | ✅ | Kinnikuman II-Sei - Choujin Seisenshi (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KinnikumanCS_0.9) |
 | ✅ | Kinnikuman II-Sei - Dream Tag Match (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kinnikuman_0.9) |
@@ -255,7 +255,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Renda Machine (World) (Ja) (WonderWitch) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Renda%20Machine%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | ReSiA System (World) (Ja) (v0.10) (Proto) (WonderWitch) | WonderSwan | **English**: [mariovirgili v0.10](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/ReSiA%20System%20%28v0.10%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Reversi (World) (Ja) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Reversi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
-| ✅ | Rhyme Rider Kerorican (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/rhyme-rider-kerorican-v1.1) |
+| ✅ | Rhyme Rider Kerorican (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/rhyme-rider-kerorican-v1.2) |
 | ✅ | Rhythmin (World) (Ja) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Rhythmin%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Ring Infinity (Japan) | WonderSwan | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/RingInfinity) · [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/ring-infinity-v1.2) |
 | ✅ | Riviera - Yakusoku no Chi Riviera (Japan) | WonderSwan Color | **English**: [Gand46 v0110](https://github.com/Gand46/Riviera-Wonderswan-English-Translation-AI_GPT/blob/main/sources/Riviera_S457_FULL_SOURCE/patches/Riviera_CLEAN_JP_to_v0110_S457_cumulative.bps) |
@@ -295,7 +295,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | Sorobang (Japan) (Rev 1) (WS Compatible) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sorobang-v1.0) |
 | ✅ | Sotsugyou for WonderSwan (Japan) (Rev 1) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sotsugyou-v1.0) |
 | ✅ | Space Invaders (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/space-invaders-v1.0) |
-| ✅ | Star Hearts - Hoshi to Daichi no Shisha (Japan) | WonderSwan Color | **English**: [Gand46](https://github.com/Gand46/StarHearts-Wonderswan-English-Translation-AI_GPT/blob/main/patches/F37/StarHearts_EN_phase13BG_F37_CUMULATIVE_FROM_JP.bps) · [PokemonGoDB v1.4](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.4) |
+| ✅ | Star Hearts - Hoshi to Daichi no Shisha (Japan) | WonderSwan Color | **English**: [Gand46](https://github.com/Gand46/StarHearts-Wonderswan-English-Translation-AI_GPT/blob/main/patches/F37/StarHearts_EN_phase13BG_F37_CUMULATIVE_FROM_JP.bps) · [PokemonGoDB v1.5](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.5) |
 | ✅ | Star Hearts - Hoshi to Daichi no Shisha - Taikenban (Japan) (Not For Sale) | WonderSwan Color | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-taikenban-v1.0) |
 | ✅ | Star Ochi (World) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Star%20Ochi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | Super Robot Taisen Compact (Japan) (Rev 2) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-v1.0) |
@@ -581,7 +581,7 @@ Last change to the patch catalog: 2026-12-25.
 | :---: | --- | --- | --- |
 | ✅ | **3D Othello (World) (Ja) (WonderWitch)** | `A6A6EC51` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/3D%20Othello%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **4 Koma TV (World) (Ja) (WonderWitch)** | `B0A64ACE` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/4%20Koma%20TV%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
-| ✅ | **Alchemist Marie & Elie - Futari no Atelier (Japan)** | `B18CDC0D` | **English**: [mariovirgili v0.9.4](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AtelierMarieElie_0.9.2) |
+| ✅ | **Alchemist Marie & Elie - Futari no Atelier (Japan)** | `B18CDC0D` | **English**: [mariovirgili v0.9.5](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/AtelierMarieElie_0.9.2) |
 | ✅ | **Another Heaven - Memory of those Days (Japan) (WS Compatible)** | `D7A0AB74` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/another-heaven-v1.1) |
 | ✅ | **Arc the Lad - Kishin Fukkatsu (Japan)** | `E2317345` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/ArcTheLad_0.9) |
 |  | Arial (World) (v0.21) (Proto) (WonderWitch) | `37F78F4B` | — |
@@ -692,7 +692,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | **Kidou Senshi Gundam - Giren no Yabou - Tokubetsu Hen - Aoki Hoshi no Hasha (Japan)** | `D4061551` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Giren_0.9) |
 | ✅ | **Kidou Senshi Gundam SEED (Japan)** | `BCE15137` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-seed-v1.1) |
 | ✅ | **Kidou Senshi Gundam Vol. 1 - Side 7 (Japan)** | `08C0247B` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol1-side7-v1.2) |
-| ✅ | **Kidou Senshi Gundam Vol. 2 - Jaburo (Japan)** | `39A1391A` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol2-jaburo-v1.2) |
+| ✅ | **Kidou Senshi Gundam Vol. 2 - Jaburo (Japan)** | `39A1391A` | **English**: [PokemonGoDB v1.3](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol2-jaburo-v1.3) |
 | ✅ | **Kidou Senshi Gundam Vol. 3 - A Baoa Qu (Japan)** | `A9F5BF54` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol3-a-baoa-qu-v1.2) |
 | ✅ | **Kinnikuman II-Sei - Choujin Seisenshi (Japan)** | `6142FD9D` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KinnikumanCS_0.9) |
 | ✅ | **Kinnikuman II-Sei - Dream Tag Match (Japan)** | `462F9275` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Kinnikuman_0.9) |
@@ -746,7 +746,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | **Real Cheese (World) (Ja) (WonderWitch)** | `0BEA50DA` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Real%20Cheese%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 |  | Rect for WonderSwan (World) (WonderWitch) | `322B2DF1` | — |
 | ✅ | **Reversi (World) (Ja) (WonderWitch)** | `525E367B` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Reversi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
-| ✅ | **Rhyme Rider Kerorican (Japan)** | `60706555` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/rhyme-rider-kerorican-v1.1) |
+| ✅ | **Rhyme Rider Kerorican (Japan)** | `60706555` | **English**: [PokemonGoDB v1.2](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/rhyme-rider-kerorican-v1.2) |
 | ✅ | **Rhythmin (World) (Ja) (WonderWitch)** | `78A07676` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Rhythmin%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **Riviera - Yakusoku no Chi Riviera (Japan)** | `2460B45A` | **English**: [Gand46 v0110](https://github.com/Gand46/Riviera-Wonderswan-English-Translation-AI_GPT/blob/main/sources/Riviera_S457_FULL_SOURCE/patches/Riviera_CLEAN_JP_to_v0110_S457_cumulative.bps) |
 | ✅ | **Riviera - Yakusoku no Chi Riviera (Japan) (Rev 1)** | `62CB398B` | **English**: [mariovirgili v0.9.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Riviera_0.9) |
@@ -771,7 +771,7 @@ Last change to the patch catalog: 2026-12-25.
 | ✅ | **Shokaku 80186 (World) (WonderWitch)** | `E58EF5CB` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Shokaku%2080186%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 |  | Solfege (World) (WonderWitch) | `9EF5C2C9` | — |
 | ✅ | **Sorobang (Japan) (Rev 1) (WS Compatible)** | `0E467D97` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sorobang-v1.0) |
-| ✅ | **Star Hearts - Hoshi to Daichi no Shisha (Japan)** | `138D1018` | **English**: [Gand46](https://github.com/Gand46/StarHearts-Wonderswan-English-Translation-AI_GPT/blob/main/patches/F37/StarHearts_EN_phase13BG_F37_CUMULATIVE_FROM_JP.bps) · [PokemonGoDB v1.4](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.4) |
+| ✅ | **Star Hearts - Hoshi to Daichi no Shisha (Japan)** | `138D1018` | **English**: [Gand46](https://github.com/Gand46/StarHearts-Wonderswan-English-Translation-AI_GPT/blob/main/patches/F37/StarHearts_EN_phase13BG_F37_CUMULATIVE_FROM_JP.bps) · [PokemonGoDB v1.5](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.5) |
 | ✅ | **Star Hearts - Hoshi to Daichi no Shisha - Taikenban (Japan) (Not For Sale)** | `9874E9A2` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-taikenban-v1.0) |
 | ✅ | **Star Ochi (World) (WonderWitch)** | `0CE861D4` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Star%20Ochi%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 |  | Starlight Waltz (World) (Proto) (WonderWitch) | `B7E179D9` | — |
