@@ -464,6 +464,7 @@ def platform_from_text(t: str | None) -> str | None:
 
 
 GENERIC_TITLE = re.compile(r"^\s*(test(ing)?|latest|release|patch(es)?|beta|alpha|builds?|files?|v?\d[\d.]*)\b", re.I)
+HACK_TITLE = re.compile(r"\bhacks?\b", re.I)
 
 
 def parse_release_name(name: str | None) -> tuple[str | None, str | None, bool]:
@@ -763,6 +764,11 @@ def expand_sources(sources: list[dict]) -> list[tuple[str, dict]]:
     return repos
 
 
+def is_hack(e: dict) -> bool:
+    """True for the patches of a release whose title says that it is a hack, e.g. "[WS/WSC Hack] ..."."""
+    return bool(HACK_TITLE.search(e["origin"].get("release_name") or ""))
+
+
 def finalize(entries: list[dict], platforms: list) -> tuple[list[dict], list[dict]]:
     """Split by platform, flag duplicates and the latest version of each game."""
     kept, excluded = [], []
@@ -847,13 +853,15 @@ def finalize(entries: list[dict], platforms: list) -> tuple[list[dict], list[dic
         for e in group[1:]:
             e["duplicate_of"] = group[0]["id"]
 
-    # Latest: per source and original ROM, highest version that is not superseded.
+    # Latest: per source, original ROM and language, highest version that is not superseded. Hacks (cheats,
+    # unlocks) have their own version numbers, so they are not compared with the translations. A patch of unknown language counts as English.
     groups: dict = {}
     for e in kept:
         if e.get("duplicate_of"):
             e["latest"] = False
             continue
-        groups.setdefault((e["origin"]["source"], e.get("source_crc32") or e.get("game")), []).append(e)
+        groups.setdefault((e["origin"]["source"], e.get("source_crc32") or e.get("game"),
+                           e.get("language") or "en", is_hack(e)), []).append(e)
 
     def rank(e):
         o = e["origin"]

@@ -250,4 +250,19 @@ check(not any(e["variant"] == "ring-infinity-special" for e in idx3["entries"]),
 check(any(e["variant"] == "patch_ITA" and e["source_crc32"] == "ABCD1234" for e in idx3["entries"]), "failed source keeps its data and metadata")
 check(all(c.safe_member(n) for n in ["a.bps", "dir/b.ips", "x..y.bps"]) and not any(c.safe_member(n) for n in
       ["../evil.bps", "a/../../index.json", "/etc/x.bps", "C:\\x.bps", "..\\x.bps", ""]), "archive member names: path traversal refused")
+
+
+def entry(name, version, language, release_name, tag):
+    return {"id": name, "game": "Medley", "variant": name, "version": version, "language": language, "platform": "wonderswan_color",
+            "file_name": name + ".bps", "format": "bps", "path": name, "sha256": name, "source_crc32": "84A46949", "target_crc32": name,
+            "source_rom": {}, "origin": {"source": "a/b", "kind": "release_asset", "release_tag": tag, "release_name": release_name}}
+
+
+kept, _ = c.finalize([entry("medley-en-0.9.3", "0.9.3", "en", "[Release] Medley - English v0.9.4", "m"),
+                      entry("medley-en-0.9.4", "0.9.4", "en", "[Release] Medley - English v0.9.4", "m"),
+                      entry("medley-pt-0.1", "0.1", "pt", "[Release] Medley - Portuguese v0.1", "p"),
+                      entry("medley-old", "0.8", None, "Medley", "o"),
+                      entry("medley-unlock", "1.0", "en", "[WS/WSC Hack] Medley - Unlock All", "h")], ["wonderswan_color"])
+check([e["id"] for e in kept if e["latest"]] == ["medley-en-0.9.4", "medley-pt-0.1", "medley-unlock"],
+      "latest version per language, hacks not compared with translations")
 print("all tests passed")

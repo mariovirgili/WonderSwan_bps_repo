@@ -40,7 +40,7 @@ but only after its source was read successfully: an API error never deletes anyt
     "version": "1.1",              // from asset / file / release name
     "language": "en",              // ISO 639-1, best effort; null if unknown
     "platform": "wonderswan",      // "wonderswan", "wonderswan_color" or null (unknown)
-    "latest": true,                // newest non-superseded version of this game from this source
+    "latest": true,                // newest non-superseded version from this source, per language (hacks apart)
     "superseded": false,           // the release says "(superseded by …)"
     "duplicate_of": null,          // id of an identical file kept elsewhere in the same source
     "requires_patched_rom": false, // true for incremental patches / add-ons: their input is another patch's output
