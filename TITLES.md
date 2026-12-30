@@ -809,7 +809,7 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | **Yuuki Paint (World) (v1.01) (WonderWitch) (WWGP2001)** | `B560F389` | **English**: [mariovirgili v1.01](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Yuuki%20Paint%20%28v1.01%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | **Yuuki Paint (World) (v1.20) (WonderWitch)** | `21FA994C` | **English**: [mariovirgili v1.20](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Yuuki%20Paint%20%28v1.20%29%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 
-## Other ROM versions with patches (43)
+## Other ROM versions with patches (44)
 
 Patches made for a ROM that is not in the lists above (another dump, revision or a modified ROM).
 
@@ -846,6 +846,7 @@ Patches made for a ROM that is not in the lists above (another dump, revision or
 | Bishoujo Senshi Sailor Moon S | `FE7374D2` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/SailorMoonS_GG_0.9) |
 | Densha de Go 2 | `06D88203` | **English**: [Gand46 v0.4.17](https://github.com/Gand46/Densha-de-Go-2-Wonderswan-English-Translation-AI_GPT/blob/main/densha/patches/Densha_de_Go_2_EN_v0.4.17_from_v0.4.16_INCREMENTAL.bps) |
 | Digimon Medley & Digital Partner - Unlock All Digimon | `33054FE3` | **English**: [mariovirgili v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0) |
+| Digimon Medley & Digital Partner - Unlock All Digimon | `1C024452` | **English**: [mariovirgili v0.9.3](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0) |
 | Digimon Medley, Digital Partner & D-1 Tamers - Unlock hacks | `74A1AE86` | **English**: [mariovirgili v0.97](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/DigimonUnlockHacks_1.0) |
 | Front Mission | `A6C6E19B` | **English**: [Gand46 v033](https://github.com/Gand46/Front-Mission-Wonderswan-English-Translation-AI_GPT/blob/main/history/v034/history/v033/patches/v033_TEST_from_v032.bps) |
 | GnG Trainer | `EE8B3230` | **English**: [mariovirgili](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Test) |

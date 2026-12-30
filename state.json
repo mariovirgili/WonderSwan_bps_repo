@@ -3260,14 +3260,6 @@
   "asset:mariovirgili/WonderSwanColor-AI_Translation:897375984:2026-12-17T19:11:35Z:223944": {
    "entries": []
   },
-  "asset:mariovirgili/WonderSwanColor-AI_Translation:903141009:2026-12-18T21:41:25Z:337014": {
-   "entries": [
-    "bfa77da3032d4fdb374450b85c49e4d21e76d5a85ea0ae3d82a27b4feb9ff616"
-   ]
-  },
-  "asset:mariovirgili/WonderSwanColor-AI_Translation:903141104:2026-12-18T21:41:25Z:9759": {
-   "entries": []
-  },
   "asset:mariovirgili/WonderSwanColor-AI_Translation:903147349:2026-12-18T21:43:06Z:2745": {
    "entries": []
   },
@@ -3440,6 +3432,31 @@
   },
   "asset:mariovirgili/WonderSwanColor-AI_Translation:966637418:2026-12-29T18:02:44Z:267082": {
    "entries": []
+  },
+  "asset:mariovirgili/WonderSwanColor-AI_Translation:973334093:2026-12-30T18:22:57Z:329032": {
+   "entries": [
+    "53b2c497ef370ba05689e13abee3be25cbf7f2333cd30f35aa2cf2e0d71639d6"
+   ]
+  },
+  "asset:mariovirgili/WonderSwanColor-AI_Translation:973334265:2026-12-30T18:22:58Z:14609": {
+   "entries": []
+  },
+  "asset:mariovirgili/WonderSwanColor-AI_Translation:973337331:2026-12-30T18:23:33Z:56": {
+   "entries": [
+    "e2d49307a1b989c5389d65543eb630a91b3e8f340b357d0902f723b5c488a8ee"
+   ]
+  },
+  "asset:mariovirgili/WonderSwanColor-AI_Translation:973337389:2026-12-30T18:23:34Z:5991": {
+   "entries": [
+    "ecd91afe31e05f26f25ecc68b03e3b00336f237ed347b512b6b9b0598bab4f64",
+    "3362043f9320eac8a682e716ffb45aacf2bb53fdf19e412878577c0e31e54d3a",
+    "477b0e917c2fac9da603c5ecc9ed96837a0ff9350f7b36d073a1a420b0b1b2ee",
+    "31eb3f31a6c2d1e83b7db4b4ff1644aa8173b0c71cb3d6b06e9fc148bc1ebece",
+    "78e3ec0d22dc3a603678b681153d366dc3ff6043697951ca4ae43ed304994009",
+    "35abd2b3d64dfbcf78ef7056cad8ffbd49695cfa8c01785bf30a0040864950e2",
+    "ee4ef052dbb5eb392be48775c0702624c1fd01e891db9dbab27eebca5a22d081",
+    "3a3782af8f5c01ab749f5c0be58d8d4909b1de9327a014020a1df94fe7836035"
+   ]
   },
   "blob:Gand46/BlueWingBlitz-Wonderswan-English-Translation-AI_GPT:1ba4d77bf8f71be12be042beec307d9d1103b015:patch/Blue_Wing_Blitz_EN_Phase50_v5.0.0-test.1.bps": {
    "entries": [

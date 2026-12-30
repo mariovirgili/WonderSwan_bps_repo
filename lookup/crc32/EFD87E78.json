@@ -18,7 +18,6 @@
    "latest": true,
    "superseded": false,
    "format": "bps",
-   "requires_patched_rom": true,
    "source_crc32": "1C024452",
    "target_crc32": "EFD87E78",
    "target_size": 4194304,
