@@ -7,7 +7,7 @@ Every released WonderSwan and WonderSwan Color title, and the translation patche
 | WonderSwan | 219 | 160 (+8 ⚠️ another dump) |
 | WonderSwan Color | 229 | 168 (+1 ⚠️ another dump) |
 
-Last change to the patch catalog: 2026-12-30.
+Last change to the patch catalog: 2026-12-31.
 
 ## Titles with translation patches (337)
 
@@ -106,7 +106,7 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | Flip (World) (Proto) (WonderWitch) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Flip%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 | ✅ | From TV Animation One Piece - Chopper no Daibouken (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/OnePiece_0.9) |
 | ✅ | From TV Animation One Piece - Grand Battle Swan Colosseum (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.5](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/grand-battle-v1.5) |
-| ✅ | From TV Animation One Piece - Mezase Kaizoku Ou! (Japan) | WonderSwan | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kaizoku-ou-v1.0) |
+| ✅ | From TV Animation One Piece - Mezase Kaizoku Ou! (Japan) | WonderSwan | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kaizoku-ou-v1.1) |
 | ✅ | From TV Animation One Piece - Niji no Shima Densetsu (Japan) | WonderSwan Color | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/one-piece-niji-v1.1) |
 | ✅ | From TV Animation One Piece - Treasure Wars (Japan) (Rev 1) | WonderSwan Color | **English**: [mariovirgili v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/OnePieceTreasureWars_0.9) |
 | ✅ | From TV Animation One Piece - Treasure Wars 2 - Buggy Land e Youkoso (Japan) | WonderSwan Color | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/OnePieceTreasureWars2_0.9) |
@@ -415,7 +415,7 @@ Last change to the patch catalog: 2026-12-30.
 | ✅ | **Final Lap 2000 (Japan)** | `CE2F1A1D` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/final-lap-2000-v1.0) |
 | ✅ | **Fire Pro Wrestling for WonderSwan (Japan) (Rev 5)** | `F246A68E` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/fire-pro-v1.1) |
 | ✅ | **Fishing Freaks - Bass Rise for WonderSwan (Japan)** | `A1FB16FC` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/fishing-freaks-v1.1) |
-| ✅ | **From TV Animation One Piece - Mezase Kaizoku Ou! (Japan)** | `F2E362B8` | **English**: [PokemonGoDB v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kaizoku-ou-v1.0) |
+| ✅ | **From TV Animation One Piece - Mezase Kaizoku Ou! (Japan)** | `F2E362B8` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kaizoku-ou-v1.1) |
 | ✅ | **Frontier (World) (Ja) (WonderWitch)** | `774E1875` | **English**: [mariovirgili v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/blob/main/wonderwitch/patches/Frontier%20%28WonderWitch%29%20%28EN%20v0.9%29.bps) |
 |  | Gachagacha Nyouryoku (World) (Ja) (WonderWitch) | `7B1CC2AB` | — |
 | ✅ | **Ganso Jajamaru-kun (Japan)** | `A193458C` | **English**: [PokemonGoDB v1.1](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/jajamaru-v1.1) |
